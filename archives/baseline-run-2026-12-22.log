@@ -1,0 +1,11 @@
+start 2026-12-22T15:45:14+00:00
+go version go1.27.4 windows/amd64
+git version 2.56.0.windows.4
+$ GOTOOLCHAIN=local GOWORK=off GOPROXY=off GOCACHE=<private> go run smoke.go
+Go go1.27.4 windows/amd64 | logical CPUs 32
+PASS cues native + emitted hashes + gzip | split=true opening=466 first action=3948 bytes
+PASS cuesinit native + emitted hashes + gzip | split=false opening=4331 first action=0 bytes
+PASS unsupported go statement rejected before export
+PASS local build only. Browser, real media, deployment and MSI hardware still require separate checks.
+exit 0
+end 2026-12-22T15:45:32+00:00

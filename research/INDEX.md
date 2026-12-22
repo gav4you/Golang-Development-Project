@@ -35,3 +35,7 @@ Go_Pain_Points_Research.pdf; Go_JS_Compatibility_v0.1.zip; Division_13_Delivery_
 - [Archive recovery manifest](ARCHIVE-RECOVERY.md): 27 recorded ZIP checksums; binaries missing.
 
 All ten research files have been retrieved from GitHub. This verifies presence, not experiment correctness. Original PDF, ZIPs and standalone npm/runtime research remain outstanding. Earlier recovery queue above is historical.
+
+## Kits published — 22 December 2026
+
+[Recovered experiment kits](../archives/README.md): 65 of 66 recovered archives, with original and published checksums. This supersedes the "binaries missing" notes above for those archives.
