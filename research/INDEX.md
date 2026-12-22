@@ -1,0 +1,25 @@
+# Golang R&D — Master index
+
+2026-12-22 | Initial archival pass; incomplete.
+
+## Archived originals
+- [Engineering lab v0.2](web-platform/Go_Web_Lab_v0.2.md)
+- [Donor register v0.1](web-platform/Go_Web_Platform_Donor_Register_v0.1.md)
+
+## Research lanes and recovery queue
+| Lane | Historical status (not independently revalidated) | Next action |
+|---|---|---|
+| Go-first web platform | Experimental; no compiler or renderer qualified | Reproduce compiler and browser tests |
+| Static hosting | Go-authored frontend emitting browser JS; GitHub Pages cannot run native Go servers | Qualify static export and routing |
+| JS behavioral compatibility | Reported 633 comparisons, 43 discrepancies, 28 corrected, 15 remaining | Recover original fixtures and raw results |
+| Division 13 on-demand delivery | Reported prototype 274 KB full versus 3.13 KB initial on-demand; measurement conditions need recovery | Recover lab archive and reproduce |
+| npm-to-Go | Architecture research; native translation, generated helpers and JS bridge are distinct | Recover specifications and test corpus |
+| Go pain points | Research report identified | Recover original PDF |
+| GC and runtime stability | Early research; no replacement qualified | Compare latency, memory safety and throughput against Go and Rust baselines |
+| Implementation handoff | Historical build authorization; execution not verified | Recover sanitized build package and test evidence |
+
+## Evidence policy
+Preserve original artifacts and revisions. Record source hashes, commands, environment, raw results, failures and decisions. Do not promote proposals or reported results to verified production capabilities. Keep credentials and private infrastructure out of this public repository. Preserve existing repository license; audit third-party code before adoption.
+
+## Missing artifacts
+Go_Pain_Points_Research.pdf; Go_JS_Compatibility_v0.1.zip; Division_13_Delivery_Lab_v0.1.zip; Go_Web_MSI_Claude_Code_v0.1.zip; latest live notebooks and implementation results. This list is not an exhaustive inventory.
