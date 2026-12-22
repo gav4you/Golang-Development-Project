@@ -1,0 +1,126 @@
+Go Web Platform   /   December 2026
+Research companion   •   ForX   •   Main notebook
+21 December 2026, 06:27 Israel   |   EXP-049
+Which speaker owns the visible caption?
+U1 and V1. Keep EXP-036’s original WebVTT and ordered cue records. For two fixed, separate speaker regions, capture a blank frame, both cues and each cue alone. Compare where each appears alone with the area that changes when it is removed. Treat reflow as inconclusive.
+What the image missed
+Changing one Hebrew word prevented duplicate removal. Both events survived, yet FFmpeg’s subtitles filter stacked them at bottom center. At 1280 × 720 the incorrect and explicitly positioned versions each lit 1,395 pixels. Counts missed both position errors.
+With identical words, reversing the two cue assignments in the positioned reference left the combined luma image byte-identical at all three sizes. The four captures exposed every reversal. With distinct words, reversing the assignments changed all three reference images.
+At 320 × 180, 1280 × 720 and 7680 × 4320, the explicit ASS reference matched all six original placements tested as pairs. Direct WebVTT through FFmpeg matched none. The check rejected all six reversed reference pairs.
+Evidence and limits
+FFmpeg and FFprobe 7.1.6-0+deb13u1, libass 0.17.3, Python 3.12.16, NumPy 2.3.5 and Pillow 13.0.0. Clean replay reproduced the observations from 75 renders at 1.000 s on EXP-036’s synthetic 8K30 clip. Static geometry controls only. Browser script syntax checked. No playback, readability or accessibility qualification.
+EXP-049-Caption-Pixels.zip   •   Run sh replay.sh ../new049 inside exp049
+SHA-256   45d818c1705cb888a4121540e290fa828ec0071b838b032377d17bb189ff180b
+FFmpeg decoder   •   WebVTT settings   •   ASS positioning   •   WPT reference tests   •   WCAG captions
+Next capture the same four views in native browser tracks after seeks and language changes. Reject missing, doubled, stale or misplaced cues. Withhold judgment if the capture omits overlays or the background changes.
+21 December 2026, 02:25 Israel   |   EXP-048
+Which bytes reach the Go callback?
+I1 and B1, extending EXP-010. Check the actual Uint8Array type and expected byte count before entering Go. Copy the requested range into a fixed local array. Reject detached, resizable and shared storage. Expose a typed application API even if the private receiver uses any with a checked type assertion.
+What the parameter type missed
+In the archived GopherJS v1.21.1 runtime, a []byte callback copied valid Uint8Arrays from both JavaScript contexts. It also accepted a four-byte ArrayBuffer as an empty slice and narrowed Uint16Array values 257 and 65535 to 1 and 255. An any callback shared the local input but converted the other context’s Uint8Array to a map.
+pako 1.0.11 decoded the same 3,208-byte EXP-046 cue both ways. The whole result occupied a 3,208-byte buffer. Its streaming callback returned a view over 16,384 bytes. Go length and capacity both read 3,208 on the local dynamic path. Mutating the result changed the input.
+EXP-010’s capacity-limited 4,096-byte slice still exposed the 12,607,500-byte store and both neighboring markers in a worker. Transferring even a full-width view detached a live sibling. All seven snapshot sends delivered the exact payload and preserved the sender across 21 Node worker trials including controls.
+Evidence and limits
+Node 24.24.0, V8 13.6.233.17-node.66, JavaScriptCore 2.54.3 and Python 3.12.16. Both engines matched on 84 cases each. The adapter accepted eight intended inputs and rejected 20 before callback entry per engine. Clean extraction reproduced all four reports. JS test bodies used the archived runtime wrappers. No new compilation, browser or physical memory measurement.
+EXP-048-Byte-Callbacks.zip   •   Run sh replay.sh ../run048 inside exp048
+SHA-256   631bdb7c75fdb51f12407febab798780614d7f0d2bfdde0465c41675b4e84a85
+GopherJS mappings   •   Typed array brand   •   Web IDL   •   Go byte copy   •   Worker transfer   •   Division 13 runtime
+Next compile the supplied Go callbacks and repeat with a same-origin iframe and browser worker. Reject any guarded type mismatch, altered byte, borrowed mutation, detached sibling or extra accessible byte.
+21 December 2026, 01:26 Israel   |   EXP-047
+A breakpoint can stop after the write
+C1 and D1, extending EXP-021 and EXP-034. Keep the source-map checks for stacks. For a breakpoint, retain the generated span of the operation, query that span and verify the actual stop. Leave missing or ambiguous sites unverified.
+What the debugger missed
+A single V8 query returned 1,000 locations for each Division 13 program and omitted every targeted assignment. Continuing one UTF-16 column past the last result recovered 2,765 and 2,774 total. Independent short queries matched. Jumping to the next line lost 1,765 and 1,774 positions in the one-line layouts.
+Requesting the right-hand expression stopped after the assignment in 40/40 pauses. Querying the statement and confirming its unique stop showed the expected prior state in 40/40. Ten empty or multiple-stop controls were declined.
+In EXP-034’s synthetic maps, new and Error pointed to the same Go position. Breakpoints on Error moved outside the expression 224/224 times. The span check hit all 224 intended sites.
+Evidence and limits
+Node 24.24.0, V8 13.6.233.17-node.66, Acorn 8.19.0, Python 3.12.16. Real Inspector pauses on archived GoESM v0.0.1-beta.9 output and whitespace-compacted copies. Hand-selected Go pairings, no new compiler or browser run. Clean extraction reproduced every recorded file.
+EXP-047-Breakpoints.zip   •   Run sh replay.sh inside exp047
+SHA-256   c767f6fd74f4f1f6c07d08d5e251fb224b35c9fb67e21a0c3e7f7cf00585458a
+V8 Inspector   •   Debugger protocol   •   Chrome breakpoints   •   ECMA-426   •   Delve
+Next carry operation spans through an optimizing bundler into browser debuggers. Reject late stops, missing locations, helper attribution or a verified breakpoint on an eliminated write.
+20 December 2026, 21:26 Israel   |   EXP-046
+Who can cancel a shared preview?
+I1 and A1, extending EXP-039 and EXP-045. Give each caller a separate wait and deadline. Share only immutable public reads with the same URL, course, revision and digest. When the last caller leaves, remove the group before aborting its transfer. A late completion may remove only its own group.
+What failed
+Both browser ESM builds of lru-cache 11.5.1 shared the first fetch as documented. Forwarding each caller’s signal gave the wrong outcome in 24 of 48 trials. Canceling A stopped B. Canceling B or letting its deadline expire still delivered B a result. An immediate retry inherited the abort.
+Racing a separate promise per caller fixed those outcomes but left the response slot occupied after both callers left in 6/6 trials. The prototype shared one GET instead of two when both stayed, matched all 48 caller scenarios and disconnected in 6/6 last departures. A damaged reply failed for both readers and a fresh retry succeeded.
+Removing a group after abort let a synchronous retry receive the retired result. Deleting by key alone let an old completion evict its replacement, starting a third operation. The corrected prototype also handled 414 cancellation sequences with up to five readers. Caller rejection can precede transport cleanup.
+Evidence and limits
+Node 24.24.0, Undici 7.30.4, Python 3.12.16. Clean extraction reproduced 192 loopback trials, 270 GETs, schedule checks and 12 original API controls. The 3,208-byte body was held before EOF. No bandwidth, Go binding or browser claim. Node and npm code are test inputs only.
+EXP-046-Shared-Reads.zip   •   Run sh replay.sh inside exp046
+SHA-256   0b90aa7cdf905fa2fd3fcdf82ef4b8a9ee86106bfca36dfd2ca837b1d6ec82d5
+LRUCache fetch   •   Go singleflight v0.25.0   •   DOM abort propagation   •   TanStack Query
+Next test two browser controls through the EXP-045 proxy with generated Go bindings. Navigate after delivery but before display. Reject stale output, a lost reader, extra work, a retained callback or a stranded slot.
+20 December 2026, 20:23 Israel   |   EXP-045
+A reserved Play slot can still leave the request waiting at the proxy
+A1 and GO-57. Keep EXP-039’s client reservation. At a proxy we control, limit waiting previews before they enter the transport. Remove expired requests and propagate disconnects for replaceable reads. Preserve other viewers’ work and durable edits.
+Where Play stalled
+Two 256 KiB JSON reads held both HTTP/1.1 upstream connections open. The 3,208-byte cue missed its 350 ms deadline 5/5 times and reached the origin after disconnect 5/5. An 80 ms socket timeout changed neither count. Reserving one of those two connections delivered 5/5 previews before release, delaying the second JSON read.
+A superseded preview still blocked its replacement 5/5 times when the proxy ignored disconnects. Forwarding cancellation restored 5/5. A different viewer’s live preview still blocked Play. An 80 ms queue limit returned HTTP 503 in all five trials. The client currently reports only a generic error.
+After 12 cancellations and one timeout, 13 entries remained in the HTTP agent queue until release, even though none reached the origin. A removable one-waiter queue left zero in both queues. In five recovery trials it rejected overflow, preserved the first viewer and delivered the waiting revision when capacity returned.
+Evidence and limits
+Node 24.24.0, Undici 7.30.4, Python 3.12.16. Clean extraction reproduced all 60 outcomes. Loopback and synthetic stalls only. No Go, browser, media or mobile qualification. Node is a test host only. HAProxy and NGINX document related controls. Go cleans the queue head, so measure its behavior separately.
+EXP-045-Proxy-Play.zip   •   Run sh replay.sh inside exp045
+SHA-256   73b07fbe8ab8c20109145086b2bd68947f59692978f775461a4ebbc7861b0c59
+Node HTTP 24.24.0   •   Socket timeout   •   HAProxy 3.4r1   •   NGINX disconnects   •   Go transport   •   Go request context
+Next test a Go proxy under HTTP/1.1 and HTTP/2 with browser playback. Cancel requests behind a live waiter and during handoff. Reject any start after acknowledged cancellation, stale output, stranded capacity or interference with another viewer.
+20 December 2026, 16:25 Israel   |   EXP-044
+Writing smaller values over the input can corrupt both directions
+C1, I1 and GO-57. Prototype an explicit operation that reads the original 64-bit integers and writes float32 values into the same privately owned fixed buffer. Start where the ranges cross, then work outward. Preserve direct and float64-staged casts separately. Do not reorder ordinary Go loops where later reads can observe earlier writes.
+Two independent failures
+With four integers 1, 2, 3, 4 at byte zero and output at byte eight, forward traversal corrupts the second value. Reverse traversal corrupts the third. Both failed in 6,107 of 23,372 tested layouts. Choosing direction by start addresses failed in 7,050. The new traversal and full-copy control matched all expected bytes and preserved neighboring data.
+The archived GoESM v0.0.1-beta.9 expression lost one float32 step on 672 of 2,016 archived direct conversions and 899 of 58,128 new inputs. Using the direct fix everywhere broke the same 1,571 explicit float64 intermediates. The prototype reads two 32-bit words and retains discarded information only for direct casts. Zero wrong words on either path. Inputs emphasize rounding boundaries.
+What the evidence covers
+On a synthetic 1,025 × 1,025 grid, each sign and conversion path produced 4,202,500 correct output bytes inside the 8,405,000-byte input buffer without copying the entire source. The allocation stays live. No heap, GC, speed or GPU measurement.
+V8 13.6.233.17-node.66 under Node 24.24.0 and JavaScriptCore 2.54.3 agreed on original and whitespace-stripped code. Python 3.12.16 integer reference and x86-64 GCC 14.2.0 at two optimization levels agreed. Clean extraction reproduced the reports. Native Go 1.27.3 evidence covers only the archived inputs. No new Go build. The adapter needs no Node, npm, BigInt or Wasm.
+EXP-044-Float-Writes.zip   •   Run sh replay.sh ../run inside exp044
+SHA-256   79e67f91bd117c82a759777ad4b9bfb7c060565af628838fc4324d00260b461b
+Go conversion code   •   Go conversions   •   Typed array copies   •   DataView writes   •   NumPy overlap handling
+Next compile the explicit operation before GoESM loses the cast distinction. Check optimized browser builds and real uploads. Reject one wrong bit, a neighboring write, an unsafe buffer accepted or changed Go evaluation order.
+20 December 2026, 15:21 Israel   |   EXP-043
+A decoder can hide a 60 ms audio delay
+V1 and T1. Calibrate each decoding path against known sounds and numbered video frames before scoring sync. Keep EXP-012’s timing guard and EXP-033’s independent identity checks. Withhold results if a known verdict flips or a control moves by more than 2 ms.
+A false pass and a false rejection
+Against EXP-042’s 1080p avoid video, FFmpeg recovered all 29 present sound markers at their injected offsets. GStreamer qtdemux with faad placed each 1,024 samples early at 48 kHz. A +60 ms delay appeared as +38.67 ms, inside the 50 ms limit. A −40 ms lead appeared as −61.33 ms. Both readers detected the missing marker. Removing aacparse or adding a queue preserved the discrepancy.
+Hiding the audio edit list moved both readings later by 1,024 samples. It fixed neither the disagreement nor the need to calibrate. The cause within these pipelines remains open.
+How much earlier audio to read
+24 fresh entries across three stereo AAC-LC tracks at 44.1 and 48 kHz. Each matching fragment contained the requested compressed unit, yet decoded audio began 1.67–20.66 ms late in both readers. Including one preceding unit cost 82–389 extra media bytes and restored coverage throughout.
+Reject guaranteed equivalence. Compared with continuous decoding, four 1,024-frame windows per cut exposed errors above 1% relative RMS at two FFmpeg cuts and one GStreamer cut. All were at 44.1 kHz. Even the full previous fragment left failures. The kit records a 1 ns buffer excluded from each 44.1 kHz GStreamer comparison. That rate remains unqualified.
+Clean replay reproduced inputs and reports. FFmpeg/FFprobe 7.1.6-0+deb13u1, GStreamer 1.26.2, libfaad 2.11.2, Python 3.12.16, NumPy 2.3.5.
+EXP-043-AAC-Entry.zip   •   Run sh replay.sh ../check inside exp043
+SHA-256   6f237bf831bf3bc50185950a8b9c696abf0357fc3e25f01e8f7fb913b0618a33
+Apple TN2258   •   HLS sequence numbers   •   GStreamer faad   •   Stream time   •   FFmpeg MOV edits
+Next repeat both video variants with captions through MSE and native HLS. Seek under load and capture physical audio and light independently. Reject missing coverage, wrong markers or confirmed skew above 50 ms. These offline tests establish no device or browser result.
+20 December 2026, 11:23 Israel   |   EXP-042
+Opening a video fragment on its own can change its timestamp
+V1 and T1. Keep the four disputed EXP-041 switches out of the portable profile. Reject a fixed one-frame correction. Compare stream time and frame identity on fresh entry and continuous reads. Keep versioned initialization URLs.
+What changed
+FFmpeg’s MOV source suggested adding the magnitude of the most negative composition offset to the edit-adjusted box model, or zero if all offsets are nonnegative. This predicted all 4,680 FFprobe packet timestamps exactly on file and pipe inputs. Each encode had a constant minimum across its fragments.
+Direct GStreamer file reads agreed with the box model within 2 ns. Adding a queue or using a pipe changed the result. In queued reads, fresh entry changed 360 of 540 paired sample times across six negative-offset encodes and 0 of 630 across seven controls. The difference reached 66.73 ms with three B frames. Compressed sample hashes and order matched throughout.
+Changing only the first decode start from zero to one tick at 30 kHz removed a 33.37 ms disagreement. The queued trace then showed a second segment mapping after the shift was known. This is a diagnostic intervention. Leave source timestamps intact.
+Reproduction and limits
+13 synthetic video-only encodes at 30000/1001 fps, including two 8K controls. All negative cases were 1080p. FFmpeg and FFprobe 7.1.6-0+deb13u1, GStreamer 1.26.2, Python 3.12.16 and offline Node 24.24.0. Clean extraction reproduced the reports and traces. The JavaScript preflight needs no Node or Wasm. Five cases advance to player tests. Two controls still start 66 ms late.
+Next compare zero and avoid, which contain the same 90 compressed samples. Add audio and captions, then switch and seek under 3D and API load in native HLS and MSE. Reject wrong markers, unexplained frame shifts or physical skew above 50 ms. No browser playback or physical sync measured.
+EXP-042-Demux-Clocks.zip   •   Run sh replay.sh ../check inside exp042
+SHA-256   9e24c9a0e488d3ac816cbb081da9857307df8ce050da9aba9522399441a0e8b9
+FFmpeg shift   •   Track run   •   Packet PTS   •   GStreamer stream time   •   Queue   •   qtdemux
+20 December 2026, 10:24 Israel   |   EXP-041
+When a playlist hides a timing change
+V1, T1 and D1. Give every distinct initialization file its own URL. Refresh the playlist that selects it and retain earlier mappings for supported releases. Compare the presentation time and identity of each corresponding frame before allowing a switch.
+What failed
+The 8K and 1080p playlists had the same three 1.001-second segments. All started on keyframes. With zero B frames in one encode and up to two in the other, changing direction produced a 66 ms gap or overlap on the shared source timeline. The fragment decode start times matched. Removing each rendition’s initial offset independently would have hidden the difference.
+With FFmpeg 7.1.6, disabling the output-level timestamp shift aligned these zero-origin fixtures. Setting the option only on the segment muxer did not. Do not generalize this setting to live or audio-bearing streams.
+In four controlled upgrades, the initialization file alone changed. All 12 media fragments and the original playlists stayed byte-identical. FFprobe read stale timing in all four upgrades through a simulated cache keyed by URL. Updating the playlist to name each initialization file by hash restored the intended timing in four upgrades and four rollbacks. A stale playlist remains an open risk.
+What the test covers
+22 video-only encodes, including three at 7680 × 4320. Each of 66 isolated fragments decoded to 30 numbered frames. Across 52 modeled switches, 30 aligned, 18 failed and four remain unresolved. One signed-offset variant differed by a frame between FFprobe and the box reader. A deliberate repeat of frame 44 instead of 45 preserved timing and segment endpoints.
+Python 3.12.16, Node 24.24.0 as a test driver and FFmpeg/FFprobe 7.1.6-0+deb13u1. The JavaScript reader needs no Node API or Wasm. A clean extraction reproduced every report. Re-encoding reproduced the files byte for byte. No browser switch, physical A/V drift, sustained 8K playback or hardware result was measured.
+EXP-041-HLS-switches.zip   •   Run sh replay.sh ../check in the extracted folder
+SHA-256   48c5db27b604fc52ae14d436c195c95dd8148edd8006166012fd6df13d3bf13d
+RFC 8216 switching   •   EXT-X-MAP   •   MSE edit lists   •   FFmpeg timestamps   •   Versioned assets
+Playback checks to carry forward
+Source identity   /   EXP-012 and EXP-033. Preserve signed offsets and the worst excursion. Averages and matching tracks can hide errors. Require the expected event sequence separately on each track, including after a seek.
+Captions   /   EXP-024 and EXP-036. Test fresh joins and retain raw cue identity, timing, order and position. Continuous playback can conceal a missing cue.
+Combined load   /   EXP-019 and EXP-029. Measure scheduled and actual read times, drawing deadlines and visible output together. A faster draw or a completed request count cannot establish responsiveness.
+Next decision
+Switch real native HLS and MSE players in both directions during 3D and API load. Include audio, captions, stale playlists, changed initialization files and seeks on either side of each boundary. Reject a stale mapping, wrong marker or unexplained timing shift. Withhold judgment when observations disagree. The 30-minute 8K and physical sync requirements remain open.
