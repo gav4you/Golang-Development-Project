@@ -23,3 +23,15 @@ Preserve original artifacts and revisions. Record source hashes, commands, envir
 
 ## Missing artifacts
 Go_Pain_Points_Research.pdf; Go_JS_Compatibility_v0.1.zip; Division_13_Delivery_Lab_v0.1.zip; Go_Web_MSI_Claude_Code_v0.1.zip; latest live notebooks and implementation results. This list is not an exhaustive inventory.
+
+## Archival update — 22 December 2026
+
+- [Live notebook](web-platform/live-notebook-2026-12-21.txt)
+- [December research log](web-platform/December-2026-research-log.txt)
+- [Division 13 charter and experiments](division-13/charter-and-experiment-log.txt)
+- [Pain points report, extracted text](pain-points/Go_Pain_Points_Research.extracted.txt)
+- [Implementation status](implementation/build-status-2026-12-18.md): historical report, build not started as of 18 December.
+- [Public-safe engineering assignment](implementation/CLAUDE-public.md)
+- [Archive recovery manifest](ARCHIVE-RECOVERY.md): 27 recorded ZIP checksums; binaries missing.
+
+All ten research files have been retrieved from GitHub. This verifies presence, not experiment correctness. Original PDF, ZIPs and standalone npm/runtime research remain outstanding. Earlier recovery queue above is historical.
