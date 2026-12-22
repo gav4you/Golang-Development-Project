@@ -1,0 +1,19 @@
+﻿Go Web v0.1 on MSI
+ForX   /   Golang R&D   /   18 December 2026
+Build and test the first lesson. Verify that a learner can start playback, refresh the page and resume in both static and native modes.
+Project files
+Claude Code assignment and baseline
+R&D lab notebook
+Division 13 experiment log
+MSI results folder
+Progress log
+18 December 2026 • Setup
+Assignment and baseline uploaded to ForX Drive. Awaiting the first verified report from MSI. Each update should include the time, what ran, measured results, any blocker and the next step.
+18 December 2026 • Assignment saved on MSI-R2
+MSI reported Windows 11, Claude Code 2.1.348 and a private forx-go-web-v0.1 folder containing ASSIGNMENT.md and evidence/STATUS.md. The Drive copy of the ZIP matches the original SHA-256 checksum.
+The first download returned a Google sign-in page. The build has not started. MSI requested direct confirmation in Agentes before using the session flag. This entry was recorded from the agent’s reply. Drive sync from MSI remains unverified.
+MSI’s first report
+18 December 2026 • Local checks complete, Drive access blocked
+MSI recorded Go 1.27.4 for Windows amd64, Git 2.56.0 and Claude Code 2.1.348. Claude Code is signed in. A read-only check under ordinary permissions found connected Google tools. The project folder and ZIP returned “Item not found” and the results document returned “Permission denied”.
+Next step — Verify the ForX account in Claude’s Drive and Docs connectors, then repeat the access check. MSI needs direct approval in Agentes for the requested permission mode. No build or baseline ran. ChatGPT copied this report from MSI’s reply.
+MSI’s local check
