@@ -1,0 +1,2824 @@
+[
+  {
+    "tag": "lrc",
+    "layout": "default",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 5,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lrc",
+    "layout": "default",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 1000,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lrc",
+    "layout": "default",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lrc",
+    "layout": "wrap",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 5,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lrc",
+    "layout": "wrap",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 1000,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lrc",
+    "layout": "wrap",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lrc",
+    "layout": "two",
+    "index": 0,
+    "required": 8,
+    "preserved": 8,
+    "copy": 7,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 1900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lrc",
+    "layout": "two",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lcr",
+    "layout": "default",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 6,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lcr",
+    "layout": "default",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 7,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lcr",
+    "layout": "default",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 7,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lcr",
+    "layout": "wrap",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 6,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lcr",
+    "layout": "wrap",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 7,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lcr",
+    "layout": "wrap",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 7,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lcr",
+    "layout": "two",
+    "index": 0,
+    "required": 8,
+    "preserved": 8,
+    "copy": 8,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "lcr",
+    "layout": "two",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 7,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rlc",
+    "layout": "default",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 5,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rlc",
+    "layout": "default",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 1000,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rlc",
+    "layout": "default",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rlc",
+    "layout": "wrap",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 5,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rlc",
+    "layout": "wrap",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 1000,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rlc",
+    "layout": "wrap",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rlc",
+    "layout": "two",
+    "index": 0,
+    "required": 8,
+    "preserved": 8,
+    "copy": 7,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 1900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rlc",
+    "layout": "two",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rcl",
+    "layout": "default",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 6,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rcl",
+    "layout": "default",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 7,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rcl",
+    "layout": "default",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 7,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rcl",
+    "layout": "wrap",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 6,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rcl",
+    "layout": "wrap",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 7,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rcl",
+    "layout": "wrap",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 7,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rcl",
+    "layout": "two",
+    "index": 0,
+    "required": 8,
+    "preserved": 8,
+    "copy": 8,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "rcl",
+    "layout": "two",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 7,
+    "lost": [],
+    "wrongMs": 0,
+    "ffprobe": "",
+    "ffmpeg": "",
+    "sideData": [
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "clr",
+    "layout": "default",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 5,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "clr",
+    "layout": "default",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 1000,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "clr",
+    "layout": "default",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "clr",
+    "layout": "wrap",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 5,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "clr",
+    "layout": "wrap",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 1000,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "clr",
+    "layout": "wrap",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "clr",
+    "layout": "two",
+    "index": 0,
+    "required": 8,
+    "preserved": 8,
+    "copy": 7,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 1900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "clr",
+    "layout": "two",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "right"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:360f84035942243c6a36537ae2f8673485e6c04455a0a85a0db19690f2541480",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:e09a93861dc2ba66d082bd96345ebe8974977a1c8566c253e95c7deb6bfd8a92"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "crl",
+    "layout": "default",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 5,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "crl",
+    "layout": "default",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 1000,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "crl",
+    "layout": "default",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "crl",
+    "layout": "wrap",
+    "index": 0,
+    "required": 6,
+    "preserved": 6,
+    "copy": 5,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "crl",
+    "layout": "wrap",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 1000,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "crl",
+    "layout": "wrap",
+    "index": 2,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "crl",
+    "layout": "two",
+    "index": 0,
+    "required": 8,
+    "preserved": 8,
+    "copy": 7,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 1900,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:bdbca494c768ceab267be619da0b7ec19c10594d02c46c92ddc7c494626e4af0",
+        500,
+        1000,
+        "SHA256:d19be8c03657a300cac7cf0e23e159017584ee47a251346ee512ff146148040d",
+        null
+      ],
+      [
+        "SHA256:17f29b073143d8cd97b5bbe492bdeffec1c5fee55cc1fe2112c8b9335f8b6121",
+        875,
+        1125,
+        "SHA256:d82ec62aa064003acccace89c4437989c263c646914d2b6d9c95f5a45d57ec21",
+        null
+      ],
+      [
+        "SHA256:cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+        1000,
+        1400,
+        "SHA256:8b88a85089561b7978c4e52c3150112912125f3d34ec59b6ff1450fc1079979c",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ]
+    ]
+  },
+  {
+    "tag": "crl",
+    "layout": "two",
+    "index": 1,
+    "required": 7,
+    "preserved": 7,
+    "copy": 6,
+    "lost": [
+      "left"
+    ],
+    "wrongMs": 500,
+    "ffprobe": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "ffmpeg": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n",
+    "sideData": [
+      [
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        100,
+        2500,
+        "SHA256:f179a509d32bd92c923f236324daef85551c03a761bf0188be286a585281b4ac",
+        "SHA256:8e84cad2c8c17b9734e6100d1d35962aaa9ee94a93f38fe64078fecc81abab67"
+      ],
+      [
+        "SHA256:27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9",
+        100,
+        2500,
+        "SHA256:b7ac0398ef74193ab738b21df0912329303df10d868c2bac37a84a59d12c0e2f",
+        "SHA256:415b32df2bd0afc7092d8b46a5fbbc93b90fecd71d6183e46fe3e63c9fb105b8"
+      ],
+      [
+        "SHA256:fc66f021c67d064c1490a12b5a4d4d2f5167ca692a16ca12f1f3a4cda29a6fa9",
+        250,
+        2750,
+        "SHA256:dec9753bee77eecdfb258fb96fe430f6a761f371f4d4c7c06f7e99d184e88786",
+        null
+      ],
+      [
+        "SHA256:2a9d72293da77cad35af08f746faaccf9051446b26a6da0df882eb7449274aca",
+        1500,
+        2125,
+        "SHA256:53b481d1fb7b69484b674f381d1c2b397a90f1aed493c5da5f7ecf0278eb230a",
+        null
+      ],
+      [
+        "SHA256:2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+        2000,
+        2400,
+        "SHA256:5e7425d72f32c5c80a5f7a131585657b80723ae22e01fd69776828feb19e3bd5",
+        null
+      ],
+      [
+        "SHA256:3ae8137a21040243079f4587018297ce39ca4520800134537cc9f5cfad1135f9",
+        2500,
+        3000,
+        "SHA256:3a123cd8d81330f177785e84826ec61284be3ce38f7ab7e758a9cd302c610525",
+        null
+      ]
+    ]
+  }
+]

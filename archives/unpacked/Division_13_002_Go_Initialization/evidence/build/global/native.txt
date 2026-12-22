@@ -1,0 +1,3 @@
+Course 1 base|shared|registered
+ok! Ready base|shared|registered|play
+ok! Ready base|shared|registered|play|play

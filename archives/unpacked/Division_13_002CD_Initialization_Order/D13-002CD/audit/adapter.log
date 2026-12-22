@@ -1,0 +1,12 @@
+order auto byte-identical
+order packages byte-identical
+order dfs byte-identical
+order bundle byte-identical
+override auto byte-identical
+override packages byte-identical
+override dfs byte-identical
+override bundle byte-identical
+barrier auto model only
+barrier packages model only
+barrier dfs model only
+barrier bundle model only

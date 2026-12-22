@@ -1,0 +1,380 @@
+[
+  {
+    "step": "base/logical",
+    "rebuild": "cold",
+    "approved": true,
+    "js": "cdfb899e8d2118595055c2907b2d0250ff5dc6a7e2485520e14c0842f368fe12",
+    "actual": {
+      "pluginShared": false,
+      "childShared": true,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "noise/logical",
+    "rebuild": null,
+    "approved": true,
+    "js": "cdfb899e8d2118595055c2907b2d0250ff5dc6a7e2485520e14c0842f368fe12",
+    "actual": {
+      "pluginShared": false,
+      "childShared": true,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "empty-dir/logical",
+    "rebuild": null,
+    "approved": true,
+    "js": "cdfb899e8d2118595055c2907b2d0250ff5dc6a7e2485520e14c0842f368fe12",
+    "actual": {
+      "pluginShared": false,
+      "childShared": true,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "manifest-noise/logical",
+    "rebuild": null,
+    "approved": true,
+    "js": "cdfb899e8d2118595055c2907b2d0250ff5dc6a7e2485520e14c0842f368fe12",
+    "actual": {
+      "pluginShared": false,
+      "childShared": true,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "same-B/logical",
+    "rebuild": "B/node_modules/ms/package.json",
+    "approved": false,
+    "js": "8ab883610340b89aa0ddc96c78670b2ed671b64778aa39f546f41bfb55ce493b",
+    "actual": {
+      "pluginShared": false,
+      "childShared": false,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "older-B/logical",
+    "rebuild": "B/node_modules/ms/package.json",
+    "approved": false,
+    "js": "4f465a7494e25fee629ec099bbe6f22d221d463a35fce30d68971fb4841ead5d",
+    "actual": {
+      "pluginShared": false,
+      "childShared": false,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "base/logical",
+    "rebuild": "B/node_modules/ms/package.json",
+    "approved": true,
+    "js": "cdfb899e8d2118595055c2907b2d0250ff5dc6a7e2485520e14c0842f368fe12",
+    "actual": {
+      "pluginShared": false,
+      "childShared": true,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "base/real",
+    "rebuild": "policy",
+    "approved": false,
+    "js": "a285fca0a69bfe759d395a0636889ab699698693bb7d3361122514ac55ce4726",
+    "actual": {
+      "pluginShared": true,
+      "childShared": true,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "retarget/real",
+    "rebuild": "B/plugin.cjs",
+    "approved": false,
+    "js": "07b31f87329271464529b53a79144b871bed61bce2e489167da00089a5d63726",
+    "actual": {
+      "pluginShared": false,
+      "childShared": false,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "retarget/logical",
+    "rebuild": "policy",
+    "approved": true,
+    "js": "cdfb899e8d2118595055c2907b2d0250ff5dc6a7e2485520e14c0842f368fe12",
+    "actual": {
+      "pluginShared": false,
+      "childShared": true,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "base/logical",
+    "rebuild": null,
+    "approved": true,
+    "js": "cdfb899e8d2118595055c2907b2d0250ff5dc6a7e2485520e14c0842f368fe12",
+    "actual": {
+      "pluginShared": false,
+      "childShared": true,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "main/logical",
+    "rebuild": "node_modules/ms/package.json",
+    "approved": false,
+    "js": "265a745deffab8ef03e9dad7d51c7a8a0f1cb5f996ee367a2d5b408e60b2aa22",
+    "actual": {
+      "pluginShared": false,
+      "childShared": true,
+      "values": [
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "byte-change/logical",
+    "rebuild": "node_modules/ms/package.json",
+    "approved": false,
+    "js": "265a745deffab8ef03e9dad7d51c7a8a0f1cb5f996ee367a2d5b408e60b2aa22",
+    "actual": {
+      "pluginShared": false,
+      "childShared": true,
+      "values": [
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  },
+  {
+    "step": "base/logical",
+    "rebuild": "node_modules/ms/index.js",
+    "approved": true,
+    "js": "cdfb899e8d2118595055c2907b2d0250ff5dc6a7e2485520e14c0842f368fe12",
+    "actual": {
+      "pluginShared": false,
+      "childShared": true,
+      "values": [
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          604800000,
+          "-2s"
+        ],
+        [
+          "2s",
+          null,
+          "-2000ms"
+        ]
+      ]
+    }
+  }
+]

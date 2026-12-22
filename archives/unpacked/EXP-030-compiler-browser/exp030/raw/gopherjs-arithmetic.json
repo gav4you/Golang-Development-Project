@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "arithmetic",
+  "want": "QUAL:arithmetic:-2,-1,6",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/arithmetic/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1285311,
+  "sha256": "60d7861357563803dda20143f83414491c161a5e17f70dcfa4f03174723bf655",
+  "observed": "QUAL:arithmetic:-2,-1,6",
+  "messages": [
+    [
+      "log",
+      "QUAL:arithmetic:-2,-1,6"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

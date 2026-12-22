@@ -1,0 +1,231 @@
+{
+  "node": "v24.24.0",
+  "brotli": "1.2.1",
+  "zlib": "1.4-02826db",
+  "rows": [
+    {
+      "c": "order",
+      "codec": "raw",
+      "bundle": {
+        "opening": 82100,
+        "play": 0,
+        "total": 82100
+      },
+      "split": {
+        "opening": 75015,
+        "play": 7269,
+        "total": 82284
+      },
+      "saved": 7085,
+      "extraThroughPlay": 184
+    },
+    {
+      "c": "order",
+      "codec": "gzip1",
+      "bundle": {
+        "opening": 26344,
+        "play": 0,
+        "total": 26344
+      },
+      "split": {
+        "opening": 21416,
+        "play": 3927,
+        "total": 25343
+      },
+      "saved": 4928,
+      "extraThroughPlay": -1001
+    },
+    {
+      "c": "order",
+      "codec": "gzip6",
+      "bundle": {
+        "opening": 23372,
+        "play": 0,
+        "total": 23372
+      },
+      "split": {
+        "opening": 18449,
+        "play": 3922,
+        "total": 22371
+      },
+      "saved": 4923,
+      "extraThroughPlay": -1001
+    },
+    {
+      "c": "order",
+      "codec": "gzip9",
+      "bundle": {
+        "opening": 23281,
+        "play": 0,
+        "total": 23281
+      },
+      "split": {
+        "opening": 18378,
+        "play": 3922,
+        "total": 22300
+      },
+      "saved": 4903,
+      "extraThroughPlay": -981
+    },
+    {
+      "c": "order",
+      "codec": "br4",
+      "bundle": {
+        "opening": 23442,
+        "play": 0,
+        "total": 23442
+      },
+      "split": {
+        "opening": 19176,
+        "play": 3939,
+        "total": 23115
+      },
+      "saved": 4266,
+      "extraThroughPlay": -327
+    },
+    {
+      "c": "order",
+      "codec": "br9",
+      "bundle": {
+        "opening": 21720,
+        "play": 0,
+        "total": 21720
+      },
+      "split": {
+        "opening": 17459,
+        "play": 3859,
+        "total": 21318
+      },
+      "saved": 4261,
+      "extraThroughPlay": -402
+    },
+    {
+      "c": "order",
+      "codec": "br11",
+      "bundle": {
+        "opening": 19757,
+        "play": 0,
+        "total": 19757
+      },
+      "split": {
+        "opening": 16305,
+        "play": 3577,
+        "total": 19882
+      },
+      "saved": 3452,
+      "extraThroughPlay": 125
+    },
+    {
+      "c": "override",
+      "codec": "raw",
+      "bundle": {
+        "opening": 82281,
+        "play": 0,
+        "total": 82281
+      },
+      "split": {
+        "opening": 75196,
+        "play": 7269,
+        "total": 82465
+      },
+      "saved": 7085,
+      "extraThroughPlay": 184
+    },
+    {
+      "c": "override",
+      "codec": "gzip1",
+      "bundle": {
+        "opening": 26377,
+        "play": 0,
+        "total": 26377
+      },
+      "split": {
+        "opening": 21449,
+        "play": 3927,
+        "total": 25376
+      },
+      "saved": 4928,
+      "extraThroughPlay": -1001
+    },
+    {
+      "c": "override",
+      "codec": "gzip6",
+      "bundle": {
+        "opening": 23398,
+        "play": 0,
+        "total": 23398
+      },
+      "split": {
+        "opening": 18477,
+        "play": 3922,
+        "total": 22399
+      },
+      "saved": 4921,
+      "extraThroughPlay": -999
+    },
+    {
+      "c": "override",
+      "codec": "gzip9",
+      "bundle": {
+        "opening": 23307,
+        "play": 0,
+        "total": 23307
+      },
+      "split": {
+        "opening": 18407,
+        "play": 3922,
+        "total": 22329
+      },
+      "saved": 4900,
+      "extraThroughPlay": -978
+    },
+    {
+      "c": "override",
+      "codec": "br4",
+      "bundle": {
+        "opening": 23439,
+        "play": 0,
+        "total": 23439
+      },
+      "split": {
+        "opening": 19197,
+        "play": 3939,
+        "total": 23136
+      },
+      "saved": 4242,
+      "extraThroughPlay": -303
+    },
+    {
+      "c": "override",
+      "codec": "br9",
+      "bundle": {
+        "opening": 21738,
+        "play": 0,
+        "total": 21738
+      },
+      "split": {
+        "opening": 17479,
+        "play": 3859,
+        "total": 21338
+      },
+      "saved": 4259,
+      "extraThroughPlay": -400
+    },
+    {
+      "c": "override",
+      "codec": "br11",
+      "bundle": {
+        "opening": 19779,
+        "play": 0,
+        "total": 19779
+      },
+      "split": {
+        "opening": 16331,
+        "play": 3577,
+        "total": 19908
+      },
+      "saved": 3448,
+      "extraThroughPlay": 129
+    }
+  ]
+}

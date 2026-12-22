@@ -1,0 +1,16 @@
+ID,Area,Status,Existing evidence,Blocking evidence required,Responsible role
+G1,4K 3D,partial,EXP-009 CPU-only render lower-detail variants miss frame budget,Run fixed-quality textured animated scene on target hardware for three 10-minute trials with real presentation times and 59 fps plus p95 18 ms and p99 34 ms,Rendering
+V1,8K playback,partial,30 synthetic frames redecoded and hashed,30 minutes synchronized playback per 30 or 60 fps tier with <0.1% drops and no stalls plus drift <=50 ms and resolution logs,Media
+X1,Concurrent rendering media and API,untested,Isolated fixtures only,Run verified 4K scene plus 8K30 and 10 reads per second for 30 minutes on one timeline with both component thresholds and input p95 <=100 ms,Integration
+X2,Texture video and composite 60,untested,No combined run,Separate measured overlay and video-as-texture from 8K60 composite with X1 gates and copies measured,Integration
+R1,Recovery,untested,EXP-007 checks expired access only,Force device and decoder loss plus network and lifecycle disruptions; preserve state and writes while recovering or offering fallback within five seconds,Runtime
+S1,Memory endurance,untested,Single payload ceiling only,Two hours and 100 mount cycles with repeated seeks; no leaks or crashes; investigate settled growth over 10%; mark unavailable telemetry unknown,Runtime
+A1,APIs,partial,24 loopback scenarios on Node; no browser or Go integration,Exercise browser to Go including expired auth and access control plus retries and idempotency and streaming resume and cancellation and overload limits,API
+D1,Default build and release,blocked,Local Go SDK and browser unavailable,Rebuild clean locked app without installed Node or npm or required Wasm; verify bundles dynamic dependencies integrity licenses SBOM rollback and client secrets,Build
+C1,Go semantics,blocked,22 modules generated and four uncompiled lifetime fixtures,Pin compilers and compare supported subset against native Go oracle and JS and Wasm controls; reject silent divergence,Compiler
+I1,Interop,untested,Only design notes,Demonstrate Go JS and existing frontend with typed browser APIs promises binary transfers cleanup package imports and schema version drift,SDK
+U1,Usability and accessibility,untested,Only design notes,Test keyboard screen reader captions focus RTL reduced motion and no GPU fallback; document first API call setup errors and time,UX
+P1,Portability and power,untested,One software driver on Linux,Record desktop integrated GPU Android and Apple device profiles and relevant browser coverage with thermal battery and background transitions,QA
+L1,Frame ownership,partial,Six revocation cases rechecked in mock,Test real texture source lifetimes through cancellation waits frame reuse and GPU loss with zero invalid submissions and <=5% overhead against safe baseline,Compiler
+B1,Backpressure and state,partial,EXP-008 replay of absolute camera states only,Bound in-flight resources; stress ordered edits and writes through overload; verify final state exact and separately measure stale frames and dropped camera updates,Runtime
+T1,Telemetry and release integrity,partial,CSV validation and repeatability checks,Correlate real frame delivery and dropped work with request IDs and clocks; reject missing counters and hidden fallback and average-only reports,QA

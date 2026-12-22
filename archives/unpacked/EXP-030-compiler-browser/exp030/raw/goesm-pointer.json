@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "pointer",
+  "want": "QUAL:pointer:9,9",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/pointer/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/pointer/dist/pointer.js.map\n../../../../../gen030/goesm/pointer/dist/pointer.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 245668,
+  "sha256": "8c9b1ca64d450a620a70d3ccc1006b6c6a22a99ef0b53011f6a7f3ca5673d84d",
+  "observed": "QUAL:pointer:9,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:pointer:9,9"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

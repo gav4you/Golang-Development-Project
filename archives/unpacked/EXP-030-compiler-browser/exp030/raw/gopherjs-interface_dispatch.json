@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "interface_dispatch",
+  "want": "QUAL:interface_dispatch:12,ok",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/interface_dispatch/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1286335,
+  "sha256": "a995c53841dc0df7cd5820555135ad64d29287b7a755e4ccc63e349a89aa1508",
+  "observed": "QUAL:interface_dispatch:12,ok",
+  "messages": [
+    [
+      "log",
+      "QUAL:interface_dispatch:12,ok"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

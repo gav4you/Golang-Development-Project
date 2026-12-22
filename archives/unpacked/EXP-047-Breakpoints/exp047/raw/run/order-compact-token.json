@@ -1,0 +1,370 @@
+{
+ "name": "order-compact",
+ "policy": "token",
+ "length": 68538,
+ "sha": "d98cab75fc294732327152ed57935cbf8bf9efc46b5760d732bac75d39bd1198",
+ "records": [
+  {
+   "id": "InstallM.state",
+   "go": [
+    "registry/callback.go",
+    6,
+    25
+   ],
+   "fn": "InstallM",
+   "lo": [
+    0,
+    28412
+   ],
+   "hi": [
+    0,
+    28436
+   ],
+   "rhs": [
+    0,
+    28420
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    28420
+   ],
+   "actual": [
+    0,
+    28437
+   ]
+  },
+  {
+   "id": "InstallM.handler",
+   "go": [
+    "registry/callback.go",
+    6,
+    43
+   ],
+   "fn": "InstallM",
+   "lo": [
+    0,
+    28437
+   ],
+   "hi": [
+    0,
+    28454
+   ],
+   "rhs": [
+    0,
+    28447
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    28447
+   ],
+   "actual": [
+    0,
+    28455
+   ]
+  },
+  {
+   "id": "InstallZ.state",
+   "go": [
+    "registry/callback.go",
+    7,
+    25
+   ],
+   "fn": "InstallZ",
+   "lo": [
+    0,
+    28479
+   ],
+   "hi": [
+    0,
+    28503
+   ],
+   "rhs": [
+    0,
+    28487
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    28487
+   ],
+   "actual": [
+    0,
+    28504
+   ]
+  },
+  {
+   "id": "InstallZ.handler",
+   "go": [
+    "registry/callback.go",
+    7,
+    43
+   ],
+   "fn": "InstallZ",
+   "lo": [
+    0,
+    28504
+   ],
+   "hi": [
+    0,
+    28519
+   ],
+   "rhs": [
+    0,
+    28514
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    28514
+   ],
+   "actual": [
+    0,
+    28520
+   ]
+  },
+  {
+   "id": "zeta.state",
+   "go": [
+    "registry/callback.go",
+    10,
+    25
+   ],
+   "fn": "zeta",
+   "lo": [
+    0,
+    28598
+   ],
+   "hi": [
+    0,
+    28619
+   ],
+   "rhs": [
+    0,
+    28606
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    28606
+   ],
+   "actual": [
+    0,
+    28620
+   ]
+  },
+  {
+   "id": "$init1.state",
+   "go": [
+    "registry/r.go",
+    4,
+    25
+   ],
+   "fn": "$init1",
+   "lo": [
+    0,
+    28656
+   ],
+   "hi": [
+    0,
+    28682
+   ],
+   "rhs": [
+    0,
+    28664
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    28664
+   ],
+   "actual": [
+    0,
+    28683
+   ]
+  },
+  {
+   "id": "CountPlay.state",
+   "go": [
+    "registry/r.go",
+    7,
+    25
+   ],
+   "fn": "CountPlay",
+   "lo": [
+    0,
+    28743
+   ],
+   "hi": [
+    0,
+    28767
+   ],
+   "rhs": [
+    0,
+    28751
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    28751
+   ],
+   "actual": [
+    0,
+    28768
+   ]
+  }
+ ],
+ "pauses": [
+  {
+   "at": [
+    0,
+    28683
+   ],
+   "fn": "$init1",
+   "ids": [
+    "$init1.state"
+   ],
+   "state": "base|shared",
+   "handler.name": "fallback2"
+  },
+  {
+   "at": [
+    0,
+    28437
+   ],
+   "fn": "InstallM",
+   "ids": [
+    "InstallM.state"
+   ],
+   "state": "base|shared|setM",
+   "handler.name": "fallback2"
+  },
+  {
+   "at": [
+    0,
+    28455
+   ],
+   "fn": "InstallM",
+   "ids": [
+    "InstallM.handler"
+   ],
+   "state": "base|shared|setM",
+   "handler.name": "middle"
+  },
+  {
+   "at": [
+    0,
+    28504
+   ],
+   "fn": "InstallZ",
+   "ids": [
+    "InstallZ.state"
+   ],
+   "state": "base|shared|setM|setZ",
+   "handler.name": "middle"
+  },
+  {
+   "at": [
+    0,
+    28520
+   ],
+   "fn": "InstallZ",
+   "ids": [
+    "InstallZ.handler"
+   ],
+   "state": "base|shared|setM|setZ",
+   "handler.name": "zeta"
+  },
+  {
+   "at": [
+    0,
+    28768
+   ],
+   "fn": "CountPlay",
+   "ids": [
+    "CountPlay.state"
+   ],
+   "state": "base|shared|setM|setZ|play",
+   "handler.name": "zeta"
+  },
+  {
+   "at": [
+    0,
+    28620
+   ],
+   "fn": "zeta",
+   "ids": [
+    "zeta.state"
+   ],
+   "state": "base|shared|setM|setZ|play|Z",
+   "handler.name": "zeta"
+  },
+  {
+   "at": [
+    0,
+    28768
+   ],
+   "fn": "CountPlay",
+   "ids": [
+    "CountPlay.state"
+   ],
+   "state": "base|shared|setM|setZ|play|Z|play",
+   "handler.name": "zeta"
+  },
+  {
+   "at": [
+    0,
+    28620
+   ],
+   "fn": "zeta",
+   "ids": [
+    "zeta.state"
+   ],
+   "state": "base|shared|setM|setZ|play|Z|play|Z",
+   "handler.name": "zeta"
+  }
+ ]
+}

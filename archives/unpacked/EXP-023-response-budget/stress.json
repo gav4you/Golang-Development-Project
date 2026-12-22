@@ -1,0 +1,17 @@
+{
+  "seed": 23017,
+  "released": 2000,
+  "verified": 2000,
+  "stats": {
+    "capacity": 4096,
+    "active": 0,
+    "queued": 0,
+    "used": 0,
+    "peak": 4096,
+    "served": 2000,
+    "moved": 656571,
+    "relocations": 2316,
+    "written": 0,
+    "clean": true
+  }
+}

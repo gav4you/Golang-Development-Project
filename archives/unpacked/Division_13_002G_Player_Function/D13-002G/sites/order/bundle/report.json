@@ -1,0 +1,19 @@
+{
+  "case": "order",
+  "mode": "bundle",
+  "source": "f4e9eb2b7771ed955bd12daf47d0ec2cd6d62b145e4d0ba7777b4a1decd66a6b",
+  "files": {
+    "course-9e887a22b1b752ad4560f448bb91b4650d0d5219765684a87b428b8d2a37c513.js": {
+      "sha256": "9e887a22b1b752ad4560f448bb91b4650d0d5219765684a87b428b8d2a37c513",
+      "decoded": 78786,
+      "gzip9": 22668,
+      "reason": "GoESM runtime, package startup, registry, Open, guarded controls and player"
+    },
+    "course/1/index.html": {
+      "sha256": "d647d26b5fdf450da1e5f8ca4cd659621e5071f99ffd3ff7067149261e7f4c59",
+      "decoded": 3314,
+      "gzip9": 494,
+      "reason": "Navigation with 100 selected lesson titles"
+    }
+  }
+}

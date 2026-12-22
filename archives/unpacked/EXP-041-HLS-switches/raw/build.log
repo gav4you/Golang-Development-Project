@@ -1,0 +1,5 @@
+low0 ['#EXTINF:1.001000,', 'v0.m4s', '#EXTINF:1.001000,', 'v1.m4s', '#EXTINF:1.001000,', 'v2.m4s', '#EXT-X-ENDLIST']
+low2 ['#EXTINF:1.001000,', 'v0.m4s', '#EXTINF:1.001000,', 'v1.m4s', '#EXTINF:1.001000,', 'v2.m4s', '#EXT-X-ENDLIST']
+bad2 ['#EXTINF:1.001000,', 'v0.m4s', '#EXTINF:1.001000,', 'v1.m4s', '#EXTINF:1.001000,', 'v2.m4s', '#EXT-X-ENDLIST']
+high0 ['#EXTINF:1.001000,', 'v0.m4s', '#EXTINF:1.001000,', 'v1.m4s', '#EXTINF:1.001000,', 'v2.m4s', '#EXT-X-ENDLIST']
+high2 ['#EXTINF:1.001000,', 'v0.m4s', '#EXTINF:1.001000,', 'v1.m4s', '#EXTINF:1.001000,', 'v2.m4s', '#EXT-X-ENDLIST']

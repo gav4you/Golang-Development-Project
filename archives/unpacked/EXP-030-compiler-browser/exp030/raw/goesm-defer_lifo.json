@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "defer_lifo",
+  "want": "QUAL:defer_lifo:321",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/defer_lifo/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/defer_lifo/dist/defer_lifo.js.map\n../../../../../gen030/goesm/defer_lifo/dist/defer_lifo.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 72199,
+  "sha256": "73cf0597256e3522237329e997d488d3c226237b33f01c0f8511c35de25b1cf8",
+  "observed": "QUAL:defer_lifo:321",
+  "messages": [
+    [
+      "log",
+      "QUAL:defer_lifo:321"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

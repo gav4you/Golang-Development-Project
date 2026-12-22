@@ -1,0 +1,19 @@
+{
+  "runtime": "v24.24.0",
+  "oldIgnoredRequestedLimit": 4096,
+  "passed": 12,
+  "tests": [
+    "/big",
+    "/chunk",
+    "/gzip",
+    "split multibyte and MIME case",
+    "one byte short",
+    "bad UTF-8",
+    "HEAD",
+    "205",
+    "Retry-After",
+    "abort pending backoff",
+    "pre-aborted",
+    "invalid limit"
+  ]
+}

@@ -1,0 +1,3481 @@
+{
+  "node": "v24.24.0",
+  "acorn": "8.19.0",
+  "parser": "b95392d79457d0357555c5ed3e56302d074b92dff119bcf3b44179500b10e9df",
+  "zlib": "1.4-02826db",
+  "counts": {
+    "bundle": 28,
+    "move": 1,
+    "stub": 13,
+    "copy": 28,
+    "selected": 28
+  },
+  "rows": {
+    "direct": {
+      "source": "0e05a2d4122ce56abfa36fcef1d6d43447989f293691aaaf9dc38063d2b33761",
+      "decision": {
+        "policy": "split",
+        "reason": "only Play consumes this private chain",
+        "path": [
+          "Start",
+          "Play"
+        ],
+        "chain": []
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "decoded": 71882,
+          "gzip9": 17913,
+          "why": "Open, startup and controls. only Play consumes this private chain"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "decoded": 7269,
+          "gzip9": 3922,
+          "why": "Play calls Start with owner functions and 100 cues. Audited chain: Start -> Play"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23307,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "openingGzip": 18407,
+          "actionGzip": 3922
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18453,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "openingGzip": 18407,
+          "actionGzip": 3922
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "openingGzip": 18407,
+          "actionGzip": 3922
+        }
+      }
+    },
+    "pure1": {
+      "source": "bdcec184aa0afe9c1d66fd0c1455e739284493fc3ec68d88eb38f25d8f7f8a7b",
+      "decision": {
+        "policy": "split",
+        "reason": "only Play consumes this private chain",
+        "path": [
+          "Start",
+          "prepared0",
+          "Play"
+        ],
+        "chain": [
+          "prepared0"
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "decoded": 71882,
+          "gzip9": 17913,
+          "why": "Open, startup and controls. only Play consumes this private chain"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "decoded": 7269,
+          "gzip9": 3922,
+          "why": "Play calls Start with owner functions and 100 cues. Audited chain: Start -> prepared0 -> Play"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23322,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "651017dd430710c5ead6e1d1ac3f28eb94a3c59cf7b2bf58ba9ff45ab6d9da9b",
+          "openingGzip": 18420,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18468,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "14f31199ad716e65adc3c3d0a5d1bd08f9ba444c68733a03c688f25f17f15d1d",
+          "openingGzip": 18409,
+          "actionGzip": 3947
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "openingGzip": 18407,
+          "actionGzip": 3922
+        }
+      }
+    },
+    "init1": {
+      "source": "6f3c1f4192fee2868f8f226376a0238c7e6bc3593185d45b5bb6d60278a3e6c1",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared0",
+        "chain": [
+          "prepared0"
+        ],
+        "path": [
+          "Start",
+          "prepared0"
+        ],
+        "uses": [
+          {
+            "line": 1241,
+            "context": "CallExpression",
+            "source": "prepared0();"
+          },
+          {
+            "line": 1246,
+            "context": "CallExpression",
+            "source": "  return prepared0();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "25afd438a6af143f0d112de48ad211d3f4d0079c610e4d0f6e229b1a7f62d459",
+          "decoded": 3314,
+          "gzip9": 495,
+          "why": "Selected lesson titles"
+        },
+        "course-f8f5bdfff4af83c21cc3bbddeac9c1594ebc75aaeeba8349adee3ffdd53a0fff.js": {
+          "sha256": "f8f5bdfff4af83c21cc3bbddeac9c1594ebc75aaeeba8349adee3ffdd53a0fff",
+          "decoded": 79007,
+          "gzip9": 22832,
+          "why": "Open, startup and controls. expected exactly one use of prepared0"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23327,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "651017dd430710c5ead6e1d1ac3f28eb94a3c59cf7b2bf58ba9ff45ab6d9da9b",
+          "openingGzip": 18425,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18470,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23327,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23327,
+          "actionGzip": 0
+        }
+      }
+    },
+    "helper1": {
+      "source": "46f3caf951df90f156916a48c3f442834dad136c5a42e40f84258bcd8ceeac5f",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared0",
+        "chain": [
+          "prepared0"
+        ],
+        "path": [
+          "Start",
+          "prepared0"
+        ],
+        "uses": [
+          {
+            "line": 1241,
+            "context": "CallExpression",
+            "source": "function fire() { prepared0(); }"
+          },
+          {
+            "line": 1247,
+            "context": "CallExpression",
+            "source": "  return prepared0();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "e88f74447c17e1b21c9c97148b0e754114f55eeccbf31f23530a7b9641805bd6",
+          "decoded": 3314,
+          "gzip9": 493,
+          "why": "Selected lesson titles"
+        },
+        "course-8663ada676191123b517da88b3b227d7449b7e9450fd28af9d5ff812741849b2.js": {
+          "sha256": "8663ada676191123b517da88b3b227d7449b7e9450fd28af9d5ff812741849b2",
+          "decoded": 79035,
+          "gzip9": 22845,
+          "why": "Open, startup and controls. expected exactly one use of prepared0"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23338,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "651017dd430710c5ead6e1d1ac3f28eb94a3c59cf7b2bf58ba9ff45ab6d9da9b",
+          "openingGzip": 18434,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18481,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23338,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23338,
+          "actionGzip": 0
+        }
+      }
+    },
+    "open1": {
+      "source": "ef631fbebd69899a148f40d7c2c065e6949e4b41e78acde289aeaa546e18e1b3",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared0",
+        "chain": [
+          "prepared0"
+        ],
+        "path": [
+          "Start",
+          "prepared0"
+        ],
+        "uses": [
+          {
+            "line": 1242,
+            "context": "CallExpression",
+            "source": "  prepared0();"
+          },
+          {
+            "line": 1246,
+            "context": "CallExpression",
+            "source": "  return prepared0();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "30c084bc8b2ee861f195716c9d298a58361849db0d7285a0275b0141eeb79bb5",
+          "decoded": 3314,
+          "gzip9": 493,
+          "why": "Selected lesson titles"
+        },
+        "course-ec6b3df0841af241b578973b8392732d825ed86c58c367066b38e9035f44bfe5.js": {
+          "sha256": "ec6b3df0841af241b578973b8392732d825ed86c58c367066b38e9035f44bfe5",
+          "decoded": 79009,
+          "gzip9": 22831,
+          "why": "Open, startup and controls. expected exactly one use of prepared0"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23324,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "651017dd430710c5ead6e1d1ac3f28eb94a3c59cf7b2bf58ba9ff45ab6d9da9b",
+          "openingGzip": 18425,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18471,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23324,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23324,
+          "actionGzip": 0
+        }
+      }
+    },
+    "global1": {
+      "source": "be7ea55fd54c87229bb5474d24040df09cb96335390ee7ecfec41071d7ec2554",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared0",
+        "chain": [
+          "prepared0"
+        ],
+        "path": [
+          "Start",
+          "prepared0"
+        ],
+        "uses": [
+          {
+            "line": 1241,
+            "context": "CallExpression",
+            "source": "var warm = prepared0();"
+          },
+          {
+            "line": 1246,
+            "context": "CallExpression",
+            "source": "  return prepared0();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "c6f4b8b4e527f3ac5864155703f65fe1fec645fa12b545e151d29ab9b279a62b",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-f93d131f2921ba6931af2c7ff5cddb4040e2f9b0e42bbd166499b8e86ddf5fef.js": {
+          "sha256": "f93d131f2921ba6931af2c7ff5cddb4040e2f9b0e42bbd166499b8e86ddf5fef",
+          "decoded": 79018,
+          "gzip9": 22838,
+          "why": "Open, startup and controls. expected exactly one use of prepared0"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23332,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "651017dd430710c5ead6e1d1ac3f28eb94a3c59cf7b2bf58ba9ff45ab6d9da9b",
+          "openingGzip": 18428,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18474,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23332,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23332,
+          "actionGzip": 0
+        }
+      }
+    },
+    "replace1": {
+      "source": "9e84c573ad8952744800ce613a4811cbad58d98f6c52c5ed3e4d09f80465d695",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared0",
+        "chain": [
+          "prepared0"
+        ],
+        "path": [
+          "Start",
+          "prepared0"
+        ],
+        "uses": [
+          {
+            "line": 1241,
+            "context": "AssignmentExpression",
+            "source": "prepared0 = Trace;"
+          },
+          {
+            "line": 1246,
+            "context": "CallExpression",
+            "source": "  return prepared0();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "f97dd2fd48c4a12660d75ec275fd21addbf4fe474362b55ac44e134e3c0658de",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-cc2b24cfe1245adcb917d4a7d4a4c4f9f2cdfa45124806f98e138fd5e3ecf8c0.js": {
+          "sha256": "cc2b24cfe1245adcb917d4a7d4a4c4f9f2cdfa45124806f98e138fd5e3ecf8c0",
+          "decoded": 79013,
+          "gzip9": 22838,
+          "why": "Open, startup and controls. expected exactly one use of prepared0"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23332,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "651017dd430710c5ead6e1d1ac3f28eb94a3c59cf7b2bf58ba9ff45ab6d9da9b",
+          "openingGzip": 18426,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18474,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23332,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23332,
+          "actionGzip": 0
+        }
+      }
+    },
+    "escape1": {
+      "source": "e9a5f6af0a40d6fbfe150537e57114b2921180a355dfd84719adbda3c4392ea3",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared0",
+        "chain": [
+          "prepared0"
+        ],
+        "path": [
+          "Start",
+          "prepared0"
+        ],
+        "uses": [
+          {
+            "line": 1241,
+            "context": "VariableDeclarator",
+            "source": "var Saved = prepared0;"
+          },
+          {
+            "line": 1246,
+            "context": "CallExpression",
+            "source": "  return prepared0();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "8a955308e36f58e5f8ebcdd661776b4b80da1b0a42c9d05eff7fdc1939161618",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-06748a931c017f3d70148e48f944abb72cbdee3b55f02ac542d7a312eeb321d1.js": {
+          "sha256": "06748a931c017f3d70148e48f944abb72cbdee3b55f02ac542d7a312eeb321d1",
+          "decoded": 79017,
+          "gzip9": 22840,
+          "why": "Open, startup and controls. expected exactly one use of prepared0"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23334,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "651017dd430710c5ead6e1d1ac3f28eb94a3c59cf7b2bf58ba9ff45ab6d9da9b",
+          "openingGzip": 18429,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18477,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23334,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23334,
+          "actionGzip": 0
+        }
+      }
+    },
+    "local1": {
+      "source": "2415095934357aae6e60250e0f39700b0edaefbc9dc2bfa1d105b3ef88b47889",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared0",
+        "chain": [
+          "prepared0"
+        ],
+        "path": [
+          "Start",
+          "prepared0"
+        ],
+        "uses": [
+          {
+            "line": 1241,
+            "context": "VariableDeclarator",
+            "source": "(()=>{const f = prepared0; f();})();"
+          },
+          {
+            "line": 1246,
+            "context": "CallExpression",
+            "source": "  return prepared0();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "94a5646b42f7852699e1e2a834b020deeb63b8c605d609d2c9645eb4ddea2f73",
+          "decoded": 3314,
+          "gzip9": 493,
+          "why": "Selected lesson titles"
+        },
+        "course-df790d35204b8e78621e892eba204b4d8122a7f19768dab43c95a8879530a210.js": {
+          "sha256": "df790d35204b8e78621e892eba204b4d8122a7f19768dab43c95a8879530a210",
+          "decoded": 79031,
+          "gzip9": 22849,
+          "why": "Open, startup and controls. expected exactly one use of prepared0"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23342,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "651017dd430710c5ead6e1d1ac3f28eb94a3c59cf7b2bf58ba9ff45ab6d9da9b",
+          "openingGzip": 18438,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18485,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23342,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23342,
+          "actionGzip": 0
+        }
+      }
+    },
+    "comment1": {
+      "source": "450088ec14b1b897a636d3a1695f0d2da833a7db603aa45c558f373df8d22163",
+      "decision": {
+        "policy": "split",
+        "reason": "only Play consumes this private chain",
+        "path": [
+          "Start",
+          "prepared0",
+          "Play"
+        ],
+        "chain": [
+          "prepared0"
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "6864e240fa634156c5f43efe4def60862a4602501c5a8f5b8284dbc9e390551c",
+          "decoded": 3314,
+          "gzip9": 493,
+          "why": "Selected lesson titles"
+        },
+        "course-d438f4d122ac5e029675d021797876b0dcdef9f431ce55e9207123756f13181b.js": {
+          "sha256": "d438f4d122ac5e029675d021797876b0dcdef9f431ce55e9207123756f13181b",
+          "decoded": 71936,
+          "gzip9": 17946,
+          "why": "Open, startup and controls. only Play consumes this private chain"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "decoded": 7269,
+          "gzip9": 3922,
+          "why": "Play calls Start with owner functions and 100 cues. Audited chain: Start -> prepared0 -> Play"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23350,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "651017dd430710c5ead6e1d1ac3f28eb94a3c59cf7b2bf58ba9ff45ab6d9da9b",
+          "openingGzip": 18447,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18495,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "14f31199ad716e65adc3c3d0a5d1bd08f9ba444c68733a03c688f25f17f15d1d",
+          "openingGzip": 18441,
+          "actionGzip": 3947
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "openingGzip": 18439,
+          "actionGzip": 3922
+        }
+      }
+    },
+    "pure2": {
+      "source": "e4edaaa3346bd4b00380b67b7b8460f3524d0c255e06ba1b6e0e8b133c6262f5",
+      "decision": {
+        "policy": "split",
+        "reason": "only Play consumes this private chain",
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1",
+          "Play"
+        ],
+        "chain": [
+          "prepared0",
+          "prepared1"
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "decoded": 71882,
+          "gzip9": 17913,
+          "why": "Open, startup and controls. only Play consumes this private chain"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "decoded": 7269,
+          "gzip9": 3922,
+          "why": "Play calls Start with owner functions and 100 cues. Audited chain: Start -> prepared0 -> prepared1 -> Play"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23331,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "a1aa1ccdded76dcc0a0d9ec346b49d19b0ea88d600441b9e9e27405cda2c1046",
+          "openingGzip": 18427,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18474,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "b6ee0efee3bcb9d9e4c93fa04cd6e79b683ca5646b64a863836f4bab3e766841",
+          "openingGzip": 18406,
+          "actionGzip": 3959
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "openingGzip": 18407,
+          "actionGzip": 3922
+        }
+      }
+    },
+    "init2": {
+      "source": "4a4c9a157239d42a83229a614b78d8c6b2163685d68577f8a1910de36cee4e79",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared1",
+        "chain": [
+          "prepared0",
+          "prepared1"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1"
+        ],
+        "uses": [
+          {
+            "line": 1242,
+            "context": "CallExpression",
+            "source": "prepared1();"
+          },
+          {
+            "line": 1247,
+            "context": "CallExpression",
+            "source": "  return prepared1();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "96288e3d6edf4893cb2dda862e143f586c7ac5abd0a856a7a9a2ec66fe660679",
+          "decoded": 3314,
+          "gzip9": 495,
+          "why": "Selected lesson titles"
+        },
+        "course-d5d0783948ade8f9ffadee50fb4e37305d727afb091ab831b42a80b0ba49da1a.js": {
+          "sha256": "d5d0783948ade8f9ffadee50fb4e37305d727afb091ab831b42a80b0ba49da1a",
+          "decoded": 79034,
+          "gzip9": 22841,
+          "why": "Open, startup and controls. expected exactly one use of prepared1"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23336,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "a1aa1ccdded76dcc0a0d9ec346b49d19b0ea88d600441b9e9e27405cda2c1046",
+          "openingGzip": 18430,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18478,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23336,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23336,
+          "actionGzip": 0
+        }
+      }
+    },
+    "helper2": {
+      "source": "298a6f2d292b77ad98961adf9f52e5fc5115d33c5e990c4b4b28d1c026cd634b",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared1",
+        "chain": [
+          "prepared0",
+          "prepared1"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1"
+        ],
+        "uses": [
+          {
+            "line": 1242,
+            "context": "CallExpression",
+            "source": "function fire() { prepared1(); }"
+          },
+          {
+            "line": 1248,
+            "context": "CallExpression",
+            "source": "  return prepared1();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "df04dcd67a1cc3abc0416e3d601094ff76731eb8cb390316dff6420dab48f2ba",
+          "decoded": 3314,
+          "gzip9": 493,
+          "why": "Selected lesson titles"
+        },
+        "course-d2bc883ce7cc63772bd2c0407c7d192eea6c42c52e21efb0fc888157817e9110.js": {
+          "sha256": "d2bc883ce7cc63772bd2c0407c7d192eea6c42c52e21efb0fc888157817e9110",
+          "decoded": 79062,
+          "gzip9": 22853,
+          "why": "Open, startup and controls. expected exactly one use of prepared1"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23346,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "a1aa1ccdded76dcc0a0d9ec346b49d19b0ea88d600441b9e9e27405cda2c1046",
+          "openingGzip": 18438,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18489,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23346,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23346,
+          "actionGzip": 0
+        }
+      }
+    },
+    "open2": {
+      "source": "8bebecaae60e9f915f2e0daeecacd34193aefad1ff081679705f5aca8cb319c5",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared1",
+        "chain": [
+          "prepared0",
+          "prepared1"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1"
+        ],
+        "uses": [
+          {
+            "line": 1243,
+            "context": "CallExpression",
+            "source": "  prepared1();"
+          },
+          {
+            "line": 1247,
+            "context": "CallExpression",
+            "source": "  return prepared1();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "34cdee5333de71cbaba8c28ed72a30b33163a7f45a519996c11ceaf112f0870c",
+          "decoded": 3314,
+          "gzip9": 495,
+          "why": "Selected lesson titles"
+        },
+        "course-3725b1b9f6b9caa259658c2b2b500c0f43812bad59d58a6fcb19c6bf85913599.js": {
+          "sha256": "3725b1b9f6b9caa259658c2b2b500c0f43812bad59d58a6fcb19c6bf85913599",
+          "decoded": 79036,
+          "gzip9": 22840,
+          "why": "Open, startup and controls. expected exactly one use of prepared1"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23335,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "a1aa1ccdded76dcc0a0d9ec346b49d19b0ea88d600441b9e9e27405cda2c1046",
+          "openingGzip": 18431,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18477,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23335,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23335,
+          "actionGzip": 0
+        }
+      }
+    },
+    "global2": {
+      "source": "6aadd60fbc9d55c7b137a9e31a5a8b44347c0cf1c37551c3f22310202794d9a5",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared1",
+        "chain": [
+          "prepared0",
+          "prepared1"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1"
+        ],
+        "uses": [
+          {
+            "line": 1242,
+            "context": "CallExpression",
+            "source": "var warm = prepared1();"
+          },
+          {
+            "line": 1247,
+            "context": "CallExpression",
+            "source": "  return prepared1();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "a4d3d537299d16462c6d970c737fbc7541f574eaeb6a3888914f7d888c434559",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-8a2fc9d9e89de1c82fcd92148b9e9b94683653f6026e11bf52fa94b39d528f06.js": {
+          "sha256": "8a2fc9d9e89de1c82fcd92148b9e9b94683653f6026e11bf52fa94b39d528f06",
+          "decoded": 79045,
+          "gzip9": 22845,
+          "why": "Open, startup and controls. expected exactly one use of prepared1"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23339,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "a1aa1ccdded76dcc0a0d9ec346b49d19b0ea88d600441b9e9e27405cda2c1046",
+          "openingGzip": 18434,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18482,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23339,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23339,
+          "actionGzip": 0
+        }
+      }
+    },
+    "replace2": {
+      "source": "0c7e3ef70df6bf50e7576a89bdd651586726d2d831cb7e73a8e4501c9b3d59c0",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared1",
+        "chain": [
+          "prepared0",
+          "prepared1"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1"
+        ],
+        "uses": [
+          {
+            "line": 1242,
+            "context": "AssignmentExpression",
+            "source": "prepared1 = Trace;"
+          },
+          {
+            "line": 1247,
+            "context": "CallExpression",
+            "source": "  return prepared1();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "6fac5036e0e379c31f93efca78adac17d8177f6d98f147687434e92b106f32f5",
+          "decoded": 3314,
+          "gzip9": 493,
+          "why": "Selected lesson titles"
+        },
+        "course-58cc0e9a20f72564c63999c951ddf65145372e16379590a1d094e0765efa6d50.js": {
+          "sha256": "58cc0e9a20f72564c63999c951ddf65145372e16379590a1d094e0765efa6d50",
+          "decoded": 79040,
+          "gzip9": 22845,
+          "why": "Open, startup and controls. expected exactly one use of prepared1"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23338,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "a1aa1ccdded76dcc0a0d9ec346b49d19b0ea88d600441b9e9e27405cda2c1046",
+          "openingGzip": 18433,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18481,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23338,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23338,
+          "actionGzip": 0
+        }
+      }
+    },
+    "escape2": {
+      "source": "0b978dfc24ada767dbdf7fa262c9229c357bba1daf5ce9f945dfc6a9317a9dce",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared1",
+        "chain": [
+          "prepared0",
+          "prepared1"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1"
+        ],
+        "uses": [
+          {
+            "line": 1242,
+            "context": "VariableDeclarator",
+            "source": "var Saved = prepared1;"
+          },
+          {
+            "line": 1247,
+            "context": "CallExpression",
+            "source": "  return prepared1();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "91d30fada31fa39c713fd641de79170df8f9fb0aa1ca55b705ac6df2e27c7fa4",
+          "decoded": 3314,
+          "gzip9": 493,
+          "why": "Selected lesson titles"
+        },
+        "course-5a67673a0c3a24e88602bb19c605f88473bcc64745d62d5447a10ba32a6f6478.js": {
+          "sha256": "5a67673a0c3a24e88602bb19c605f88473bcc64745d62d5447a10ba32a6f6478",
+          "decoded": 79044,
+          "gzip9": 22845,
+          "why": "Open, startup and controls. expected exactly one use of prepared1"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23338,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "a1aa1ccdded76dcc0a0d9ec346b49d19b0ea88d600441b9e9e27405cda2c1046",
+          "openingGzip": 18435,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18484,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23338,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23338,
+          "actionGzip": 0
+        }
+      }
+    },
+    "local2": {
+      "source": "2b35dc2e20d2e641a5723f45eb0dd46ec76c02e8b704987ee16fb684a797492b",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared1",
+        "chain": [
+          "prepared0",
+          "prepared1"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1"
+        ],
+        "uses": [
+          {
+            "line": 1242,
+            "context": "VariableDeclarator",
+            "source": "(()=>{const f = prepared1; f();})();"
+          },
+          {
+            "line": 1247,
+            "context": "CallExpression",
+            "source": "  return prepared1();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "7b1ab55d4c2bf426587b06b821a6014c706dda35f91c88172f60b73b21e5a5ef",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-7276f84c7e0e99f853ce7b1f333626b7bc53fb7cdd54c09ee0528edf5b7c1dae.js": {
+          "sha256": "7276f84c7e0e99f853ce7b1f333626b7bc53fb7cdd54c09ee0528edf5b7c1dae",
+          "decoded": 79058,
+          "gzip9": 22857,
+          "why": "Open, startup and controls. expected exactly one use of prepared1"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23351,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "a1aa1ccdded76dcc0a0d9ec346b49d19b0ea88d600441b9e9e27405cda2c1046",
+          "openingGzip": 18443,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18494,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23351,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23351,
+          "actionGzip": 0
+        }
+      }
+    },
+    "comment2": {
+      "source": "976ea6d0d101145db0eef48856697d81f1ca28a56b66d0a6cd4e705aa3f159c2",
+      "decision": {
+        "policy": "split",
+        "reason": "only Play consumes this private chain",
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1",
+          "Play"
+        ],
+        "chain": [
+          "prepared0",
+          "prepared1"
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "6864e240fa634156c5f43efe4def60862a4602501c5a8f5b8284dbc9e390551c",
+          "decoded": 3314,
+          "gzip9": 493,
+          "why": "Selected lesson titles"
+        },
+        "course-d438f4d122ac5e029675d021797876b0dcdef9f431ce55e9207123756f13181b.js": {
+          "sha256": "d438f4d122ac5e029675d021797876b0dcdef9f431ce55e9207123756f13181b",
+          "decoded": 71936,
+          "gzip9": 17946,
+          "why": "Open, startup and controls. only Play consumes this private chain"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "decoded": 7269,
+          "gzip9": 3922,
+          "why": "Play calls Start with owner functions and 100 cues. Audited chain: Start -> prepared0 -> prepared1 -> Play"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23359,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "a1aa1ccdded76dcc0a0d9ec346b49d19b0ea88d600441b9e9e27405cda2c1046",
+          "openingGzip": 18455,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18503,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "b6ee0efee3bcb9d9e4c93fa04cd6e79b683ca5646b64a863836f4bab3e766841",
+          "openingGzip": 18442,
+          "actionGzip": 3959
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "openingGzip": 18439,
+          "actionGzip": 3922
+        }
+      }
+    },
+    "pure8": {
+      "source": "5544c4196ec573ea7359ee365b7f6a5ac8b0f75ee4a29262c41029baeee7f8e5",
+      "decision": {
+        "policy": "split",
+        "reason": "only Play consumes this private chain",
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7",
+          "Play"
+        ],
+        "chain": [
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "decoded": 71882,
+          "gzip9": 17913,
+          "why": "Open, startup and controls. only Play consumes this private chain"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "decoded": 7269,
+          "gzip9": 3922,
+          "why": "Play calls Start with owner functions and 100 cues. Audited chain: Start -> prepared0 -> prepared1 -> prepared2 -> prepared3 -> prepared4 -> prepared5 -> prepared6 -> prepared7 -> Play"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23363,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "c67aea88e2259cc501f51881b8287d797512b86dd9437f28653378f89149616c",
+          "openingGzip": 18463,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18508,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "c17309fe80bc9c27c408e39c40d15ebbf9e19b92045e725a8516a2901ff39155",
+          "openingGzip": 18406,
+          "actionGzip": 3997
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "openingGzip": 18407,
+          "actionGzip": 3922
+        }
+      }
+    },
+    "init8": {
+      "source": "ba3edb498789a4f286907d794aff00dd56407945854ff37395e3a4948f2ac63b",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared7",
+        "chain": [
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "uses": [
+          {
+            "line": 1248,
+            "context": "CallExpression",
+            "source": "prepared7();"
+          },
+          {
+            "line": 1253,
+            "context": "CallExpression",
+            "source": "  return prepared7();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "ef36f8580d17528177c953f81f227d5976a22e9d1366cc5156a949bea641f3aa",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-8dc3431849b2f54b52fe60c8f97ae8571a627164d06054e66018adddb5b0499c.js": {
+          "sha256": "8dc3431849b2f54b52fe60c8f97ae8571a627164d06054e66018adddb5b0499c",
+          "decoded": 79196,
+          "gzip9": 22871,
+          "why": "Open, startup and controls. expected exactly one use of prepared7"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23365,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "c67aea88e2259cc501f51881b8287d797512b86dd9437f28653378f89149616c",
+          "openingGzip": 18466,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18512,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23365,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23365,
+          "actionGzip": 0
+        }
+      }
+    },
+    "helper8": {
+      "source": "ecff5b6b77cfefc980a46d40bf2903c85ff8ec10af2309ecd4e4ab5f127ab25f",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared7",
+        "chain": [
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "uses": [
+          {
+            "line": 1248,
+            "context": "CallExpression",
+            "source": "function fire() { prepared7(); }"
+          },
+          {
+            "line": 1254,
+            "context": "CallExpression",
+            "source": "  return prepared7();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "ea844a831b1cbb8c352034b2412bb3b0c31ead6d4f4841653fc72afe215e7ef0",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-a10d68ec1278f812fb64c1db7165c08330a4e64207595ea260bc610a773c04fa.js": {
+          "sha256": "a10d68ec1278f812fb64c1db7165c08330a4e64207595ea260bc610a773c04fa",
+          "decoded": 79224,
+          "gzip9": 22882,
+          "why": "Open, startup and controls. expected exactly one use of prepared7"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23376,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "c67aea88e2259cc501f51881b8287d797512b86dd9437f28653378f89149616c",
+          "openingGzip": 18477,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18520,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23376,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23376,
+          "actionGzip": 0
+        }
+      }
+    },
+    "open8": {
+      "source": "db1c43091f325736e1e1c9f4574a0e582330e0f1a4267ced9a6120071cfda7a7",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared7",
+        "chain": [
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "uses": [
+          {
+            "line": 1249,
+            "context": "CallExpression",
+            "source": "  prepared7();"
+          },
+          {
+            "line": 1253,
+            "context": "CallExpression",
+            "source": "  return prepared7();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "016ddc6b9f005e879334dd38e74c2b14425e763962fced8dfe55f0e57e5f5dc7",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-71e3a3999bbb97a59a4d41b088a00bfcdd42d75c4afa66676ff5e06f438141a2.js": {
+          "sha256": "71e3a3999bbb97a59a4d41b088a00bfcdd42d75c4afa66676ff5e06f438141a2",
+          "decoded": 79198,
+          "gzip9": 22870,
+          "why": "Open, startup and controls. expected exactly one use of prepared7"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23364,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "c67aea88e2259cc501f51881b8287d797512b86dd9437f28653378f89149616c",
+          "openingGzip": 18467,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18511,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23364,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23364,
+          "actionGzip": 0
+        }
+      }
+    },
+    "global8": {
+      "source": "fdf650e46f22081e72dffee65820be3f485c971b436810a5fbe60681926ef87e",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared7",
+        "chain": [
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "uses": [
+          {
+            "line": 1248,
+            "context": "CallExpression",
+            "source": "var warm = prepared7();"
+          },
+          {
+            "line": 1253,
+            "context": "CallExpression",
+            "source": "  return prepared7();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "d709c357ca24ab73216cb99ef85a70abd239d11083d0a047668e6bb80311df24",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-ebb69f5ee20af89fb1f5162436bd670ca739e3001ab00e19c0fd546ce7c1d5ac.js": {
+          "sha256": "ebb69f5ee20af89fb1f5162436bd670ca739e3001ab00e19c0fd546ce7c1d5ac",
+          "decoded": 79207,
+          "gzip9": 22874,
+          "why": "Open, startup and controls. expected exactly one use of prepared7"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23368,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "c67aea88e2259cc501f51881b8287d797512b86dd9437f28653378f89149616c",
+          "openingGzip": 18471,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18515,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23368,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23368,
+          "actionGzip": 0
+        }
+      }
+    },
+    "replace8": {
+      "source": "24bea9a9b7e98927e71ce5b3c442565a8c0389c0654dabc5b7bf3780514073d5",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared7",
+        "chain": [
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "uses": [
+          {
+            "line": 1248,
+            "context": "AssignmentExpression",
+            "source": "prepared7 = Trace;"
+          },
+          {
+            "line": 1253,
+            "context": "CallExpression",
+            "source": "  return prepared7();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "ed790206a5092662fd5fcb24dfe3c95a15801325606352609ab4fb8b2e3e8177",
+          "decoded": 3314,
+          "gzip9": 493,
+          "why": "Selected lesson titles"
+        },
+        "course-a26595834fe3bc155c75804b726c66384e27225d1f6ba2bf39bf83abdadeca16.js": {
+          "sha256": "a26595834fe3bc155c75804b726c66384e27225d1f6ba2bf39bf83abdadeca16",
+          "decoded": 79202,
+          "gzip9": 22875,
+          "why": "Open, startup and controls. expected exactly one use of prepared7"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23368,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "c67aea88e2259cc501f51881b8287d797512b86dd9437f28653378f89149616c",
+          "openingGzip": 18469,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18513,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23368,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ",
+            "base|shared|setM|setP|setZ"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+            "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23368,
+          "actionGzip": 0
+        }
+      }
+    },
+    "escape8": {
+      "source": "b1178dbf7b860df833da6955efdbe0a042a6f068b84bd25630ed8d58f16723a3",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared7",
+        "chain": [
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "uses": [
+          {
+            "line": 1248,
+            "context": "VariableDeclarator",
+            "source": "var Saved = prepared7;"
+          },
+          {
+            "line": 1253,
+            "context": "CallExpression",
+            "source": "  return prepared7();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "336ad68741b174f3afead4322da7b6ddbc89629ae55bf858fb8c738453b81d9a",
+          "decoded": 3314,
+          "gzip9": 493,
+          "why": "Selected lesson titles"
+        },
+        "course-5d528190311c565a9da4249ce5527ac947af458066afffecf1329eedec3d8f74.js": {
+          "sha256": "5d528190311c565a9da4249ce5527ac947af458066afffecf1329eedec3d8f74",
+          "decoded": 79206,
+          "gzip9": 22876,
+          "why": "Open, startup and controls. expected exactly one use of prepared7"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23369,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "c67aea88e2259cc501f51881b8287d797512b86dd9437f28653378f89149616c",
+          "openingGzip": 18471,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18517,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23369,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23369,
+          "actionGzip": 0
+        }
+      }
+    },
+    "local8": {
+      "source": "2af25a04ec3a507cbefa273ea55b0b5b70946ee9ef3999d2dc5cb9e7f64503ae",
+      "decision": {
+        "policy": "bundle",
+        "reason": "expected exactly one use of prepared7",
+        "chain": [
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ],
+        "uses": [
+          {
+            "line": 1248,
+            "context": "VariableDeclarator",
+            "source": "(()=>{const f = prepared7; f();})();"
+          },
+          {
+            "line": 1253,
+            "context": "CallExpression",
+            "source": "  return prepared7();"
+          }
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "77f7ae8da0d09e34f933ebf2730e0751e10fc6f6ecebdbe5f1d73da6eb1e1121",
+          "decoded": 3314,
+          "gzip9": 494,
+          "why": "Selected lesson titles"
+        },
+        "course-0431d171044fa710f058762c454d4fc031ba4fb72926eb1dae2b86d90541972b.js": {
+          "sha256": "0431d171044fa710f058762c454d4fc031ba4fb72926eb1dae2b86d90541972b",
+          "decoded": 79220,
+          "gzip9": 22885,
+          "why": "Open, startup and controls. expected exactly one use of prepared7"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23379,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "c67aea88e2259cc501f51881b8287d797512b86dd9437f28653378f89149616c",
+          "openingGzip": 18480,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "open TypeError installed is not a function",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18526,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23379,
+          "actionGzip": 0
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z"
+          ],
+          "sha256": [
+            "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+            "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23379,
+          "actionGzip": 0
+        }
+      }
+    },
+    "comment8": {
+      "source": "ab9f1614cc9646a403dcff2977a872ce817a92a29c8fc900dcdff338225765ab",
+      "decision": {
+        "policy": "split",
+        "reason": "only Play consumes this private chain",
+        "path": [
+          "Start",
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7",
+          "Play"
+        ],
+        "chain": [
+          "prepared0",
+          "prepared1",
+          "prepared2",
+          "prepared3",
+          "prepared4",
+          "prepared5",
+          "prepared6",
+          "prepared7"
+        ]
+      },
+      "files": {
+        "course/1/index.html": {
+          "sha256": "6864e240fa634156c5f43efe4def60862a4602501c5a8f5b8284dbc9e390551c",
+          "decoded": 3314,
+          "gzip9": 493,
+          "why": "Selected lesson titles"
+        },
+        "course-d438f4d122ac5e029675d021797876b0dcdef9f431ce55e9207123756f13181b.js": {
+          "sha256": "d438f4d122ac5e029675d021797876b0dcdef9f431ce55e9207123756f13181b",
+          "decoded": 71936,
+          "gzip9": 17946,
+          "why": "Open, startup and controls. only Play consumes this private chain"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "decoded": 7269,
+          "gzip9": 3922,
+          "why": "Play calls Start with owner functions and 100 cues. Audited chain: Start -> prepared0 -> prepared1 -> prepared2 -> prepared3 -> prepared4 -> prepared5 -> prepared6 -> prepared7 -> Play"
+        }
+      },
+      "outcome": {
+        "bundle": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 0,
+          "actionSha": null,
+          "openingGzip": 23386,
+          "actionGzip": 0
+        },
+        "move": {
+          "error": "open ReferenceError Start is not defined",
+          "outputs": [],
+          "sha256": [],
+          "match": false,
+          "downloads": 0,
+          "actionSha": "c67aea88e2259cc501f51881b8287d797512b86dd9437f28653378f89149616c",
+          "openingGzip": 18491,
+          "actionGzip": 3931
+        },
+        "stub": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "f98a90eee07c0436e00758ba786f3293324aa4519e7b0c64b3b7889a4da2fbb4",
+          "openingGzip": 18537,
+          "actionGzip": 3902
+        },
+        "copy": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "c17309fe80bc9c27c408e39c40d15ebbf9e19b92045e725a8516a2901ff39155",
+          "openingGzip": 18441,
+          "actionGzip": 3997
+        },
+        "selected": {
+          "error": "",
+          "outputs": [
+            "Course 1 base|shared|setM|setP|setZ",
+            "Ready base|shared|setM|setP|setZ|play|Z",
+            "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+          ],
+          "sha256": [
+            "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+            "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+            "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+          ],
+          "match": true,
+          "downloads": 1,
+          "actionSha": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "openingGzip": 18439,
+          "actionGzip": 3922
+        }
+      }
+    }
+  }
+}

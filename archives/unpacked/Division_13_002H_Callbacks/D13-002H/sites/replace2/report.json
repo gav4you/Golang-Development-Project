@@ -1,0 +1,42 @@
+{
+  "source": "0c7e3ef70df6bf50e7576a89bdd651586726d2d831cb7e73a8e4501c9b3d59c0",
+  "decision": {
+    "policy": "bundle",
+    "reason": "expected exactly one use of prepared1",
+    "chain": [
+      "prepared0",
+      "prepared1"
+    ],
+    "path": [
+      "Start",
+      "prepared0",
+      "prepared1"
+    ],
+    "uses": [
+      {
+        "line": 1242,
+        "context": "AssignmentExpression",
+        "source": "prepared1 = Trace;"
+      },
+      {
+        "line": 1247,
+        "context": "CallExpression",
+        "source": "  return prepared1();"
+      }
+    ]
+  },
+  "files": {
+    "course/1/index.html": {
+      "sha256": "6fac5036e0e379c31f93efca78adac17d8177f6d98f147687434e92b106f32f5",
+      "decoded": 3314,
+      "gzip9": 493,
+      "why": "Selected lesson titles"
+    },
+    "course-58cc0e9a20f72564c63999c951ddf65145372e16379590a1d094e0765efa6d50.js": {
+      "sha256": "58cc0e9a20f72564c63999c951ddf65145372e16379590a1d094e0765efa6d50",
+      "decoded": 79040,
+      "gzip9": 22845,
+      "why": "Open, startup and controls. expected exactly one use of prepared1"
+    }
+  }
+}

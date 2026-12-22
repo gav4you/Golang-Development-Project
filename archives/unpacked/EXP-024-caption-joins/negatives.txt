@@ -1,0 +1,7 @@
+Rejected omitted carry
+Rejected clipped start
+Rejected duplicate
+Rejected altered text
+Rejected one tick shift
+Rejected wrong epoch
+Packet fields alone hid the duplicate.

@@ -1,0 +1,9 @@
+{
+  "combinations": 1296,
+  "correct_content": 60,
+  "correct_rejected_tuple": 0,
+  "swapped_records_rejected": 30,
+  "wrong_accepted_script_map": 120,
+  "wrong_accepted_script_only": 588,
+  "wrong_accepted_tuple": 0
+}

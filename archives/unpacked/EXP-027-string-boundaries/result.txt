@@ -1,0 +1,95 @@
+{"python": "3.12.16", "node": "v24.24.0", "v8": "13.6.233.17-node.66", "jsc": "2.54.3", "inputs": 67401, "partitionsPerEngine": 272254, "casesHash": "fc079047358b9827fad28ceee9660047449191b725ed300222d11be1ac0e3022", "oracleHash": "04285347e3651652831db7b9413eb50756770338a6015d24e21d1625fe83e94f", "engineAndOracleDifferences": 0}
+{
+  "rows": {
+    "valid": 18561,
+    "invalid": 48840,
+    "strictChanged": 3,
+    "defaultRuneDifferences": 1591,
+    "keepBOMRuneDifferences": 1588,
+    "validSplits": 55785,
+    "independentSplitFailures": 2231,
+    "streamFailures": 0
+  },
+  "writes": [
+    {
+      "name": "replace",
+      "totals": [
+        2,
+        0,
+        2
+      ],
+      "requests": [
+        [
+          "POST",
+          "/edit?id=7",
+          "37"
+        ],
+        [
+          "POST",
+          "/edit?id=7",
+          "37"
+        ],
+        [
+          "POST",
+          "/edit?id=%EF%BF%BD7",
+          "efbfbd37"
+        ],
+        [
+          "POST",
+          "/edit?id=%EF%BF%BD7",
+          "efbfbd37"
+        ]
+      ]
+    },
+    {
+      "name": "fatal",
+      "totals": [
+        2,
+        0,
+        1
+      ],
+      "requests": [
+        [
+          "POST",
+          "/edit?id=7",
+          "37"
+        ],
+        [
+          "POST",
+          "/edit?id=7",
+          "37"
+        ],
+        [
+          "POST",
+          "/edit?id=%EF%BF%BD7",
+          "efbfbd37"
+        ]
+      ]
+    },
+    {
+      "name": "field",
+      "totals": [
+        1,
+        1,
+        1
+      ],
+      "requests": [
+        [
+          "POST",
+          "/edit?id=7",
+          "37"
+        ],
+        [
+          "POST",
+          "/edit?id=%EF%BB%BF7",
+          "efbbbf37"
+        ],
+        [
+          "POST",
+          "/edit?id=%EF%BF%BD7",
+          "efbfbd37"
+        ]
+      ]
+    }
+  ]
+}

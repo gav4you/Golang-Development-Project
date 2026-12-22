@@ -1,0 +1,1233 @@
+{
+  "node": "v24.24.0",
+  "v8": "13.6.233.17-node.66",
+  "zlib": "1.4-02826db",
+  "preserve": false,
+  "rows": [
+    {
+      "kind": "shared",
+      "paths": [
+        [
+          "node_modules/debug/src/browser.js",
+          "node_modules/debug/src/common.js",
+          "node_modules/ms/index.js"
+        ],
+        [
+          "node_modules/debug/src/browser.js",
+          "node_modules/debug/src/common.js",
+          "node_modules/ms/index.js"
+        ]
+      ],
+      "oracle": {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      },
+      "arms": [
+        {
+          "mode": "duplicate",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "shared-duplicate.js"
+        },
+        {
+          "mode": "digest",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "shared-digest.js"
+        },
+        {
+          "mode": "inode",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "shared-inode.js"
+        },
+        {
+          "mode": "alwaysReal",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "shared-alwaysReal.js"
+        },
+        {
+          "mode": "perCaller",
+          "ok": false,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "shared-perCaller.js"
+        },
+        {
+          "mode": "split",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "shared-split.js"
+        }
+      ]
+    },
+    {
+      "kind": "copies",
+      "paths": [
+        [
+          "A/node_modules/debug/src/browser.js",
+          "A/node_modules/debug/src/common.js",
+          "A/node_modules/ms/index.js"
+        ],
+        [
+          "B/node_modules/debug/src/browser.js",
+          "B/node_modules/debug/src/common.js",
+          "B/node_modules/ms/index.js"
+        ]
+      ],
+      "oracle": {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      },
+      "arms": [
+        {
+          "mode": "duplicate",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 6,
+          "decoded": 32736,
+          "gzip": 5848,
+          "sha256": "eaaec1f54881ddc31d32be64628554e77bae23fc00b98e9d34a361e301046d76",
+          "file": "copies-duplicate.js"
+        },
+        {
+          "mode": "digest",
+          "ok": false,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "copies-digest.js"
+        },
+        {
+          "mode": "inode",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "copies-inode.js"
+        },
+        {
+          "mode": "alwaysReal",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "copies-alwaysReal.js"
+        },
+        {
+          "mode": "perCaller",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "copies-perCaller.js"
+        },
+        {
+          "mode": "split",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "copies-split.js"
+        }
+      ]
+    },
+    {
+      "kind": "hard",
+      "paths": [
+        [
+          "A/node_modules/debug/src/browser.js",
+          "A/node_modules/debug/src/common.js",
+          "A/node_modules/ms/index.js"
+        ],
+        [
+          "B/node_modules/debug/src/browser.js",
+          "B/node_modules/debug/src/common.js",
+          "B/node_modules/ms/index.js"
+        ]
+      ],
+      "oracle": {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      },
+      "arms": [
+        {
+          "mode": "duplicate",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 6,
+          "decoded": 32736,
+          "gzip": 5848,
+          "sha256": "eaaec1f54881ddc31d32be64628554e77bae23fc00b98e9d34a361e301046d76",
+          "file": "hard-duplicate.js"
+        },
+        {
+          "mode": "digest",
+          "ok": false,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "hard-digest.js"
+        },
+        {
+          "mode": "inode",
+          "ok": false,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "hard-inode.js"
+        },
+        {
+          "mode": "alwaysReal",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "hard-alwaysReal.js"
+        },
+        {
+          "mode": "perCaller",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "hard-perCaller.js"
+        },
+        {
+          "mode": "split",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "hard-split.js"
+        }
+      ]
+    },
+    {
+      "kind": "alias",
+      "paths": [
+        [
+          "A/node_modules/debug/src/browser.js",
+          "A/node_modules/debug/src/common.js",
+          "A/node_modules/ms/index.js"
+        ],
+        [
+          "A/node_modules/debug/src/browser.js",
+          "A/node_modules/debug/src/common.js",
+          "A/node_modules/ms/index.js"
+        ]
+      ],
+      "oracle": {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      },
+      "arms": [
+        {
+          "mode": "duplicate",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "alias-duplicate.js"
+        },
+        {
+          "mode": "digest",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "alias-digest.js"
+        },
+        {
+          "mode": "inode",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "alias-inode.js"
+        },
+        {
+          "mode": "alwaysReal",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "alias-alwaysReal.js"
+        },
+        {
+          "mode": "perCaller",
+          "ok": false,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "alias-perCaller.js"
+        },
+        {
+          "mode": "split",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "alias-split.js"
+        }
+      ]
+    },
+    {
+      "kind": "sharedChild",
+      "paths": [
+        [
+          "A/node_modules/debug/src/browser.js",
+          "A/node_modules/debug/src/common.js",
+          "node_modules/ms/index.js"
+        ],
+        [
+          "B/node_modules/debug/src/browser.js",
+          "B/node_modules/debug/src/common.js",
+          "node_modules/ms/index.js"
+        ]
+      ],
+      "oracle": {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      },
+      "arms": [
+        {
+          "mode": "duplicate",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": true,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 5,
+          "factories": 5,
+          "decoded": 29668,
+          "gzip": 5805,
+          "sha256": "2a264669a46412cb419afc894ec09c64e3f5c6f1d6b606fb525c2a52e97077cf",
+          "file": "sharedChild-duplicate.js"
+        },
+        {
+          "mode": "digest",
+          "ok": false,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "sharedChild-digest.js"
+        },
+        {
+          "mode": "inode",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": true,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 5,
+          "factories": 3,
+          "decoded": 16576,
+          "gzip": 5630,
+          "sha256": "a5592aff9987f066855c3dd90bf5d9951d49c45c92864e7e1cdaf8515ceec9eb",
+          "file": "sharedChild-inode.js"
+        },
+        {
+          "mode": "alwaysReal",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": true,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 5,
+          "factories": 3,
+          "decoded": 16576,
+          "gzip": 5630,
+          "sha256": "a5592aff9987f066855c3dd90bf5d9951d49c45c92864e7e1cdaf8515ceec9eb",
+          "file": "sharedChild-alwaysReal.js"
+        },
+        {
+          "mode": "perCaller",
+          "ok": false,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "sharedChild-perCaller.js"
+        },
+        {
+          "mode": "split",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": true,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 5,
+          "factories": 3,
+          "decoded": 16576,
+          "gzip": 5630,
+          "sha256": "a5592aff9987f066855c3dd90bf5d9951d49c45c92864e7e1cdaf8515ceec9eb",
+          "file": "sharedChild-split.js"
+        }
+      ]
+    },
+    {
+      "kind": "aliasWithLocalChild",
+      "paths": [
+        [
+          "A/node_modules/debug/src/browser.js",
+          "A/node_modules/debug/src/common.js",
+          "A/node_modules/ms/index.js"
+        ],
+        [
+          "A/node_modules/debug/src/browser.js",
+          "A/node_modules/debug/src/common.js",
+          "A/node_modules/ms/index.js"
+        ]
+      ],
+      "oracle": {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      },
+      "arms": [
+        {
+          "mode": "duplicate",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "aliasWithLocalChild-duplicate.js"
+        },
+        {
+          "mode": "digest",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "aliasWithLocalChild-digest.js"
+        },
+        {
+          "mode": "inode",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "aliasWithLocalChild-inode.js"
+        },
+        {
+          "mode": "alwaysReal",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "aliasWithLocalChild-alwaysReal.js"
+        },
+        {
+          "mode": "perCaller",
+          "ok": false,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "aliasWithLocalChild-perCaller.js"
+        },
+        {
+          "mode": "split",
+          "ok": true,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "aliasWithLocalChild-split.js"
+        }
+      ]
+    },
+    {
+      "kind": "linkedChild",
+      "paths": [
+        [
+          "A/node_modules/debug/src/browser.js",
+          "A/node_modules/debug/src/common.js",
+          "A/node_modules/ms/index.js"
+        ],
+        [
+          "B/node_modules/debug/src/browser.js",
+          "B/node_modules/debug/src/common.js",
+          "A/node_modules/ms/index.js"
+        ]
+      ],
+      "oracle": {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      },
+      "arms": [
+        {
+          "mode": "duplicate",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": true,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 5,
+          "factories": 5,
+          "decoded": 29668,
+          "gzip": 5805,
+          "sha256": "2a264669a46412cb419afc894ec09c64e3f5c6f1d6b606fb525c2a52e97077cf",
+          "file": "linkedChild-duplicate.js"
+        },
+        {
+          "mode": "digest",
+          "ok": false,
+          "result": {
+            "same": true,
+            "child": true,
+            "afterA": [
+              true,
+              true
+            ],
+            "afterB": [
+              false,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 3,
+          "factories": 3,
+          "decoded": 16544,
+          "gzip": 5625,
+          "sha256": "1f2438865da841ffc4863d34e29be3d811b55b63a8c9801dc94e1494ec5df830",
+          "file": "linkedChild-digest.js"
+        },
+        {
+          "mode": "inode",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": true,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 5,
+          "factories": 3,
+          "decoded": 16576,
+          "gzip": 5630,
+          "sha256": "a5592aff9987f066855c3dd90bf5d9951d49c45c92864e7e1cdaf8515ceec9eb",
+          "file": "linkedChild-inode.js"
+        },
+        {
+          "mode": "alwaysReal",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": true,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 5,
+          "factories": 3,
+          "decoded": 16576,
+          "gzip": 5630,
+          "sha256": "a5592aff9987f066855c3dd90bf5d9951d49c45c92864e7e1cdaf8515ceec9eb",
+          "file": "linkedChild-alwaysReal.js"
+        },
+        {
+          "mode": "perCaller",
+          "ok": false,
+          "result": {
+            "same": false,
+            "child": false,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 6,
+          "factories": 3,
+          "decoded": 16583,
+          "gzip": 5633,
+          "sha256": "6923a32328b3c4e5f490c130d685eaf1bb87c6513d6194879f6ea0a321a2b103",
+          "file": "linkedChild-perCaller.js"
+        },
+        {
+          "mode": "split",
+          "ok": true,
+          "result": {
+            "same": false,
+            "child": true,
+            "afterA": [
+              true,
+              false
+            ],
+            "afterB": [
+              true,
+              true
+            ],
+            "repeated": true,
+            "duration": "2s"
+          },
+          "slots": 5,
+          "factories": 3,
+          "decoded": 16576,
+          "gzip": 5630,
+          "sha256": "a5592aff9987f066855c3dd90bf5d9951d49c45c92864e7e1cdaf8515ceec9eb",
+          "file": "linkedChild-split.js"
+        }
+      ]
+    }
+  ]
+}

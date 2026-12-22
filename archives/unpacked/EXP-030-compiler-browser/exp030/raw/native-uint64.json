@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "uint64",
+  "want": "QUAL:uint64:0,18446744073709551615",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:uint64:0,18446744073709551615\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:uint64:0,18446744073709551615",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

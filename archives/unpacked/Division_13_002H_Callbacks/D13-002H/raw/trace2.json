@@ -1,0 +1,1587 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "zlib": "1.4-02826db",
+  "idle": 30000,
+  "rows": [
+    {
+      "base": "/",
+      "key": "direct",
+      "cancel": false,
+      "idleMs": 30017.043509,
+      "opening": 18407,
+      "first": 3922,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803"
+        },
+        {
+          "phase": "open",
+          "path": "/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17913,
+          "decoded": 71882,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4"
+        },
+        {
+          "phase": "first",
+          "path": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "direct",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            13.640320999998949,
+            0.07637500000055297
+          ],
+          "openMs": 238.704275
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "pure1",
+      "cancel": false,
+      "idleMs": 30004.870335,
+      "opening": 18407,
+      "first": 3922,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803"
+        },
+        {
+          "phase": "open",
+          "path": "/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17913,
+          "decoded": 71882,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4"
+        },
+        {
+          "phase": "first",
+          "path": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "pure1",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            3.593536000000313,
+            0.07036599999992177
+          ],
+          "openMs": 300.728008
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "pure8",
+      "cancel": false,
+      "idleMs": 30010.941821,
+      "opening": 18407,
+      "first": 3922,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803"
+        },
+        {
+          "phase": "open",
+          "path": "/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17913,
+          "decoded": 71882,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4"
+        },
+        {
+          "phase": "first",
+          "path": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "pure8",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            11.179529000000912,
+            0.05615399999805959
+          ],
+          "openMs": 242.127234
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "comment2",
+      "cancel": false,
+      "idleMs": 30004.726711,
+      "opening": 18439,
+      "first": 3922,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 493,
+          "decoded": 3314,
+          "sha256": "6864e240fa634156c5f43efe4def60862a4602501c5a8f5b8284dbc9e390551c"
+        },
+        {
+          "phase": "open",
+          "path": "/course-d438f4d122ac5e029675d021797876b0dcdef9f431ce55e9207123756f13181b.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17946,
+          "decoded": 71936,
+          "sha256": "d438f4d122ac5e029675d021797876b0dcdef9f431ce55e9207123756f13181b"
+        },
+        {
+          "phase": "first",
+          "path": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "comment2",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            9.736508000001777,
+            0.05240899999989779
+          ],
+          "openMs": 249.143689
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "init1",
+      "cancel": false,
+      "idleMs": 30004.866409000002,
+      "opening": 23327,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 495,
+          "decoded": 3314,
+          "sha256": "25afd438a6af143f0d112de48ad211d3f4d0079c610e4d0f6e229b1a7f62d459"
+        },
+        {
+          "phase": "open",
+          "path": "/course-f8f5bdfff4af83c21cc3bbddeac9c1594ebc75aaeeba8349adee3ffdd53a0fff.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22832,
+          "decoded": 79007,
+          "sha256": "f8f5bdfff4af83c21cc3bbddeac9c1594ebc75aaeeba8349adee3ffdd53a0fff"
+        }
+      ],
+      "pages": [
+        {
+          "path": "init1",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ|play|Z",
+              "hash": "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z",
+              "hash": "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.14310499999919557,
+            0.019739999999728752
+          ],
+          "openMs": 305.44183
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "open2",
+      "cancel": false,
+      "idleMs": 30005.813218000003,
+      "opening": 23335,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 495,
+          "decoded": 3314,
+          "sha256": "34cdee5333de71cbaba8c28ed72a30b33163a7f45a519996c11ceaf112f0870c"
+        },
+        {
+          "phase": "open",
+          "path": "/course-3725b1b9f6b9caa259658c2b2b500c0f43812bad59d58a6fcb19c6bf85913599.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22840,
+          "decoded": 79036,
+          "sha256": "3725b1b9f6b9caa259658c2b2b500c0f43812bad59d58a6fcb19c6bf85913599"
+        }
+      ],
+      "pages": [
+        {
+          "path": "open2",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ|play|Z",
+              "hash": "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z",
+              "hash": "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.12532899999860092,
+            0.023484999997890554
+          ],
+          "openMs": 254.83907699999997
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "helper8",
+      "cancel": false,
+      "idleMs": 30004.473593000002,
+      "opening": 23376,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "ea844a831b1cbb8c352034b2412bb3b0c31ead6d4f4841653fc72afe215e7ef0"
+        },
+        {
+          "phase": "open",
+          "path": "/course-a10d68ec1278f812fb64c1db7165c08330a4e64207595ea260bc610a773c04fa.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22882,
+          "decoded": 79224,
+          "sha256": "a10d68ec1278f812fb64c1db7165c08330a4e64207595ea260bc610a773c04fa"
+        }
+      ],
+      "pages": [
+        {
+          "path": "helper8",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ|play|Z",
+              "hash": "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z",
+              "hash": "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.17128699999739183,
+            0.021111999998538522
+          ],
+          "openMs": 262.889057
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "global1",
+      "cancel": false,
+      "idleMs": 30005.293698,
+      "opening": 23332,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "c6f4b8b4e527f3ac5864155703f65fe1fec645fa12b545e151d29ab9b279a62b"
+        },
+        {
+          "phase": "open",
+          "path": "/course-f93d131f2921ba6931af2c7ff5cddb4040e2f9b0e42bbd166499b8e86ddf5fef.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22838,
+          "decoded": 79018,
+          "sha256": "f93d131f2921ba6931af2c7ff5cddb4040e2f9b0e42bbd166499b8e86ddf5fef"
+        }
+      ],
+      "pages": [
+        {
+          "path": "global1",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ|play|Z",
+              "hash": "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z",
+              "hash": "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.23725700000068173,
+            0.035683999998582294
+          ],
+          "openMs": 269.743868
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "local8",
+      "cancel": false,
+      "idleMs": 30004.461647999997,
+      "opening": 23379,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "77f7ae8da0d09e34f933ebf2730e0751e10fc6f6ecebdbe5f1d73da6eb1e1121"
+        },
+        {
+          "phase": "open",
+          "path": "/course-0431d171044fa710f058762c454d4fc031ba4fb72926eb1dae2b86d90541972b.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22885,
+          "decoded": 79220,
+          "sha256": "0431d171044fa710f058762c454d4fc031ba4fb72926eb1dae2b86d90541972b"
+        }
+      ],
+      "pages": [
+        {
+          "path": "local8",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ|play|Z",
+              "hash": "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z",
+              "hash": "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.21544400000129826,
+            0.022864999999001157
+          ],
+          "openMs": 277.284221
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "replace2",
+      "cancel": false,
+      "idleMs": 30005.509746,
+      "opening": 23338,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 493,
+          "decoded": 3314,
+          "sha256": "6fac5036e0e379c31f93efca78adac17d8177f6d98f147687434e92b106f32f5"
+        },
+        {
+          "phase": "open",
+          "path": "/course-58cc0e9a20f72564c63999c951ddf65145372e16379590a1d094e0765efa6d50.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22845,
+          "decoded": 79040,
+          "sha256": "58cc0e9a20f72564c63999c951ddf65145372e16379590a1d094e0765efa6d50"
+        }
+      ],
+      "pages": [
+        {
+          "path": "replace2",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "base|shared|setM|setP|setZ",
+              "hash": "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "base|shared|setM|setP|setZ",
+              "hash": "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.2483140000003914,
+            0.08829200000036508
+          ],
+          "openMs": 284.597222
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "escape1",
+      "cancel": false,
+      "idleMs": 30004.960872000003,
+      "opening": 23334,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "8a955308e36f58e5f8ebcdd661776b4b80da1b0a42c9d05eff7fdc1939161618"
+        },
+        {
+          "phase": "open",
+          "path": "/course-06748a931c017f3d70148e48f944abb72cbdee3b55f02ac542d7a312eeb321d1.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22840,
+          "decoded": 79017,
+          "sha256": "06748a931c017f3d70148e48f944abb72cbdee3b55f02ac542d7a312eeb321d1"
+        }
+      ],
+      "pages": [
+        {
+          "path": "escape1",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.2889049999976123,
+            0.020791999999346444
+          ],
+          "openMs": 309.174496
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "pure1",
+      "cancel": true,
+      "idleMs": 30005.143439,
+      "opening": 18407,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803"
+        },
+        {
+          "phase": "open",
+          "path": "/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17913,
+          "decoded": 71882,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4"
+        },
+        {
+          "phase": "cancel",
+          "path": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "pure1",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.23190899999826797,
+            0.04828300000008312
+          ],
+          "openMs": 316.90726800000004
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "key": "pure8",
+      "cancel": true,
+      "idleMs": 30005.034296,
+      "opening": 18407,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803"
+        },
+        {
+          "phase": "open",
+          "path": "/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17913,
+          "decoded": 71882,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4"
+        },
+        {
+          "phase": "cancel",
+          "path": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "pure8",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.3540229999998701,
+            0.061623000001418404
+          ],
+          "openMs": 323.976001
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "direct",
+      "cancel": false,
+      "idleMs": 30005.49474,
+      "opening": 18407,
+      "first": 3922,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17913,
+          "decoded": 71882,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4"
+        },
+        {
+          "phase": "first",
+          "path": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "direct",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            2.4820440000003146,
+            0.04893300000185263
+          ],
+          "openMs": 329.819762
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "pure1",
+      "cancel": false,
+      "idleMs": 30004.704331,
+      "opening": 18407,
+      "first": 3922,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17913,
+          "decoded": 71882,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4"
+        },
+        {
+          "phase": "first",
+          "path": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "pure1",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            2.579069999999774,
+            0.05799699999988661
+          ],
+          "openMs": 332.283719
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "pure8",
+      "cancel": false,
+      "idleMs": 30005.292387,
+      "opening": 18407,
+      "first": 3922,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17913,
+          "decoded": 71882,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4"
+        },
+        {
+          "phase": "first",
+          "path": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "pure8",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            3.1788630000010016,
+            0.04846299999917392
+          ],
+          "openMs": 338.261761
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "comment2",
+      "cancel": false,
+      "idleMs": 30005.464196999998,
+      "opening": 18439,
+      "first": 3922,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 493,
+          "decoded": 3314,
+          "sha256": "6864e240fa634156c5f43efe4def60862a4602501c5a8f5b8284dbc9e390551c"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-d438f4d122ac5e029675d021797876b0dcdef9f431ce55e9207123756f13181b.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17946,
+          "decoded": 71936,
+          "sha256": "d438f4d122ac5e029675d021797876b0dcdef9f431ce55e9207123756f13181b"
+        },
+        {
+          "phase": "first",
+          "path": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "comment2",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            2.7145539999983157,
+            0.06603899999754503
+          ],
+          "openMs": 341.691892
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "init1",
+      "cancel": false,
+      "idleMs": 30004.903154,
+      "opening": 23327,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 495,
+          "decoded": 3314,
+          "sha256": "25afd438a6af143f0d112de48ad211d3f4d0079c610e4d0f6e229b1a7f62d459"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-f8f5bdfff4af83c21cc3bbddeac9c1594ebc75aaeeba8349adee3ffdd53a0fff.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22832,
+          "decoded": 79007,
+          "sha256": "f8f5bdfff4af83c21cc3bbddeac9c1594ebc75aaeeba8349adee3ffdd53a0fff"
+        }
+      ],
+      "pages": [
+        {
+          "path": "init1",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ|play|Z",
+              "hash": "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z",
+              "hash": "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.19934999999895808,
+            0.029583999999886146
+          ],
+          "openMs": 346.101605
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "open2",
+      "cancel": false,
+      "idleMs": 30005.246009000002,
+      "opening": 23335,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 495,
+          "decoded": 3314,
+          "sha256": "34cdee5333de71cbaba8c28ed72a30b33163a7f45a519996c11ceaf112f0870c"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-3725b1b9f6b9caa259658c2b2b500c0f43812bad59d58a6fcb19c6bf85913599.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22840,
+          "decoded": 79036,
+          "sha256": "3725b1b9f6b9caa259658c2b2b500c0f43812bad59d58a6fcb19c6bf85913599"
+        }
+      ],
+      "pages": [
+        {
+          "path": "open2",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ|play|Z",
+              "hash": "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z",
+              "hash": "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.200831999998627,
+            0.017647000000579283
+          ],
+          "openMs": 351.13492699999995
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "helper8",
+      "cancel": false,
+      "idleMs": 30004.858437,
+      "opening": 23376,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "ea844a831b1cbb8c352034b2412bb3b0c31ead6d4f4841653fc72afe215e7ef0"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-a10d68ec1278f812fb64c1db7165c08330a4e64207595ea260bc610a773c04fa.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22882,
+          "decoded": 79224,
+          "sha256": "a10d68ec1278f812fb64c1db7165c08330a4e64207595ea260bc610a773c04fa"
+        }
+      ],
+      "pages": [
+        {
+          "path": "helper8",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ|play|Z",
+              "hash": "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z",
+              "hash": "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.16929399999935413,
+            0.01780700000017532
+          ],
+          "openMs": 355.71721
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "global1",
+      "cancel": false,
+      "idleMs": 30004.527281,
+      "opening": 23332,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "c6f4b8b4e527f3ac5864155703f65fe1fec645fa12b545e151d29ab9b279a62b"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-f93d131f2921ba6931af2c7ff5cddb4040e2f9b0e42bbd166499b8e86ddf5fef.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22838,
+          "decoded": 79018,
+          "sha256": "f93d131f2921ba6931af2c7ff5cddb4040e2f9b0e42bbd166499b8e86ddf5fef"
+        }
+      ],
+      "pages": [
+        {
+          "path": "global1",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ|play|Z",
+              "hash": "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z",
+              "hash": "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.17936000000190688,
+            0.01782699999967008
+          ],
+          "openMs": 361.346578
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "local8",
+      "cancel": false,
+      "idleMs": 30005.450199,
+      "opening": 23379,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "77f7ae8da0d09e34f933ebf2730e0751e10fc6f6ecebdbe5f1d73da6eb1e1121"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-0431d171044fa710f058762c454d4fc031ba4fb72926eb1dae2b86d90541972b.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22885,
+          "decoded": 79220,
+          "sha256": "0431d171044fa710f058762c454d4fc031ba4fb72926eb1dae2b86d90541972b"
+        }
+      ],
+      "pages": [
+        {
+          "path": "local8",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ|play|Z",
+              "hash": "549641393ceb4d4760d99bc2b85d31a86e4d13b651c46f5b93a45b52a5530363",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z|play|Z",
+              "hash": "e5c620ea97b3ebdfcb4ff32c21e591841cd61f5ed04635f2b9287bf8cc10245b",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.18596999999863328,
+            0.017155999998067273
+          ],
+          "openMs": 366.613642
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "replace2",
+      "cancel": false,
+      "idleMs": 30005.311602,
+      "opening": 23338,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 493,
+          "decoded": 3314,
+          "sha256": "6fac5036e0e379c31f93efca78adac17d8177f6d98f147687434e92b106f32f5"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-58cc0e9a20f72564c63999c951ddf65145372e16379590a1d094e0765efa6d50.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22845,
+          "decoded": 79040,
+          "sha256": "58cc0e9a20f72564c63999c951ddf65145372e16379590a1d094e0765efa6d50"
+        }
+      ],
+      "pages": [
+        {
+          "path": "replace2",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "base|shared|setM|setP|setZ",
+              "hash": "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "base|shared|setM|setP|setZ",
+              "hash": "fd4f761ab14c59e71e688fec8d9aa5dda783496dfadbc5e88a1edebda06b21e0",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.16351600000052713,
+            0.008903000001737382
+          ],
+          "openMs": 371.858702
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "escape1",
+      "cancel": false,
+      "idleMs": 30005.457564,
+      "opening": 23334,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "8a955308e36f58e5f8ebcdd661776b4b80da1b0a42c9d05eff7fdc1939161618"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-06748a931c017f3d70148e48f944abb72cbdee3b55f02ac542d7a312eeb321d1.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 22840,
+          "decoded": 79017,
+          "sha256": "06748a931c017f3d70148e48f944abb72cbdee3b55f02ac542d7a312eeb321d1"
+        }
+      ],
+      "pages": [
+        {
+          "path": "escape1",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.17221900000004098,
+            0.017066000000340864
+          ],
+          "openMs": 384.044734
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "pure1",
+      "cancel": true,
+      "idleMs": 30004.968287,
+      "opening": 18407,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17913,
+          "decoded": 71882,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4"
+        },
+        {
+          "phase": "cancel",
+          "path": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "pure1",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.24208400000134134,
+            0.03612499999871943
+          ],
+          "openMs": 376.333373
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "key": "pure8",
+      "cancel": true,
+      "idleMs": 30005.662493,
+      "opening": 18407,
+      "first": 0,
+      "requests": [
+        {
+          "phase": "open",
+          "path": "/repo/course/1/",
+          "why": "selected lesson list",
+          "gzip": 494,
+          "decoded": 3314,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "why": "runtime, Open, startup and controls",
+          "gzip": 17913,
+          "decoded": 71882,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4"
+        },
+        {
+          "phase": "cancel",
+          "path": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "why": "Play requests Start",
+          "gzip": 3922,
+          "decoded": 7269,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8"
+        }
+      ],
+      "pages": [
+        {
+          "path": "pure8",
+          "bindings": 1,
+          "ui": [
+            {
+              "phase": "open",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "expectedMatch": true
+            },
+            {
+              "phase": "first",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "expectedMatch": true
+            },
+            {
+              "phase": "repeat",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "expectedMatch": true
+            }
+          ],
+          "times": [
+            0.14416699999856064,
+            0.034101000001101056
+          ],
+          "openMs": 389.15739399999995
+        }
+      ]
+    }
+  ]
+}

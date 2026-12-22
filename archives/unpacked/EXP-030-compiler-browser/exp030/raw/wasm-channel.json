@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "channel",
+  "want": "QUAL:channel:42,false",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/channel/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2526934,
+  "sha256": "5c6bbb3d6939e97bdc43bce10636d2a4a03b0bbfc1c4c7b054a72af4808f2cb0",
+  "observed": "QUAL:channel:42,false",
+  "messages": [
+    [
+      "log",
+      "QUAL:channel:42,false"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

@@ -1,0 +1,394 @@
+[
+  {
+    "file": "aligned.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "46b858b7560ff754efa85dc04ed303f4a9a928f1e35669e56dbda34fb9d3d098",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within"
+  },
+  {
+    "file": "boundary.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "46b858b7560ff754efa85dc04ed303f4a9a928f1e35669e56dbda34fb9d3d098",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1550,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      50.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "inconclusive-boundary"
+  },
+  {
+    "file": "cancel.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "46b858b7560ff754efa85dc04ed303f4a9a928f1e35669e56dbda34fb9d3d098",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      580,
+      1500,
+      2420
+    ],
+    "offsets_ms": [
+      80.0,
+      0.0,
+      -80.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": false,
+    "signed_average_pass": true,
+    "marker_result": "outside"
+  },
+  {
+    "file": "early.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "46b858b7560ff754efa85dc04ed303f4a9a928f1e35669e56dbda34fb9d3d098",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1420,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      -80.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "outside"
+  },
+  {
+    "file": "extra.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "46b858b7560ff754efa85dc04ed303f4a9a928f1e35669e56dbda34fb9d3d098",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      1660,
+      2500
+    ],
+    "offsets_ms": null,
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": null,
+    "marker_result": "inconclusive-count"
+  },
+  {
+    "file": "late.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "46b858b7560ff754efa85dc04ed303f4a9a928f1e35669e56dbda34fb9d3d098",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1580,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      80.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "outside"
+  },
+  {
+    "file": "missing.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "46b858b7560ff754efa85dc04ed303f4a9a928f1e35669e56dbda34fb9d3d098",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      2500
+    ],
+    "offsets_ms": null,
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": null,
+    "marker_result": "inconclusive-count"
+  },
+  {
+    "file": "within.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "46b858b7560ff754efa85dc04ed303f4a9a928f1e35669e56dbda34fb9d3d098",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1540,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      40.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within"
+  }
+]

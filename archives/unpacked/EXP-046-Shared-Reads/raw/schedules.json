@@ -1,0 +1,1 @@
+{"counts":{"1":2,"2":5,"3":16,"4":65,"5":326},"rows":{"correct":["new",2,true],"mutants":["retired",3,false]},"limit":"16+1, 2+1, recovered","beforeStart":0}

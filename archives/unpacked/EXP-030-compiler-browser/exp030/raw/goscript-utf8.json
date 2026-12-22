@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "utf8",
+  "want": "QUAL:utf8:6,3,195",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/utf8/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:06+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/utf8/ts/@goscript/example.com/qualification/utf8/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/utf8/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/utf8/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/utf8/out.js  444.0kb\n\n\u26a1 Done in 83ms\n"
+    }
+  ],
+  "bytes": 454614,
+  "sha256": "780df0e7d42204cea17d5508172b3ae472f7de26f698cff77dbdc873fa297729",
+  "observed": "QUAL:utf8:6,3,195",
+  "messages": [
+    [
+      "log",
+      "QUAL:utf8:"
+    ],
+    [
+      "log",
+      "6,3,195"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

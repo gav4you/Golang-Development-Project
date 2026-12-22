@@ -1,0 +1,1064 @@
+{
+  "env": {
+    "browser": "143.0.7499.0",
+    "playwright": "1.62.0",
+    "python": "3.12.16",
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "rows": [
+    {
+      "label": "pure-auto-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        3,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 453,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "pure-auto-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.20000000018626451,
+        0.10000000009313226
+      ],
+      "body": {
+        "open": 453,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "pure-bundle-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.19999999972060323,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 453,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "pure-bundle-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.19999999972060323,
+        0
+      ],
+      "body": {
+        "open": 453,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "pure-unsafe-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        37.60000000009313,
+        2
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 126,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "pure-unsafe-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        22.899999999906868,
+        5.5
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 126,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "pure-eligible-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        26.199999999720603,
+        9
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 126,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "pure-eligible-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        18.700000000186265,
+        8.399999999906868
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 126,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "init-auto-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        8.5,
+        0.7999999998137355
+      ],
+      "body": {
+        "open": 458,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "init-auto-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.2999999998137355,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 458,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "init-bundle-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.10000000009313226,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 458,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "init-bundle-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.3000000002793968,
+        0.19999999972060323
+      ],
+      "body": {
+        "open": 458,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "init-unsafe-root",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        10.5,
+        3.6000000000931323
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 140,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "init-unsafe-repo",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        14,
+        7.400000000372529
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 140,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "global-auto-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        3.2000000001862645,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 486,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "global-auto-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.6000000000931323,
+        0.10000000009313226
+      ],
+      "body": {
+        "open": 486,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "global-bundle-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.39999999990686774,
+        0.10000000009313226
+      ],
+      "body": {
+        "open": 486,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "global-bundle-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.19999999972060323,
+        0.10000000009313226
+      ],
+      "body": {
+        "open": 486,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "global-unsafe-root",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        16.59999999962747,
+        6.199999999720603
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 158,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "global-unsafe-repo",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        16.699999999720603,
+        6.399999999906868
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 158,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "indirect-auto-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.20000000018626451,
+        0.10000000009313226
+      ],
+      "body": {
+        "open": 458,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "indirect-auto-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.39999999990686774,
+        0.10000000009313226
+      ],
+      "body": {
+        "open": 458,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "indirect-bundle-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        1.3999999999068677,
+        0.09999999962747097
+      ],
+      "body": {
+        "open": 458,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "indirect-bundle-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.8000000002793968,
+        0.09999999962747097
+      ],
+      "body": {
+        "open": 458,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "indirect-unsafe-root",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        19.699999999720603,
+        9.899999999906868
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 140,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "indirect-unsafe-repo",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        25.600000000093132,
+        4.100000000093132
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 140,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "shared-auto-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.19999999972060323,
+        0.19999999972060323
+      ],
+      "body": {
+        "open": 457,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "shared-auto-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.10000000009313226,
+        0.10000000009313226
+      ],
+      "body": {
+        "open": 457,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "shared-bundle-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.3000000002793968,
+        0.10000000009313226
+      ],
+      "body": {
+        "open": 457,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "shared-bundle-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.3000000002793968,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 457,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "shared-unsafe-root",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [
+        "g4 is not defined"
+      ],
+      "tapMs": [],
+      "body": {
+        "open": 474,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "shared-unsafe-repo",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [
+        "g4 is not defined"
+      ],
+      "tapMs": [],
+      "body": {
+        "open": 474,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cues-auto-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        14.899999999906868,
+        0.8999999999068677
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 3898,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cues-auto-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        16.700000000186265,
+        3
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 3898,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cues-bundle-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        5.5,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 4314,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cues-bundle-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.40000000037252903,
+        0.19999999972060323
+      ],
+      "body": {
+        "open": 4314,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cues-unsafe-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        16.799999999813735,
+        3
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 3898,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cues-unsafe-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        10.5,
+        18.600000000093132
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 3898,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cuesinit-auto-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.39999999990686774,
+        0.10000000009313226
+      ],
+      "body": {
+        "open": 4320,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cuesinit-auto-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.3000000002793968,
+        0.3000000002793968
+      ],
+      "body": {
+        "open": 4320,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cuesinit-bundle-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.2999999998137355,
+        0.19999999972060323
+      ],
+      "body": {
+        "open": 4320,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cuesinit-bundle-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.5,
+        0.900000000372529
+      ],
+      "body": {
+        "open": 4320,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cuesinit-unsafe-root",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        10.199999999720603,
+        1.2999999998137355
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 3921,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "cuesinit-unsafe-repo",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        9.399999999906868,
+        5.5
+      ],
+      "body": {
+        "open": 470,
+        "idle": 0,
+        "tap1": 3921,
+        "tap2": 0
+      }
+    }
+  ]
+}

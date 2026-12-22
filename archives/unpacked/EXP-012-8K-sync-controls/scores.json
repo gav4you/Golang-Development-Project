@@ -1,0 +1,14 @@
+{
+  "clips": 8,
+  "frames": 720,
+  "largest_onset_error_at_1ms_resolution": 0,
+  "out_of_budget": 3,
+  "false_accepts": {
+    "metadata_pass": 3,
+    "endpoints_pass": 2,
+    "signed_average_pass": 3
+  },
+  "false_accepts_marker": 0,
+  "inconclusive": 3,
+  "accepted": 2
+}

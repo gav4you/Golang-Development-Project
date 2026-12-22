@@ -1,0 +1,189 @@
+{
+  "engine": "v24.24.0",
+  "size": 12607500,
+  "count": 49,
+  "fullReset": 12607508,
+  "trials": [
+    {
+      "mode": "sweep",
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 391,
+      "sent": 99,
+      "commits": [
+        {
+          "scene": "B",
+          "revision": 48,
+          "reference": "5447d0f4270c2453d803769d92b37e82cd366de38096dcc3309f106f291668f8",
+          "actual": "140799bfb4234d61c635367218e94c04326afbb4934a47711df21aec07c024df",
+          "exact": false,
+          "ms": 236
+        },
+        {
+          "scene": "A",
+          "revision": 49,
+          "reference": "e4991ae24faba0585fdfc6b981531a87a1ea7ff71ee7bddbcc3389c67d8b000f",
+          "actual": "badb6be0a2974c8e0eea151b7d1eed67d21a758b49d3d420cbeaa2a37f89a79d",
+          "exact": false,
+          "ms": 261.09
+        }
+      ],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "revision": 49,
+          "turns": 49,
+          "remaining": 0,
+          "ms": 261.11
+        },
+        {
+          "name": "B",
+          "revision": 48,
+          "turns": 49,
+          "remaining": 0,
+          "ms": 236.01
+        }
+      ],
+      "totalMs": 321.44
+    },
+    {
+      "mode": "repair",
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 407,
+      "sent": 103,
+      "commits": [
+        {
+          "scene": "B",
+          "revision": 49,
+          "reference": "5be88ad8bee4c5969e4117966db2fd73449070078abeef27c6c408ebb4418b71",
+          "actual": "5be88ad8bee4c5969e4117966db2fd73449070078abeef27c6c408ebb4418b71",
+          "exact": true,
+          "ms": 157.77
+        },
+        {
+          "scene": "A",
+          "revision": 50,
+          "reference": "7be183068ff55d133747c8aa008baad1e611841a27d51d51a18ea279a12d1531",
+          "actual": "7be183068ff55d133747c8aa008baad1e611841a27d51d51a18ea279a12d1531",
+          "exact": true,
+          "ms": 174.31
+        },
+        {
+          "scene": "B",
+          "revision": 50,
+          "reference": "3bae0b61e069462dff6233e280dc8cc10e9821fd1268c9e241797e629c9663b6",
+          "actual": "3bae0b61e069462dff6233e280dc8cc10e9821fd1268c9e241797e629c9663b6",
+          "exact": true,
+          "ms": 190.14
+        },
+        {
+          "scene": "A",
+          "revision": 51,
+          "reference": "1a56f70a8f35b36d2814ab7ee0404a8071d6ac0183d06a6be22a4cf35eea5988",
+          "actual": "1a56f70a8f35b36d2814ab7ee0404a8071d6ac0183d06a6be22a4cf35eea5988",
+          "exact": true,
+          "ms": 207.04
+        }
+      ],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "revision": 51,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 207.04
+        },
+        {
+          "name": "B",
+          "revision": 50,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 190.14
+        }
+      ],
+      "totalMs": 246.76
+    },
+    {
+      "mode": "churn",
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 783,
+      "sent": 197,
+      "commits": [],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "revision": 197,
+          "turns": 98,
+          "remaining": 2,
+          "fallback": "rewrite limit"
+        },
+        {
+          "name": "B",
+          "revision": 196,
+          "turns": 98,
+          "remaining": 2,
+          "fallback": "rewrite limit"
+        }
+      ],
+      "totalMs": 182.8
+    },
+    {
+      "mode": "exhaust",
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 524288,
+      "refused": 2,
+      "sent": 2,
+      "commits": [],
+      "pauses": [
+        [
+          "A",
+          131072
+        ],
+        [
+          "B",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "revision": 0,
+          "turns": 0,
+          "remaining": 48
+        },
+        {
+          "name": "B",
+          "revision": 0,
+          "turns": 0,
+          "remaining": 48
+        }
+      ],
+      "fallback": "pool exhausted",
+      "totalMs": 128.83
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "generics",
+  "want": "QUAL:generics:9,hello",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/generics/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1285591,
+  "sha256": "0e4eaba7f13719bb0391109f43cb6a448b52da764d1eaa84fcb5f0772b29c299",
+  "observed": "QUAL:generics:9,hello",
+  "messages": [
+    [
+      "log",
+      "QUAL:generics:9,hello"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "channel",
+  "want": "QUAL:channel:42,false",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/channel/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:04+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/channel/ts/@goscript/example.com/qualification/channel/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/channel/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/channel/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/channel/out.js  459.5kb\n\n\u26a1 Done in 70ms\n"
+    }
+  ],
+  "bytes": 470521,
+  "sha256": "6346c8a3340c0359d373b986fab420f262d9ec0dab52e381dd8f945a895f2da5",
+  "observed": "QUAL:channel:42,false",
+  "messages": [
+    [
+      "log",
+      "QUAL:channel:"
+    ],
+    [
+      "log",
+      "42,false"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

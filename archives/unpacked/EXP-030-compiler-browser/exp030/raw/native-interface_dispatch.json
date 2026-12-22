@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "interface_dispatch",
+  "want": "QUAL:interface_dispatch:12,ok",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:interface_dispatch:12,ok\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:interface_dispatch:12,ok",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

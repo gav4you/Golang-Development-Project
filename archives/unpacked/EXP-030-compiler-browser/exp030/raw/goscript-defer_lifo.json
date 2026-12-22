@@ -1,0 +1,65 @@
+{
+  "tool": "goscript",
+  "name": "defer_lifo",
+  "want": "QUAL:defer_lifo:321",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/defer_lifo/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:04+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/defer_lifo/ts/@goscript/example.com/qualification/defer_lifo/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/defer_lifo/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/defer_lifo/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/defer_lifo/out.js  429.0kb\n\n\u26a1 Done in 82ms\n"
+    }
+  ],
+  "bytes": 439331,
+  "sha256": "2ac998843c27bce231d36f37905fe8a464de027bd49525a66334f2373f260f06",
+  "observed": "QUAL:defer_lifo:321",
+  "messages": [
+    [
+      "log",
+      "QUAL:defer_lifo:"
+    ],
+    [
+      "log",
+      "3"
+    ],
+    [
+      "log",
+      "2"
+    ],
+    [
+      "log",
+      "1"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

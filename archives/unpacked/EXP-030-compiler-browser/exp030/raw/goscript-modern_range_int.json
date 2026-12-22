@@ -1,0 +1,65 @@
+{
+  "tool": "goscript",
+  "name": "modern_range_int",
+  "want": "QUAL:modern_range_int:012",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/modern_range_int/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:11+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/modern_range_int/ts/@goscript/example.com/qualification/modern_range_int/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/modern_range_int/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/modern_range_int/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/modern_range_int/out.js  428.9kb\n\n\u26a1 Done in 49ms\n"
+    }
+  ],
+  "bytes": 439236,
+  "sha256": "f70fe05c5f30fa8faa9c563ee958e1876cad5ba418f7348ecbef1a78123510f2",
+  "observed": "QUAL:modern_range_int:012",
+  "messages": [
+    [
+      "log",
+      "QUAL:modern_range_int:"
+    ],
+    [
+      "log",
+      "0"
+    ],
+    [
+      "log",
+      "1"
+    ],
+    [
+      "log",
+      "2"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

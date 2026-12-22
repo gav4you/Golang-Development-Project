@@ -1,0 +1,8 @@
+function signed(x) {
+  return [Float32bits(globalThis.Math.fround(int64ToNumber(x))), Float32bits(globalThis.Math.fround(int64ToNumber(x)))];
+}
+function unsigned(x) {
+  return [Float32bits(globalThis.Math.fround(uint64ToNumber(x))), Float32bits(globalThis.Math.fround(uint64ToNumber(x)))];
+}
+var s = arrayToSlice([9007199791611905n, -9007199791611905n, 9007200865353727n, -9223372036854775808n]);
+function __goscript_set_s(__goscriptValue) {

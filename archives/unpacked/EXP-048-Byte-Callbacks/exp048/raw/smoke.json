@@ -1,0 +1,38 @@
+{
+  "compiled": false,
+  "checks": "finished",
+  "report": [
+    {
+      "id": "stream",
+      "local": true,
+      "backing": 16384,
+      "dynamic": "aliases",
+      "worker": 3208
+    },
+    {
+      "id": "whole",
+      "local": true,
+      "backing": 3208,
+      "dynamic": "aliases",
+      "worker": 3208
+    },
+    {
+      "id": "stream",
+      "local": false,
+      "backing": 16384,
+      "dynamic": "not bytes",
+      "worker": 3208
+    },
+    {
+      "id": "whole",
+      "local": false,
+      "backing": 3208,
+      "dynamic": "not bytes",
+      "worker": 3208
+    },
+    {
+      "limited": 12607500,
+      "copied": 4096
+    }
+  ]
+}

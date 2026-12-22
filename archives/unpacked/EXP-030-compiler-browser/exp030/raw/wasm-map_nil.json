@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "map_nil",
+  "want": "QUAL:map_nil:true,false,0,false,5,true",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/map_nil/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2526157,
+  "sha256": "0507f1a527341a4ed28a7cb8289cd5856433ce00a5154cb70d725cc0b8244b40",
+  "observed": "QUAL:map_nil:true,false,0,false,5,true",
+  "messages": [
+    [
+      "log",
+      "QUAL:map_nil:true,false,0,false,5,true"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

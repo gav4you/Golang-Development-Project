@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "pointer",
+  "want": "QUAL:pointer:9,9",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/pointer/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2525505,
+  "sha256": "0aaee9d6134b32aae0eb0cd49ce5122ef0098c3ea141343cf9947d1dcdffb4bd",
+  "observed": "QUAL:pointer:9,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:pointer:9,9"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

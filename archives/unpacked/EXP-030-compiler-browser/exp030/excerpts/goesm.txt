@@ -1,0 +1,10 @@
+function signed(x) {
+  const $1 = Float32bits(fround(Number(x)));
+  const $2 = Float32bits(fround(Number(x)));
+  return $R.r1 = $2, $1;
+}
+function unsigned(x) {
+  const $1 = Float32bits(fround(Number(x)));
+  const $2 = Float32bits(fround(Number(x)));
+  return $R.r1 = $2, $1;
+}

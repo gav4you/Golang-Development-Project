@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "closure",
+  "want": "QUAL:closure:3,6",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/closure/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2525643,
+  "sha256": "48e82a5732cf91bfc064e2b0f44766649ac52217729d7655cf5c0bf468fb73c9",
+  "observed": "QUAL:closure:3,6",
+  "messages": [
+    [
+      "log",
+      "QUAL:closure:3,6"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

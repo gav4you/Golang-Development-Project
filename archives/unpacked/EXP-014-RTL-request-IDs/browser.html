@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ForX | Request reference check</title>
+<style>
+body{max-width:46rem;padding:1rem;margin:auto;font:1.1rem/1.5 system-ui;color:#132d44}
+button,select,input{font:inherit;max-width:100%;padding:.25rem;box-sizing:border-box}
+p,pre{overflow-wrap:anywhere}pre{white-space:pre-wrap}bdi,span{font-family:monospace;font-variant-ligatures:none}
+:focus-visible{outline:3px solid #1363bf;outline-offset:2px}
+</style>
+<h1>Request reference check</h1>
+<p>Choose a language. Activate the button twice to alternate two IDs. Compare the status with the raw ID. Focus should stay on the button. Check the spoken message and manually copy the ID into the field below.</p>
+<label>Language <select id="locale"><option value="he">עברית</option><option value="ar">العربية</option><option value="en">English</option></select></label>
+<button id="show">Show next failure</button>
+<p role="status" aria-atomic="true" id="status"></p>
+<label>Raw ID <input readonly dir="ltr" id="raw"></label>
+<p><label>Paste here <input dir="ltr" id="copy" autocomplete="off"></label> <strong id="match"></strong></p>
+<h2>Visual order probe</h2>
+<p>Uses character positions at 160 and 320 CSS pixels. The control intentionally leaves text unisolated. Ambiguous geometry needs manual review.</p>
+<button id="run">Measure layout</button>
+<pre id="report">No observations yet.</pre>
+<div id="probe" aria-hidden="true" style="position:fixed;left:-4000px;top:0;visibility:hidden"></div>
+<script src="diagnostic.js"></script>
+<script src="corpus.js"></script>
+<script>
+const el=id=>document.getElementById(id),phrases={he:['בקשה ',' נכשלה'],ar:['الطلب ',' فشل'],en:['Request ',' failed']};
+function render(box,lang,id,isolated){
+ const f=forxDiagnostic(id);if(!f)throw Error('Unsupported ID');
+ const node=document.createElement(isolated?'bdi':'span');
+ if(isolated)node.dir=f.direction;
+ node.textContent=f.id;box.lang=lang;box.dir=lang==='en'?'ltr':'rtl';
+ box.replaceChildren(phrases[lang][0],node,phrases[lang][1]);return node;
+}
+let index=0;
+el('show').onclick=()=>{
+ const id=corpus[index++%2];el('raw').value=id;el('copy').value='';el('match').textContent='';
+ render(el('status'),el('locale').value,id,true);
+};
+el('copy').oninput=()=>{el('match').textContent=el('raw').value&&el('copy').value===el('raw').value?'Exact match':'Check ID'};
+el('run').onclick=async()=>{
+ const report=el('report'),box=el('probe');report.textContent='Running';
+ try{
+ await document.fonts.ready;
+ const errors=[],counts=[];
+ for(const lang of Object.keys(phrases))for(const width of [160,320])for(const isolated of [false,true]){
+  box.style.width=width+'px';let changed=0,unknown=0,overflow=0;
+  for(const id of corpus){
+   const node=render(box,lang,id,isolated),range=document.createRange(),points=[];
+   for(let i=0;i<id.length;i++){
+    range.setStart(node.firstChild,i);range.setEnd(node.firstChild,i+1);
+    const rr=range.getClientRects();if(rr.length!==1||rr[0].width<=0)break;
+    const r=rr[0];points.push([r.top,r.left+r.width/2,id[i]]);
+   }
+   if(box.scrollWidth>width)overflow++;
+   points.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+   if(points.length!==id.length||points.some(([y,x],i)=>i&&points[i-1][0]===y&&points[i-1][1]===x)){unknown++;continue}
+   const seen=points.map(p=>p[2]).join('');
+   if(seen!==id){changed++;errors.push({lang,width,isolated,id,seen})}
+  }
+  counts.push({lang,width,isolated,total:corpus.length,changed,unknown,overflow});
+ }
+ report.textContent=JSON.stringify({browser:navigator.userAgent,counts,errors},null,2);
+ }catch(e){report.textContent='Incomplete: '+e.message}finally{box.replaceChildren()}
+};
+</script></html>

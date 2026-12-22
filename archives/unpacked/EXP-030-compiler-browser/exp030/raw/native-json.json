@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "json",
+  "want": "QUAL:json:{\"n\":7}",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:json:{\"n\":7}\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:json:{\"n\":7}",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

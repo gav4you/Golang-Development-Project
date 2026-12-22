@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>EXP-036 · Caption placement</title>
+<style>body{font:1rem system-ui;max-width:60rem;margin:2rem auto;padding:0 1rem}video{width:100%;background:#111}button,select{padding:.5rem;font:inherit}pre{white-space:pre-wrap}</style>
+<h1>Caption placement at 1.05 seconds</h1>
+<p>Keep audio muted. Look for two instances of <bdi lang="he">שלום</bdi>, one near the upper left and one near the lower right. Check the labels and coordinates below. Cue presence alone cannot establish readability.</p>
+<label>Caption source <select id="source">
+<option value="lrc/default/1.vtt">Original blocks, adjacent pair</option>
+<option value="lrc/default/1-copy.vtt">FFmpeg copy, adjacent pair</option>
+<option value="lcr/default/1-copy.vtt">FFmpeg copy, intervening cue</option>
+<option value="mutations/swappedSettings.vtt">Reversed placement, first segment at 0.6 s</option>
+</select></label>
+<button id="load" type="button">Load and seek</button>
+<p role="status" id="status">Choose a track and load it.</p>
+<video controls muted playsinline preload="metadata" src="input/aligned.mp4"></video>
+<pre id="result"></pre>
+<script type="module">
+const video=document.querySelector('video'),status=document.querySelector('#status'),result=document.querySelector('#result')
+let revision=0
+const wait=(target,event)=>new Promise((resolve,reject)=>{
+ const cleanup=()=>{clearTimeout(timer);target.removeEventListener(event,ok);target.removeEventListener('error',bad)}
+ const ok=()=>{cleanup();resolve()},bad=()=>{cleanup();reject(Error('Unavailable or timed out waiting for '+event))}
+ const timer=setTimeout(bad,12000)
+ target.addEventListener(event,ok);target.addEventListener('error',bad)
+})
+document.querySelector('#load').onclick=async()=>{
+ const own=++revision,source=document.querySelector('#source').value
+ status.textContent='Loading';result.textContent='';video.pause();video.muted=true
+ for(const t of video.querySelectorAll('track')){t.track.mode='disabled';t.remove()}
+ try{
+  if(video.readyState<1)await wait(video,'loadedmetadata')
+  if(own!==revision)return
+  const t=document.createElement('track');t.kind='captions';t.label='Placement test';t.srclang='he'
+  const ready=wait(t,'load');t.src='evidence/'+source;video.append(t);t.track.mode='showing';await ready
+  if(own!==revision)return
+  const seek=wait(video,'seeked');video.currentTime=source.startsWith('mutations') ? 0.6 : 1.05;await seek
+  await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))
+  if(own!==revision)return
+  const cues=Array.from(t.track.activeCues||[],c=>({id:c.id,text:c.text,start:c.startTime,end:c.endTime,line:c.line,position:c.position,size:c.size,align:c.align}))
+  status.textContent='Observed '+cues.length+' active cues. Inspect their actual placement.'
+  result.textContent=JSON.stringify({agent:navigator.userAgent,source,time:video.currentTime,cues},null,2)
+ }catch(e){if(own===revision)status.textContent='Inconclusive. '+e.message}
+}
+</script></html>

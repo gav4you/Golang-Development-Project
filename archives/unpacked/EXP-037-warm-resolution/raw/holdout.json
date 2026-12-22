@@ -1,0 +1,38 @@
+[
+  {
+    "preserve": true,
+    "node": {
+      "child": "B/node_modules/ms/index.json",
+      "type": "object"
+    },
+    "priorChild": "node_modules/ms/index.js",
+    "formerInvalidation": null,
+    "oldSchema": "resolver-schema",
+    "correctedInvalidation": "B/node_modules/ms/index.json",
+    "cold": "blocked"
+  },
+  {
+    "preserve": false,
+    "node": {
+      "child": "store/shared/node_modules/ms/index.json",
+      "type": "object"
+    },
+    "priorChild": "node_modules/ms/index.js",
+    "formerInvalidation": null,
+    "oldSchema": "resolver-schema",
+    "correctedInvalidation": "store/shared/node_modules/ms/index.json",
+    "cold": "blocked"
+  },
+  {
+    "preserve": false,
+    "node": {
+      "child": "store/node_modules/ms/index.json",
+      "type": "object"
+    },
+    "priorChild": "node_modules/ms/index.js",
+    "formerInvalidation": null,
+    "oldSchema": "resolver-schema",
+    "correctedInvalidation": "store/node_modules/ms/index.json",
+    "cold": "blocked"
+  }
+]

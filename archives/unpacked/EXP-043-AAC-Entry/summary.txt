@@ -1,0 +1,58 @@
+Extra media bytes relative to the no-history microfragment
+1 82 389
+2 167 782
+4 345 1462
+Whole preceding fragments 4309 16909
+Compressed ordinal contains target 24
+ff ordinal start late (ms) 1.66667 20.6576
+ff ordinal missing 24 over 1% 0 all exact 0
+ff 0 missing 24 over 1% 0 all exact 0
+ff 1 missing 0 over 1% 2 all exact 9
+ff 2 missing 0 over 1% 1 all exact 9
+ff 4 missing 0 over 1% 2 all exact 9
+ff previous missing 0 over 1% 2 all exact 11
+ff wrong missing 0 over 1% 20 all exact 0
+gst ordinal start late (ms) 1.66667 20.6576
+gst ordinal missing 24 over 1% 1 all exact 0
+gst 0 missing 24 over 1% 1 all exact 0
+gst 1 missing 0 over 1% 1 all exact 8
+gst 2 missing 0 over 1% 1 all exact 8
+gst 4 missing 0 over 1% 1 all exact 8
+gst previous missing 0 over 1% 1 all exact 10
+gst wrong missing 0 over 1% 1 all exact 8
+source within 2 ms on these calibration cases
+0 inside 0
+-40 inside -1920
+40 inside 1920
+60 outside 2880
+80 outside 3840
+missing unknown None
+ff within 2 ms on these calibration cases
+0 inside 0
+-40 inside -1920
+40 inside 1920
+60 outside 2880
+80 outside 3840
+missing unknown None
+gst WITHHOLD absolute sync scoring
+0 inside -1024
+-40 outside -2944
+40 inside 896
+60 inside 1856
+80 outside 2816
+missing unknown None
+direct WITHHOLD absolute sync scoring
+0 inside -1024
+-40 outside -2944
+40 inside 896
+60 inside 1856
+80 outside 2816
+missing unknown None
+queue WITHHOLD absolute sync scoring
+0 inside -1024
+-40 outside -2944
+40 inside 896
+60 inside 1856
+80 outside 2816
+missing unknown None
+Both readers moved by 1024 samples when edts was hidden. Difference retained.

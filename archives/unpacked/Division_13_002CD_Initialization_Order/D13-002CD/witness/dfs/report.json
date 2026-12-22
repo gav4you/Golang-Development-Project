@@ -1,0 +1,76 @@
+{
+  "assets": {
+    "course.js": {
+      "decoded": 725,
+      "gzip": 440,
+      "sha256": "f2dc1b3ce415333bc32e12d7f9aa7eecb36fdb8a9e2690147698a059230a1b5f",
+      "why": "course.Open + eager initialization + Play binding"
+    },
+    "course/1/index.html": {
+      "decoded": 203,
+      "gzip": 171,
+      "sha256": "cb6c9ecaf93b45b1bc9e8c0e23308c903924e19fae903e3f1be1bac25e5e5809",
+      "why": "direct course navigation"
+    },
+    "pkg-3a2abf7685b6badde99758af0a79bd634e3a96a2b5ae9ff535070ab37642657e.js": {
+      "decoded": 7297,
+      "gzip": 3944,
+      "sha256": "1798312017d4eeb01614b5ecc5a9d6cee0c4e4f3b5697994bdaaabf0c5b1614d",
+      "why": "eager package example.org/div13/player"
+    },
+    "pkg-4552e80acb3b3a2d5ce6a7ffe63920649e3f5f8c8d89c9e79d25c445b61cf815.js": {
+      "decoded": 103,
+      "gzip": 118,
+      "sha256": "bc84d0ce5fe00b09a99b0676f2b5fb58e0ccec6c1a918d1a03f8fbb80c0b22ce",
+      "why": "eager package example.org/div13/alpha"
+    },
+    "pkg-6688766e1e801152ea7de4dd4ece23b00db38652e4a9c06140473e08e942b6bb.js": {
+      "decoded": 161,
+      "gzip": 159,
+      "sha256": "79517766402c4df94d296a65c13279430b808285f304960a9e02e9ff9c26a11b",
+      "why": "eager package example.org/div13/zeta"
+    },
+    "pkg-9a70c12424215de21f09850b590023d682f2e467303e30ea8d92470576e4443e.js": {
+      "decoded": 511,
+      "gzip": 244,
+      "sha256": "8054f8b087c6b88c3e3346fa00b80820379393cfa3669d537f0e7d615a79d1d2",
+      "why": "eager package example.org/div13/registry"
+    },
+    "pkg-c39b7a5d4eaac4ffbada61c252541565450418cac2c23a35fd114661f01cbf2e.js": {
+      "decoded": 253,
+      "gzip": 206,
+      "sha256": "3bb1f79d0f9451064576fa8b7cc4b9979cf438d4dc99ce2e86dbe03a48cce451",
+      "why": "eager package example.org/div13/middle"
+    },
+    "pkg-dfce1e787cb51058676962a247ec82d10c437e96c3dd5f5b417215f3be403b5e.js": {
+      "decoded": 11,
+      "gzip": 35,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+      "why": "eager package example.org/div13/zz"
+    }
+  },
+  "blockers": null,
+  "candidate": [
+    "example.org/div13/player"
+  ],
+  "effects": [
+    "example.org/div13/registry",
+    "example.org/div13/zeta",
+    "example.org/div13/middle"
+  ],
+  "gzipComparison": {
+    "bundleJS": 4266,
+    "entryOnlyJS": 440
+  },
+  "mode": "dfs",
+  "order": [
+    "example.org/div13/registry",
+    "example.org/div13/player",
+    "example.org/div13/zeta",
+    "example.org/div13/alpha",
+    "example.org/div13/zz",
+    "example.org/div13/middle",
+    "example.org/div13/course"
+  ],
+  "split": false
+}

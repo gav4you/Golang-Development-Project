@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "pointer",
+  "want": "QUAL:pointer:9,9",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/pointer/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:17:55+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/pointer/ts/@goscript/example.com/qualification/pointer/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/pointer/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/pointer/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/pointer/out.js  444.1kb\n\n\u26a1 Done in 88ms\n"
+    }
+  ],
+  "bytes": 454771,
+  "sha256": "56afe486503406098dc53cdab45750a8fe90536f3565163cc58f35b1c2a2830f",
+  "observed": "QUAL:pointer:9,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:pointer:"
+    ],
+    [
+      "log",
+      "9,9"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

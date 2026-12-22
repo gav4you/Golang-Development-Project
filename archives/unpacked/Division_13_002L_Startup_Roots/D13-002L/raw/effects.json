@@ -1,0 +1,289 @@
+{
+ "original": {
+  "plain": {
+   "effects": [
+    "clock",
+    "listener:pagehide"
+   ],
+   "calls": [],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  },
+  "shim": {
+   "effects": [
+    "on:uncaughtException:crash",
+    "once:beforeExit:deadlock",
+    "clock",
+    "listener:pagehide"
+   ],
+   "calls": [],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  },
+  "noBigUint64": {
+   "effects": [],
+   "calls": [],
+   "error": "TypeError: BigUint64Array is not a constructor",
+   "opening": null
+  },
+  "trace": {
+   "effects": [
+    "clock",
+    "listener:pagehide"
+   ],
+   "calls": [
+    "setIfaceProto",
+    "crashOnUncaught",
+    "watchDeadlock",
+    "$init1",
+    "$init12",
+    "InstallM",
+    "$init13",
+    "InstallP",
+    "$init14",
+    "InstallZ",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "$init19",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "runtime_envs",
+    "$init20",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "mount",
+    "Open"
+   ],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  }
+ },
+ "graph": {
+  "plain": {
+   "effects": [
+    "clock",
+    "listener:pagehide"
+   ],
+   "calls": [],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  },
+  "shim": {
+   "effects": [
+    "on:uncaughtException:crash",
+    "once:beforeExit:deadlock",
+    "clock",
+    "listener:pagehide"
+   ],
+   "calls": [],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  },
+  "noBigUint64": {
+   "effects": [],
+   "calls": [],
+   "error": "TypeError: BigUint64Array is not a constructor",
+   "opening": null
+  },
+  "trace": {
+   "effects": [
+    "clock",
+    "listener:pagehide"
+   ],
+   "calls": [
+    "setIfaceProto",
+    "crashOnUncaught",
+    "watchDeadlock",
+    "$init1",
+    "$init12",
+    "InstallM",
+    "$init13",
+    "InstallP",
+    "$init14",
+    "InstallZ",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "$init19",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "runtime_envs",
+    "$init20",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "mount",
+    "Open"
+   ],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  }
+ },
+ "page": {
+  "plain": {
+   "effects": [
+    "clock",
+    "listener:pagehide"
+   ],
+   "calls": [],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  },
+  "shim": {
+   "effects": [
+    "on:uncaughtException:crash",
+    "once:beforeExit:deadlock",
+    "clock",
+    "listener:pagehide"
+   ],
+   "calls": [],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  },
+  "noBigUint64": {
+   "effects": [],
+   "calls": [],
+   "error": "TypeError: BigUint64Array is not a constructor",
+   "opening": null
+  },
+  "trace": {
+   "effects": [
+    "clock",
+    "listener:pagehide"
+   ],
+   "calls": [
+    "setIfaceProto",
+    "crashOnUncaught",
+    "watchDeadlock",
+    "$init1",
+    "$init12",
+    "InstallM",
+    "$init13",
+    "InstallP",
+    "$init14",
+    "InstallZ",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "$init19",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "runtime_envs",
+    "$init20",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "flushTypes",
+    "mount",
+    "Open"
+   ],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  }
+ },
+ "slice": {
+  "plain": {
+   "effects": [
+    "listener:pagehide"
+   ],
+   "calls": [],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  },
+  "shim": {
+   "effects": [
+    "listener:pagehide"
+   ],
+   "calls": [],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  },
+  "noBigUint64": {
+   "effects": [
+    "listener:pagehide"
+   ],
+   "calls": [],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  },
+  "trace": {
+   "effects": [
+    "listener:pagehide"
+   ],
+   "calls": [
+    "$init1",
+    "$init12",
+    "InstallM",
+    "$init13",
+    "InstallP",
+    "$init14",
+    "InstallZ",
+    "mount",
+    "Open"
+   ],
+   "error": null,
+   "opening": "Course 1 base|shared|setM|setP|setZ"
+  }
+ }
+}

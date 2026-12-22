@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "timer",
+  "want": "QUAL:timer:fired",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/timer/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2604237,
+  "sha256": "71970621bcf49e5d153a6b2d4bd53145a808369690e55f1215694f8f1f41dc81",
+  "observed": "QUAL:timer:fired",
+  "messages": [
+    [
+      "log",
+      "QUAL:timer:fired"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

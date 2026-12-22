@@ -1,0 +1,97 @@
+{
+  "tool": "goscript",
+  "name": "f32_narrow",
+  "want": "QUAL:f32_narrow:5a000001/5a000000,da000001/da000000,5a000001/5a000002,df000000/df000000,5a000000/5a000000,5a000001/5a000000,5f7fffff/5f800000,5f800000/5f800000",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/f32_narrow/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:17:51+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/f32_narrow/ts/@goscript/example.com/qualification/f32_narrow/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/f32_narrow/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/f32_narrow/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/f32_narrow/out.js  454.7kb\n\n\u26a1 Done in 152ms\n"
+    }
+  ],
+  "bytes": 465597,
+  "sha256": "5a67f7ccb91f2fcf5945a9a977e8cd6de66b6d1aea181433444eae4252fadb61",
+  "observed": "QUAL:f32_narrow:5a000000/5a000000,da000000/da000000,5a000002/5a000002,df000000/df000000,5a000000/5a000000,5a000000/5a000000,5f800000/5f800000,5f800000/5f800000",
+  "messages": [
+    [
+      "log",
+      "QUAL:f32_narrow:"
+    ],
+    [
+      "log",
+      "5a000000/5a000000,"
+    ],
+    [
+      "log",
+      "da000000/da000000,"
+    ],
+    [
+      "log",
+      "5a000002/5a000002,"
+    ],
+    [
+      "log",
+      "df000000/df000000,"
+    ],
+    [
+      "log",
+      "5a000000/5a000000"
+    ],
+    [
+      "log",
+      ","
+    ],
+    [
+      "log",
+      "5a000000/5a000000"
+    ],
+    [
+      "log",
+      ","
+    ],
+    [
+      "log",
+      "5f800000/5f800000"
+    ],
+    [
+      "log",
+      ","
+    ],
+    [
+      "log",
+      "5f800000/5f800000"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "different"
+}

@@ -1,0 +1,15 @@
+fixture | min CTO | FF delta ticks | queue full/isolated disagreements | model origin | action
+avoid | 1001 | 0 | 0 | 0 | candidate for player test
+fixed8 | 1001 | 0 | 0 | 0 | candidate for player test
+fixed90 | 3003 | 0 | 0 | 0 | candidate for player test
+high2 | 1001 | 0 | 0 | 1980 | origin differs from zero
+low0 | 0 | 0 | 0 | 0 | candidate for player test
+low2 | 1001 | 0 | 0 | 1980 | origin differs from zero
+signed | -1001 | 1001 | 60 | 1980 | withhold across readers
+bare | -1001 | 1001 | 60 | 0 | withhold across readers
+control | 0 | 0 | 0 | 0 | candidate for player test
+ninety | -3003 | 3003 | 60 | 5940 | withhold across readers
+one | -1001 | 1001 | 60 | 990 | withhold across readers
+three | -2002 | 2002 | 60 | 1980 | withhold across readers
+zero | -1001 | 1001 | 60 | 0 | withhold across readers
+{'packet observations': 11700, 'FF exact predicted': 4680, 'GStreamer within 2 ns of observed rule': 7020, 'queue pairs': 1170, 'queue different': 360, 'nonnegative CTO queue pairs': 630, 'candidate for player test': 5, 'origin differs from zero': 2, 'negative CTO queue pairs': 540, 'withhold across readers': 6}

@@ -1,0 +1,530 @@
+{
+  "env": {
+    "browser": "143.0.7499.0",
+    "playwright": "1.62.0",
+    "python": "3.12.16",
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "rows": [
+    {
+      "label": "order-auto-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        12.200000000186265,
+        21.200000000186265
+      ],
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "order-auto-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        8.099999999627471,
+        2.099999999627471
+      ],
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "order-bundle-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.6000000005587935,
+        0.09999999962747097
+      ],
+      "body": {
+        "open": 4434,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "order-bundle-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.30000000074505806,
+        0.2999999998137355
+      ],
+      "body": {
+        "open": 4434,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "order-packages-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        1.199999999254942,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 5293,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "order-packages-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.2999999998137355,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 5293,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "order-dfs-root",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.599999999627471,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 5235,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "order-dfs-repo",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.39999999944120646,
+        0.40000000037252903
+      ],
+      "body": {
+        "open": 5235,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "order-unsafe-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        11.299999999813735,
+        21.199999999254942
+      ],
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "order-unsafe-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        18.399999999441206,
+        20.200000000186265
+      ],
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "override-auto-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.20000000018626451,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "override-auto-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.39999999944120646,
+        0.09999999962747097
+      ],
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "override-bundle-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.2999999998137355,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "override-bundle-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.30000000074505806,
+        0.09999999962747097
+      ],
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "override-packages-root",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.40000000037252903,
+        0.19999999925494194
+      ],
+      "body": {
+        "open": 5317,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "override-packages-repo",
+      "parity": true,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.39999999944120646,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 5317,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "override-dfs-root",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        5.400000000372529,
+        0.09999999962747097
+      ],
+      "body": {
+        "open": 5259,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "override-dfs-repo",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        0.599999999627471,
+        0.20000000018626451
+      ],
+      "body": {
+        "open": 5259,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "override-unsafe-root",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        18.5,
+        38.200000000186265
+      ],
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3951,
+        "tap2": 0
+      }
+    },
+    {
+      "label": "override-unsafe-repo",
+      "parity": false,
+      "checks": {
+        "parityAsExpected": true,
+        "partition": true,
+        "idle": true,
+        "requests": true,
+        "integrity": true,
+        "browserRequests": true,
+        "clean": true,
+        "dispatch": true,
+        "opening": true
+      },
+      "errors": [],
+      "tapMs": [
+        22.200000000186265,
+        21.199999999254942
+      ],
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3951,
+        "tap2": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "reflect",
+  "want": "QUAL:reflect:N,int,9",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/reflect/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1286130,
+  "sha256": "b88bf0fe02318570dfd0e870d3857be1ca75d182804cd02526cc3f1476cd9b2c",
+  "observed": "QUAL:reflect:N,int,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:reflect:N,int,9"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

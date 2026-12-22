@@ -1,0 +1,13 @@
+avoid candidate for player test
+fixed8 candidate for player test
+fixed90 candidate for player test
+high2 origin differs from zero
+low0 candidate for player test
+low2 origin differs from zero
+signed withhold across readers
+bare withhold across readers
+control candidate for player test
+ninety withhold across readers
+one withhold across readers
+three withhold across readers
+zero withhold across readers

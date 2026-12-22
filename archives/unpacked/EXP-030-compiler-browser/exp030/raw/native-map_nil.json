@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "map_nil",
+  "want": "QUAL:map_nil:true,false,0,false,5,true",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:map_nil:true,false,0,false,5,true\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:map_nil:true,false,0,false,5,true",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

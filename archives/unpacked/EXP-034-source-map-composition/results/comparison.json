@@ -1,0 +1,18 @@
+[
+  {
+    "layout": "sync",
+    "staleWrong": 112,
+    "changedSourcesWithIdenticalMap": 28,
+    "units": 11752,
+    "changedByFence": 1008,
+    "changedBySafe": 0
+  },
+  {
+    "layout": "async",
+    "staleWrong": 112,
+    "changedSourcesWithIdenticalMap": 28,
+    "units": 11776,
+    "changedByFence": 1008,
+    "changedBySafe": 0
+  }
+]

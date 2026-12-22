@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "defer_recover",
+  "want": "QUAL:defer_recover:caught,after",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/defer_recover/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/defer_recover/dist/defer_recover.js.map\n../../../../../gen030/goesm/defer_recover/dist/defer_recover.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 72666,
+  "sha256": "ede6919f8c5e8e71f703e7f24ec926881dbc422e0ae7fbaf7c8b6a9fd6c45f74",
+  "observed": "QUAL:defer_recover:caught,after",
+  "messages": [
+    [
+      "log",
+      "QUAL:defer_recover:caught,after"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

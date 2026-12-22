@@ -1,0 +1,2839 @@
+{
+ "node": "v24.24.0",
+ "zlib": "1.4-02826db",
+ "platform": "linux",
+ "arch": "x64",
+ "idle": 30000,
+ "rows": [
+  {
+   "base": "/",
+   "mode": "plain",
+   "n": 1,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "aa72004ba49f00939656f90d121b4b14c7c989c628a682349868b2fd4df7929d",
+     "decoded": 3314,
+     "gzip": 493
+    },
+    {
+     "phase": "open",
+     "path": "/course-0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae",
+     "decoded": 1380,
+     "gzip": 632
+    },
+    {
+     "phase": "first",
+     "path": "/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 275.10346799999996,
+   "openGzip": 1125,
+   "jsGzip": 632,
+   "beforeIdleMs": 275.12435899999997,
+   "idleMs": 30005.467727,
+   "firstMs": 21.169918999999936,
+   "totalThroughReadyMs": 30301.844429999997,
+   "repeatMs": 0.06352599999809172,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/",
+   "mode": "plain",
+   "n": 100,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "aa72004ba49f00939656f90d121b4b14c7c989c628a682349868b2fd4df7929d",
+     "decoded": 3314,
+     "gzip": 493
+    },
+    {
+     "phase": "open",
+     "path": "/course-0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae",
+     "decoded": 1380,
+     "gzip": 632
+    },
+    {
+     "phase": "first",
+     "path": "/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 266.29076399999997,
+   "openGzip": 1125,
+   "jsGzip": 632,
+   "beforeIdleMs": 266.295291,
+   "idleMs": 30009.464119,
+   "firstMs": 17.027217999999266,
+   "totalThroughReadyMs": 30292.806578,
+   "repeatMs": 0.0448179999984859,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/",
+   "mode": "plain",
+   "n": 100,
+   "c": 50,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/50/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "56805b8912ad8dedf00bf00d01449c7e04d69649005ba0e5f5998b842cae81ae",
+     "decoded": 3416,
+     "gzip": 500
+    },
+    {
+     "phase": "open",
+     "path": "/course-33ba8ecb200a76dfef65bcb4c970295ed582c64b23d8165f6d68039ba91d1a97.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "33ba8ecb200a76dfef65bcb4c970295ed582c64b23d8165f6d68039ba91d1a97",
+     "decoded": 1381,
+     "gzip": 632
+    },
+    {
+     "phase": "first",
+     "path": "/action-e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b",
+     "decoded": 7223,
+     "gzip": 3883
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "b451748d521d1a45ea6919f3fe0dc348ab7f462438d371cf21563553cf17a3e3",
+    "8278345e430424d15b607a71b6d1865006e8bcff588eb2b400dcb39cc3aa397d",
+    "8dafe2ad9de84580cb3669719ba5a6a85e2e144485415f4a33557270bbda4bce"
+   ],
+   "controlMs": 265.96750799999995,
+   "openGzip": 1132,
+   "jsGzip": 632,
+   "beforeIdleMs": 265.971584,
+   "idleMs": 30009.364701000002,
+   "firstMs": 16.96511399999872,
+   "totalThroughReadyMs": 30292.320447,
+   "repeatMs": 0.08973499999774504,
+   "firstGzip": 3883
+  },
+  {
+   "base": "/",
+   "mode": "plain",
+   "n": 100,
+   "c": 100,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/100/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "2abed6bdd8429ada8012e705f5183f37673374499c61f1f0068cad48c0d1464f",
+     "decoded": 3518,
+     "gzip": 501
+    },
+    {
+     "phase": "open",
+     "path": "/course-5b68038a2353fb40dee91ebdb1520968b60c1dc562130f52398f4ffaef27c5a9.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "5b68038a2353fb40dee91ebdb1520968b60c1dc562130f52398f4ffaef27c5a9",
+     "decoded": 1382,
+     "gzip": 636
+    },
+    {
+     "phase": "first",
+     "path": "/action-1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9",
+     "decoded": 7223,
+     "gzip": 3877
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "0f1305445bae5987679fd9d5d9b3e1f86ad9b409cdf89d3446084aad2b73cacf",
+    "dbdbef8059bfea5f3eabcf6365fea907bdf152e7144fc486a261a2f1ba962a90",
+    "ee5754f489cd89c5ef9624f85fbfa02a4aec5df718529cd9b3abec6f76e20095"
+   ],
+   "controlMs": 265.920998,
+   "openGzip": 1137,
+   "jsGzip": 636,
+   "beforeIdleMs": 265.925415,
+   "idleMs": 30009.384711,
+   "firstMs": 16.859855999999127,
+   "totalThroughReadyMs": 30292.190951999997,
+   "repeatMs": 0.10711100000116858,
+   "firstGzip": 3877
+  },
+  {
+   "base": "/",
+   "mode": "plain",
+   "n": 10000,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "aa72004ba49f00939656f90d121b4b14c7c989c628a682349868b2fd4df7929d",
+     "decoded": 3314,
+     "gzip": 493
+    },
+    {
+     "phase": "open",
+     "path": "/course-0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae",
+     "decoded": 1380,
+     "gzip": 632
+    },
+    {
+     "phase": "first",
+     "path": "/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 265.801949,
+   "openGzip": 1125,
+   "jsGzip": 632,
+   "beforeIdleMs": 265.80713699999995,
+   "idleMs": 30010.074728,
+   "firstMs": 17.823356000000786,
+   "totalThroughReadyMs": 30293.721945999998,
+   "repeatMs": 0.10256400000071153,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/",
+   "mode": "plain",
+   "n": 10000,
+   "c": 5000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/5000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "9ef121b2c15e178ec3db898428792a0c9900468d2b56e51e2c8d08b7563bb52e",
+     "decoded": 3620,
+     "gzip": 495
+    },
+    {
+     "phase": "open",
+     "path": "/course-7aa3266115299c45508dcda03392d8056ae7a183eebe5f288498eb38faa12384.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "7aa3266115299c45508dcda03392d8056ae7a183eebe5f288498eb38faa12384",
+     "decoded": 1383,
+     "gzip": 635
+    },
+    {
+     "phase": "first",
+     "path": "/action-dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5",
+     "decoded": 7223,
+     "gzip": 3874
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2174d700dd4af3cb237c3f7c18e5c7153c3961011712c939f0d025b0288d6ca2",
+    "024d4c26f582a2300baaced521221bab13ccdc01e8aa6f0c14ee3ee3bee0ee12",
+    "39bfdb44571fa20245697bf982d1840a286c8caf6526d1d96972748afbe01d5e"
+   ],
+   "controlMs": 267.52422,
+   "openGzip": 1130,
+   "jsGzip": 635,
+   "beforeIdleMs": 267.528907,
+   "idleMs": 30008.316423,
+   "firstMs": 18.068004000000656,
+   "totalThroughReadyMs": 30293.942616999997,
+   "repeatMs": 0.03816799999913201,
+   "firstGzip": 3874
+  },
+  {
+   "base": "/",
+   "mode": "plain",
+   "n": 10000,
+   "c": 10000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/10000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "acda10e09ed46b848cf804359f48ba6260452f75abdd648db26f86b78a216db6",
+     "decoded": 3722,
+     "gzip": 498
+    },
+    {
+     "phase": "open",
+     "path": "/course-3153bc8775d0a52c5c6d8c1fc32f5575287f38208895e537d4b6e054013d2592.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "3153bc8775d0a52c5c6d8c1fc32f5575287f38208895e537d4b6e054013d2592",
+     "decoded": 1384,
+     "gzip": 635
+    },
+    {
+     "phase": "first",
+     "path": "/action-30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf",
+     "decoded": 7223,
+     "gzip": 3879
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "ef7e30cbfa8412824c28311d4248f080b273f52089cc42377bcc67deb243c3a4",
+    "e27718e9c7024a48c0fe09fae13583dbd9b9d07a5c34a116200f03e0c7264092",
+    "fa56c98c7c2bbf3f14a9023bb8b9fb56b37f5243a78bc4d81033591903501180"
+   ],
+   "controlMs": 268.685553,
+   "openGzip": 1133,
+   "jsGzip": 635,
+   "beforeIdleMs": 268.74151700000004,
+   "idleMs": 30007.153829,
+   "firstMs": 18.172451000002184,
+   "totalThroughReadyMs": 30294.108668,
+   "repeatMs": 0.03557300000102259,
+   "firstGzip": 3879
+  },
+  {
+   "base": "/",
+   "mode": "stable",
+   "n": 1,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 274.661002,
+   "openGzip": 1915,
+   "jsGzip": 1421,
+   "beforeIdleMs": 910.974614,
+   "idleMs": 30006.558166,
+   "firstMs": 39.35520499999984,
+   "totalThroughReadyMs": 30956.899692000003,
+   "repeatMs": 0.03899799999999232,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/",
+   "mode": "stable",
+   "n": 100,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 267.917017,
+   "openGzip": 1915,
+   "jsGzip": 1421,
+   "beforeIdleMs": 907.399806,
+   "idleMs": 30003.929392000002,
+   "firstMs": 21.550028000001475,
+   "totalThroughReadyMs": 30932.90812,
+   "repeatMs": 0.11740699999791104,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/",
+   "mode": "stable",
+   "n": 100,
+   "c": 50,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/50/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "8b80c9924ff8f087c7905cb371b453a20f94f48bfd0da4c862fe2df85f385fe6",
+     "decoded": 3416,
+     "gzip": 499
+    },
+    {
+     "phase": "open",
+     "path": "/course-048a74acf65d80d20bb13d1493f9c114ca4c1149e7b155267d396bb5a08a5aff.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "048a74acf65d80d20bb13d1493f9c114ca4c1149e7b155267d396bb5a08a5aff",
+     "decoded": 1521,
+     "gzip": 712
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/action-e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b",
+     "decoded": 7223,
+     "gzip": 3883
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "b451748d521d1a45ea6919f3fe0dc348ab7f462438d371cf21563553cf17a3e3",
+    "8278345e430424d15b607a71b6d1865006e8bcff588eb2b400dcb39cc3aa397d",
+    "8dafe2ad9de84580cb3669719ba5a6a85e2e144485415f4a33557270bbda4bce"
+   ],
+   "controlMs": 269.35367799999995,
+   "openGzip": 1918,
+   "jsGzip": 1419,
+   "beforeIdleMs": 907.286796,
+   "idleMs": 30005.054715,
+   "firstMs": 30.03389199999947,
+   "totalThroughReadyMs": 30942.416584,
+   "repeatMs": 0.08912400000190246,
+   "firstGzip": 3883
+  },
+  {
+   "base": "/",
+   "mode": "stable",
+   "n": 100,
+   "c": 100,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/100/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "992282d1810a83e8686861bdaeb4d036d366e827233d6b7c01a5bd8c9f49445c",
+     "decoded": 3518,
+     "gzip": 501
+    },
+    {
+     "phase": "open",
+     "path": "/course-abc80146da8dd3a6a05a19b128b497d79ae9ff4f765db229a6036461ece0c18d.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "abc80146da8dd3a6a05a19b128b497d79ae9ff4f765db229a6036461ece0c18d",
+     "decoded": 1522,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/action-1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9",
+     "decoded": 7223,
+     "gzip": 3877
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "0f1305445bae5987679fd9d5d9b3e1f86ad9b409cdf89d3446084aad2b73cacf",
+    "dbdbef8059bfea5f3eabcf6365fea907bdf152e7144fc486a261a2f1ba962a90",
+    "ee5754f489cd89c5ef9624f85fbfa02a4aec5df718529cd9b3abec6f76e20095"
+   ],
+   "controlMs": 269.509643,
+   "openGzip": 1924,
+   "jsGzip": 1423,
+   "beforeIdleMs": 906.821526,
+   "idleMs": 30005.126432999998,
+   "firstMs": 30.048954999998386,
+   "totalThroughReadyMs": 30942.024705,
+   "repeatMs": 0.07350099999894155,
+   "firstGzip": 3877
+  },
+  {
+   "base": "/",
+   "mode": "stable",
+   "n": 10000,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 270.24599,
+   "openGzip": 1915,
+   "jsGzip": 1421,
+   "beforeIdleMs": 907.004101,
+   "idleMs": 30005.040703,
+   "firstMs": 30.320694000001822,
+   "totalThroughReadyMs": 30942.381321,
+   "repeatMs": 0.2327899999982037,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/",
+   "mode": "stable",
+   "n": 10000,
+   "c": 1,
+   "label": "fill",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 304,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 0,
+     "gzip": 0
+    },
+    {
+     "phase": "first",
+     "path": "/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 53.324241000002075,
+   "openGzip": 1208,
+   "jsGzip": 714,
+   "beforeIdleMs": 68.50518400000146,
+   "firstMs": 11.15093600000182,
+   "totalThroughReadyMs": 79.6752489999999,
+   "repeatMs": 0.03572399999757181,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/",
+   "mode": "stable",
+   "n": 10000,
+   "c": 1,
+   "label": "edit",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 304,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 0,
+     "gzip": 0
+    }
+   ],
+   "hits": [
+    {
+     "phase": "open",
+     "file": "course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js"
+    },
+    {
+     "phase": "first",
+     "file": "action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js"
+    }
+   ],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 12.477221000001009,
+   "openGzip": 494,
+   "jsGzip": 0,
+   "beforeIdleMs": 24.771597000002657,
+   "firstMs": 2.1235450000021956,
+   "totalThroughReadyMs": 26.90715000000273,
+   "repeatMs": 0.03482199999780278,
+   "firstGzip": 0
+  },
+  {
+   "base": "/",
+   "mode": "stable",
+   "n": 10000,
+   "c": 5000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/5000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "112dc00bc1fe0e3cbe6e09da897caec64d6625de46c893d85ba8c41c48fb095e",
+     "decoded": 3620,
+     "gzip": 495
+    },
+    {
+     "phase": "open",
+     "path": "/course-ec44c3b0d5e9aa53a317401432e3b07401c4a782776e15fefcb48c1c31bbd464.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "ec44c3b0d5e9aa53a317401432e3b07401c4a782776e15fefcb48c1c31bbd464",
+     "decoded": 1523,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/action-dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5",
+     "decoded": 7223,
+     "gzip": 3874
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2174d700dd4af3cb237c3f7c18e5c7153c3961011712c939f0d025b0288d6ca2",
+    "024d4c26f582a2300baaced521221bab13ccdc01e8aa6f0c14ee3ee3bee0ee12",
+    "39bfdb44571fa20245697bf982d1840a286c8caf6526d1d96972748afbe01d5e"
+   ],
+   "controlMs": 270.782497,
+   "openGzip": 1918,
+   "jsGzip": 1423,
+   "beforeIdleMs": 907.394858,
+   "idleMs": 30006.045404,
+   "firstMs": 39.66215700000248,
+   "totalThroughReadyMs": 30953.257803,
+   "repeatMs": 0.12056099999972503,
+   "firstGzip": 3874
+  },
+  {
+   "base": "/",
+   "mode": "stable",
+   "n": 10000,
+   "c": 10000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/10000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "ee565ddef399d967ad41346adff35093a0871b8f08b4d158d1a3627b5b5881f8",
+     "decoded": 3722,
+     "gzip": 499
+    },
+    {
+     "phase": "open",
+     "path": "/course-a9b708e0061bc90141c74f6020883cba46a60f088c27ac60c7ea52133b324a91.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "a9b708e0061bc90141c74f6020883cba46a60f088c27ac60c7ea52133b324a91",
+     "decoded": 1524,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/action-30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf",
+     "decoded": 7223,
+     "gzip": 3879
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "ef7e30cbfa8412824c28311d4248f080b273f52089cc42377bcc67deb243c3a4",
+    "e27718e9c7024a48c0fe09fae13583dbd9b9d07a5c34a116200f03e0c7264092",
+    "fa56c98c7c2bbf3f14a9023bb8b9fb56b37f5243a78bc4d81033591903501180"
+   ],
+   "controlMs": 273.90983200000005,
+   "openGzip": 1922,
+   "jsGzip": 1423,
+   "beforeIdleMs": 907.9276600000001,
+   "idleMs": 30006.253677,
+   "firstMs": 39.497118000002956,
+   "totalThroughReadyMs": 30953.717725000002,
+   "repeatMs": 0.06003000000055181,
+   "firstGzip": 3879
+  },
+  {
+   "base": "/",
+   "mode": "global",
+   "n": 1,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "6ec403ee02979479b38fce6fdf2fd77ea86420f640b2b2b4250316f5c11d7a41",
+     "decoded": 1439,
+     "gzip": 833
+    },
+    {
+     "phase": "first",
+     "path": "/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 276.565408,
+   "openGzip": 2041,
+   "jsGzip": 1547,
+   "beforeIdleMs": 908.149193,
+   "idleMs": 30005.798672,
+   "firstMs": 39.71265299999868,
+   "totalThroughReadyMs": 30953.673267,
+   "repeatMs": 0.04000100000121165,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/",
+   "mode": "global",
+   "n": 100,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "8706f456f9b638326f10d56672a248e937e5297db1ad3a7653fb5a7f951ea4ed",
+     "decoded": 16685,
+     "gzip": 8272
+    },
+    {
+     "phase": "first",
+     "path": "/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 277.336348,
+   "openGzip": 9480,
+   "jsGzip": 8986,
+   "beforeIdleMs": 918.00327,
+   "idleMs": 30008.043127,
+   "firstMs": 46.114034999998694,
+   "totalThroughReadyMs": 30972.224788,
+   "repeatMs": 0.12650000000212458,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/",
+   "mode": "global",
+   "n": 100,
+   "c": 50,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/50/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "8b80c9924ff8f087c7905cb371b453a20f94f48bfd0da4c862fe2df85f385fe6",
+     "decoded": 3416,
+     "gzip": 499
+    },
+    {
+     "phase": "open",
+     "path": "/course-048a74acf65d80d20bb13d1493f9c114ca4c1149e7b155267d396bb5a08a5aff.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "048a74acf65d80d20bb13d1493f9c114ca4c1149e7b155267d396bb5a08a5aff",
+     "decoded": 1521,
+     "gzip": 712
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "8706f456f9b638326f10d56672a248e937e5297db1ad3a7653fb5a7f951ea4ed",
+     "decoded": 16685,
+     "gzip": 8272
+    },
+    {
+     "phase": "first",
+     "path": "/action-e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b",
+     "decoded": 7223,
+     "gzip": 3883
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "b451748d521d1a45ea6919f3fe0dc348ab7f462438d371cf21563553cf17a3e3",
+    "8278345e430424d15b607a71b6d1865006e8bcff588eb2b400dcb39cc3aa397d",
+    "8dafe2ad9de84580cb3669719ba5a6a85e2e144485415f4a33557270bbda4bce"
+   ],
+   "controlMs": 280.15204400000005,
+   "openGzip": 9483,
+   "jsGzip": 8984,
+   "beforeIdleMs": 919.8655510000001,
+   "idleMs": 30007.071465,
+   "firstMs": 46.78273099999933,
+   "totalThroughReadyMs": 30973.791134,
+   "repeatMs": 0.03906900000220048,
+   "firstGzip": 3883
+  },
+  {
+   "base": "/",
+   "mode": "global",
+   "n": 100,
+   "c": 100,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/100/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "992282d1810a83e8686861bdaeb4d036d366e827233d6b7c01a5bd8c9f49445c",
+     "decoded": 3518,
+     "gzip": 501
+    },
+    {
+     "phase": "open",
+     "path": "/course-abc80146da8dd3a6a05a19b128b497d79ae9ff4f765db229a6036461ece0c18d.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "abc80146da8dd3a6a05a19b128b497d79ae9ff4f765db229a6036461ece0c18d",
+     "decoded": 1522,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "8706f456f9b638326f10d56672a248e937e5297db1ad3a7653fb5a7f951ea4ed",
+     "decoded": 16685,
+     "gzip": 8272
+    },
+    {
+     "phase": "first",
+     "path": "/action-1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9",
+     "decoded": 7223,
+     "gzip": 3877
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "0f1305445bae5987679fd9d5d9b3e1f86ad9b409cdf89d3446084aad2b73cacf",
+    "dbdbef8059bfea5f3eabcf6365fea907bdf152e7144fc486a261a2f1ba962a90",
+    "ee5754f489cd89c5ef9624f85fbfa02a4aec5df718529cd9b3abec6f76e20095"
+   ],
+   "controlMs": 277.47125,
+   "openGzip": 9489,
+   "jsGzip": 8988,
+   "beforeIdleMs": 918.508028,
+   "idleMs": 30007.403104,
+   "firstMs": 46.88850000000093,
+   "totalThroughReadyMs": 30972.841644999997,
+   "repeatMs": 0.08644999999887659,
+   "firstGzip": 3877
+  },
+  {
+   "base": "/",
+   "mode": "global",
+   "n": 10000,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "bf3b0a3035a45128827d730bd8802cd6f530beb4408c15661e555bf215cd97f0",
+     "decoded": 1541285,
+     "gzip": 735043
+    },
+    {
+     "phase": "first",
+     "path": "/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 277.884973,
+   "openGzip": 736251,
+   "jsGzip": 735757,
+   "beforeIdleMs": 1012.7761909999999,
+   "idleMs": 30003.819112999998,
+   "firstMs": 8.056710000000749,
+   "totalThroughReadyMs": 31024.665674,
+   "repeatMs": 0.03773699999874225,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/",
+   "mode": "global",
+   "n": 10000,
+   "c": 1,
+   "label": "fill",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 304,
+     "sha256": "bf3b0a3035a45128827d730bd8802cd6f530beb4408c15661e555bf215cd97f0",
+     "decoded": 0,
+     "gzip": 0
+    },
+    {
+     "phase": "first",
+     "path": "/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 25.84702499999912,
+   "openGzip": 1208,
+   "jsGzip": 714,
+   "beforeIdleMs": 99.66798199999903,
+   "firstMs": 78.21105100000204,
+   "totalThroughReadyMs": 177.8921130000017,
+   "repeatMs": 0.04967399999804911,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/",
+   "mode": "global",
+   "n": 10000,
+   "c": 1,
+   "label": "edit",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "c19fc5e71fb0f90e62b8f74373b38b70af9240976aa6de4850d5de8803d9142d",
+     "decoded": 1541285,
+     "gzip": 735042
+    }
+   ],
+   "hits": [
+    {
+     "phase": "open",
+     "file": "course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js"
+    },
+    {
+     "phase": "first",
+     "file": "action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js"
+    }
+   ],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 4.279398000002402,
+   "openGzip": 735536,
+   "jsGzip": 735042,
+   "beforeIdleMs": 212.36736100000053,
+   "firstMs": 1.089560000000347,
+   "totalThroughReadyMs": 213.47180200000003,
+   "repeatMs": 0.07911899999817251,
+   "firstGzip": 0
+  },
+  {
+   "base": "/",
+   "mode": "global",
+   "n": 10000,
+   "c": 5000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/5000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "112dc00bc1fe0e3cbe6e09da897caec64d6625de46c893d85ba8c41c48fb095e",
+     "decoded": 3620,
+     "gzip": 495
+    },
+    {
+     "phase": "open",
+     "path": "/course-ec44c3b0d5e9aa53a317401432e3b07401c4a782776e15fefcb48c1c31bbd464.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "ec44c3b0d5e9aa53a317401432e3b07401c4a782776e15fefcb48c1c31bbd464",
+     "decoded": 1523,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "bf3b0a3035a45128827d730bd8802cd6f530beb4408c15661e555bf215cd97f0",
+     "decoded": 1541285,
+     "gzip": 735043
+    },
+    {
+     "phase": "first",
+     "path": "/action-dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5",
+     "decoded": 7223,
+     "gzip": 3874
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2174d700dd4af3cb237c3f7c18e5c7153c3961011712c939f0d025b0288d6ca2",
+    "024d4c26f582a2300baaced521221bab13ccdc01e8aa6f0c14ee3ee3bee0ee12",
+    "39bfdb44571fa20245697bf982d1840a286c8caf6526d1d96972748afbe01d5e"
+   ],
+   "controlMs": 278.316122,
+   "openGzip": 736254,
+   "jsGzip": 735759,
+   "beforeIdleMs": 1001.4727650000001,
+   "idleMs": 30007.827273,
+   "firstMs": 8.263703000000532,
+   "totalThroughReadyMs": 31017.607646999997,
+   "repeatMs": 0.036844999998720596,
+   "firstGzip": 3874
+  },
+  {
+   "base": "/",
+   "mode": "global",
+   "n": 10000,
+   "c": 10000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/course/10000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "ee565ddef399d967ad41346adff35093a0871b8f08b4d158d1a3627b5b5881f8",
+     "decoded": 3722,
+     "gzip": 499
+    },
+    {
+     "phase": "open",
+     "path": "/course-a9b708e0061bc90141c74f6020883cba46a60f088c27ac60c7ea52133b324a91.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "a9b708e0061bc90141c74f6020883cba46a60f088c27ac60c7ea52133b324a91",
+     "decoded": 1524,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "bf3b0a3035a45128827d730bd8802cd6f530beb4408c15661e555bf215cd97f0",
+     "decoded": 1541285,
+     "gzip": 735043
+    },
+    {
+     "phase": "first",
+     "path": "/action-30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf",
+     "decoded": 7223,
+     "gzip": 3879
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "ef7e30cbfa8412824c28311d4248f080b273f52089cc42377bcc67deb243c3a4",
+    "e27718e9c7024a48c0fe09fae13583dbd9b9d07a5c34a116200f03e0c7264092",
+    "fa56c98c7c2bbf3f14a9023bb8b9fb56b37f5243a78bc4d81033591903501180"
+   ],
+   "controlMs": 281.400753,
+   "openGzip": 736258,
+   "jsGzip": 735759,
+   "beforeIdleMs": 1021.7349700000001,
+   "idleMs": 30004.413675,
+   "firstMs": 16.70858700000099,
+   "totalThroughReadyMs": 31042.877153,
+   "repeatMs": 0.10012099999948987,
+   "firstGzip": 3879
+  },
+  {
+   "base": "/repo/",
+   "mode": "plain",
+   "n": 1,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "aa72004ba49f00939656f90d121b4b14c7c989c628a682349868b2fd4df7929d",
+     "decoded": 3314,
+     "gzip": 493
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae",
+     "decoded": 1380,
+     "gzip": 632
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 282.06607299999996,
+   "openGzip": 1125,
+   "jsGzip": 632,
+   "beforeIdleMs": 282.07188199999996,
+   "idleMs": 30004.139193,
+   "firstMs": 4.985751000000164,
+   "totalThroughReadyMs": 30291.213451,
+   "repeatMs": 0.043796000001748325,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/repo/",
+   "mode": "plain",
+   "n": 100,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "aa72004ba49f00939656f90d121b4b14c7c989c628a682349868b2fd4df7929d",
+     "decoded": 3314,
+     "gzip": 493
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae",
+     "decoded": 1380,
+     "gzip": 632
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 282.51848,
+   "openGzip": 1125,
+   "jsGzip": 632,
+   "beforeIdleMs": 282.54767400000003,
+   "idleMs": 30004.504347,
+   "firstMs": 4.435562999999092,
+   "totalThroughReadyMs": 30291.501965,
+   "repeatMs": 0.03795700000046054,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/repo/",
+   "mode": "plain",
+   "n": 100,
+   "c": 50,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/50/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "56805b8912ad8dedf00bf00d01449c7e04d69649005ba0e5f5998b842cae81ae",
+     "decoded": 3416,
+     "gzip": 500
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-33ba8ecb200a76dfef65bcb4c970295ed582c64b23d8165f6d68039ba91d1a97.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "33ba8ecb200a76dfef65bcb4c970295ed582c64b23d8165f6d68039ba91d1a97",
+     "decoded": 1381,
+     "gzip": 632
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b",
+     "decoded": 7223,
+     "gzip": 3883
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "b451748d521d1a45ea6919f3fe0dc348ab7f462438d371cf21563553cf17a3e3",
+    "8278345e430424d15b607a71b6d1865006e8bcff588eb2b400dcb39cc3aa397d",
+    "8dafe2ad9de84580cb3669719ba5a6a85e2e144485415f4a33557270bbda4bce"
+   ],
+   "controlMs": 288.44356500000004,
+   "openGzip": 1132,
+   "jsGzip": 632,
+   "beforeIdleMs": 288.448792,
+   "idleMs": 30003.884644,
+   "firstMs": 3.866195999999036,
+   "totalThroughReadyMs": 30296.459965000002,
+   "repeatMs": 0.04929499999707332,
+   "firstGzip": 3883
+  },
+  {
+   "base": "/repo/",
+   "mode": "plain",
+   "n": 100,
+   "c": 100,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/100/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "2abed6bdd8429ada8012e705f5183f37673374499c61f1f0068cad48c0d1464f",
+     "decoded": 3518,
+     "gzip": 501
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-5b68038a2353fb40dee91ebdb1520968b60c1dc562130f52398f4ffaef27c5a9.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "5b68038a2353fb40dee91ebdb1520968b60c1dc562130f52398f4ffaef27c5a9",
+     "decoded": 1382,
+     "gzip": 636
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9",
+     "decoded": 7223,
+     "gzip": 3877
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "0f1305445bae5987679fd9d5d9b3e1f86ad9b409cdf89d3446084aad2b73cacf",
+    "dbdbef8059bfea5f3eabcf6365fea907bdf152e7144fc486a261a2f1ba962a90",
+    "ee5754f489cd89c5ef9624f85fbfa02a4aec5df718529cd9b3abec6f76e20095"
+   ],
+   "controlMs": 288.833461,
+   "openGzip": 1137,
+   "jsGzip": 636,
+   "beforeIdleMs": 288.837327,
+   "idleMs": 30003.845946,
+   "firstMs": 4.348823000000266,
+   "totalThroughReadyMs": 30297.04854,
+   "repeatMs": 0.04133200000069337,
+   "firstGzip": 3877
+  },
+  {
+   "base": "/repo/",
+   "mode": "plain",
+   "n": 10000,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "aa72004ba49f00939656f90d121b4b14c7c989c628a682349868b2fd4df7929d",
+     "decoded": 3314,
+     "gzip": 493
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0dd7fca6b52bd8d828984026ea8789466c736a0e45567a9d5032e491832197ae",
+     "decoded": 1380,
+     "gzip": 632
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 297.727166,
+   "openGzip": 1125,
+   "jsGzip": 632,
+   "beforeIdleMs": 297.734287,
+   "idleMs": 30004.435559,
+   "firstMs": 4.644447999999102,
+   "totalThroughReadyMs": 30306.848435,
+   "repeatMs": 0.04113199999846984,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/repo/",
+   "mode": "plain",
+   "n": 10000,
+   "c": 5000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/5000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "9ef121b2c15e178ec3db898428792a0c9900468d2b56e51e2c8d08b7563bb52e",
+     "decoded": 3620,
+     "gzip": 495
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-7aa3266115299c45508dcda03392d8056ae7a183eebe5f288498eb38faa12384.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "7aa3266115299c45508dcda03392d8056ae7a183eebe5f288498eb38faa12384",
+     "decoded": 1383,
+     "gzip": 635
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5",
+     "decoded": 7223,
+     "gzip": 3874
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2174d700dd4af3cb237c3f7c18e5c7153c3961011712c939f0d025b0288d6ca2",
+    "024d4c26f582a2300baaced521221bab13ccdc01e8aa6f0c14ee3ee3bee0ee12",
+    "39bfdb44571fa20245697bf982d1840a286c8caf6526d1d96972748afbe01d5e"
+   ],
+   "controlMs": 298.083051,
+   "openGzip": 1130,
+   "jsGzip": 635,
+   "beforeIdleMs": 298.087288,
+   "idleMs": 30004.201436000003,
+   "firstMs": 4.464718000002904,
+   "totalThroughReadyMs": 30306.966092,
+   "repeatMs": 0.04815199999939068,
+   "firstGzip": 3874
+  },
+  {
+   "base": "/repo/",
+   "mode": "plain",
+   "n": 10000,
+   "c": 10000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/10000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "acda10e09ed46b848cf804359f48ba6260452f75abdd648db26f86b78a216db6",
+     "decoded": 3722,
+     "gzip": 498
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-3153bc8775d0a52c5c6d8c1fc32f5575287f38208895e537d4b6e054013d2592.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "3153bc8775d0a52c5c6d8c1fc32f5575287f38208895e537d4b6e054013d2592",
+     "decoded": 1384,
+     "gzip": 635
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf",
+     "decoded": 7223,
+     "gzip": 3879
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "ef7e30cbfa8412824c28311d4248f080b273f52089cc42377bcc67deb243c3a4",
+    "e27718e9c7024a48c0fe09fae13583dbd9b9d07a5c34a116200f03e0c7264092",
+    "fa56c98c7c2bbf3f14a9023bb8b9fb56b37f5243a78bc4d81033591903501180"
+   ],
+   "controlMs": 303.227727,
+   "openGzip": 1133,
+   "jsGzip": 635,
+   "beforeIdleMs": 303.233045,
+   "idleMs": 30004.615994,
+   "firstMs": 3.3462749999998778,
+   "totalThroughReadyMs": 30311.36504,
+   "repeatMs": 0.05640499999935855,
+   "firstGzip": 3879
+  },
+  {
+   "base": "/repo/",
+   "mode": "stable",
+   "n": 1,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 305.825706,
+   "openGzip": 1915,
+   "jsGzip": 1421,
+   "beforeIdleMs": 904.2006220000001,
+   "idleMs": 30007.681365,
+   "firstMs": 45.288330999999744,
+   "totalThroughReadyMs": 30957.18478,
+   "repeatMs": 0.06190299999798299,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/repo/",
+   "mode": "stable",
+   "n": 100,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 306.882897,
+   "openGzip": 1915,
+   "jsGzip": 1421,
+   "beforeIdleMs": 904.502347,
+   "idleMs": 30007.434423000002,
+   "firstMs": 45.40364500000214,
+   "totalThroughReadyMs": 30957.352934,
+   "repeatMs": 0.07933999999659136,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/repo/",
+   "mode": "stable",
+   "n": 100,
+   "c": 50,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/50/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "8b80c9924ff8f087c7905cb371b453a20f94f48bfd0da4c862fe2df85f385fe6",
+     "decoded": 3416,
+     "gzip": 499
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-048a74acf65d80d20bb13d1493f9c114ca4c1149e7b155267d396bb5a08a5aff.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "048a74acf65d80d20bb13d1493f9c114ca4c1149e7b155267d396bb5a08a5aff",
+     "decoded": 1521,
+     "gzip": 712
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b",
+     "decoded": 7223,
+     "gzip": 3883
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "b451748d521d1a45ea6919f3fe0dc348ab7f462438d371cf21563553cf17a3e3",
+    "8278345e430424d15b607a71b6d1865006e8bcff588eb2b400dcb39cc3aa397d",
+    "8dafe2ad9de84580cb3669719ba5a6a85e2e144485415f4a33557270bbda4bce"
+   ],
+   "controlMs": 304.720924,
+   "openGzip": 1918,
+   "jsGzip": 1419,
+   "beforeIdleMs": 902.5691079999999,
+   "idleMs": 30006.90666,
+   "firstMs": 46.23746899999969,
+   "totalThroughReadyMs": 30955.758694999997,
+   "repeatMs": 1.0506610000011278,
+   "firstGzip": 3883
+  },
+  {
+   "base": "/repo/",
+   "mode": "stable",
+   "n": 100,
+   "c": 100,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/100/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "992282d1810a83e8686861bdaeb4d036d366e827233d6b7c01a5bd8c9f49445c",
+     "decoded": 3518,
+     "gzip": 501
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-abc80146da8dd3a6a05a19b128b497d79ae9ff4f765db229a6036461ece0c18d.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "abc80146da8dd3a6a05a19b128b497d79ae9ff4f765db229a6036461ece0c18d",
+     "decoded": 1522,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9",
+     "decoded": 7223,
+     "gzip": 3877
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "0f1305445bae5987679fd9d5d9b3e1f86ad9b409cdf89d3446084aad2b73cacf",
+    "dbdbef8059bfea5f3eabcf6365fea907bdf152e7144fc486a261a2f1ba962a90",
+    "ee5754f489cd89c5ef9624f85fbfa02a4aec5df718529cd9b3abec6f76e20095"
+   ],
+   "controlMs": 305.185513,
+   "openGzip": 1924,
+   "jsGzip": 1423,
+   "beforeIdleMs": 903.3874089999999,
+   "idleMs": 30006.467609,
+   "firstMs": 47.14922099999967,
+   "totalThroughReadyMs": 30957.081835999998,
+   "repeatMs": 0.04416700000001583,
+   "firstGzip": 3877
+  },
+  {
+   "base": "/repo/",
+   "mode": "stable",
+   "n": 10000,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 306.004175,
+   "openGzip": 1915,
+   "jsGzip": 1421,
+   "beforeIdleMs": 904.197038,
+   "idleMs": 30005.902318,
+   "firstMs": 47.15131399999882,
+   "totalThroughReadyMs": 30957.262426999998,
+   "repeatMs": 0.03495199999815668,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/repo/",
+   "mode": "stable",
+   "n": 10000,
+   "c": 1,
+   "label": "fill",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 304,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 0,
+     "gzip": 0
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 34.20320599999832,
+   "openGzip": 1208,
+   "jsGzip": 714,
+   "beforeIdleMs": 46.739731000001484,
+   "firstMs": 11.887163999999757,
+   "totalThroughReadyMs": 58.638842000000295,
+   "repeatMs": 0.03542299999753595,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/repo/",
+   "mode": "stable",
+   "n": 10000,
+   "c": 1,
+   "label": "edit",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 304,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 0,
+     "gzip": 0
+    }
+   ],
+   "hits": [
+    {
+     "phase": "open",
+     "file": "course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js"
+    },
+    {
+     "phase": "first",
+     "file": "action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js"
+    }
+   ],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 15.84751099999994,
+   "openGzip": 494,
+   "jsGzip": 0,
+   "beforeIdleMs": 24.025064000001294,
+   "firstMs": 1.4269169999970472,
+   "totalThroughReadyMs": 25.463638000001083,
+   "repeatMs": 0.06168299999990268,
+   "firstGzip": 0
+  },
+  {
+   "base": "/repo/",
+   "mode": "stable",
+   "n": 10000,
+   "c": 5000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/5000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "112dc00bc1fe0e3cbe6e09da897caec64d6625de46c893d85ba8c41c48fb095e",
+     "decoded": 3620,
+     "gzip": 495
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-ec44c3b0d5e9aa53a317401432e3b07401c4a782776e15fefcb48c1c31bbd464.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "ec44c3b0d5e9aa53a317401432e3b07401c4a782776e15fefcb48c1c31bbd464",
+     "decoded": 1523,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5",
+     "decoded": 7223,
+     "gzip": 3874
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2174d700dd4af3cb237c3f7c18e5c7153c3961011712c939f0d025b0288d6ca2",
+    "024d4c26f582a2300baaced521221bab13ccdc01e8aa6f0c14ee3ee3bee0ee12",
+    "39bfdb44571fa20245697bf982d1840a286c8caf6526d1d96972748afbe01d5e"
+   ],
+   "controlMs": 307.547637,
+   "openGzip": 1918,
+   "jsGzip": 1423,
+   "beforeIdleMs": 904.919945,
+   "idleMs": 30010.855899,
+   "firstMs": 45.91743999999744,
+   "totalThroughReadyMs": 30961.724931,
+   "repeatMs": 0.06634999999732827,
+   "firstGzip": 3874
+  },
+  {
+   "base": "/repo/",
+   "mode": "stable",
+   "n": 10000,
+   "c": 10000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/10000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "ee565ddef399d967ad41346adff35093a0871b8f08b4d158d1a3627b5b5881f8",
+     "decoded": 3722,
+     "gzip": 499
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-a9b708e0061bc90141c74f6020883cba46a60f088c27ac60c7ea52133b324a91.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "a9b708e0061bc90141c74f6020883cba46a60f088c27ac60c7ea52133b324a91",
+     "decoded": 1524,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "b113e21e8e34fce4009727031dd4e7b1a651edc8bbcda40152469d643023c07e",
+     "decoded": 1279,
+     "gzip": 707
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf",
+     "decoded": 7223,
+     "gzip": 3879
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "ef7e30cbfa8412824c28311d4248f080b273f52089cc42377bcc67deb243c3a4",
+    "e27718e9c7024a48c0fe09fae13583dbd9b9d07a5c34a116200f03e0c7264092",
+    "fa56c98c7c2bbf3f14a9023bb8b9fb56b37f5243a78bc4d81033591903501180"
+   ],
+   "controlMs": 307.99901600000004,
+   "openGzip": 1922,
+   "jsGzip": 1423,
+   "beforeIdleMs": 905.8680820000001,
+   "idleMs": 30010.290238,
+   "firstMs": 45.61363200000051,
+   "totalThroughReadyMs": 30961.790258999998,
+   "repeatMs": 0.03688500000134809,
+   "firstGzip": 3879
+  },
+  {
+   "base": "/repo/",
+   "mode": "global",
+   "n": 1,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "6ec403ee02979479b38fce6fdf2fd77ea86420f640b2b2b4250316f5c11d7a41",
+     "decoded": 1439,
+     "gzip": 833
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 309.41068,
+   "openGzip": 2041,
+   "jsGzip": 1547,
+   "beforeIdleMs": 906.932773,
+   "idleMs": 30009.698337,
+   "firstMs": 45.704218000002584,
+   "totalThroughReadyMs": 30962.351142,
+   "repeatMs": 0.038867999999638414,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/repo/",
+   "mode": "global",
+   "n": 100,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "8706f456f9b638326f10d56672a248e937e5297db1ad3a7653fb5a7f951ea4ed",
+     "decoded": 16685,
+     "gzip": 8272
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 310.529273,
+   "openGzip": 9480,
+   "jsGzip": 8986,
+   "beforeIdleMs": 912.308861,
+   "idleMs": 30014.326760000004,
+   "firstMs": 39.69140200000038,
+   "totalThroughReadyMs": 30966.393573999998,
+   "repeatMs": 0.06875299999956042,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/repo/",
+   "mode": "global",
+   "n": 100,
+   "c": 50,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/50/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "8b80c9924ff8f087c7905cb371b453a20f94f48bfd0da4c862fe2df85f385fe6",
+     "decoded": 3416,
+     "gzip": 499
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-048a74acf65d80d20bb13d1493f9c114ca4c1149e7b155267d396bb5a08a5aff.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "048a74acf65d80d20bb13d1493f9c114ca4c1149e7b155267d396bb5a08a5aff",
+     "decoded": 1521,
+     "gzip": 712
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "8706f456f9b638326f10d56672a248e937e5297db1ad3a7653fb5a7f951ea4ed",
+     "decoded": 16685,
+     "gzip": 8272
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "e01d32ca567dad9292eca7446f8e6e8c476ead043be4ae9eeabd8d09253cd88b",
+     "decoded": 7223,
+     "gzip": 3883
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "b451748d521d1a45ea6919f3fe0dc348ab7f462438d371cf21563553cf17a3e3",
+    "8278345e430424d15b607a71b6d1865006e8bcff588eb2b400dcb39cc3aa397d",
+    "8dafe2ad9de84580cb3669719ba5a6a85e2e144485415f4a33557270bbda4bce"
+   ],
+   "controlMs": 312.011152,
+   "openGzip": 9483,
+   "jsGzip": 8984,
+   "beforeIdleMs": 913.4899679999999,
+   "idleMs": 30013.839206999997,
+   "firstMs": 39.31396400000085,
+   "totalThroughReadyMs": 30966.673975,
+   "repeatMs": 0.06397700000161421,
+   "firstGzip": 3883
+  },
+  {
+   "base": "/repo/",
+   "mode": "global",
+   "n": 100,
+   "c": 100,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/100/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "992282d1810a83e8686861bdaeb4d036d366e827233d6b7c01a5bd8c9f49445c",
+     "decoded": 3518,
+     "gzip": 501
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-abc80146da8dd3a6a05a19b128b497d79ae9ff4f765db229a6036461ece0c18d.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "abc80146da8dd3a6a05a19b128b497d79ae9ff4f765db229a6036461ece0c18d",
+     "decoded": 1522,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "8706f456f9b638326f10d56672a248e937e5297db1ad3a7653fb5a7f951ea4ed",
+     "decoded": 16685,
+     "gzip": 8272
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "1752102e071cc1b4553484d6a9d84c87c95da45ea86f9bd8afc59b872d04fcb9",
+     "decoded": 7223,
+     "gzip": 3877
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "0f1305445bae5987679fd9d5d9b3e1f86ad9b409cdf89d3446084aad2b73cacf",
+    "dbdbef8059bfea5f3eabcf6365fea907bdf152e7144fc486a261a2f1ba962a90",
+    "ee5754f489cd89c5ef9624f85fbfa02a4aec5df718529cd9b3abec6f76e20095"
+   ],
+   "controlMs": 312.930886,
+   "openGzip": 9489,
+   "jsGzip": 8988,
+   "beforeIdleMs": 914.348731,
+   "idleMs": 30013.654157999998,
+   "firstMs": 38.95540399999663,
+   "totalThroughReadyMs": 30966.988279,
+   "repeatMs": 0.10233299999890733,
+   "firstGzip": 3877
+  },
+  {
+   "base": "/repo/",
+   "mode": "global",
+   "n": 10000,
+   "c": 1,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "bf3b0a3035a45128827d730bd8802cd6f530beb4408c15661e555bf215cd97f0",
+     "decoded": 1541285,
+     "gzip": 735043
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 313.978652,
+   "openGzip": 736251,
+   "jsGzip": 735757,
+   "beforeIdleMs": 1007.6033080000001,
+   "idleMs": 30004.085844,
+   "firstMs": 9.719171000000642,
+   "totalThroughReadyMs": 31021.422785,
+   "repeatMs": 0.04688000000169268,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/repo/",
+   "mode": "global",
+   "n": 10000,
+   "c": 1,
+   "label": "fill",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e",
+     "decoded": 1520,
+     "gzip": 714
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 304,
+     "sha256": "bf3b0a3035a45128827d730bd8802cd6f530beb4408c15661e555bf215cd97f0",
+     "decoded": 0,
+     "gzip": 0
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9",
+     "decoded": 7223,
+     "gzip": 3882
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 22.706559999998717,
+   "openGzip": 1208,
+   "jsGzip": 714,
+   "beforeIdleMs": 168.31567599999835,
+   "firstMs": 5.200392999999167,
+   "totalThroughReadyMs": 173.52797799999826,
+   "repeatMs": 0.034901999999419786,
+   "firstGzip": 3882
+  },
+  {
+   "base": "/repo/",
+   "mode": "global",
+   "n": 10000,
+   "c": 1,
+   "label": "edit",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/1/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "12e00226c0b43de981c8117248071156eb3662f693338f0f9bffcc63d6c9acc3",
+     "decoded": 3314,
+     "gzip": 494
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "c19fc5e71fb0f90e62b8f74373b38b70af9240976aa6de4850d5de8803d9142d",
+     "decoded": 1541285,
+     "gzip": 735042
+    }
+   ],
+   "hits": [
+    {
+     "phase": "open",
+     "file": "course-0af8575310a7308c3e7cfd45d43890cf1401431c3d9e94f75aaec3e4f103912e.js"
+    },
+    {
+     "phase": "first",
+     "file": "action-52c3e609210e3f480886dd38e70cef0b97f050df4b0a7e53b6232dc7bf93e2b9.js"
+    }
+   ],
+   "ui": [
+    "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+    "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+    "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+   ],
+   "controlMs": 4.984757999998692,
+   "openGzip": 735536,
+   "jsGzip": 735042,
+   "beforeIdleMs": 195.8839029999981,
+   "firstMs": 2.3688029999975697,
+   "totalThroughReadyMs": 198.26984299999822,
+   "repeatMs": 0.04851300000154879,
+   "firstGzip": 0
+  },
+  {
+   "base": "/repo/",
+   "mode": "global",
+   "n": 10000,
+   "c": 5000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/5000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "112dc00bc1fe0e3cbe6e09da897caec64d6625de46c893d85ba8c41c48fb095e",
+     "decoded": 3620,
+     "gzip": 495
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-ec44c3b0d5e9aa53a317401432e3b07401c4a782776e15fefcb48c1c31bbd464.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "ec44c3b0d5e9aa53a317401432e3b07401c4a782776e15fefcb48c1c31bbd464",
+     "decoded": 1523,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "bf3b0a3035a45128827d730bd8802cd6f530beb4408c15661e555bf215cd97f0",
+     "decoded": 1541285,
+     "gzip": 735043
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "dc3ecac656b406d23cc482dd526c484f2c7a0b275bdedee0a5c45597cbf174c5",
+     "decoded": 7223,
+     "gzip": 3874
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "2174d700dd4af3cb237c3f7c18e5c7153c3961011712c939f0d025b0288d6ca2",
+    "024d4c26f582a2300baaced521221bab13ccdc01e8aa6f0c14ee3ee3bee0ee12",
+    "39bfdb44571fa20245697bf982d1840a286c8caf6526d1d96972748afbe01d5e"
+   ],
+   "controlMs": 315.169875,
+   "openGzip": 736254,
+   "jsGzip": 735759,
+   "beforeIdleMs": 998.6403640000001,
+   "idleMs": 30005.379230000002,
+   "firstMs": 8.62645799999882,
+   "totalThroughReadyMs": 31012.894927,
+   "repeatMs": 0.05320999999821652,
+   "firstGzip": 3874
+  },
+  {
+   "base": "/repo/",
+   "mode": "global",
+   "n": 10000,
+   "c": 10000,
+   "label": "cold",
+   "requests": [
+    {
+     "phase": "open",
+     "path": "/repo/course/10000/",
+     "why": "navigation + titles",
+     "status": 200,
+     "sha256": "ee565ddef399d967ad41346adff35093a0871b8f08b4d158d1a3627b5b5881f8",
+     "decoded": 3722,
+     "gzip": 499
+    },
+    {
+     "phase": "open",
+     "path": "/repo/course-a9b708e0061bc90141c74f6020883cba46a60f088c27ac60c7ea52133b324a91.js",
+     "why": "entry + startup",
+     "status": 200,
+     "sha256": "a9b708e0061bc90141c74f6020883cba46a60f088c27ac60c7ea52133b324a91",
+     "decoded": 1524,
+     "gzip": 716
+    },
+    {
+     "phase": "open",
+     "path": "/repo/sw.js",
+     "why": "worker check",
+     "status": 200,
+     "sha256": "bf3b0a3035a45128827d730bd8802cd6f530beb4408c15661e555bf215cd97f0",
+     "decoded": 1541285,
+     "gzip": 735043
+    },
+    {
+     "phase": "first",
+     "path": "/repo/action-30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf.js",
+     "why": "Play + cues",
+     "status": 200,
+     "sha256": "30a0880d4d3bfa8eb813ff08c5726debaad04aa8e0d39349ea270a3bf81585bf",
+     "decoded": 7223,
+     "gzip": 3879
+    }
+   ],
+   "hits": [],
+   "ui": [
+    "ef7e30cbfa8412824c28311d4248f080b273f52089cc42377bcc67deb243c3a4",
+    "e27718e9c7024a48c0fe09fae13583dbd9b9d07a5c34a116200f03e0c7264092",
+    "fa56c98c7c2bbf3f14a9023bb8b9fb56b37f5243a78bc4d81033591903501180"
+   ],
+   "controlMs": 316.058121,
+   "openGzip": 736258,
+   "jsGzip": 735759,
+   "beforeIdleMs": 988.423593,
+   "idleMs": 30011.569924,
+   "firstMs": 8.335740999998961,
+   "totalThroughReadyMs": 31008.345552000002,
+   "repeatMs": 0.04463699999905657,
+   "firstGzip": 3879
+  }
+ ]
+}

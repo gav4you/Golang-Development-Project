@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "generics",
+  "want": "QUAL:generics:9,hello",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/generics/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:02+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/generics/ts/@goscript/example.com/qualification/generics/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/generics/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/generics/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/generics/out.js  444.6kb\n\n\u26a1 Done in 54ms\n"
+    }
+  ],
+  "bytes": 455302,
+  "sha256": "ebdba3a61159b8ef4f7a8f14fc36b9a7ff093f9f97066e0f7e02d9a4f6640746",
+  "observed": "QUAL:generics:9,hello",
+  "messages": [
+    [
+      "log",
+      "QUAL:generics:"
+    ],
+    [
+      "log",
+      "9,hello"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

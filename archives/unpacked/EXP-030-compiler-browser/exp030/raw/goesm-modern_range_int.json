@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "modern_range_int",
+  "want": "QUAL:modern_range_int:012",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/modern_range_int/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/modern_range_int/dist/modern_range_int.js.map\n../../../../../gen030/goesm/modern_range_int/dist/modern_range_int.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 210239,
+  "sha256": "6247b5dac35a2334a4bc2750109ca608e78ac1235881b79aebf3925cebc597a1",
+  "observed": "QUAL:modern_range_int:012",
+  "messages": [
+    [
+      "log",
+      "QUAL:modern_range_int:012"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

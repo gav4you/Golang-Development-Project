@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "channel",
+  "want": "QUAL:channel:42,false",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/channel/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1285836,
+  "sha256": "db1c87e3647fc53c04a27d27ed69afdaec789d31a7c7428113bb15228391e70e",
+  "observed": "QUAL:channel:42,false",
+  "messages": [
+    [
+      "log",
+      "QUAL:channel:42,false"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

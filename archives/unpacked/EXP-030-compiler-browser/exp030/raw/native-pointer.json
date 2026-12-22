@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "pointer",
+  "want": "QUAL:pointer:9,9",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:pointer:9,9\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:pointer:9,9",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

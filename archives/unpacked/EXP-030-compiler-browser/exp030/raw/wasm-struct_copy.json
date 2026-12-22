@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "struct_copy",
+  "want": "QUAL:struct_copy:1,9",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/struct_copy/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2525479,
+  "sha256": "5de4e4aad945a0b212a91f569c7adef0712c107352456be1fc44bdc49f6d0307",
+  "observed": "QUAL:struct_copy:1,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:struct_copy:1,9"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "json",
+  "want": "QUAL:json:{\"n\":7}",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/json/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:08+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/json/ts/@goscript/example.com/qualification/json/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/json/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/json/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/json/out.js  653.8kb\n\n\u26a1 Done in 80ms\n"
+    }
+  ],
+  "bytes": 669463,
+  "sha256": "19563bebe112ba4345f9e9a75b90e7f8d422dfbec5b1e5490540e845439fb7fc",
+  "observed": "QUAL:json:{\"n\":7}",
+  "messages": [
+    [
+      "log",
+      "QUAL:json:"
+    ],
+    [
+      "log",
+      "{\"n\":7}"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

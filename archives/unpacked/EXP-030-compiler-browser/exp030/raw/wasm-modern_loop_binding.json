@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "modern_loop_binding",
+  "want": "QUAL:modern_loop_binding:012",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/modern_loop_binding/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2505671,
+  "sha256": "86890f4cc169ec86273a0d1310335fe21f9d53445ffa8ee624867feec0461c54",
+  "observed": "QUAL:modern_loop_binding:012",
+  "messages": [
+    [
+      "log",
+      "QUAL:modern_loop_binding:012"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

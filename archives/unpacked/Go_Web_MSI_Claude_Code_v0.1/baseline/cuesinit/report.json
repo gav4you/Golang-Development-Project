@@ -1,0 +1,34 @@
+{
+  "assets": {
+    "course.js": {
+      "decoded": 7622,
+      "gzip": 4149,
+      "sha256": "d742b400f86e9ce6faaaad3a97c95db25d82c00a96e8c34c43b89964cc95d48d",
+      "why": "course.Open + eager initialization + Play binding"
+    },
+    "course/1/index.html": {
+      "decoded": 203,
+      "gzip": 171,
+      "sha256": "cb6c9ecaf93b45b1bc9e8c0e23308c903924e19fae903e3f1be1bac25e5e5809",
+      "why": "direct course navigation"
+    }
+  },
+  "blockers": [
+    "example.org/div13/hook/h.go:5 init()"
+  ],
+  "candidate": [
+    "example.org/div13/hook",
+    "example.org/div13/player"
+  ],
+  "gzipComparison": {
+    "bundleJS": 4149
+  },
+  "mode": "auto",
+  "order": [
+    "example.org/div13/registry",
+    "example.org/div13/hook",
+    "example.org/div13/player",
+    "example.org/div13/course"
+  ],
+  "split": false
+}

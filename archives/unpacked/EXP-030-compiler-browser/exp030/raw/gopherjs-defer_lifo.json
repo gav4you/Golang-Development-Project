@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "defer_lifo",
+  "want": "QUAL:defer_lifo:321",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/defer_lifo/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1266474,
+  "sha256": "c2681a08b07f479fd4bf31c4e7e5ad310ddcff17ac2fe81b9c4399ebaa3fe376",
+  "observed": "QUAL:defer_lifo:321",
+  "messages": [
+    [
+      "log",
+      "QUAL:defer_lifo:321"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

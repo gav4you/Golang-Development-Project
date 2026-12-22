@@ -1,0 +1,9 @@
+Go: Unknown option: version
+/usr/bin/chromium: 9: [: 5225701376: unexpected operator
+/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found
+node: bad option: --no-expose-wasm
+Python 3.12.16
+v24.24.0
+Linux 6.18.64 x86_64
+216e27a8b8fc6db0a668298168d84fa59bb10909a80c023a650984e4d80407f9  ../runD/builder
+344934bdef5799423454930ed32b2e0d4f2d95d41c464b6be0241aef9d053ea3  build.go
