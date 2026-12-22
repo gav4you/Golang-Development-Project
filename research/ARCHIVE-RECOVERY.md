@@ -33,3 +33,5 @@ Recorded checksums extracted from archived research logs. These are expected has
 | Division_13_002O_Callback_Probe.zip | `74fa7f7d44c5b18eae173087c3306d148ec8ebf18e2fb088de78d5430fedb84d` | charter-and-experiment-log.txt | Missing binary |
 
 Recovery: locate original archive, inspect contents for secrets and licensing, compute SHA-256 and compare before uploading. Retain mismatches separately; do not fabricate missing files.
+
+Update, 22 December 2026: the archives listed above were recovered; see [../archives/README.md](../archives/README.md) for published copies and checksums.
