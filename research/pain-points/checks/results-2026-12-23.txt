@@ -1,0 +1,109 @@
+23 December 2026, linux/amd64, go1.27.5, Node v22.24.0, CLDR 48.0 in Node
+
+$ go test -v ./...
+    address_test.go:35: caught true  10.0.0.1         10.0.0.0/8, private use
+    address_test.go:35: caught true  127.0.0.1        127.0.0.0/8, loopback
+    address_test.go:35: caught true  169.254.169.254  169.254.0.0/16, link local
+    address_test.go:35: caught true  fd00::1          fc00::/7, unique local
+    address_test.go:35: caught false 0.1.2.3          0.0.0.0/8, this network
+    address_test.go:35: caught false 100.64.0.1       100.64.0.0/10, shared address space
+    address_test.go:35: caught false 192.0.0.1        192.0.0.0/24, protocol assignments
+    address_test.go:35: caught false 198.18.0.1       198.18.0.0/15, benchmarking
+    address_test.go:35: caught false 240.0.0.1        240.0.0.0/4, reserved
+    address_test.go:35: caught false 64:ff9b:1::1     64:ff9b:1::/48, translation
+--- PASS: TestInternalAddressesThatLookPublic
+    html_test.go:17: sent "<h1>Hello</h1><p>", then: template: page:1:24: executing "page" at <.Autor>: can't evaluate field Autor in type struct { Title string; Author string }
+--- PASS: TestTemplateFailsHalfway
+    html_test.go:32: read <a href="/" class="b">x</a>, wrote <html><head></head><body><a class="b" href="/">x</a></body></html>
+--- PASS: TestParserReordersAttributes
+    javascript_test.go:45: length of a thumbs-up        JavaScript 2                      Go 4
+    javascript_test.go:45: -2.5 rounded                 JavaScript -2                     Go -3
+    javascript_test.go:45: 0.125 with two decimals      JavaScript 0.13                   Go 0.12
+    javascript_test.go:45: 123456789 in JSON, as text   JavaScript 123456789              Go 1.23456789e+08
+    javascript_test.go:45: an empty text as a number    JavaScript 0                      Go strconv.ParseFloat: parsing "": invalid syntax
+    javascript_test.go:45: 30 February 2026             JavaScript 2026-03-02             Go parsing time "2026-02-30": day out of range
+    javascript_test.go:45: straße in capitals           JavaScript STRASSE                Go STRAßE
+    javascript_test.go:45: ～ and 👍 sorted               JavaScript 👍 ～                    Go ～ 👍
+    javascript_test.go:45: a byte-order mark trimmed    JavaScript true                   Go false
+    javascript_test.go:45: a word after an @            JavaScript go                     Go error parsing regexp: invalid named capture: `(?<=@)\w+`
+    javascript_test.go:45: JSON read and written again  JavaScript {"zeta":1,"alpha":2}   Go {"alpha":2,"zeta":1}
+    javascript_test.go:45: half an emoji in JSON        JavaScript "\ud83d"               Go "�"
+--- PASS: TestJavaScriptAndGoDisagree
+    javascript_test.go:102: jsontext: invalid surrogate pair `\ud83d"` in string after offset 1
+--- PASS: TestNewJSONRefusesHalfAnEmoji
+    picture_test.go:33: white was saved as [255 255 255], Go reads [235 235 235]
+    picture_test.go:33: red   was saved as [200 30 60], Go reads [190 40 67]
+    picture_test.go:33: dark  was saved as [16 16 16], Go reads [30 30 30]
+--- PASS: TestWebPColours
+    plural_test.go:13: x/text has the tables of CLDR 32
+    plural_test.go:16: es: many=false other=true
+    plural_test.go:16: fr: many=false other=true
+    plural_test.go:16: it: many=false other=true
+    plural_test.go:16: pt: many=false other=true
+--- PASS: TestPluralsAreFrom2017
+    request_test.go:46: never sent: Post "http://127.0.0.1": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+    request_test.go:47: received:   Post "http://127.0.0.1": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+    request_test.go:55: net/http/httptrace, connected: never sent false, received true
+--- PASS: TestTimeoutDoesNotSayWhetherItWasSent
+    request_test.go:76: one call to Post, 5 payments taken; POST http://127.0.0.1 giving up after 5 attempt(s): Post "http://127.0.0.1": EOF
+--- PASS: TestRetryLibraryPaysAgain
+    request_test.go:101: status 403; reads and closes of the body after Do returned: 1
+--- PASS: TestBodyIsUsedAfterDoReturns
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/checks
+
+$ cd browser
+$ node sizes.js out/go1.27.5
+out/go1.27.5
+KiB               plain   brotli
+button.js           0.2      0.1
+button.wasm      1930.7    435.2
+empty.wasm       1812.3    413.5
+fmt.wasm         2392.2    527.7
+http.wasm        9987.2   1999.9
+json.wasm        4286.0    876.5
+panic.wasm       1930.3    436.7
+regexp.wasm      2538.4    553.1
+template.wasm    7477.7   1385.4
+url.wasm         2748.5    592.8
+wasm_exec.js       16.6      3.7
+
+$ node sizes.js out/go1.26.5
+out/go1.26.5
+KiB               plain   brotli
+button.js           0.2      0.1
+button.wasm      1880.1    431.7
+empty.wasm       1758.2    408.3
+fmt.wasm         2527.2    552.3
+http.wasm        9851.5   1922.4
+json.wasm        3177.8    668.4
+panic.wasm       1879.7    432.4
+regexp.wasm      2497.2    550.9
+template.wasm    6302.5   1185.2
+url.wasm         2746.1    593.2
+wasm_exec.js       16.6      3.7
+
+$ node sizes.js out/go1.27.5-nojsonv2
+out/go1.27.5-nojsonv2
+KiB               plain   brotli
+button.js           0.2      0.1
+button.wasm      1930.7    434.7
+empty.wasm       1812.3    413.0
+fmt.wasm         2392.3    527.8
+http.wasm        9987.2   1995.5
+json.wasm        3035.6    644.3
+panic.wasm       1930.3    435.5
+regexp.wasm      2538.5    551.0
+template.wasm    6367.7   1192.6
+url.wasm         2748.5    592.5
+wasm_exec.js       16.6      3.7
+
+$ node browser.js out/go1.27.5
+Chromium 159.0.8154.112, out/go1.27.5, middle of 7 visits
+this computer, javascript: button after 14 ms (12 13 13 14 14 15 36), 0.5 KiB downloaded
+this computer, go: button after 54 ms (50 52 54 54 55 59 61), 439.6 KiB downloaded
+simulated phone, javascript: button after 369 ms (362 363 369 369 370 374 375), 0.5 KiB downloaded
+simulated phone, go: button after 1086 ms (1071 1072 1085 1086 1088 1090 1111), 439.6 KiB downloaded
+good(): works
+bad(): undefined
+good(): error: Go program has already exited
