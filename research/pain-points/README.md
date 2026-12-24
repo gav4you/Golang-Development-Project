@@ -128,6 +128,21 @@ Each has a [check](checks/README.md).
 - **Request bodies.** Go's client may still be reading a request's body after `Do` has returned. The documentation says so, and a program that uses the body again too early has a data race.
 - **HTML attributes.** `golang.org/x/net/html` writes a link's attributes in another order than it read them.
 
+## What rebuilding Postiz in Go ran into
+
+[Postiz](https://github.com/gitroomhq/postiz-app) is an open-source scheduler for social media posts, written in TypeScript. We're rebuilding it in Go. The figures are from that project's own notes, on Go 1.26.5.
+
+| Pain point | What happened |
+|---|---|
+| 1. Interactive web pages | A comment box is a 742 KiB download in Go and 2.5 KiB in JavaScript. On a processor slowed four times, its first comment appears after 434 ms, against 75. Go does better against heavy JavaScript: a prototype of the image editor started in 105 ms and the library it replaces in 274, though its download was larger (696 KiB against 576). |
+| 2. Tailwind | React's build made the stylesheet, so a class used only in a Go template had no style. A test now looks for such classes. |
+| 3. Pictures | Go can't write WebP, so a WebP picture that has to be made smaller goes out as JPEG or PNG. The wrong WebP colours had to be corrected in the app's own code. |
+| 4. Failed requests | Two scheduled posts were lost. The connection had failed, and nothing told the program that trying again was safe. |
+| 5. JavaScript and Go | It took 4,500 lines of Go to check input with the same messages as the original. Go's maps gave those messages in a random order and sorted the keys of JSON answers. |
+| 7. Tests | The whole suite takes 23 minutes with the race detector. For 70 tests, one shared database server instead of one each cut 9 min 13 s to 1 min 23 s. |
+
+It also met a problem that isn't in the ranking: time zones. Go, the server's system and the browser each have their own copy of the world's time zone rules. Where the copies differ, a post is shown an hour off for part of the year.
+
 ## The report of 18 December
 
 [That report](Go_Pain_Points_Research.extracted.txt) describes 31 situations and what to test in each. It ranks none of them and says nothing about Tailwind. Its scenarios that go with this page:
