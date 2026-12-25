@@ -1,0 +1,83 @@
+# Tests of the project in go-web-platform. GitHub only reads workflows from
+# here, so this file is the one part of that project outside its folder.
+name: Go Web Platform
+
+on:
+  pull_request:
+    paths: [go-web-platform/**, .github/workflows/go-web-platform.yml]
+  push:
+    branches: [main]
+    paths: [go-web-platform/**, .github/workflows/go-web-platform.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  go:
+    name: Go ${{ matrix.go }}, ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        go: [stable]
+        include:
+          - { os: ubuntu-latest, go: oldstable }
+    defaults:
+      run:
+        working-directory: go-web-platform/platform
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: ${{ matrix.go }}
+          cache: false # there is nothing to download
+      - run: go vet ./...
+      - run: go test -timeout 5m ./...
+
+  browser:
+    name: ${{ matrix.browser }}, ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, browser: chromium }
+          - { os: ubuntu-latest, browser: firefox }
+          - { os: ubuntu-latest, browser: webkit }
+          - { os: windows-latest, browser: chrome }
+          - { os: windows-latest, browser: msedge }
+          - { os: windows-latest, browser: firefox }
+          - { os: macos-latest, browser: webkit }
+    defaults:
+      run:
+        working-directory: go-web-platform/qa
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - name: Install the browser
+        if: ${{ !contains(fromJSON('["chrome", "msedge"]'), matrix.browser) }}
+        run: npx playwright install --with-deps ${{ matrix.browser }}
+      - run: node run.mjs --browser ${{ matrix.browser }} --out ${{ runner.temp }}/qa
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: ${{ matrix.browser }}-${{ matrix.os }}
+          path: |
+            ${{ runner.temp }}/qa/*.json
+            ${{ runner.temp }}/qa/traces
+            !${{ runner.temp }}/qa/sites
