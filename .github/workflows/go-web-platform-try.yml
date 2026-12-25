@@ -1,17 +1,18 @@
-# An experiment, not part of the tests: how reliable are the video formats on a
-# Mac? This file goes away once the answer is known.
+# Experiments, not part of the tests. This file goes away once the answers are
+# known: can the checks also run in the iPhone Simulator and in an emulated
+# Android phone?
 name: Go Web Platform, try
 
 on:
   push:
     branches: [claude/project-thread-p3truf]
-    paths: [go-web-platform/qa/formats.mjs, .github/workflows/go-web-platform-try.yml]
+    paths: [go-web-platform/qa/try-*.mjs, .github/workflows/go-web-platform-try.yml]
 
 permissions:
   contents: read
 
 jobs:
-  formats:
+  iphone:
     runs-on: macos-latest
     timeout-minutes: 20
     defaults:
@@ -19,13 +20,47 @@ jobs:
         working-directory: go-web-platform/qa
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
       - uses: actions/setup-node@v7
         with:
           node-version: 24
       - run: npm ci --ignore-scripts
-      - run: npx playwright install webkit
       - run: sudo safaridriver --enable
-      - run: node formats.mjs --browser webkit --rounds 15
-      - run: node formats.mjs --browser safari --rounds 15
-      - run: node formats.mjs --browser webkit --rounds 10 --windows 4
-      - run: node formats.mjs --browser webkit --rounds 10 --windows 8
+      - run: go run ./cmd/goweb export --base /repo/ --out ./out/repo
+        working-directory: go-web-platform/platform
+      - run: node try-iphone.mjs
+
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: go-web-platform/qa
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: go run ./cmd/goweb export --base /repo/ --out ./out/repo
+        working-directory: go-web-platform/platform
+      - name: Start an Android phone
+        run: |
+          ls -l /dev/kvm; sudo chmod 666 /dev/kvm
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          sdkmanager --list 2>/dev/null | grep -E "system-images;android-3[5-9].*google_apis.*x86_64" || true
+          (yes || true) | sdkmanager --install emulator platform-tools "system-images;android-35;google_apis;x86_64" > /dev/null
+          echo no | avdmanager create avd -n phone -k "system-images;android-35;google_apis;x86_64" -d pixel_7
+          nohup emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 -cores 4 > "$RUNNER_TEMP/emulator.txt" 2>&1 &
+          time timeout 300 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 1; done'
+      - run: node try-android.mjs
+      - run: tail -30 "$RUNNER_TEMP/emulator.txt"
+        if: always()
