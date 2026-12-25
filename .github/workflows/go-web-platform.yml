@@ -9,13 +9,18 @@ on:
     branches: [main]
     paths: [go-web-platform/**, .github/workflows/go-web-platform.yml]
   workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the demo on GitHub Pages
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   go:
@@ -88,3 +93,91 @@ jobs:
             ${{ runner.temp }}/qa/*.json
             ${{ runner.temp }}/qa/traces
             !${{ runner.temp }}/qa/sites
+
+  pages:
+    name: Files for GitHub Pages
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Export the demo
+        working-directory: go-web-platform/platform
+        # GitHub Pages serves a repository below its name. Other projects of the
+        # repository may get a folder there, too. The 404 page has to be on top.
+        run: |
+          go run ./cmd/goweb export --base "/$REPOSITORY/go-web-platform/" --out "$RUNNER_TEMP/demo"
+          mkdir "$RUNNER_TEMP/pages"
+          cp -r "$RUNNER_TEMP/demo" "$RUNNER_TEMP/pages/go-web-platform"
+          cp "$RUNNER_TEMP/demo/404.html" "$RUNNER_TEMP/pages/"
+        env:
+          REPOSITORY: ${{ github.event.repository.name }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/pages
+      - name: Check these files with a server like GitHub's
+        working-directory: go-web-platform/qa
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+          node live.mjs --dir "$RUNNER_TEMP/pages" --manifest "$RUNNER_TEMP/demo.manifest.json" --out "$RUNNER_TEMP/live"
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: pages-check
+          path: |
+            ${{ runner.temp }}/demo.manifest.json
+            ${{ runner.temp }}/live/*.json
+            ${{ runner.temp }}/live/traces
+
+  # Nothing is published unless someone starts this workflow by hand on main and
+  # ticks "Publish". All tests have to pass first.
+  publish:
+    name: Publish the demo
+    if: ${{ inputs.publish && github.ref == 'refs/heads/main' }}
+    needs: [go, browser, pages]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}go-web-platform/
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v8
+        with:
+          name: pages-check
+          path: ${{ runner.temp }}/check
+      - name: Check the public address
+        working-directory: go-web-platform/qa
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+          node live.mjs --url "$ADDRESS" --manifest "$RUNNER_TEMP/check/demo.manifest.json" --out "$RUNNER_TEMP/live"
+        env:
+          ADDRESS: ${{ steps.deploy.outputs.page_url }}
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: public-address
+          path: |
+            ${{ runner.temp }}/live/*.json
+            ${{ runner.temp }}/live/traces
