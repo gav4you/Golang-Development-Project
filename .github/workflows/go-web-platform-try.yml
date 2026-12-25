@@ -42,8 +42,10 @@ jobs:
         if: matrix.what == 'iphone'
       - run: node run.mjs --browser iphone --only static,captions,fail-video,keyboard,mobile,play,rtl,scene,tabs,transcript
         if: always() && matrix.what == 'iphone'
-      - run: npx playwright install --with-deps webkit && node try-late.mjs --browser webkit
+      - run: npx playwright install --with-deps webkit && node try-late.mjs --browser webkit --only lesson
         if: matrix.what == 'webkit'
+      - run: for i in 1 2 3; do node run.mjs --browser webkit --only fail-video,captions,tabs || bad=1; done; exit ${bad:-0}
+        if: always() && matrix.what == 'webkit'
       - uses: actions/upload-artifact@v7
         if: always() && matrix.what == 'iphone'
         with:
