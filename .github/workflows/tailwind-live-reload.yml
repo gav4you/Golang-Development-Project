@@ -32,7 +32,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: gav4you/go-tailwind
-          ref: c365afa344a06fe2d45119fc2d23957934280940
+          ref: 41b94ac45b697d743e42ab059af744d1793b8b91
           path: tailwind-live-reload/go-tailwind
       - uses: actions/setup-go@v7
         with:

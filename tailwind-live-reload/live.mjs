@@ -197,6 +197,7 @@ await sleep(5000);
 asked = await question();
 console.log(`info  the app keeps its orders in a file next to its code: ${shop.count("ORDER")} more orders in 5 s after one form; the browser ${asked ? "asks: " + asked : "asks nothing"}`);
 if (process.env.SHOT) try { execSync(process.env.SHOT.replace("NAME", "shop")); } catch {}
+if (asked) await cmd("POST", "/alert/dismiss", {}).catch(() => {});
 await shop.stop();
 
 const visits = await new App("-visits", "visits.json").start();
