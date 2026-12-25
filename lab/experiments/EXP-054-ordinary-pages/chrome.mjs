@@ -21,6 +21,7 @@ export const chrome = async (path, ...more) => {
 	if (!path) throw Error("Chrome isn't installed where it usually is. Name it with -chrome");
 	const profile = mkdtempSync(join(tmpdir(), "EXP-054-"));
 	const process_ = spawn(path, ["--headless=new", "--no-sandbox", "--no-first-run", "--no-default-browser-check", "--no-proxy-server", "--window-size=1000,800", "--remote-debugging-port=0", "--user-data-dir=" + profile, ...more, "about:blank"], { stdio: "ignore" });
+	process.on("exit", () => process_.kill()); // also when this program fails
 	const file = join(profile, "DevToolsActivePort");
 	let port, address;
 	for (let i = 0; !address; i++) {
