@@ -1,0 +1,31 @@
+# An experiment, not part of the tests: how reliable are the video formats on a
+# Mac? This file goes away once the answer is known.
+name: Go Web Platform, try
+
+on:
+  push:
+    branches: [claude/project-thread-p3truf]
+    paths: [go-web-platform/qa/formats.mjs, .github/workflows/go-web-platform-try.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  formats:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: go-web-platform/qa
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install webkit
+      - run: sudo safaridriver --enable
+      - run: node formats.mjs --browser webkit --rounds 15
+      - run: node formats.mjs --browser safari --rounds 15
+      - run: node formats.mjs --browser webkit --rounds 10 --windows 4
+      - run: node formats.mjs --browser webkit --rounds 10 --windows 8
