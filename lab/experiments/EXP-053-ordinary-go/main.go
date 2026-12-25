@@ -256,8 +256,12 @@ func detail(out *strings.Builder, t *test, all bool) {
 	if t.detail != "" {
 		fmt.Fprintf(out, "               %s\n", t.detail)
 	}
-	if all || t.result == crashed {
-		for _, r := range t.refused {
+	for _, r := range t.refused {
+		if t.result == crashed {
+			// Go's words for a crash depend on the computer: with too little room on the stack, Windows
+			// stops the translator before it can say what was wrong.
+			fmt.Fprintf(out, "~              %s\n", r)
+		} else if all {
 			fmt.Fprintf(out, "               %s\n", r)
 		}
 	}
