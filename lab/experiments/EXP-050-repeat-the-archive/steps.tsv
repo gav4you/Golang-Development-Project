@@ -1,0 +1,92 @@
+kit	folder	kind	command
+EXP-007-frame-lifetime	.	again	node probe.mjs > $out/results.json && cmp results.json $out/results.json
+EXP-008-graphics-load	.	again	columns frames.csv > $out/old && sh run.sh && columns frames.csv > $out/new && cmp $out/old $out/new
+EXP-009-zero-gap-review	exp009	again	unpack Go_Web_Lab_Kit_v0.2 ../lab && unpack EXP-007-frame-lifetime ../exp007 && unpack EXP-008-graphics-load ../exp008 && python3 check.py && columns */frames-*.csv > $out/old && node api/api.test.mjs && node api/extra.test.mjs && for test in graphics fold angles holdout; do sh $test/run.sh; done && columns */frames-*.csv > $out/new && cmp $out/old $out/new && python3 summarize.py && python3 check.py && sh checks/recheck.sh
+EXP-010-worker-ownership	exp010	again	node test.mjs > $out/results.json && cmp results.json $out/results.json
+EXP-011-mesh-replica	exp011	again	node run.mjs > $out/results.json && cmp results.json $out/results.json && node fuzz.mjs > $out/fuzz.json && cmp fuzz.json $out/fuzz.json
+EXP-012-8K-sync-controls	exp012	again	sh replay.sh
+EXP-013-export-order	exp013	again	sh verify.sh
+EXP-013-export-order	exp013	go	GOTOOLCHAIN=local GOPROXY=off GO111MODULE=off go test manifest_test.go
+EXP-014-RTL-request-IDs	exp014	again	sha256sum -c SHA256SUMS && node collect.mjs > $out/ids.json && cmp ids.json $out/ids.json && /usr/bin/python3 outside.py > $out/outside.json && cmp outside.json $out/outside.json && /usr/bin/python3 measure.py $out/ids.json > $out/results.json && python3 -c 'import json, sys; a, b = (json.load(open(f)) for f in sys.argv[1:]); strip = lambda d: [{k: [v[0], v[2]] if k.isdigit() else v for k, v in r.items()} for r in d["observations"]]; assert a["summary"] == b["summary"] and strip(a) == strip(b)' results.json $out/results.json
+EXP-015-worker-recovery	exp015	again	python3 verify.py && node run.mjs > $out/replay.json && inorder $out/replay.json && python3 verify.py $out/replay.json
+EXP-016-ordered-writes	exp016	again	sed -i "s/3\.55\.0/$(python3 -c 'import sqlite3; print(sqlite3.sqlite_version)')/" trial[123].json && sed -i '/trial[123]/d' SHA256SUMS && sh verify.sh
+EXP-017-mesh-layout	exp017	again	sh replay.sh
+EXP-018-integer-rounding	exp018	again	sh verify.sh
+EXP-018-integer-rounding	exp018	go	python3 qualify.py
+EXP-019-simultaneous-load	exp019	saved	sh verify.sh
+EXP-019-simultaneous-load	exp019	load	unpack Go_Web_Lab_Kit_v0.2 $out/lab && cp $out/lab/synthetic-8k30.mp4 . && sh run.sh $out/new && python3 /lab/load.py EXP-019 $out/new/summary.csv
+EXP-020-release-consistency	exp020	again	node verify.mjs && node run.mjs > $out/results.json && cmp results.json $out/results.json && node run.mjs --http > $out/http.json && cmp http.json $out/http.json && node run.mjs --check > $out/checked.json && cmp checked.json $out/checked.json
+EXP-021-source-maps	exp021	again	python3 verify.py
+EXP-022-mesh-repair	exp022	again	python3 verify.py && node controls.mjs > $out/controls.json && cmp controls.json $out/controls.json && node run.mjs > $out/replay.json && python3 verify.py $out/replay.json
+EXP-023-response-budget	exp023	again	node api.test.mjs && node extra.test.mjs && node stress.mjs > $out/stress.json && cmp stress.json $out/stress.json && node measure.mjs > $out/replay.json && cmp trial1.json $out/replay.json && python3 verify.py $out/replay.json && python3 verify.py
+EXP-024-caption-joins	exp024	again	sh replay.sh
+EXP-025-write-capture	exp025	again	sh replay.sh
+EXP-026-static-rollback	.	again	sh replay.sh /kits/Go_Web_Lab_Kit_v0.2.zip
+EXP-027-string-boundaries	.	again	sh replay.sh
+EXP-028-procedural-grid	.	again	sh replay.sh
+EXP-029-grid-load	.	saved	sh verify.sh
+EXP-029-grid-load	.	load	unpack Go_Web_Lab_Kit_v0.2 $out/lab && cp $out/lab/synthetic-8k30.mp4 . && python3 pixels.py > $out/pixels.json && cmp pixels.json $out/pixels.json && sh run.sh $out/new && sh reverse.sh $out/reverse && python3 /lab/load.py EXP-029 $out/new/summary.csv $out/reverse/summary.csv
+EXP-030-compiler-browser	exp030	saved	python verify.py . && python hold.py hold
+EXP-030-compiler-browser	exp030	net	chromium && sh install.sh && sh replay.sh $out/fresh
+EXP-031-response-ownership	exp031	again	sh replay.sh
+EXP-032-module-identity	exp032	again	sh replay.sh
+EXP-033-marker-order	exp033	again	sh replay.sh
+EXP-034-source-map-composition	exp034	again	sh replay.sh
+EXP-035-decoded-JSON	exp035	again	sh replay.sh
+EXP-036-caption-placement	exp036	again	sh replay.sh
+EXP-037-warm-resolution	exp037	again	sh replay.sh
+EXP-038-grid-picking	exp038	again	sh replay.sh
+EXP-039-verified-response-slots	exp039	again	sh replay.sh
+EXP-040-grid-heights	exp040	again	sh replay.sh $out/replay
+EXP-041-HLS-switches	exp041	again	sh replay.sh $out/replay
+EXP-042-Demux-Clocks	exp042	again	sh replay.sh $out/replay
+EXP-043-AAC-Entry	exp043	again	sh replay.sh $out/replay
+EXP-044-Float-Writes	exp044	again	sh replay.sh $out/replay
+EXP-045-Proxy-Play	exp045	again	sh replay.sh
+EXP-046-Shared-Reads	exp046	again	sh replay.sh
+EXP-047-Breakpoints	exp047	again	sh replay.sh
+EXP-048-Byte-Callbacks	exp048	again	sh replay.sh $out/replay
+EXP-049-Caption-Pixels	exp049	again	sh replay.sh $out/replay
+Go_Web_Lab_Kit_v0.2	.	again	node api.test.mjs && python3 scene.py > $out/scene.json && cmp scene.json $out/scene.json && ffmpeg -v error -threads 3 -i synthetic-8k30.mp4 -f framemd5 $out/frames.md5 && cmp frames.md5 $out/frames.md5
+Go_Web_Lab_Kit_v0.2	.	go	python3 native.py
+Go_JS_Compatibility_v0.1	jbc	net	chromium && sh run.sh && diff -r baseline results && ! python3 compare.py --strict > $out/strict
+Go_Web_MSI_Claude_Code_v0.1	Go-Web-v0.1	go	go run smoke.go
+Division_13_Delivery_Lab_v0.1	.	again	node --experimental-vm-modules experiment.mjs && cmp baseline.json results.json
+Division_13_001B_Catalog_Growth	.	again	node --experimental-vm-modules growth.mjs && cmp observed.json results.json
+Division_13_002_Go_Initialization	d13-002	go	sh build.sh $out/build && sh verify.sh $out/build
+Division_13_002_Go_Initialization	d13-002	net	chromium && sh build.sh $out/build && python3 trace.py $out/build $out/traces && python3 summarize.py $out/traces
+Division_13_002CD_Initialization_Order	D13-002CD	again	sh replay.sh
+Division_13_002CD_Initialization_Order	D13-002CD	go	! sh reference.sh $out/native && grep -q '^Course 1 base|shared|setM|setZ$' $out/native/barrier/native.txt
+Division_13_002CD_Initialization_Order	D13-002CD	net	chromium && python3 trace.py evidence/build $out/traces
+Division_13_002E_Action_Identity	D13-002E	again	sh replay.sh
+Division_13_002E_Action_Identity	D13-002E	go	! sh reference.sh $out/native && grep -q '^Course 1 base|shared|setM|setZ$' $out/native/barrier/native.txt
+Division_13_002F_Startup_Order	D13-002F	again	sh replay.sh
+Division_13_002F_Startup_Order	D13-002F	go	sh reference.sh $out/reference
+Division_13_002G_Player_Function	D13-002G	again	sh replay.sh
+Division_13_002G_Player_Function	D13-002G	go	sh build.sh $out/native
+Division_13_002H_Callbacks	D13-002H	again	sh replay.sh
+Division_13_002H_Callbacks	D13-002H	go	sh native.sh $out/native
+Division_13_002I_Course_Switch	D13-002I	again	sh replay.sh $out/replay
+Division_13_002I_Course_Switch	D13-002I	go	sh build.sh $out/native 10000 1
+Division_13_002J_Navigation	D13-002J	again	sh replay.sh $out/replay
+Division_13_002J_Navigation	D13-002J	go	sh build.sh $out/native 10000 1
+Division_13_002K_Source_Binding	D13-002K	again	repin && sh replay.sh $out/replay
+Division_13_002K_Source_Binding	D13-002K	go	repin && sh build.sh $out/native 10000 1 1 $(date +%s)
+Division_13_002L_Startup_Roots	D13-002L	again	repin && sh replay.sh $out/replay
+Division_13_002L_Startup_Roots	D13-002L	go	repin && sh build.sh $out/native 10000 1
+Division_13_002M_Entry_Integrity	D13-002M	again	repin && sh replay.sh $out/replay
+Division_13_002M_Entry_Integrity	D13-002M	go	repin && sh build.sh $out/native 10000 1
+Division_13_002N_Startup_Profiles	D13-002N	again	sh replay.sh $out/replay
+Division_13_002N_Startup_Profiles	D13-002N	go	repin && sh build.sh $out/native exact routes.txt
+Division_13_002O_Callback_Probe	D13-002O	again	sh replay.sh $out/replay
+Division_13_002O_Callback_Probe	D13-002O	go	repin && sh build.sh $out/native exact n/routes.txt
+Division_13_003A_Cancel_Play	D13-003A	again	sh replay.sh
+Division_13_003A_Cancel_Play	D13-003A	go	sh reference.sh $out/reference
+Division_13_003B_Worker_Growth	D13-003B	again	sh replay.sh $out/replay
+Division_13_003B_Worker_Growth	D13-003B	go	sh build.sh $out/native 10000 plain
+Division_13_003C_Retry_Play	D13-003C	again	sh replay.sh
+Division_13_003C_Retry_Play	D13-003C	go	sh build.sh $out/native
+Division_13_004A_Shared_Runtime	D13-004A	again	sh replay.sh
+Division_13_004A_Shared_Runtime	D13-004A	go	sh build.sh $out/native 10000 1
+Division_13_004B_Course_Records	D13-004B	again	sh replay.sh $out/replay
+Division_13_004B_Course_Records	D13-004B	go	sh build.sh $out/native 10000 1 1 $(date +%s)

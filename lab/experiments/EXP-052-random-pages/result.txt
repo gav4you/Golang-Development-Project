@@ -1,0 +1,34 @@
+The smallest pages                          20daf8b                     d877678                     a400b52                     d8710c3
+append-pointer.go                           ANOTHER ANSWER              ANOTHER ANSWER              The same                    The same
+atoi-too-big.go                             ANOTHER ANSWER              ANOTHER ANSWER              The same                    The same
+copy-pointer.go                             ANOTHER ANSWER              ANOTHER ANSWER              The same                    The same
+go-append-itself.go                         Go is wrong                 Go is wrong                 Go is wrong                 Go is wrong
+json-cycle.go                               STOPS, and Go doesn't       STOPS, and Go doesn't       The same                    The same
+json-deep.go                                STOPS, and Go doesn't       STOPS, and Go doesn't       The same                    The same
+json-into-cycle.go                          ANOTHER ANSWER              ANOTHER ANSWER              The same                    The same
+json-nil-pointer.go                         STOPS, and Go doesn't       STOPS, and Go doesn't       The same                    The same
+json-recursive-list.go                      The translator crashes      The translator crashes      The same                    The same
+json-too-big.go                             ANOTHER ANSWER              ANOTHER ANSWER              The same                    The same
+json-twice.go                               ANOTHER ANSWER              ANOTHER ANSWER              The same                    The same
+json-two-types.go                           STOPS, and Go doesn't       STOPS, and Go doesn't       The same                    The same
+left-map.go                                 ANOTHER ANSWER              The same                    The same                    The same
+left-pointer.go                             ANOTHER ANSWER              The same                    The same                    The same
+left-replaced.go                            ANOTHER ANSWER              ANOTHER ANSWER              ANOTHER ANSWER              The same
+named-result.go                             ANOTHER ANSWER              The same                    The same                    The same
+new-map-length.go                           STOPS, and Go doesn't       STOPS, and Go doesn't       The same                    The same
+nil-address.go                              ANOTHER ANSWER              The same                    The same                    The same
+nil-method.go                               ANOTHER ANSWER              ANOTHER ANSWER              The same                    The same
+nil-range.go                                STOPS, and Go doesn't       STOPS, and Go doesn't       The same                    The same
+package-counter.go                          STOPS, and Go doesn't       STOPS, and Go doesn't       The same                    The same
+package-ok.go                               STOPS, and Go doesn't       STOPS, and Go doesn't       The same                    The same
+recursive-sum.go                            Refused                     Refused                     The same                    The same
+start-stops.go                              The same                    The same                    The same                    The same
+
+173 random pages                            20daf8b                     d877678                     a400b52                     d8710c3
+The same                                    130                         133                         173                         173
+Refused                                     1                           1                           0                           0
+Stops with a message                        3                           3                           0                           0
+Go is wrong                                 0                           0                           0                           0
+The translator crashes                      7                           7                           0                           0
+STOPS, and Go doesn't                       28                          25                          0                           0
+ANOTHER ANSWER                              4                           4                           0                           0
