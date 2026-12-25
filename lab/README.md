@@ -56,7 +56,7 @@ An experiment answers one question. It has ten steps:
 | 2. **Look it up.** Somebody may know already. Read the specification, the source and the earlier experiments | Go's specification has a rule. The source of Go's linker has another one |
 | 3. **Predict.** Write down what you expect and what would change your mind, before the first run | On 18 December the notebook had written down what each rule predicts, and that they disagree |
 | 4. **Build** the smallest test that can prove you wrong | Seven programs of a few lines each |
-| 5. **Compare** with something that you trust, and add a case that has to come out differently | Go itself |
+| 5. **Compare** with something that you trust, and add a case whose result you know | Go itself, and a page for which only one order is possible |
 | 6. **Try to break it**, with hard cases and with random ones | Five random programs with 200 packages each |
 | 7. **Repeat it** on other systems and with other versions | Linux, Windows and Mac, and five versions of Go |
 | 8. **Decide**: keep it, change it or drop it. Say what the test doesn't show | Go follows the linker's rule. Go Web gave another answer for 9 of 11 pages, and refuses them since its repair |
@@ -69,11 +69,20 @@ module, documentation, tests and licence. It starts with the smallest version th
 program. After that, every new ability is one change that brings three things: the comparison with
 what we trust, a list of what it refuses, and what it costs in bytes and time.
 
+**How a tool gets better.** Every project has a few numbers that say how good it is. For Go Web they are
+the wrong answers that we know, how much ordinary Go it refuses, how often a check fails, and the bytes
+and the time until the first click works. Every version is measured in the same test as the one before.
+A number may only get worse if the change says so, and why that's worth it.
+
 ## 3. Testing
 
 **What we trust.** Every project names something that it didn't make and that decides what is right.
 For Go Web it's Go itself: the same code runs in both, and the answers have to be equal. The
 [board](QUESTIONS.md#the-next-projects) names it for the other projects.
+
+**When something fails,** keep the output, and find the smallest program that still shows it. Then find
+the cause, repair it, and leave that program behind as a check. Look for others of the same kind, too:
+on the day on which EXP-051 found one mistake in Go Web, reading its code showed 25 more.
 
 **How sure we are.** Every record says how good its evidence is, and claims no more than that:
 
@@ -111,7 +120,7 @@ and then, such as a page in a browser, the lab asks for 300 before a release.
 
 | Rule | What taught us |
 |---|---|
-| 1. **Predict before the first run.** Afterwards, every result looks expected | On 18 December the notebook had two rules for the order in which Go starts packages, and wrote down what each predicts. So one run of Go could settle it a week later ([EXP-051](experiments/EXP-051-start-up-order)) |
+| 1. **Predict before the first run.** Afterwards, every result looks expected | On 18 December the notebook wrote down what two rules say about the order in which Go starts packages. A week later, one run of Go settled it ([EXP-051](experiments/EXP-051-start-up-order)) |
 | 2. **A model is not evidence** | The notebook had no Go that day. Two of its kits, D13-002D and D13-002E, were built on a model of the first rule, and Go follows the second one |
 | 3. **Every test needs a case that has to fail** | In EXP-033, a check of sound against picture passed all eight damaged clips, because both had the same damage |
 | 4. **Test with cases that you didn't build with**, hard ones and random ones | EXP-009: a repair without a flaw for one camera had flaws in 24 of 36 pictures from another. EXP-018: 20,000 random numbers found no mistake, and 1,720 chosen ones found 456 |
@@ -178,6 +187,8 @@ December 2026 and with [Division 13](../research/division-13/charter-and-experim
 - "Each research cycle starts from an unresolved decision", with a look at what exists, a search for
   a counterexample, and a test that could disprove the idea.
 - "A high score cannot override a failed required test."
+- The [evidence policy](../research/INDEX.md#evidence-policy). Original files stay as they are, and other
+  people's code is checked before we use it, and so is its licence.
 - Measurements, claims of others, proposals and failed attempts are kept apart, and corrections get
   a date instead of replacing the old text.
 

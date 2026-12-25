@@ -69,6 +69,9 @@ func records(repo fs.FS) ([]record, error) {
 	if err != nil {
 		return nil, err
 	}
+	if len(files) == 0 {
+		return nil, errors.New("there are no experiments here. Run this in the folder lab")
+	}
 	var all []record
 	for _, file := range files {
 		text, err := fs.ReadFile(repo, file)

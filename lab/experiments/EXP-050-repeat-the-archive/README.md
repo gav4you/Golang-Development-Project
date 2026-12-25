@@ -11,8 +11,8 @@
 | **Next** | Q-11 |
 
 The [archive](../../../archives/README.md) holds the experiments of 17 to 21 December 2026, EXP-007 to
-EXP-049 and Division 13. Each kit has its programs and its recorded results. Until now nobody had
-repeated them.
+EXP-049 and Division 13. Each kit has its programs and its recorded results. Nobody had repeated them
+since they were published.
 
 ## Prediction
 
@@ -43,8 +43,8 @@ All 91 steps ran, and 89 gave the recorded result. The other two measure speed.
 **Two findings don't hold**
 
 - **Start-up order.** D13-002D had a model of Go's specification instead of Go. For its third program it
-  predicted that the package `zeta` starts before `middle`, and D13-002E was built on that. Real Go starts `middle`
-  first. The two steps of the kind go expect that now, so they fail if Go ever changes its mind.
+  predicted that the package `zeta` starts before `middle`, and D13-002E was built on that. Real Go starts
+  `middle` first. The two steps of the kind go expect that now, so they fail if Go ever changes its mind.
 - **The faster grid.** EXP-029 draws a landscape with or without a list of its triangles. Without the
   list it was faster in 6 of 6 rounds, so it was recommended for the tests in a browser. Three new runs
   gave 3, 2 and 5 of 6. The rounds differ more from each other than the two ways do. That both give the
@@ -61,9 +61,10 @@ All 91 steps ran, and 89 gave the recorded result. The other two measure speed.
 - **Five kits stopped at once**: D13-002K, L and M, and the Go parts of N and O. They compare a folder
   with one digest, and taking the private links out of the archive had changed two files in it. With
   the two original digests from [EDITS.csv](../../../archives/EDITS.csv), the expected one comes out
-  exactly, so nothing else is different. [helpers.sh](helpers.sh) corrects the copies, and the archive stays as it is.
-- **EXP-014 didn't name its Hebrew font.** With the one that Debian chooses, 924 widths of words differ by 1 or 2
-  pixels, and all of its conclusions are the same. The step compares everything but these widths.
+  exactly, so nothing else is different. [helpers.sh](helpers.sh) corrects the copies, and the archive
+  stays as it is.
+- **EXP-014 didn't name its Hebrew font.** With the one that Debian chooses, 924 widths of words differ by
+  1 or 2 pixels, and all of its conclusions are the same. The step compares everything but these widths.
 - **EXP-016 wrote down the version of SQLite**, 3.55.0. The container has 3.46.1, and everything else is equal.
 
 ## What this doesn't show
