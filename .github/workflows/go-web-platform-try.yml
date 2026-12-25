@@ -13,13 +13,16 @@ permissions:
 
 jobs:
   mac:
-    name: ${{ matrix.os }}
+    name: ${{ matrix.what }}, ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-26-intel, macos-latest]
+        include:
+          - { what: paint, os: macos-latest }
+          - { what: paint, os: macos-26-intel }
+          - { what: iphone, os: macos-latest }
     defaults:
       run:
         working-directory: go-web-platform/qa
@@ -36,21 +39,16 @@ jobs:
       - run: sudo safaridriver --enable
       - run: go run ./cmd/goweb export --base /repo/ --out ./out/repo
         working-directory: go-web-platform/platform
-      - name: Export the version whose page appeared at once
-        run: |
-          git fetch --depth=1 origin 2a961776565ad6012b34a5fd6f3fe026ba8384b3
-          git worktree add ../../old FETCH_HEAD
-          cd ../../old/go-web-platform/platform && go run ./cmd/goweb export --base /repo/ --out ./out/old
-      - run: node try-paint.mjs --browser safari --old ../../old/go-web-platform/platform/out/old
-        if: always()
+      - run: node try-paint.mjs --browser safari
+        if: matrix.what == 'paint'
       - run: npx playwright install webkit
-        if: always()
-      - run: node try-paint.mjs --browser webkit --old ../../old/go-web-platform/platform/out/old
-        if: always()
+        if: always() && matrix.what == 'paint'
+      - run: node try-paint.mjs --browser webkit
+        if: always() && matrix.what == 'paint'
       - run: node try-iphone.mjs
-        if: always()
+        if: matrix.what == 'iphone'
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: iphone-pictures-${{ matrix.os }}
+          name: ${{ matrix.what }}-${{ matrix.os }}
           path: ${{ runner.temp }}/*.png
