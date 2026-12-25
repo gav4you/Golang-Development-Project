@@ -4,11 +4,11 @@
 |---|---|
 | **Question** | If somebody breaks a small thing in Go Web, do its own tests notice? |
 | **Answer** | Mostly. They notice 764 of 899 small mistakes in the part that calculates, and 53 of 68 in the part that connects a page's code with the page. Of the others, 37 could make a page wrong, and nobody would notice. For 26 of these, the missing tests are here |
-| **Evidence** | Level 2: every mistake was put in and the tests ran, on Linux in Node.js and in Chromium |
+| **Evidence** | Level 2: every mistake was put in and the tests ran, in Node.js on Linux, Windows and Mac, and in Chromium on Linux |
 | **Decision** | Each place below that could be wrong gets a test. The others don't need one, because a page would still give the right answer |
 | **Repeat it** | `go run .` on Linux, Windows and Mac |
 | **Date** | 25 December 2026 |
-| **Next** | Q-19 |
+| **Next** | Tests for the 37 places, and then this again. It is on [Go Web's board](https://github.com/gav4you/go-web/blob/main/lab/QUESTIONS.md) |
 
 Go Web's tests compare 478,473 cases with Go, and use its demo in real browsers. That they pass only means
 something if they fail when something is broken.

@@ -4,11 +4,11 @@
 |---|---|
 | **Question** | Can a page made with Go Web do what ordinary websites do, and what happens to it where people really open it? |
 | **Answer** | Known test apps nearly all work. But of 42 small things that we suspected, 30 fail and 3 are refused when the page is built. Most of the 30 say nothing to the visitor |
-| **Evidence** | Level 2: every page ran in Chrome 159 on Linux, and the same page made by hand in JavaScript passed the same check |
+| **Evidence** | Level 2: every page ran in Chrome 159 on Linux, Windows and Mac, and the same page made by hand in JavaScript passed the same check |
 | **Decision** | Repair the mistakes first. Then give page code the address, more of each event, every kind of request, and the time |
 | **Repeat it** | `go run .` on Linux, Windows and Mac |
 | **Date** | 25 December 2026 |
-| **Next** | Q-14, Q-15, Q-16 |
+| **Next** | What pages still can't do, Firefox and Safari, and whether a page always says when it can't work. All of it is on [Go Web's board](https://github.com/gav4you/go-web/blob/main/lab/QUESTIONS.md) |
 
 Go Web's own checks use one website, its demo. It has a search, a video, captions, a 3D model and notes,
 and all of that works. This asks about the rest.
@@ -96,15 +96,15 @@ pages that read JSON. We didn't try Safari before 27, where the limit should be 
   program can see.
 - The other 23 patterns of the W3C. From reading them, two can't be made for the same reasons as above: a
   splitter that is moved with the mouse, and an endless feed.
-- How often websites need each of these. [The coverage page](../../COVERAGE.md) uses Chrome's own statistics
-  for that.
+- How often websites need each of these. [Go Web's coverage page](https://github.com/gav4you/go-web/blob/main/lab/COVERAGE.md)
+  uses Chrome's own statistics for that.
 
 ## What follows
 
 To ask another version of Go Web, another browser, or only some of the pages:
 
 ```sh
-go run . -goweb DIR            # DIR has the folder platform
+go run . -goweb DIR            # DIR has the folder platform, up to go-web's commit 396d59d
 go run . -chrome FILE
 go run . -only "3 times 2.50"
 ```

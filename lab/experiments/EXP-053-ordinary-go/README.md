@@ -4,11 +4,11 @@
 |---|---|
 | **Question** | How much ordinary Go does Go Web accept, and does all of that give the same results as Go? |
 | **Answer** | It accepts 223 of 1,054 of Go's own test programs, and about 6 of 100 functions of popular modules. Nearly all of that is right. The first run found three kinds of code that give another answer than Go, without a message. Two are repaired, and one is still open |
-| **Evidence** | Level 2: every program ran on Linux, with Go and with Go Web's JavaScript in Node.js |
+| **Evidence** | Level 3: programs that others wrote ran on Linux, Windows and Mac, with Go and with Go Web's JavaScript in Node.js |
 | **Decision** | Repair the last wrong answer first. After that, interfaces are the feature that opens the most Go code, then generic code and the missing standard functions |
 | **Repeat it** | `go run .` on Linux, Windows and Mac |
 | **Date** | 25 December 2026 |
-| **Next** | Q-03, Q-12, Q-13 |
+| **Next** | The features that are missing, modules that ask for an older Go, and the examples in Go's documentation. All of it is on [Go Web's board](https://github.com/gav4you/go-web/blob/main/lab/QUESTIONS.md) |
 
 Page code for Go Web is written in a part of Go. Its guide lists what is missing, but a list doesn't
 say how much that matters. So this asks programs that know nothing of Go Web.
