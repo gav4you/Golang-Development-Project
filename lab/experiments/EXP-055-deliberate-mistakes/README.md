@@ -105,5 +105,5 @@ To ask another version, such as a newer one in a folder of its own:
 
 ```sh
 go run . -goweb DIR                                  # DIR has the folder platform
-node --expose-internals web.mjs DIR,DIR2 3           # copies of it, with the folder qa, too
+node --expose-internals web.mjs DIR,DIR2 3           # clones of it, after "npm ci" in the folder qa
 ```

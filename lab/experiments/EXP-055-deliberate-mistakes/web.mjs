@@ -4,8 +4,9 @@
 //
 //	node --expose-internals web.mjs COPY,COPY 3 > web.txt
 //
-// Each COPY is a copy of the platform with its folders platform and qa, where npm ci has run in qa. The
-// copies work at the same time, and get changed. With 3, only every third mistake is tried.
+// Each COPY has the platform's folders platform and qa, is a Git repository or part of one, and npm ci has
+// run in its qa. The copies work at the same time, and get changed. With 3, only every third mistake is
+// tried.
 import { spawn } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
