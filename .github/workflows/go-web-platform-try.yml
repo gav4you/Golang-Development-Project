@@ -1,6 +1,6 @@
 # Experiments, not part of the tests. This file goes away once the answers are
-# known: do the checks also run in the iPhone Simulator? And what makes the
-# course page wait for 2 seconds on a Mac?
+# known: do the checks also run in the iPhone Simulator? And what does Safari do
+# when the data of a video comes late?
 name: Go Web Platform, try
 
 on:
@@ -15,13 +15,11 @@ jobs:
   mac:
     name: ${{ matrix.what }}, ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 40
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { what: paint, os: macos-latest }
-          - { what: paint, os: macos-26-intel }
           - { what: video, os: macos-latest }
           - { what: iphone, os: macos-latest }
     defaults:
@@ -40,18 +38,16 @@ jobs:
       - run: sudo safaridriver --enable
       - run: go run ./cmd/goweb export --base /repo/ --out ./out/repo
         working-directory: go-web-platform/platform
-      - run: node try-paint.mjs --browser safari
-        if: matrix.what == 'paint'
-      - run: npx playwright install webkit
-        if: always() && matrix.what == 'paint'
-      - run: node try-paint.mjs --browser webkit
-        if: always() && matrix.what == 'paint'
       - run: node try-video.mjs --browser safari
         if: matrix.what == 'video'
-      - run: node run.mjs --browser safari --only fail-video,captions,static,scene,rtl
+      - run: npx playwright install webkit
+        if: always() && matrix.what == 'video'
+      - run: node try-video.mjs --browser webkit
         if: always() && matrix.what == 'video'
       - run: node try-iphone.mjs
         if: matrix.what == 'iphone'
+      - run: node run.mjs --browser iphone --only static,captions,fail-video,keyboard,mobile,play,rtl,scene,tabs,transcript
+        if: always() && matrix.what == 'iphone'
       - uses: actions/upload-artifact@v7
         if: always()
         with:
