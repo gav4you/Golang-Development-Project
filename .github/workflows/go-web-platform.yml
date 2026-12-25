@@ -62,7 +62,8 @@ jobs:
           - { os: windows-latest, browser: msedge }
           - { os: windows-latest, browser: firefox }
           - { os: macos-26-intel, browser: webkit }
-          - { os: macos-26-intel, browser: safari }
+          # Safari's driver doesn't work on macos-26-intel. This has the same Safari.
+          - { os: macos-15-intel, browser: safari }
     defaults:
       run:
         working-directory: go-web-platform/qa
