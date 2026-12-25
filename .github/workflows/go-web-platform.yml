@@ -56,6 +56,7 @@ jobs:
           - { os: windows-latest, browser: msedge }
           - { os: windows-latest, browser: firefox }
           - { os: macos-latest, browser: webkit }
+          - { os: macos-latest, browser: safari }
     defaults:
       run:
         working-directory: go-web-platform/qa
@@ -70,8 +71,14 @@ jobs:
           node-version: 24
       - run: npm ci --ignore-scripts
       - name: Install the browser
-        if: ${{ !contains(fromJSON('["chrome", "msedge"]'), matrix.browser) }}
+        if: ${{ !contains(fromJSON('["chrome", "msedge", "safari"]'), matrix.browser) }}
         run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Install what Firefox draws 3D with
+        if: ${{ matrix.browser == 'firefox' && runner.os == 'Linux' }}
+        run: sudo apt-get install -y --no-install-recommends libegl1 libgl1-mesa-dri libgles2
+      - name: Let the driver control Safari
+        if: ${{ matrix.browser == 'safari' }}
+        run: sudo safaridriver --enable
       - run: node run.mjs --browser ${{ matrix.browser }} --out ${{ runner.temp }}/qa
       - uses: actions/upload-artifact@v7
         if: ${{ !cancelled() }}
