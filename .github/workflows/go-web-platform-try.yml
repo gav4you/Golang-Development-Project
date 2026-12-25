@@ -1,6 +1,6 @@
 # Experiments, not part of the tests. This file goes away once the answers are
 # known: can the checks also run in the iPhone Simulator and in an emulated
-# Android phone?
+# Android phone? And what makes the course page wait for 2 seconds on a Mac?
 name: Go Web Platform, try
 
 on:
@@ -12,9 +12,9 @@ permissions:
   contents: read
 
 jobs:
-  iphone:
+  mac:
     runs-on: macos-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     defaults:
       run:
         working-directory: go-web-platform/qa
@@ -31,11 +31,31 @@ jobs:
       - run: sudo safaridriver --enable
       - run: go run ./cmd/goweb export --base /repo/ --out ./out/repo
         working-directory: go-web-platform/platform
+      - name: Export the version whose page appeared at once
+        run: |
+          git fetch --depth=1 origin 2a961776565ad6012b34a5fd6f3fe026ba8384b3
+          git worktree add ../../old FETCH_HEAD
+          cd ../../old/go-web-platform/platform && go run ./cmd/goweb export --base /repo/ --out ./out/old
+      - run: npx playwright install webkit
+      - run: node try-paint.mjs --browser webkit --old ../../old/go-web-platform/platform/out/old
+      - run: node try-paint.mjs --browser safari --old ../../old/go-web-platform/platform/out/old
+        if: always()
       - run: node try-iphone.mjs
+        if: always()
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: iphone-pictures
+          path: ${{ runner.temp }}/*.png
 
   android:
+    name: Android ${{ matrix.api }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        api: ["35", "37.2"]
     defaults:
       run:
         working-directory: go-web-platform/qa
@@ -53,14 +73,23 @@ jobs:
         working-directory: go-web-platform/platform
       - name: Start an Android phone
         run: |
-          ls -l /dev/kvm; sudo chmod 666 /dev/kvm
+          sudo chmod 666 /dev/kvm
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
           echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
-          sdkmanager --list 2>/dev/null | grep -E "system-images;android-3[5-9].*google_apis.*x86_64" || true
-          (yes || true) | sdkmanager --install emulator platform-tools "system-images;android-35;google_apis;x86_64" > /dev/null
-          echo no | avdmanager create avd -n phone -k "system-images;android-35;google_apis;x86_64" -d pixel_7
+          image="system-images;android-${{ matrix.api }};google_apis;x86_64"
+          (yes || true) | sdkmanager --install emulator platform-tools "$image" > /dev/null
+          echo no | avdmanager create avd -n phone -k "$image" -d pixel_7
           nohup emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 -cores 4 > "$RUNNER_TEMP/emulator.txt" 2>&1 &
-          time timeout 300 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 1; done'
+          time timeout 240 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 1; done'
       - run: node try-android.mjs
-      - run: tail -30 "$RUNNER_TEMP/emulator.txt"
+      - if: always()
+        run: |
+          tail -30 "$RUNNER_TEMP/emulator.txt"
+          adb exec-out screencap -p > "$RUNNER_TEMP/screen.png"
+      - uses: actions/upload-artifact@v7
         if: always()
+        with:
+          name: android-${{ matrix.api }}
+          path: ${{ runner.temp }}/*.png
