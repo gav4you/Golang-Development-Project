@@ -8,7 +8,7 @@
 | **Decision** | Go Web refuses a page if two packages change the same thing when they start and neither imports the other |
 | **Repeat it** | `go run .` on Linux, Windows and Mac, every week |
 | **Date** | 25 December 2026 |
-| **Next** | Q-01, Q-03 |
+| **Next** | Random pages, and programs that people wrote. Both are on [Go Web's board](https://github.com/gav4you/go-web/blob/main/lab/QUESTIONS.md) |
 
 Before `main` begins, Go runs the start-up code of every package, such as its `init` functions. A
 package starts after the ones that it imports. When two packages don't need each other, something else
