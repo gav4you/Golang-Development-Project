@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Order</title>{{ .Styles }}</head>
+<body class="p-8 text-lg"><p id="message">{{ .Message }}</p><p>Orders so far: <b id="orders">{{ .Orders }}</b></p>
+<form method="post" action="/order"><input id="name" name="name" class="border"><button id="send" class="border px-2">Order</button></form></body>
+</html>

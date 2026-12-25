@@ -1,0 +1,57 @@
+# Tries the live reload of go-tailwind's package gotwdev in real browsers.
+name: Tailwind, live reload
+
+on:
+  push:
+    branches: [claude/project-thread-pfcvp3]
+    paths: [tailwind-live-reload/**, .github/workflows/tailwind-live-reload.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  browser:
+    name: ${{ matrix.browser }}, ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, browser: firefox }
+          - { os: ubuntu-latest, browser: chrome }
+          - { os: windows-latest, browser: firefox }
+          - { os: windows-latest, browser: edge }
+          - { os: macos-15-intel, browser: safari }
+    defaults:
+      run:
+        working-directory: tailwind-live-reload
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: gav4you/go-tailwind
+          ref: c365afa344a06fe2d45119fc2d23957934280940
+          path: tailwind-live-reload/go-tailwind
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: go mod tidy && go build -o ../live.exe .
+        working-directory: tailwind-live-reload/app
+      - name: Let the driver control Safari
+        if: ${{ matrix.browser == 'safari' }}
+        run: sudo safaridriver --enable
+      - run: node live.mjs ${{ matrix.browser }} ./live.exe
+        env:
+          SHOT: ${{ runner.os == 'macOS' && 'screencapture -x NAME.png' || '' }}
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() && runner.os == 'macOS' }}
+        with:
+          name: ${{ matrix.browser }}-${{ matrix.os }}
+          path: tailwind-live-reload/*.png
+          if-no-files-found: ignore
