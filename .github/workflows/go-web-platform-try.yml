@@ -37,8 +37,13 @@ jobs:
         if: always()
 
   mac:
-    runs-on: macos-26-intel
+    name: ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26-intel, macos-latest]
     defaults:
       run:
         working-directory: go-web-platform/qa
@@ -71,7 +76,7 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: iphone-pictures
+          name: iphone-pictures-${{ matrix.os }}
           path: ${{ runner.temp }}/*.png
 
   android:
