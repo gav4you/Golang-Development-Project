@@ -1,0 +1,137 @@
+# What each mistake would mean that no test notices, by hand. A line that starts with "Could be wrong" is a
+# place without a test. The others are fine as they are.
+$big 26: k>2&&!b -> false | Only the text of an error
+$big 28: 2 -> 3 | Only the text of an error
+$big 34: $panic("integer divide by zero"); -> ; | Only the text of an error
+$add 24: typeof a=="number"&&typeof b=="number" -> false | Only slower
+$add 79: Number.isSafeInteger(n) -> false | Only slower
+$dif 24: typeof a=="number"&&typeof b=="number" -> false | Only slower
+$dif 79: Number.isSafeInteger(n)&&!(u&&n<0) -> false | Only slower
+$dif 107: && -> || | Only slower
+$dif 110: < -> <= | Only slower
+$dif 111: 0 -> 1 | Only slower
+$mul 24: typeof a=="number"&&typeof b=="number" -> false | Only slower
+$mul 79: Number.isSafeInteger(n) -> false | Only slower
+$mod 87: 4 -> 5 | No difference
+$shl 65: 63 -> 64 | No difference
+$shl 104: .5 -> 1.5 | No difference
+$shr 61: > -> >= | No difference
+$shr 62: 64 -> 65 | No difference
+$shr 65: 64 -> 65 | No difference
+$shr 128: > -> >= | No difference
+$shr 129: 0 -> 1 | No difference
+$short 21: >= -> > | Only slower
+$short 37: <= -> < | Only slower
+$short 52: >= -> > | Only slower
+$short 68: <= -> < | Only slower
+$least 38: < -> <= | No difference
+$most 37: > -> >= | No difference
+$as 38: && -> || | Only slower
+$as 41: < -> <= | Only slower
+$as 42: 0 -> 1 | Only slower
+$low 54: 32 -> 33 | No difference
+$whole 50: 0 -> 1 | Could be wrong: a float between 0 and 1, turned into uint
+$whole 54: 2 -> 3 | Could be wrong: a float far below zero, turned into int. It has to stop the page
+$whole 57: 63 -> 64 | Could be wrong: a float far below zero, turned into int. It has to stop the page
+$whole 63: 18446744073709549568 -> 18446744073709550000 | No difference
+$whole 84: 9223372036854774784 -> 9223372036854775000 | No difference
+$nil 25: 0 -> 1 | No difference
+$cut 27: || -> && | Only the text of an error
+$cut 278: - -> + | Could be wrong: append to a list that was cut from another one and is full
+$room 29: > -> >= | No difference
+$room 30: 2 -> 3 | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$room 43: n<=2*c&&c>255 -> false | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$room 44: <= -> < | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$room 46: 2 -> 3 | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$room 47: * -> / | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$room 52: > -> >= | No difference
+$room 53: 255 -> 256 | No difference
+$room 71: 768 -> 769 | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$room 78: < -> <= | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$room 112: < -> <= | No difference
+$room 113: 0 -> 1 | No difference
+$room 117: > -> >= | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$room 118: 512 -> 513 | No difference
+$room 148: > -> >= | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$room 149: 32760 -> 32761 | No difference
+$room 166: / -> * | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$room 167: 8192 -> 8193 | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$room 173: 8192 -> 8193 | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$wide 58: 0 -> 1 | No difference that Go promises: with the bytes of an empty text, Go itself does the one or the other
+$move 69: < -> <= | No difference
+$width 50: < -> <= | Could be wrong: where a letter stands in a text after U+0080, U+0800 or U+10000, the first letters that need one more byte
+$width 51: 128 -> 129 | Could be wrong: where a letter stands in a text after U+0080, U+0800 or U+10000, the first letters that need one more byte
+$width 58: < -> <= | Could be wrong: where a letter stands in a text after U+0080, U+0800 or U+10000, the first letters that need one more byte
+$width 59: 2048 -> 2049 | Could be wrong: where a letter stands in a text after U+0080, U+0800 or U+10000, the first letters that need one more byte
+$width 67: < -> <= | Could be wrong: where a letter stands in a text after U+0080, U+0800 or U+10000, the first letters that need one more byte
+$width 68: 65536 -> 65537 | Could be wrong: where a letter stands in a text after U+0080, U+0800 or U+10000, the first letters that need one more byte
+$utf8 71: x?.s===s -> false | Only slower
+$utf8 81: x.s=s; -> ; | Only slower
+$utf8 115: > -> >= | Only slower
+$utf8 116: 64 -> 65 | Only slower
+$utf8 121: long -> !(long) | Only slower
+$utf8 154: 1 -> 2 | No difference
+$utf8 164: < -> <= | Only slower
+$utf8 165: 0 -> 1 | Only slower
+$utf8 240: long -> false | Only slower
+$utf8 240: long -> true | Only slower
+$utf8 246: i<0||last.splice(i,1); -> ; | Only slower
+$utf8 247: < -> <= | Only slower
+$utf8 248: 0 -> 1 | Only slower
+$utf8 249: || -> && | Only slower
+$utf8 265: 1 -> 2 | Only slower
+$utf8 268: last.unshift(e)>8&&last.pop() -> ; | Only slower
+$utf8 283: > -> >= | Only slower
+$utf8 284: 8 -> 9 | Only slower
+$utf8 285: && -> || | Only slower
+$unit 61: < -> <= | No difference
+$unit 167: 0 -> 1 | No difference
+$unit 182: <= -> < | Could be wrong: the end of a text whose length is a multiple of 64 bytes
+$sub 204: i==j -> false | No difference
+$sub 275: r.length>64 -> false | Only slower
+$sub 275: r.length>64 -> true | Only slower
+$sub 283: > -> >= | Only slower
+$sub 284: 64 -> 65 | Only slower
+$sub 287: $utf8(r,"",b&&b.subarray(i,j)); -> ; | Only slower
+$less 220: < -> <= | No difference
+$less 221: 0 -> 1 | No difference
+$trim 73: < -> <= | No difference
+$trim 101: < -> <= | No difference
+$index 50: < -> <= | No difference
+$index 51: 0 -> 1 | No difference
+$case 40: $ascii(s) -> false | Only slower
+$case 145: < -> <= | No difference
+$atoi 149: Number.isSafeInteger(n) -> false | Only slower
+$atoi 242: < -> <= | No difference
+$atoi 243: 0 -> 1 | No difference
+$quote 183: > -> >= | Only the text of an error
+$quote 188: < -> <= | Only the text of an error
+$quote 189: 14 -> 15 | Only the text of an error
+$quote 213: < -> <= | No difference
+$quote 214: 32 -> 33 | No difference
+$quote 235: < -> <= | No difference
+$quote 236: 65536 -> 65537 | No difference
+$str 14: s.toWellFormed -> !(s.toWellFormed) | Only slower
+$rlist 247: l.o=0; -> ; | Could be wrong: JSON read into a list that was cut from another one
+$rlist 265: 1 -> 2 | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round
+$read 28: return $error("json: Unmarshal(nil)"); -> return; | Only the text of an error
+$read 90: return $error("invalid JSON") -> return; | Only the text of an error
+$read 136: 0 -> 1 | No difference
+$read 204: x===null -> !(x===null) | Only the text of an error
+$read 205: === -> !== | Only the text of an error
+$read 220: Array.isArray(x) -> !(Array.isArray(x)) | Only the text of an error
+$read 376: return $error("exceeded max depth"); -> return; | Only the text of an error
+$scan 102: 0 -> 1 | No difference
+$scan 108: false -> true | Only slower
+$scan 259: 1 -> 2 | No difference
+$scan 325: - -> + | No difference
+$scan 658: > -> >= | Only slower
+$wfloat 117: > -> >= | No difference
+$wfloat 118: 0 -> 1 | No difference
+$wmap 117: 1 -> 2 | No difference
+$wmap 119: 1 -> 2 | No difference
+$write 95: new Set(open.map(x=>x[4])).size<1e4 -> !(new Set(open.map(x=>x[4])).size<1e4) | Only the text of an error
+$write 117: 4 -> 5 | Only the text of an error
+$write 126: < -> <= | Only the text of an error
+$write 127: 1e4 -> 10001 | Only the text of an error
+$write 390: 1 -> 2 | Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round

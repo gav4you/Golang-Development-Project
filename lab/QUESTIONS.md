@@ -50,6 +50,9 @@ The numbers are from the page on [pain points](https://github.com/gav4you/Golang
 | Question | Answer | Experiment |
 |---|---|---|
 | Does Go Web ever give another answer than Go, without a message? | It did. Random pages showed 16 kinds of mistakes, and seven of them had no message. All are repaired. The last one showed only once in 25,202 pages, so there may be more | [EXP-052](experiments/EXP-052-random-pages) |
+| How much ordinary Go does Go Web accept, and is all of that right? | 223 of 1,054 of Go's own test programs, and about 6 of 100 functions of popular modules. Three kinds of code gave another answer than Go, and all are repaired since | [EXP-053](experiments/EXP-053-ordinary-go) |
+| Can a page made with Go Web do what ordinary websites do? | Not yet. Known test apps nearly all work, but of 42 small things that looked doubtful, 30 failed and 3 were refused. Go Web's own [coverage page](https://github.com/gav4you/go-web/blob/main/lab/COVERAGE.md) has all gaps and their order | [EXP-054](experiments/EXP-054-ordinary-pages) |
+| Do Go Web's own tests notice a mistake? | Mostly: 817 of 967 small ones. Of the others, 37 could make a page wrong, and nobody would have noticed | [EXP-055](experiments/EXP-055-deliberate-mistakes) |
 | In which order does Go start packages that don't need each other? | In the order of its linker, which isn't the order in Go's specification | [EXP-051](experiments/EXP-051-start-up-order) |
 | Do the results of the notebook still come out? | Yes, all but a prediction about Go's start-up order. And whether one of two 3D grids is faster depends on the computer | [EXP-050](experiments/EXP-050-repeat-the-archive) |
 
