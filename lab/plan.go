@@ -16,8 +16,14 @@ type job struct {
 	Machine    string `json:"machine"`
 }
 
-// GitHub's newer Macs are often all taken, so the lab uses an Intel one.
-var machines = map[string]string{"Linux": "ubuntu-latest", "Windows": "windows-latest", "Mac": "macos-26-intel"}
+// GitHub's newer Macs are often all taken, so the lab uses an Intel one. The processor of the new ones is in
+// the Linux computer for ARM, too.
+var machines = map[string]string{
+	"Linux":   "ubuntu-latest",
+	"Windows": "windows-latest",
+	"Mac":     "macos-26-intel",
+	"ARM":     "ubuntu-24.04-arm",
+}
 
 // planCommand prints the jobs that GitHub has to run, as JSON.
 func planCommand(args []string) error {

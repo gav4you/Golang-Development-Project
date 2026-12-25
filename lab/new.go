@@ -3,6 +3,7 @@ package main
 import (
 	"errors"
 	"fmt"
+	"io/fs"
 	"os"
 	"path/filepath"
 	"strings"
@@ -15,30 +16,34 @@ func newCommand(args []string) error {
 		return errors.New("new needs a short name and a question, like: new start-up-order \"Which package starts first?\"")
 	}
 	name, question := args[0], args[1]
-	all, err := records(os.DirFS(".."))
+	repo := os.DirFS("..")
+	project, err := letters(repo)
 	if err != nil {
 		return err
 	}
-	number := 50
-	for _, r := range all {
-		var n int
-		fmt.Sscanf(r.id(), "EXP-%d", &n)
-		number = max(number, n+1)
+	all, err := records(repo)
+	if err != nil {
+		return err
 	}
-	id := fmt.Sprintf("EXP-%03d", number)
+	number := 1
+	if len(all) > 0 {
+		fmt.Sscanf(all[len(all)-1].id(), project+"-%d", &number)
+		number++
+	}
+	id := fmt.Sprintf("%s-%03d", project, number)
 	folder := id + "-" + name
 	if !folderName.MatchString(folder) {
 		return fmt.Errorf("%q: a name has small letters, digits and hyphens", name)
 	}
-	template, err := os.ReadFile(filepath.Join("experiments", "TEMPLATE.md"))
+	record, err := fs.ReadFile(repo, template)
 	if err != nil {
 		return err
 	}
 	text := strings.NewReplacer(
-		"EXP-000", id,
+		project+"-000", id,
 		"QUESTION", question,
 		"DATE", time.Now().Format("2 January 2006"),
-	).Replace(plain(template))
+	).Replace(plain(record))
 	dir := filepath.Join("experiments", folder)
 	if err := os.Mkdir(dir, 0o777); err != nil {
 		return err

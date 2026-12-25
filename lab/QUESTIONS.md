@@ -7,7 +7,7 @@ with the cheapest test. The [handbook](README.md) says how a question becomes an
 - [Next: Go Web](#next-go-web), and [what only a real device can answer](#what-only-a-real-device-can-answer)
 - [Next: the lab itself](#next-the-lab-itself)
 - [The next projects](#the-next-projects)
-- [Answered](#answered)
+- [Answered](#answered), and [what comes from the notebook](#what-comes-from-the-notebook)
 - [Add a question](#add-a-question)
 
 ## Where Go Web stands
@@ -95,6 +95,32 @@ repository of its own.
 The answers from before the lab are in the
 [notebook](../research/web-platform/live-notebook-2026-12-21.txt) and in the
 [log of Division 13](../research/division-13/charter-and-experiment-log.txt).
+
+## What comes from the notebook
+
+The lab goes on with the [notebook](../research/web-platform/live-notebook-2026-12-21.txt) of
+December 2026 and with [Division 13](../research/division-13/charter-and-experiment-log.txt).
+
+**Kept**
+
+- The numbers. The lab starts at EXP-050, after the notebook's last experiment.
+- The release tests [G1 to D1](../research/web-platform/Go_Web_Lab_v0.2.md#proposed-release-tests) and D2, and
+  Division 13's budgets. They are the targets for gates 3 to 6.
+- "Each research cycle starts from an unresolved decision", with a look at what exists, a search for
+  a counterexample, and a test that could disprove the idea.
+- "A high score cannot override a failed required test."
+- The [evidence policy](../research/INDEX.md#evidence-policy). Original files stay as they are, and other
+  people's code is checked before we use it, and so is its licence.
+- Measurements, claims of others, proposals and failed attempts are kept apart, and corrections get
+  a date instead of replacing the old text.
+
+**New**
+
+- Go and browsers. The notebook's computers had neither for most of its experiments, so much of it
+  rests on models. EXP-050 repeated all 66 kits, now with both.
+- One command repeats an experiment, and GitHub does it on Linux, Windows and Mac.
+- The levels of evidence, and a number of runs that fits the claim instead of always three.
+- The board, and the gates that say what comes next.
 
 ## Add a question
 

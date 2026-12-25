@@ -43,6 +43,7 @@ It is.
 Everything else.
 `,
 		"lab/experiments/EXP-051-two/README.md": "# EXP-051 And then?\n\n| **Question** | And then? |\n| **Answer** | Open |\n| **Repeat it** | `bash run.sh` on Mac |\n| **Date** | 1 January 2027 |\n\n## Prediction\n\nNothing.\n\n## Test\n\nWait.\n",
+		template:                                "# EXP-000 QUESTION\n",
 		"LICENSE":                               "MPL",
 	}
 }
@@ -56,7 +57,7 @@ func repository(files map[string]string) fstest.MapFS {
 }
 
 func TestCheck(t *testing.T) {
-	const board, one, two = "lab/QUESTIONS.md", "lab/experiments/EXP-050-one/README.md", "lab/experiments/EXP-051-two/README.md"
+	const one, two = "lab/experiments/EXP-050-one/README.md", "lab/experiments/EXP-051-two/README.md"
 	tests := []struct {
 		file, old, new string
 		want           string // a part of the only problem
@@ -69,7 +70,8 @@ func TestCheck(t *testing.T) {
 		{one, "Level 2: one", "One", "has to start with a level"},
 		{one, "Level 2: one", "Level 6: one", "has to start with a level"},
 		{one, "`go version`", "go version", "needs a command"},
-		{one, "Linux and Windows", "my computer", "needs a command in backquotes, and Linux, Windows or Mac"},
+		{one, "Linux and Windows", "my computer", "needs a command in backquotes, and Linux, Windows, Mac or ARM"},
+		{one, "Linux and Windows", "ARM", ""},
 		{one, "25 December 2026", "2026-12-25", "the date"},
 		{one, "| Q-02 |", "| Q-03 |", "no question Q-03"},
 		{one, "## What this doesn't show\n\nEverything else.\n", "", `a section "What this doesn't show"`},
@@ -82,6 +84,8 @@ func TestCheck(t *testing.T) {
 		{board, "| Q-02 |", "| Q-01 |", "Q-01 is there twice"},
 		{board, "EXP-051", "EXP-052", "there is no experiment EXP-052"},
 		{board, "EXP-051", "one more", "doesn't mention it"},
+		{board, "answered", "answered what EXP-049 asked,", ""}, // from before the lab
+		{board, "answered", "answered what NPM-001 asked,", ""}, // another project's
 	}
 	for _, test := range tests {
 		files := good()
@@ -100,12 +104,74 @@ func TestCheck(t *testing.T) {
 	}
 }
 
-func TestSameNumber(t *testing.T) {
+func TestNumbers(t *testing.T) {
 	files := good()
 	files["lab/experiments/EXP-050-other/README.md"] = files["lab/experiments/EXP-050-one/README.md"]
 	problems, err := check(repository(files))
 	if err != nil || len(problems) != 1 || !strings.Contains(problems[0], "the same number") {
-		t.Errorf("%q, %v", problems, err)
+		t.Errorf("twice: %q, %v", problems, err)
+	}
+	files = good()
+	files[template] = "# NPM-000 QUESTION\n"
+	if _, err := check(repository(files)); err == nil || !strings.Contains(err.Error(), "is like NPM-051-start-up-order") {
+		t.Errorf("another project's experiments: %v", err)
+	}
+}
+
+// A project's lab begins without experiments. Its files are those of the first lab, and the links to what only
+// the first lab has lead there.
+func TestCopy(t *testing.T) {
+	first := good()
+	first[handbook] = "# The lab\n\nSee [the board](QUESTIONS.md#next), [EXP-050](experiments/EXP-050-one), [why](../research/why.md#so), [below](#below).\n"
+	first[newBoard] = "| Q-01 | … |\n"
+	files := []string{"lab/go.mod", "lab/main.go", workflow}
+	for _, file := range append(files, reminder) {
+		first[file] = "text of " + file + "\n"
+	}
+	first[handbook] += "\n[There](../" + workflow + ") or [not](../" + reminder + ").\n"
+	files = append(files, handbook, template)
+	dir := t.TempDir()
+	if err := os.MkdirAll(dir+"/lab", 0o777); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(dir+"/lab/old.go", nil, 0o666); err != nil {
+		t.Fatal(err)
+	}
+	read := func(file string) string {
+		text, err := os.ReadFile(dir + "/" + file)
+		if err != nil {
+			t.Error(err)
+		}
+		return string(text)
+	}
+	for _, commit := range []string{"0123456789", "abcdefghij"} {
+		if err := copyLab(repository(first), files, dir, "NPM", commit); err != nil {
+			t.Fatal(err)
+		}
+		for _, want := range []string{
+			"# The lab\n\n> This is a copy from [Golang-Development-Project](" + home + "/tree/" + commit + "/lab) (commit " + commit[:7] + ",",
+			"[the board](QUESTIONS.md#next), [EXP-050](" + home + "/blob/" + commit + "/lab/experiments/EXP-050-one)",
+			"[why](" + home + "/blob/" + commit + "/research/why.md#so), [below](#below).",
+			"[There](../" + workflow + ") or [not](" + home + "/blob/" + commit + "/" + reminder + ").",
+		} {
+			if !strings.Contains(read(handbook), want) {
+				t.Errorf("the handbook doesn't contain %q:\n%s", want, read(handbook))
+			}
+		}
+		if read(template) != "# NPM-000 QUESTION\n" || read(workflow) != first[workflow] {
+			t.Error("another template or workflow")
+		}
+		if _, err := os.Stat(dir + "/lab/old.go"); err == nil {
+			t.Error("an old part of the program is still there")
+		}
+		if problems, err := check(os.DirFS(dir)); err != nil || len(problems) > 0 {
+			t.Errorf("%q, %v", problems, err)
+		}
+		if commit[0] == '0' {
+			first[newBoard] = "| Q-01 | The next copy must not write this |\n"
+		} else if read(board) != "| Q-01 | … |\n" {
+			t.Errorf("the board is a new one: %s", read(board))
+		}
 	}
 }
 
@@ -119,7 +185,7 @@ func TestThisLab(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	r := record{folder: "EXP-000-template", text: plain(text), rows: map[string]string{}}
+	r := record{folder: string(text[2:9]) + "-template", text: plain(text), rows: map[string]string{}}
 	for _, row := range tableRow.FindAllStringSubmatch(r.text, -1) {
 		r.rows[row[1]] = row[2]
 	}

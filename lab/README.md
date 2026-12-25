@@ -1,23 +1,21 @@
 # The lab
 
-This is how the projects in this repository find out what is true about a problem with Go, and
-whether what they build is any good. It serves the
-[Go Web Platform](https://github.com/gav4you/Golang-Development-Project/pull/4) now, and every
-project after it.
+This is how our projects find out what is true about a problem, and whether what they build is any good.
+All of them have this handbook, and each has a board of its own.
 
 A good scientist tries to prove their own idea wrong before somebody else does. Everything here
 follows from that.
 
 | | |
 |---|---|
-| [QUESTIONS.md](QUESTIONS.md) | The board: what we want to know, what comes next, and what has been answered |
+| [QUESTIONS.md](QUESTIONS.md) | The board: what we trust, what we want to know, what comes next, and what has been answered |
 | [experiments](experiments) | One folder for each experiment, with its record, its programs and its result. One command repeats it |
 | [lab.yml](../.github/workflows/lab.yml) | What GitHub checks and repeats by itself |
 
 **In this page:** [the questions](#1-the-questions), [creating](#2-creating), [testing](#3-testing),
 [the rules](#4-the-rules), [the pipelines](#5-the-pipelines),
-[the order of operations](#6-the-order-of-operations),
-[what comes from the notebook](#7-what-comes-from-the-notebook), [commands](#8-commands).
+[the order of operations](#6-the-order-of-operations), [commands](#7-commands),
+[one lab for all projects](#8-one-lab-for-all-projects).
 
 ## 1. The questions
 
@@ -42,9 +40,9 @@ thing in the last column exists, and not before.
 | | **Can others rely on it?** | |
 | 11 | Can a stranger use it? | Somebody who didn't build it made something with only its documentation |
 | 12 | Can a stranger repeat our results? | One command does it, on a computer that has never seen the project |
-| 13 | What will break it next year? | It runs every week with the newest Go and the newest browsers |
+| 13 | What will break it next year? | It runs every week with the newest versions of what it needs, such as Go and the browsers |
 
-[Where Go Web stands](QUESTIONS.md#where-go-web-stands) has its answers so far.
+The [board](QUESTIONS.md) says which of them are answered.
 
 ## 2. Creating
 
@@ -54,7 +52,7 @@ An experiment answers one question. It has ten steps:
 |---|---|
 | 1. **Ask** one question that can have an answer you won't like | Does Go Web start packages in the same order as Go? |
 | 2. **Look it up.** Somebody may know already. Read the specification, the source and the earlier experiments | Go's specification has a rule. The source of Go's linker has another one |
-| 3. **Predict.** Write down what you expect and what would change your mind, before the first run | On 18 December the notebook had written down what each rule predicts, and that they disagree |
+| 3. **Predict.** Write down what you expect and what would change your mind, before the first run | On 18 December 2026 our [notebook](../research/web-platform/live-notebook-2026-12-21.txt) had written down what each rule predicts, and that they disagree |
 | 4. **Build** the smallest test that can prove you wrong | Seven programs of a few lines each |
 | 5. **Compare** with something that you trust, and add a case whose result you know | Go itself, and a page for which only one order is possible |
 | 6. **Try to break it**, with hard cases and with random ones | Five random programs with 200 packages each |
@@ -64,21 +62,23 @@ An experiment answers one question. It has ten steps:
 | 10. **Ask the next question** | How much ordinary Go does Go Web accept, and is all of that right? |
 
 **From an experiment to a tool.** An experiment's code is made to be thrown away, and stays in its
-folder. A tool gets a folder of its own that could be a repository of its own: with its own Go
-module, documentation, tests and licence. It starts with the smallest version that helps one real
+folder. A tool gets a repository of its own, with its own documentation, tests, licence and
+[lab](#8-one-lab-for-all-projects). It starts with the smallest version that helps one real
 program. After that, every new ability is one change that brings three things: the comparison with
 what we trust, a list of what it refuses, and what it costs in bytes and time.
 
-**How a tool gets better.** Every project has a few numbers that say how good it is. For Go Web they are
-the wrong answers that we know, how much ordinary Go it refuses, how often a check fails, and the bytes
-and the time until the first click works. Every version is measured in the same test as the one before.
-A number may only get worse if the change says so, and why that's worth it.
+**How a tool gets better.** Every project has a few numbers that say how good it is, and its board names
+them. For Go Web they are the wrong answers that we know, how much ordinary Go it refuses, how often a
+check fails, and the bytes and the time until the first click works. Every version is measured in the
+same test as the one before. A number may only get worse if the change says so, and why that's worth it.
 
 ## 3. Testing
 
-**What we trust.** Every project names something that it didn't make and that decides what is right.
-For Go Web it's Go itself: the same code runs in both, and the answers have to be equal. The
-[board](QUESTIONS.md#the-next-projects) names it for the other projects.
+**What we trust.** Every project names something that it didn't make and that decides what is right. For
+Go Web, which turns Go into JavaScript, it's Go itself: the same code runs in both, and the answers have
+to be equal. For npmgo, which has npm packages in Go, it's the original package in Node.js. For
+Image-Engine, which turns the picture of a website into a website, it's the picture. The board says what
+it is, and which mistake every test has to notice.
 
 **When something fails,** keep the output, and find the smallest program that still shows it. Then find
 the cause, repair it, and leave that program behind as a check. Look for others of the same kind, too:
@@ -98,9 +98,9 @@ on the day on which EXP-051 found one mistake in Go Web, reading its code showed
 ### What 100% means
 
 Go Web has to be 100% right and 100% reliable. No number of tests can prove that, so the lab says
-exactly what it stands for:
+exactly what the words stand for, in every project:
 
-- **Right:** every program gets the same answer as from Go, or is refused with a reason. As long as
+- **Right:** it always gives the same answer as what we trust, or refuses with a reason. As long as
   we know one wrong answer without a message, it isn't 100%.
 - **Reliable:** one failure in any run is a failure, and there is no second try. A run without a
   failure shows only as much as the number of runs allows:
@@ -132,7 +132,10 @@ and then, such as a page in a browser, the lab asks for 300 before a release.
 | 10. **Refuse rather than guess** | EXP-051: with Go Web, 9 of 11 small pages gave another answer than with Go, and nobody was told. Now they are refused |
 | 11. **Write down everything that the result depends on**, and take it from a place that keeps it | EXP-014 didn't name its Hebrew font, so 924 widths of words come out 1 or 2 pixels different today |
 | 12. **Never change what is archived.** Add a correction with its date, and keep the failed runs | Private links were taken out of two old files, and five kits stopped working |
-| 13. **Keep private things out**: keys, addresses, names of private computers, other people's data | This repository is public |
+| 13. **Keep private things out**: keys, addresses, names of private computers, other people's data | Our repositories are public, and an old version of a file stays readable |
+
+The experiments before EXP-050, and those with D13, are in the
+[archive](../archives/kits) of Golang-Development-Project.
 
 ## 5. The pipelines
 
@@ -140,9 +143,9 @@ and then, such as a page in a browser, the lab asks for 300 before a release.
 |---|---|---|
 | The lab changes | The records are complete, their links work, and every experiment that changed gives its recorded result, on each system that it names | [lab.yml](../.github/workflows/lab.yml) |
 | A project changes | Its own tests: Go tests, real browsers, sizes, and the comparison with what we trust | The project's own workflow |
-| Every Monday | The experiments that watch Go, with the newest version | lab.yml |
+| Every Monday | The experiments that say "every week", with the newest version of Go | lab.yml |
 | Somebody wants to know | Any experiment, as many times as they like: *Actions*, *Lab*, *Run workflow* | lab.yml |
-| GitHub's computers aren't enough | Phones, graphics cards, 4K and 8K screens, sound | By hand, on a real device |
+| GitHub's computers aren't enough | What needs a phone, a graphics card, a 4K or 8K screen, or sound | By hand, on a real device |
 
 A result from a real device needs its model, the versions of its system and browser, charger or
 battery, the connection, what you did and what happened. It doesn't need names, accounts or
@@ -162,7 +165,7 @@ Every project goes through seven gates:
 | 2. It is right | 5, 6 | No known wrong answer without a message, also for programs that we didn't write for it |
 | 3. It is reliable | 7, 8 | 300 runs in a row without a failure on every system, and every accident on the list ends well |
 | 4. It is better | 9, 10 | It wins against the best existing way in what it's for, and says where it loses |
-| 5. It works on real devices | Level 4 | Measured on a cheap Android phone, an iPhone, a Mac and a computer with a graphics card |
+| 5. It works on real devices | Level 4 | Measured on what its users have. For a website that's a cheap Android phone, an iPhone, a Mac and a computer with a graphics card |
 | 6. Others can use it | 11, 12 | It's published, and somebody who didn't build it made something with it |
 | 7. It is watched | 13 | It runs every week with the newest versions, and somebody repairs what breaks |
 
@@ -177,33 +180,7 @@ Every project goes through seven gates:
 - **A day in the lab:** first what is broken, then what waits for a review, then the next question on
   the board. At the end the board is up to date.
 
-## 7. What comes from the notebook
-
-The lab goes on with the [notebook](../research/web-platform/live-notebook-2026-12-21.txt) of
-December 2026 and with [Division 13](../research/division-13/charter-and-experiment-log.txt).
-
-**Kept**
-
-- The numbers. The lab starts at EXP-050, after the notebook's last experiment.
-- The release tests [G1 to D1](../research/web-platform/Go_Web_Lab_v0.2.md#proposed-release-tests) and D2, and
-  Division 13's budgets. They are the targets for gates 3 to 6.
-- "Each research cycle starts from an unresolved decision", with a look at what exists, a search for
-  a counterexample, and a test that could disprove the idea.
-- "A high score cannot override a failed required test."
-- The [evidence policy](../research/INDEX.md#evidence-policy). Original files stay as they are, and other
-  people's code is checked before we use it, and so is its licence.
-- Measurements, claims of others, proposals and failed attempts are kept apart, and corrections get
-  a date instead of replacing the old text.
-
-**New**
-
-- Go and browsers. The notebook's computers had neither for most of its experiments, so much of it
-  rests on models. EXP-050 repeated all 66 kits, now with both.
-- One command repeats an experiment, and GitHub does it on Linux, Windows and Mac.
-- The levels of evidence, and a number of runs that fits the claim instead of always three.
-- The board, and the gates that say what comes next.
-
-## 8. Commands
+## 7. Commands
 
 With Go 1.26 or newer, in this folder:
 
@@ -214,4 +191,21 @@ go run . run -n 300 EXP-051         # repeat it 300 times, and say what that sho
 go run . new NAME "QUESTION?"       # start an experiment
 ```
 
+Experiments have the letters of their project, such as NPM-001 in npmgo. Those with EXP are in
+[Golang-Development-Project](https://github.com/gav4you/Golang-Development-Project), where the lab began.
+
 No Go at hand? [Ask the lab a question, or tell us what you found](https://github.com/gav4you/Golang-Development-Project/issues/new/choose).
+
+## 8. One lab for all projects
+
+Every project has its own repository, and each of them has a folder `lab`:
+
+| | Whose is it? |
+|---|---|
+| This handbook, the template for experiments, the program behind the commands, `lab.yml`, and a [note](../.claude/rules/lab.md) that tells Claude Code about the lab | The same everywhere. They change in [Golang-Development-Project](https://github.com/gav4you/Golang-Development-Project/tree/main/lab) only |
+| The board and the experiments | The project's own |
+
+There, `go run . copy ../../npmgo` gives the repository in that folder the newest version, for a pull
+request. A new project also needs three letters for its experiments, as in
+`go run . copy ../../npmgo NPM`, and gets a board with the thirteen questions to fill in. With `copy -folder`
+nothing outside the folder `lab` changes. GitHub doesn't check or repeat anything there then.

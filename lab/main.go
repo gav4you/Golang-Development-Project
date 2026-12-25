@@ -1,4 +1,5 @@
-// Command lab checks the records of the experiments, repeats experiments and starts new ones.
+// Command lab checks the records of the experiments, repeats experiments and starts new ones. It's the same in
+// all our projects, see "One lab for all projects" in README.md.
 package main
 
 import (
@@ -13,6 +14,7 @@ const usage = `Run it in the folder lab:
 	go run . run -n 300 EXP-051      repeat it 300 times, and say what that shows
 	go run . new NAME "QUESTION?"    start an experiment
 	go run . plan -weekly            what GitHub repeats every week, see plan.go
+	go run . copy ../../npmgo        give another repository the lab, or its newest version
 `
 
 func main() {
@@ -21,6 +23,7 @@ func main() {
 		"run":   runCommand,
 		"new":   newCommand,
 		"plan":  planCommand,
+		"copy":  copyCommand,
 	}
 	if len(os.Args) < 2 || commands[os.Args[1]] == nil {
 		fmt.Fprint(os.Stderr, usage)

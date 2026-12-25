@@ -12,6 +12,8 @@ import (
 	"time"
 )
 
+const template = "lab/experiments/TEMPLATE.md"
+
 // A record is the README of an experiment. The table at its top is for people and for this program.
 type record struct {
 	folder string            // EXP-051-start-up-order
@@ -20,14 +22,14 @@ type record struct {
 }
 
 var (
-	folderName = regexp.MustCompile(`^EXP-\d{3}-[a-z0-9]+(-[a-z0-9]+)*$`)
+	folderName = regexp.MustCompile(`^[A-Z]{3}-\d{3}-[a-z0-9]+(-[a-z0-9]+)*$`)
+	templateID = regexp.MustCompile(`^# ([A-Z]{3})-000 `)
 	tableRow   = regexp.MustCompile(`(?m)^\| \*\*(.+?)\*\* \| (.*) \|$`)
 	level      = regexp.MustCompile(`^Level [0-5]: `)
 	code       = regexp.MustCompile("`([^`]+)`")
 	link       = regexp.MustCompile(`\]\(([^)\s]+)\)`)
 	boardRow   = regexp.MustCompile(`(?m)^\| (Q-\d{2}) \|`)
 	questionID = regexp.MustCompile(`Q-\d{2}`)
-	newID      = regexp.MustCompile(`EXP-0[5-9]\d`) // the experiments up to EXP-049 are in archives
 )
 
 // id is the experiment's number, such as EXP-051.
@@ -55,7 +57,7 @@ func (r record) command() []string {
 
 // systems are the kinds of computer that the experiment is for.
 func (r record) systems() []string {
-	return slices.DeleteFunc([]string{"Linux", "Windows", "Mac"}, func(name string) bool {
+	return slices.DeleteFunc([]string{"Linux", "Windows", "Mac", "ARM"}, func(name string) bool {
 		return !strings.Contains(r.row("Repeat it"), name)
 	})
 }
@@ -63,14 +65,29 @@ func (r record) systems() []string {
 // weekly says that GitHub repeats the experiment every week.
 func (r record) weekly() bool { return !r.open() && strings.Contains(r.row("Repeat it"), "every week") }
 
-// records reads all experiments. The root of repo is the root of the repository.
+// letters returns the three letters of this project's experiments. The first line of the template has them,
+// such as "# EXP-000 QUESTION".
+func letters(repo fs.FS) (string, error) {
+	text, err := fs.ReadFile(repo, template)
+	if err != nil {
+		return "", errors.New("there is no " + template + " here. Run this in the folder lab")
+	}
+	found := templateID.FindSubmatch(text)
+	if found == nil {
+		return "", errors.New(template + ": the first line is like # EXP-000 QUESTION")
+	}
+	return string(found[1]), nil
+}
+
+// records reads all experiments, in the order of their numbers. The root of repo is the root of the repository.
 func records(repo fs.FS) ([]record, error) {
-	files, err := fs.Glob(repo, "lab/experiments/EXP-*/README.md")
+	project, err := letters(repo)
 	if err != nil {
 		return nil, err
 	}
-	if len(files) == 0 {
-		return nil, errors.New("there are no experiments here. Run this in the folder lab")
+	files, err := fs.Glob(repo, "lab/experiments/*/README.md")
+	if err != nil {
+		return nil, err
 	}
 	var all []record
 	for _, file := range files {
@@ -79,8 +96,8 @@ func records(repo fs.FS) ([]record, error) {
 			return nil, err
 		}
 		r := record{folder: path.Base(path.Dir(file)), text: plain(text), rows: map[string]string{}}
-		if !folderName.MatchString(r.folder) {
-			return nil, fmt.Errorf("%s: a folder's name is like EXP-051-start-up-order", r.folder)
+		if !folderName.MatchString(r.folder) || !strings.HasPrefix(r.folder, project) {
+			return nil, fmt.Errorf("%s: a folder's name is like %s-051-start-up-order", r.folder, project)
 		}
 		for _, row := range tableRow.FindAllStringSubmatch(r.text, -1) {
 			r.rows[row[1]] = strings.TrimSpace(row[2])
@@ -113,7 +130,7 @@ func checkCommand([]string) error {
 		return errors.New(strings.Join(problems, "\n"))
 	}
 	all, err := records(repo)
-	fmt.Printf("%d experiments: their records are complete, and all links in the lab work.\n", len(all))
+	fmt.Printf("%d experiments. The records are complete, and all links in the lab work.\n", len(all))
 	return err
 }
 
@@ -124,13 +141,13 @@ func check(repo fs.FS) ([]string, error) {
 		problems = append(problems, where+": "+fmt.Sprintf(format, args...))
 	}
 
-	text, err := fs.ReadFile(repo, "lab/QUESTIONS.md")
+	text, err := fs.ReadFile(repo, board)
 	if err != nil {
 		return nil, err
 	}
-	board := plain(text)
+	page := plain(text)
 	var questions []string
-	for _, row := range boardRow.FindAllStringSubmatch(board, -1) {
+	for _, row := range boardRow.FindAllStringSubmatch(page, -1) {
 		if slices.Contains(questions, row[1]) {
 			wrong("QUESTIONS.md", "%s is there twice", row[1])
 		}
@@ -150,11 +167,18 @@ func check(repo fs.FS) ([]string, error) {
 		for _, problem := range r.problems(questions) {
 			wrong(r.folder, "%s", problem)
 		}
-		if !strings.Contains(board, r.id()) {
+		if !strings.Contains(page, r.id()) {
 			wrong(r.folder, "QUESTIONS.md doesn't mention it")
 		}
 	}
-	for _, id := range newID.FindAllString(board, -1) {
+	project, err := letters(repo)
+	if err != nil {
+		return nil, err
+	}
+	for _, id := range regexp.MustCompile(project+`-\d{3}`).FindAllString(page, -1) {
+		if len(all) > 0 && id < all[0].id() {
+			continue // from before the lab
+		}
 		if numbers[id] == "" {
 			wrong("QUESTIONS.md", "there is no experiment %s", id)
 			numbers[id] = "said"
@@ -210,7 +234,7 @@ func (r record) problems(questions []string) []string {
 		wrong("the evidence has to start with a level, such as \"Level 3: \"")
 	}
 	if r.row("Repeat it") != "" && (r.command() == nil || len(r.systems()) == 0) {
-		wrong("the row \"Repeat it\" needs a command in backquotes, and Linux, Windows or Mac")
+		wrong("the row \"Repeat it\" needs a command in backquotes, and Linux, Windows, Mac or ARM")
 	}
 	if text := r.row("Date"); text != "" {
 		if _, err := time.Parse("2 January 2006", text); err != nil {
