@@ -32,7 +32,7 @@ jobs:
         working-directory: go-web-platform/platform
       - run: sudo safaridriver --enable
       - run: node try-replay.mjs --browser safari
-      - run: node run.mjs --browser safari --only static,same-grid
+      - run: node run.mjs --browser safari --only same,stops,trace --repeat 3
         if: always()
 
   firefox:
