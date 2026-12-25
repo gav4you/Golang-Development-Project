@@ -1,6 +1,6 @@
 # Experiments, not part of the tests. This file goes away once the answers are
-# known: do the checks also run in the iPhone Simulator? And does WebKit on Linux
-# now wait for late data?
+# known: do the checks also run in the iPhone Simulator? And how does WebKit on
+# Linux go on after late data without leaving something out?
 name: Go Web Platform, try
 
 on:
@@ -20,7 +20,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { what: iphone, os: macos-latest }
           - { what: webkit, os: ubuntu-latest }
     defaults:
       run:
@@ -43,7 +42,7 @@ jobs:
         if: matrix.what == 'iphone'
       - run: node run.mjs --browser iphone --only static,captions,fail-video,keyboard,mobile,play,rtl,scene,tabs,transcript
         if: always() && matrix.what == 'iphone'
-      - run: npx playwright install --with-deps webkit && node run.mjs --browser webkit --only fail-video,captions,tabs
+      - run: npx playwright install --with-deps webkit && node try-late.mjs --browser webkit
         if: matrix.what == 'webkit'
       - uses: actions/upload-artifact@v7
         if: always() && matrix.what == 'iphone'
