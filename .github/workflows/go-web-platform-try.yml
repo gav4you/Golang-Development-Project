@@ -21,7 +21,7 @@ jobs:
       matrix:
         include:
           - { what: video, os: macos-latest }
-          - { what: iphone, os: macos-latest }
+          - { what: video, os: ubuntu-latest }
     defaults:
       run:
         working-directory: go-web-platform/qa
@@ -36,11 +36,12 @@ jobs:
           node-version: 24
       - run: npm ci --ignore-scripts
       - run: sudo safaridriver --enable
+        if: runner.os == 'macOS'
       - run: go run ./cmd/goweb export --base /repo/ --out ./out/repo
         working-directory: go-web-platform/platform
       - run: node try-video.mjs --browser safari
-        if: matrix.what == 'video'
-      - run: npx playwright install webkit
+        if: matrix.what == 'video' && runner.os == 'macOS'
+      - run: npx playwright install --with-deps webkit
         if: always() && matrix.what == 'video'
       - run: node try-video.mjs --browser webkit
         if: always() && matrix.what == 'video'
