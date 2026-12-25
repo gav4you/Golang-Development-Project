@@ -1,0 +1,8 @@
+[
+  {
+    "id": "f32_narrow",
+    "profile": "common",
+    "expected": "QUAL:f32_narrow:5a000001/5a000000,da000001/da000000,5a000001/5a000002,df000000/df000000,5a000000/5a000000,5a000001/5a000000,5f7fffff/5f800000,5f800000/5f800000",
+    "description": "Direct and staged integer casts to binary32. Predicted bits, pending native Go."
+  }
+]

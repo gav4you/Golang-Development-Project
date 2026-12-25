@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "utf8",
+  "want": "QUAL:utf8:6,3,195",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/utf8/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1285125,
+  "sha256": "86647d9775671a1d32c1a047e3e7c5ef2b679dacafc0ac295be1ffd6a0e0800d",
+  "observed": "QUAL:utf8:6,3,195",
+  "messages": [
+    [
+      "log",
+      "QUAL:utf8:6,3,195"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

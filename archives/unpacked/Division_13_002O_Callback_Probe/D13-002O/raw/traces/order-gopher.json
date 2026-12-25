@@ -1,0 +1,132 @@
+{
+ "name": "order-gopher",
+ "path": "archive/order/gopher.js",
+ "source": "6f988bb651800482e3c38fc1bce80fb8f019698197493dde6c413a254ffd4223",
+ "plain": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+ "native": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+ "trace": {
+  "event": "ended",
+  "hits": [
+   {
+    "at": [
+     3128,
+     3
+    ],
+    "kind": "set",
+    "state": "base|shared"
+   },
+   {
+    "at": [
+     3133,
+     3
+    ],
+    "kind": "set",
+    "state": "base|shared|setM"
+   },
+   {
+    "at": [
+     3111,
+     3
+    ],
+    "kind": "play",
+    "state": "base|shared|setM|setZ"
+   },
+   {
+    "at": [
+     3111,
+     3
+    ],
+    "kind": "play",
+    "state": "base|shared|setM|setZ|play|Z"
+   }
+  ],
+  "points": [
+   {
+    "point": [
+     3111,
+     3
+    ],
+    "kind": "play",
+    "lo": [
+     3111,
+     3
+    ],
+    "hi": [
+     3111,
+     29
+    ]
+   },
+   {
+    "point": [
+     3128,
+     3
+    ],
+    "kind": "set",
+    "lo": [
+     3128,
+     3
+    ],
+    "hi": [
+     3128,
+     29
+    ]
+   },
+   {
+    "point": [
+     3133,
+     3
+    ],
+    "kind": "set",
+    "lo": [
+     3133,
+     3
+    ],
+    "hi": [
+     3133,
+     29
+    ]
+   }
+  ],
+  "count": 2
+ },
+ "oracle": [
+  "base|shared|setM|setZ|play|Z|play|Z|M",
+  "base|shared|setM|setZ|play|Z|play|Z|M|Z"
+ ],
+ "local": {
+  "initial": [
+   "base|shared|setM|setZ|play|Z|play|Z",
+   "base|shared|setM|setZ|play|Z|play|Z"
+  ],
+  "observations": [
+   {
+    "returned": "base|shared|setM|setZ|play|Z|play|Z|M",
+    "intended": "base|shared|setM|setZ|play|Z|play|Z|M",
+    "peer": "base|shared|setM|setZ|play|Z|play|Z"
+   },
+   {
+    "returned": "base|shared|setM|setZ|play|Z|play|Z|M|Z",
+    "intended": "base|shared|setM|setZ|play|Z|play|Z|M|Z",
+    "peer": "base|shared|setM|setZ|play|Z|play|Z"
+   }
+  ]
+ },
+ "crossed": {
+  "initial": [
+   "base|shared|setM|setZ|play|Z|play|Z",
+   "base|shared|setM|setZ|play|Z|play|Z"
+  ],
+  "observations": [
+   {
+    "returned": "base|shared|setM|setZ|play|Z|play|Z|M",
+    "intended": "base|shared|setM|setZ|play|Z|play|Z",
+    "peer": "base|shared|setM|setZ|play|Z|play|Z|M"
+   },
+   {
+    "returned": "base|shared|setM|setZ|play|Z|play|Z|M|Z",
+    "intended": "base|shared|setM|setZ|play|Z|play|Z",
+    "peer": "base|shared|setM|setZ|play|Z|play|Z|M|Z"
+   }
+  ]
+ }
+}

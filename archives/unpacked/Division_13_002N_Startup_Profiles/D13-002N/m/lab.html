@@ -1,0 +1,33 @@
+<!doctype html><meta charset="utf-8"><link rel=icon href="data:,"><title>Division 13 browser probe</title>
+<pre id="status">Loading</pre><iframe title="Course" width="750" height="500"></iframe>
+<script type=module>
+const out=document.querySelector('pre'),frame=document.querySelector('iframe')
+const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms))
+const log=(...data)=>{out.textContent+='\n'+JSON.stringify([performance.now(),...data])}
+let reg
+try{
+ log(navigator.userAgent,'MODE','BASE')
+ reg=await navigator.serviceWorker.register('/worker.js')
+ await navigator.serviceWorker.ready
+ const loaded=new Promise(resolve=>frame.onload=resolve)
+ frame.src='BASEcourse/1/'
+ await loaded
+ const win=frame.contentWindow,doc=frame.contentDocument
+ if(!win.navigator.serviceWorker.controller)throw Error('uncontrolled')
+ const btn=doc.querySelector('button'),text=()=>doc.querySelector('output').textContent
+ log('open',text(),btn.disabled)
+ await wait(30000)
+ log('idle complete',btn.disabled)
+ if(!btn.disabled)for(let i=1;i<=2;i++){
+  const t=performance.now()
+  btn.click()
+  while(btn.disabled && performance.now()-t<10000)await wait(5)
+  const ms=performance.now()-t
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text()))),x=>x.toString(16).padStart(2,'0')).join('')
+  log('click',i,ms,btn.disabled,text().slice(0,55),hash)
+  if(btn.disabled)break
+ }
+ log('resources',win.performance.getEntriesByType('resource').map(x=>[x.name,x.initiatorType,x.transferSize,x.encodedBodySize]))
+}catch(e){log('error',String(e))}
+finally{if(reg)log('unregistered',await reg.unregister())}
+</script>

@@ -1,0 +1,54 @@
+{
+  "lateralFallback": true,
+  "xyz": {
+    "bytes": 12607500,
+    "input": "6e401c516a8f141f075b6ad688f2e411643d1473c5d68d81f1be65abaa0e1755",
+    "output": "6e401c516a8f141f075b6ad688f2e411643d1473c5d68d81f1be65abaa0e1755",
+    "changed": 0,
+    "maxCells": 0.0,
+    "badHeight": 0,
+    "worstDegrees": 0,
+    "badNormals": 0,
+    "worstFace": -1
+  },
+  "f32": {
+    "bytes": 4202500,
+    "input": "fbb09f75c85b5729142b9e06352f57556baa9207f077c7e277d3e0357ba2f397",
+    "output": "6e401c516a8f141f075b6ad688f2e411643d1473c5d68d81f1be65abaa0e1755",
+    "changed": 0,
+    "maxCells": 0.0,
+    "badHeight": 0,
+    "worstDegrees": 0,
+    "badNormals": 0,
+    "worstFace": -1
+  },
+  "half": {
+    "bytes": 2101252,
+    "input": "7bd1d1d00331356ce51138b43671e9ff76e03dd99164106e154ce289892c7d5a",
+    "output": "387869f91bf8b0eb23f92e95db0fff7b8d6b8b7da1a5872f759471bebb16405f",
+    "changed": 1049468,
+    "maxCells": 0.015625,
+    "badHeight": 0,
+    "worstDegrees": 2.3911872650611,
+    "badNormals": 1199415,
+    "worstFace": 480099
+  },
+  "fixed": {
+    "bytes": 2101252,
+    "input": "c0bb3467c7764700986ec287754437afb5a9b57a4e1b0257c3a15d1c034cde73",
+    "output": "ea0b4672127de1cda7a5042c7b0462bbb6330ff2b816f68393c24a85c185b6e3",
+    "changed": 1049183,
+    "maxCells": 0.0009765625,
+    "badHeight": 0,
+    "worstDegrees": 0.15531926203906304,
+    "badNormals": 5991,
+    "worstFace": 481986
+  },
+  "flat": {
+    "maxCells": 0.0009765429422259331,
+    "badHeight": 0,
+    "worstDegrees": 0.15825515550561908,
+    "badNormals": 2,
+    "worstFace": 0
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "struct_copy",
+  "want": "QUAL:struct_copy:1,9",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/struct_copy/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/struct_copy/dist/struct_copy.js.map\n../../../../../gen030/goesm/struct_copy/dist/struct_copy.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 245693,
+  "sha256": "3728d12aebaf72701c914a1a9d26878d273e181902ef7b258495e5f1e383d93e",
+  "observed": "QUAL:struct_copy:1,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:struct_copy:1,9"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

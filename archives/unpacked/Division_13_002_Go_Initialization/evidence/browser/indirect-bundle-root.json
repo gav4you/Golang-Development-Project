@@ -1,0 +1,181 @@
+{
+  "label": "indirect-bundle-root",
+  "parity": true,
+  "checks": {
+    "parityAsExpected": true,
+    "partition": true,
+    "idle": true,
+    "requests": true,
+    "integrity": true,
+    "browserRequests": true,
+    "opening": true
+  },
+  "errors": [],
+  "tapMs": [
+    1.3999999999068677,
+    0.09999999962747097
+  ],
+  "body": {
+    "open": 458,
+    "idle": 0,
+    "tap1": 0,
+    "tap2": 0
+  },
+  "native": [
+    "Course 1 base|shared|registered",
+    "Ready base|shared|registered|play",
+    "Ready base|shared|registered|play|play"
+  ],
+  "values": [
+    "Course 1 base|shared|registered",
+    "Ready base|shared|registered|play",
+    "Ready base|shared|registered|play|play"
+  ],
+  "idleSeconds": 30.1005,
+  "network": [
+    {
+      "t": 0.615,
+      "phase": "open",
+      "path": "/course/1/",
+      "file": "course/1/index.html",
+      "gzip": 171,
+      "decoded": 203,
+      "sha256": "cb6c9ecaf93b45b1bc9e8c0e23308c903924e19fae903e3f1be1bac25e5e5809"
+    },
+    {
+      "t": 0.6542,
+      "phase": "open",
+      "path": "/course.js",
+      "file": "course.js",
+      "gzip": 287,
+      "decoded": 517,
+      "sha256": "56529533c75188768dd954b377242cbbc6053fb1e223eeb46b85d872491d5255"
+    }
+  ],
+  "cdp": [
+    {
+      "t": 0.5855,
+      "phase": "open",
+      "event": "requestWillBeSent",
+      "id": "9666B28CDD6DBEAE514AB55DA1ABE9B5",
+      "url": "http://127.0.0.1:42207/course/1/",
+      "initiator": {
+        "type": "other"
+      },
+      "timestamp": 2450.13197
+    },
+    {
+      "t": 0.8637,
+      "phase": "open",
+      "event": "requestWillBeSent",
+      "id": "285.2",
+      "url": "http://127.0.0.1:42207/course.js",
+      "initiator": {
+        "type": "parser",
+        "url": "http://127.0.0.1:42207/course/1/",
+        "lineNumber": 0,
+        "columnNumber": 194
+      },
+      "timestamp": 2450.201051
+    },
+    {
+      "t": 0.8662,
+      "phase": "open",
+      "event": "loadingFinished",
+      "id": "9666B28CDD6DBEAE514AB55DA1ABE9B5",
+      "encodedDataLength": 359,
+      "timestamp": 2450.179913
+    },
+    {
+      "t": 1.0011,
+      "phase": "open",
+      "event": "loadingFinished",
+      "id": "285.2",
+      "encodedDataLength": 481,
+      "timestamp": 2450.214251
+    }
+  ],
+  "timing": [
+    {
+      "name": "http://127.0.0.1:42207/course/1/",
+      "entryType": "navigation",
+      "startTime": 0,
+      "duration": 298.20000000018626,
+      "initiatorType": "navigation",
+      "deliveryType": "",
+      "nextHopProtocol": "http/1.0",
+      "renderBlockingStatus": "non-blocking",
+      "contentEncoding": "gzip",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 0.10000000009313226,
+      "domainLookupStart": 13.700000000186265,
+      "domainLookupEnd": 13.700000000186265,
+      "connectStart": 13.700000000186265,
+      "secureConnectionStart": 0,
+      "connectEnd": 15.900000000372529,
+      "requestStart": 29,
+      "responseStart": 47.40000000037253,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 47.40000000037253,
+      "responseEnd": 48.10000000009313,
+      "transferSize": 471,
+      "encodedBodySize": 171,
+      "decodedBodySize": 203,
+      "responseStatus": 200,
+      "serverTiming": [],
+      "unloadEventStart": 0,
+      "unloadEventEnd": 0,
+      "domInteractive": 89.60000000009313,
+      "domContentLoadedEventStart": 298.10000000009313,
+      "domContentLoadedEventEnd": 298.20000000018626,
+      "domComplete": 298.20000000018626,
+      "loadEventStart": 298.20000000018626,
+      "loadEventEnd": 298.20000000018626,
+      "type": "navigate",
+      "redirectCount": 0,
+      "activationStart": 0,
+      "criticalCHRestart": 0,
+      "notRestoredReasons": null
+    },
+    {
+      "name": "http://127.0.0.1:42207/course.js",
+      "entryType": "resource",
+      "startTime": 69.5,
+      "duration": 13,
+      "initiatorType": "script",
+      "deliveryType": "",
+      "nextHopProtocol": "http/1.0",
+      "renderBlockingStatus": "non-blocking",
+      "contentEncoding": "gzip",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 69.5,
+      "domainLookupStart": 70.70000000018626,
+      "domainLookupEnd": 70.8000000002794,
+      "connectStart": 70.8000000002794,
+      "secureConnectionStart": 0,
+      "connectEnd": 73.90000000037253,
+      "requestStart": 78.8000000002794,
+      "responseStart": 81.10000000009313,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 81.10000000009313,
+      "responseEnd": 82.5,
+      "transferSize": 587,
+      "encodedBodySize": 287,
+      "decodedBodySize": 517,
+      "responseStatus": 200,
+      "serverTiming": []
+    }
+  ]
+}

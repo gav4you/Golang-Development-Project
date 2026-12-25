@@ -1,0 +1,6 @@
+Pilot build (before global output assertion): all five synchronous native programs ran. Unsupported fixture native compilation stopped before the rejection probe:
+error obtaining VCS status: exit status 128
+Use -buildvcs=false to disable VCS stamping.
+Applied GOFLAGS=-buildvcs=false throughout. Source hashes recorded separately.
+Diagnostic GET /course/1/ and /repo/course/1/ returned 404 because the pilot server treated course/1/ as a filename. Map trailing slash to index.html. Assert HTTP status before inspecting output.
+Chromium exposed WebAssembly despite the command line flag. Added a pre-page global mask and asserted it. This tests the page environment only.

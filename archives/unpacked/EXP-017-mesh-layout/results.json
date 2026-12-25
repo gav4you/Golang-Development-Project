@@ -1,0 +1,76 @@
+{
+  "input": "6e401c516a8f141f075b6ad688f2e411643d1473c5d68d81f1be65abaa0e1755",
+  "expected": "f2a9ddd7db6b94ba46016aa3a41825a3a7a4242e134851dd2158f7cac7770779",
+  "vertices": 1050625,
+  "numpy": "2.3.5",
+  "arms": {
+    "wrongVec3": {
+      "bytes": 12607500,
+      "uploads": 1,
+      "dispatches": 1,
+      "records": 787968,
+      "wrongVertices": 787969,
+      "firstBad": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "sha256": "63238a564f5194104246662cd9a0687da5b0648df3e9e4cd6337a9d71f627cb9"
+    },
+    "padded": {
+      "bytes": 16810000,
+      "uploads": 65,
+      "dispatches": 65,
+      "records": 1050625,
+      "wrongVertices": 0,
+      "firstBad": [],
+      "sha256": "f2a9ddd7db6b94ba46016aa3a41825a3a7a4242e134851dd2158f7cac7770779"
+    },
+    "full": {
+      "bytes": 12607500,
+      "uploads": 1,
+      "dispatches": 1,
+      "records": 1050625,
+      "wrongVertices": 0,
+      "firstBad": [],
+      "sha256": "f2a9ddd7db6b94ba46016aa3a41825a3a7a4242e134851dd2158f7cac7770779"
+    },
+    "restart": {
+      "bytes": 12607500,
+      "uploads": 49,
+      "dispatches": 49,
+      "records": 1050609,
+      "wrongVertices": 699056,
+      "firstBad": [
+        21845,
+        21846,
+        21847,
+        21848,
+        21849
+      ],
+      "sha256": "c78cc7207829d3d619befdde2016c8a8f05a730e2ea39995d1f560ab070e8934"
+    },
+    "aligned": {
+      "bytes": 12607500,
+      "uploads": 49,
+      "dispatches": 49,
+      "records": 1050625,
+      "wrongVertices": 0,
+      "firstBad": [],
+      "sha256": "f2a9ddd7db6b94ba46016aa3a41825a3a7a4242e134851dd2158f7cac7770779"
+    },
+    "reassembled": {
+      "bytes": 12607500,
+      "uploads": 49,
+      "dispatches": 1,
+      "records": 1050625,
+      "wrongVertices": 0,
+      "firstBad": [],
+      "sha256": "f2a9ddd7db6b94ba46016aa3a41825a3a7a4242e134851dd2158f7cac7770779"
+    }
+  },
+  "firstExtraChunkAtVertices": 21505,
+  "positionSavings": 4202500
+}

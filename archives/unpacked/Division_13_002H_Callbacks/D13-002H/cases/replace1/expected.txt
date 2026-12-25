@@ -1,0 +1,3 @@
+Course 1 base|shared|setM|setP|setZ
+base|shared|setM|setP|setZ
+base|shared|setM|setP|setZ

@@ -1,0 +1,169 @@
+{
+  "node": "v24.24.0",
+  "undici": "7.30.4",
+  "N": 262144,
+  "peak": 1048576,
+  "baseline": [
+    3,
+    "AbortError",
+    "RangeError",
+    true
+  ],
+  "siblings": [
+    {
+      "mode": "shared",
+      "stop": "cancel",
+      "lengths": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        "TypeError",
+        "TypeError",
+        "TypeError"
+      ],
+      "result": {
+        "done": true,
+        "returned": 0
+      }
+    },
+    {
+      "mode": "shared",
+      "stop": "abort",
+      "lengths": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        "TypeError",
+        "TypeError",
+        "TypeError"
+      ],
+      "result": {
+        "error": "AbortError"
+      }
+    },
+    {
+      "mode": "isolated",
+      "stop": "cancel",
+      "lengths": [
+        0,
+        262144,
+        262144,
+        262144
+      ],
+      "writes": [
+        true,
+        true,
+        true
+      ],
+      "result": {
+        "done": true,
+        "returned": 0
+      }
+    },
+    {
+      "mode": "isolated",
+      "stop": "abort",
+      "lengths": [
+        0,
+        262144,
+        262144,
+        262144
+      ],
+      "writes": [
+        true,
+        true,
+        true
+      ],
+      "result": {
+        "error": "AbortError"
+      }
+    }
+  ],
+  "noProbe": "accepted",
+  "probe": [
+    "accepted",
+    "accepted",
+    "accepted",
+    "oversize"
+  ],
+  "boundaries": [
+    {
+      "cap": 1,
+      "results": [
+        "accepted",
+        "oversize",
+        "discarded"
+      ]
+    },
+    {
+      "cap": 2,
+      "results": [
+        "accepted",
+        "oversize",
+        "discarded"
+      ]
+    },
+    {
+      "cap": 63,
+      "results": [
+        "accepted",
+        "oversize",
+        "discarded"
+      ]
+    },
+    {
+      "cap": 64,
+      "results": [
+        "accepted",
+        "oversize",
+        "discarded"
+      ]
+    },
+    {
+      "cap": 65,
+      "results": [
+        "accepted",
+        "oversize",
+        "discarded"
+      ]
+    },
+    {
+      "cap": 65535,
+      "results": [
+        "accepted",
+        "oversize",
+        "discarded"
+      ]
+    },
+    {
+      "cap": 65536,
+      "results": [
+        "accepted",
+        "oversize",
+        "discarded"
+      ]
+    },
+    {
+      "cap": 65537,
+      "results": [
+        "accepted",
+        "oversize",
+        "discarded"
+      ]
+    },
+    {
+      "cap": 262144,
+      "results": [
+        "accepted",
+        "oversize",
+        "discarded"
+      ]
+    }
+  ]
+}

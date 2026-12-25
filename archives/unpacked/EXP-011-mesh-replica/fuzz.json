@@ -1,0 +1,10 @@
+{
+  "seed": 826366246,
+  "sequences": 256,
+  "edits": 29801,
+  "unmodifiedRestarts": 256,
+  "applied": 9535,
+  "restartsBeforeAck": 1882,
+  "stale": 9535,
+  "finalMatches": 256
+}

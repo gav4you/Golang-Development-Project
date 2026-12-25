@@ -1,0 +1,9 @@
+{"path": "course-b233d1cb2a9e86f655f4ac5e5736ae70a25320706708695d4fbeb3a73094fd7f.js", "sha256": "b233d1cb2a9e86f655f4ac5e5736ae70a25320706708695d4fbeb3a73094fd7f", "bytes": 76987, "why": "Open \u2022 shared startup and navigation"}
+{"path": "cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin", "sha256": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae", "bytes": 3208, "why": "Play \u2022 course 1 revision 1"}
+{"path": "cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin", "sha256": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904", "bytes": 3208, "why": "Play \u2022 course 1 revision 2"}
+{"path": "course/1/index.html", "sha256": "e6e80c6b25f51ea93b20e73c36d40800ce015baf79405aff8652811b73978ec2", "bytes": 3431, "why": "Open selected lessons"}
+{"path": "heads/1.txt", "sha256": "2d02b1f536af01c209b721ee7d97e90a4cdd6577a9934732d60c9b47ccef4454", "bytes": 79, "why": "In-document selection only"}
+{"path": "cues-cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab.bin", "sha256": "cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab", "bytes": 3208, "why": "Play \u2022 course 2 revision 1"}
+{"path": "cues-c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af.bin", "sha256": "c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af", "bytes": 3208, "why": "Play \u2022 course 2 revision 2"}
+{"path": "course/2/index.html", "sha256": "6734f129a5bbd74ff02ce44a98f418014c9146791af8b26e609f7ff66d6006ac", "bytes": 3431, "why": "Open selected lessons"}
+{"path": "heads/2.txt", "sha256": "07daf7ef888f84b2c7b07db82d4edc48c81ab04b4a15e32fe87cbc938bf22fca", "bytes": 79, "why": "In-document selection only"}

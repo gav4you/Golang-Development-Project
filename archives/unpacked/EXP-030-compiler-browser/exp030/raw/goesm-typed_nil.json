@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "typed_nil",
+  "want": "QUAL:typed_nil:false,true",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/typed_nil/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/typed_nil/dist/typed_nil.js.map\n../../../../../gen030/goesm/typed_nil/dist/typed_nil.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 70636,
+  "sha256": "49473ddafc7d98c15b9f3dfe1ede1bebfb0fa1c637e81ae4be6d9cc5f2753ce7",
+  "observed": "QUAL:typed_nil:false,true",
+  "messages": [
+    [
+      "log",
+      "QUAL:typed_nil:false,true"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

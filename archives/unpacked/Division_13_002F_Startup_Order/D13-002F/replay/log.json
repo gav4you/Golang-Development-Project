@@ -1,0 +1,34 @@
+[
+  {
+    "case": "order",
+    "file": "div13.js",
+    "match": false,
+    "input_sha256": "361185cab84730071727b61e93dda0f7a8c16347b2e12657480a9e653d10871b",
+    "output_sha256": "33ab1a51cfa314869aa05fbd3ed988fd672532aaddfb9432b17089038063c451",
+    "opening": "Course 1 base|shared|setZ|setM"
+  },
+  {
+    "case": "order",
+    "file": "gopher.js",
+    "match": false,
+    "input_sha256": "b08459bf1617aaca37f561a7a235417def6991d617775ed34da18cbb87b0357a",
+    "output_sha256": "33ab1a51cfa314869aa05fbd3ed988fd672532aaddfb9432b17089038063c451",
+    "opening": "Course 1 base|shared|setZ|setM"
+  },
+  {
+    "case": "order-fixed",
+    "file": "div13.js",
+    "match": true,
+    "input_sha256": "f4e9eb2b7771ed955bd12daf47d0ec2cd6d62b145e4d0ba7777b4a1decd66a6b",
+    "output_sha256": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+    "opening": "Course 1 base|shared|setM|setZ"
+  },
+  {
+    "case": "order-fixed",
+    "file": "gopher.js",
+    "match": true,
+    "input_sha256": "6f988bb651800482e3c38fc1bce80fb8f019698197493dde6c413a254ffd4223",
+    "output_sha256": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+    "opening": "Course 1 base|shared|setM|setZ"
+  }
+]

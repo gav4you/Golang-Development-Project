@@ -1,0 +1,510 @@
+{
+  "positionHash": "6e401c516a8f141f075b6ad688f2e411643d1473c5d68d81f1be65abaa0e1755",
+  "numpy": "2.3.5",
+  "runs": {
+    "first": {
+      "env": "provoking=8e4d\nllvmpipe (LLVM 19.1.7, 256 bits) | 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+      "results": {
+        "reference": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "strip": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "tiles": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "face": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "local": {
+          "sha256": "2b6b830ad71e4be4e34f195a339b35d981e144102d418365d1ae6c44afa2c82f",
+          "pixelMismatch": 4190208,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2048,
+          "wrongInterior": 2095104,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "reset": {
+          "sha256": "b4eb7b185830100fb964ec7e55fe16eaac9f297fded113bb06c8194daf4bd092",
+          "pixelMismatch": 4194276,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 718848,
+          "wrongInterior": 2097138,
+          "firstFive": [
+            1,
+            2,
+            1,
+            2,
+            3
+          ]
+        },
+        "vertex": {
+          "sha256": "4d389e49227669b989d27ce8ae9b674598dc2531a6ed96c551013f8c39d8047b",
+          "pixelMismatch": 4194300,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 1049600,
+          "wrongInterior": 2097150,
+          "firstFive": [
+            1,
+            1026,
+            2,
+            1027,
+            3
+          ]
+        },
+        "first": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "last": {
+          "sha256": "0c0d4b86c4807138cb473a4e7dbf956a23e0bb83a430602fcb5005ec016734bd",
+          "pixelMismatch": 4194304,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097151,
+          "wrongInterior": 2097152,
+          "firstFive": [
+            16777215,
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "warpref": {
+          "sha256": "ac947b2c3bd9847261117c14df726277e1e0c0e898e8436f0693122fc0a5af7c",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        },
+        "warpstrip": {
+          "sha256": "ac947b2c3bd9847261117c14df726277e1e0c0e898e8436f0693122fc0a5af7c",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        },
+        "warpface": {
+          "sha256": "ac947b2c3bd9847261117c14df726277e1e0c0e898e8436f0693122fc0a5af7c",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        },
+        "warplast": {
+          "sha256": "dd558165e0533c6c3201b76ff5bfe470c9dbb38367e880bc55e33621989cad34",
+          "pixelMismatch": 3813501,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        }
+      }
+    },
+    "last": {
+      "env": "provoking=8e4e\nllvmpipe (LLVM 19.1.7, 256 bits) | 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+      "results": {
+        "reference": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "strip": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "tiles": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "face": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "local": {
+          "sha256": "2b6b830ad71e4be4e34f195a339b35d981e144102d418365d1ae6c44afa2c82f",
+          "pixelMismatch": 4190208,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2048,
+          "wrongInterior": 2095104,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "reset": {
+          "sha256": "b4eb7b185830100fb964ec7e55fe16eaac9f297fded113bb06c8194daf4bd092",
+          "pixelMismatch": 4194276,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 718848,
+          "wrongInterior": 2097138,
+          "firstFive": [
+            1,
+            2,
+            1,
+            2,
+            3
+          ]
+        },
+        "vertex": {
+          "sha256": "14651fe42d8faa584d05eb9679dd7e7c62fc624b90945015f537eebc64516a1c",
+          "pixelMismatch": 4194300,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 1049600,
+          "wrongInterior": 2097150,
+          "firstFive": [
+            2,
+            1027,
+            3,
+            1028,
+            4
+          ]
+        },
+        "first": {
+          "sha256": "517cbdba9a90bbe55d243d4beb18232287727a869b33422fcb27c04489375459",
+          "pixelMismatch": 4194304,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 2097152,
+          "firstFive": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "last": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "warpref": {
+          "sha256": "ac947b2c3bd9847261117c14df726277e1e0c0e898e8436f0693122fc0a5af7c",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        },
+        "warpstrip": {
+          "sha256": "ac947b2c3bd9847261117c14df726277e1e0c0e898e8436f0693122fc0a5af7c",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        },
+        "warpface": {
+          "sha256": "ac947b2c3bd9847261117c14df726277e1e0c0e898e8436f0693122fc0a5af7c",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        },
+        "warplast": {
+          "sha256": "ac947b2c3bd9847261117c14df726277e1e0c0e898e8436f0693122fc0a5af7c",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        }
+      }
+    },
+    "es": {
+      "env": "llvmpipe (LLVM 19.1.7, 256 bits) | OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+      "results": {
+        "reference": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "strip": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "tiles": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "face": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "local": {
+          "sha256": "2b6b830ad71e4be4e34f195a339b35d981e144102d418365d1ae6c44afa2c82f",
+          "pixelMismatch": 4190208,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2048,
+          "wrongInterior": 2095104,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "reset": {
+          "sha256": "b4eb7b185830100fb964ec7e55fe16eaac9f297fded113bb06c8194daf4bd092",
+          "pixelMismatch": 4194276,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 718848,
+          "wrongInterior": 2097138,
+          "firstFive": [
+            1,
+            2,
+            1,
+            2,
+            3
+          ]
+        },
+        "vertex": {
+          "sha256": "14651fe42d8faa584d05eb9679dd7e7c62fc624b90945015f537eebc64516a1c",
+          "pixelMismatch": 4194300,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 1049600,
+          "wrongInterior": 2097150,
+          "firstFive": [
+            2,
+            1027,
+            3,
+            1028,
+            4
+          ]
+        },
+        "first": {
+          "sha256": "517cbdba9a90bbe55d243d4beb18232287727a869b33422fcb27c04489375459",
+          "pixelMismatch": 4194304,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 2097152,
+          "firstFive": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "last": {
+          "sha256": "c1079c51bd4afe1af6d0805c945a3132d04fcbb6d7f89edc97c6281152c9b269",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 4194304,
+          "distinctNonzeroIDs": 2097152,
+          "wrongInterior": 0,
+          "firstFive": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "warpref": {
+          "sha256": "ac947b2c3bd9847261117c14df726277e1e0c0e898e8436f0693122fc0a5af7c",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        },
+        "warpstrip": {
+          "sha256": "ac947b2c3bd9847261117c14df726277e1e0c0e898e8436f0693122fc0a5af7c",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        },
+        "warpface": {
+          "sha256": "ac947b2c3bd9847261117c14df726277e1e0c0e898e8436f0693122fc0a5af7c",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        },
+        "warplast": {
+          "sha256": "ac947b2c3bd9847261117c14df726277e1e0c0e898e8436f0693122fc0a5af7c",
+          "pixelMismatch": 0,
+          "coverageMismatch": 0,
+          "covered": 3813501,
+          "distinctNonzeroIDs": 1537868
+        }
+      }
+    }
+  }
+}

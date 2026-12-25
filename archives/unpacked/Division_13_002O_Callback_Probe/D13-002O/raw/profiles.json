@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "order": "f4e9eb2b7771ed955bd12daf47d0ec2cd6d62b145e4d0ba7777b4a1decd66a6b",
+    "override": "0e05a2d4122ce56abfa36fcef1d6d43447989f293691aaaf9dc38063d2b33761",
+    "unordered": "361185cab84730071727b61e93dda0f7a8c16347b2e12657480a9e653d10871b"
+  },
+  "action": "ec3e603c986e2774f54e0170588997ec6d57465fee8dba8978031a21cc4cd74e",
+  "orders": [
+    "MZ",
+    "MPZ",
+    "ZM"
+  ],
+  "negative": 5,
+  "codes": {
+    "MZ": [
+      "8bb4d3f159010d4c4bb0bb640a03a3cd76d924068958b3fcfe652dd2798fc6d5",
+      69875
+    ],
+    "MPZ": [
+      "7999ffc8aad439ce283788dea0757423ce67e3c0b2a902894a3640d7440051d7",
+      70056
+    ],
+    "shared": [
+      "ea0831c17c29883e80072b7be018c8b8fcdb17b735ec4962ab83f0b34744e093",
+      69746
+    ]
+  }
+}

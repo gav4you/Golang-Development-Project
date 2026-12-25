@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "arithmetic",
+  "want": "QUAL:arithmetic:-2,-1,6",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/arithmetic/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2525532,
+  "sha256": "d3e5319a7887caf93dd2d2e513f8f1ae90dba97d74928821e137b891b4848312",
+  "observed": "QUAL:arithmetic:-2,-1,6",
+  "messages": [
+    [
+      "log",
+      "QUAL:arithmetic:-2,-1,6"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

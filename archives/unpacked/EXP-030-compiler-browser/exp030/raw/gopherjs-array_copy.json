@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "array_copy",
+  "want": "QUAL:array_copy:1,7",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/array_copy/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1285121,
+  "sha256": "8bdad2e2cb0308852378992b948b86d10caba55fa65d8c6c3c957319e9d5c20d",
+  "observed": "QUAL:array_copy:1,7",
+  "messages": [
+    [
+      "log",
+      "QUAL:array_copy:1,7"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

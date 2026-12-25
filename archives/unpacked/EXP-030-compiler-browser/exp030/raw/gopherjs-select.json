@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "select",
+  "want": "QUAL:select:7",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/select/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1266475,
+  "sha256": "7c00eb8f3261804b13550ebbdfec5a28bc0521d4144dd232bc30a0a9ab5f936b",
+  "observed": "QUAL:select:7",
+  "messages": [
+    [
+      "log",
+      "QUAL:select:7"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

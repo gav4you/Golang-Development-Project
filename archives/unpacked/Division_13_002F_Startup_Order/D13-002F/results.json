@@ -1,0 +1,729 @@
+{
+  "fixtures": {
+    "dot": {
+      "beforeSymbolEncoding": [
+        "registry",
+        "middle",
+        "middle.x"
+      ],
+      "block": true,
+      "dfsWinner": "M",
+      "edges": {
+        "alpha": [
+          "middle.x"
+        ],
+        "course": [
+          "alpha",
+          "middle",
+          "player",
+          "registry"
+        ],
+        "middle": [
+          "registry"
+        ],
+        "middle.x": [
+          "registry"
+        ],
+        "player": [
+          "registry"
+        ],
+        "registry": []
+      },
+      "expected": [
+        "registry",
+        "middle",
+        "middle.x"
+      ],
+      "naiveCollapse": [
+        "registry",
+        "middle",
+        "middle.x"
+      ],
+      "omitted": [],
+      "paths": [
+        "registry",
+        "middle",
+        "middle.x",
+        "alpha",
+        "player",
+        "course"
+      ],
+      "specWinner": "Z",
+      "taskEffects": [
+        "registry",
+        "middle.x",
+        "middle"
+      ],
+      "taskWinner": "M",
+      "tasks": [
+        "registry..inittask",
+        "middle%2ex..inittask",
+        "alpha..inittask",
+        "middle..inittask",
+        "player..inittask",
+        "course..inittask"
+      ]
+    },
+    "dot-fixed": {
+      "beforeSymbolEncoding": [
+        "registry",
+        "middle",
+        "middle.x"
+      ],
+      "block": false,
+      "dfsWinner": "Z",
+      "edges": {
+        "alpha": [
+          "middle.x"
+        ],
+        "course": [
+          "alpha",
+          "middle",
+          "player",
+          "registry"
+        ],
+        "middle": [
+          "registry"
+        ],
+        "middle.x": [
+          "middle",
+          "registry"
+        ],
+        "player": [
+          "registry"
+        ],
+        "registry": []
+      },
+      "expected": [
+        "registry",
+        "middle",
+        "middle.x"
+      ],
+      "naiveCollapse": [
+        "registry",
+        "middle",
+        "middle.x"
+      ],
+      "omitted": [],
+      "paths": [
+        "registry",
+        "middle",
+        "middle.x",
+        "alpha",
+        "player",
+        "course"
+      ],
+      "specWinner": "Z",
+      "taskEffects": [
+        "registry",
+        "middle",
+        "middle.x"
+      ],
+      "taskWinner": "Z",
+      "tasks": [
+        "registry..inittask",
+        "middle..inittask",
+        "middle%2ex..inittask",
+        "alpha..inittask",
+        "player..inittask",
+        "course..inittask"
+      ]
+    },
+    "empty": {
+      "beforeSymbolEncoding": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "block": true,
+      "dfsWinner": "M",
+      "edges": {
+        "alpha": [
+          "zeta"
+        ],
+        "course": [
+          "alpha",
+          "middle",
+          "player",
+          "registry"
+        ],
+        "middle": [
+          "registry",
+          "zz"
+        ],
+        "player": [
+          "registry"
+        ],
+        "registry": [],
+        "zeta": [
+          "registry"
+        ],
+        "zz": []
+      },
+      "expected": [
+        "registry",
+        "zeta",
+        "middle"
+      ],
+      "naiveCollapse": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "omitted": [
+        "zz"
+      ],
+      "paths": [
+        "registry",
+        "player",
+        "zeta",
+        "alpha",
+        "zz",
+        "middle",
+        "course"
+      ],
+      "specWinner": "M",
+      "taskEffects": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "taskWinner": "Z",
+      "tasks": [
+        "registry..inittask",
+        "middle..inittask",
+        "player..inittask",
+        "zeta..inittask",
+        "alpha..inittask",
+        "course..inittask"
+      ]
+    },
+    "empty-fixed": {
+      "beforeSymbolEncoding": [
+        "registry",
+        "zeta",
+        "middle"
+      ],
+      "block": false,
+      "dfsWinner": "M",
+      "edges": {
+        "alpha": [
+          "zeta"
+        ],
+        "course": [
+          "alpha",
+          "middle",
+          "player",
+          "registry"
+        ],
+        "middle": [
+          "registry",
+          "zeta",
+          "zz"
+        ],
+        "player": [
+          "registry"
+        ],
+        "registry": [],
+        "zeta": [
+          "registry"
+        ],
+        "zz": []
+      },
+      "expected": [
+        "registry",
+        "zeta",
+        "middle"
+      ],
+      "naiveCollapse": [
+        "registry",
+        "zeta",
+        "middle"
+      ],
+      "omitted": [
+        "zz"
+      ],
+      "paths": [
+        "registry",
+        "player",
+        "zeta",
+        "alpha",
+        "zz",
+        "middle",
+        "course"
+      ],
+      "specWinner": "M",
+      "taskEffects": [
+        "registry",
+        "zeta",
+        "middle"
+      ],
+      "taskWinner": "M",
+      "tasks": [
+        "registry..inittask",
+        "player..inittask",
+        "zeta..inittask",
+        "alpha..inittask",
+        "middle..inittask",
+        "course..inittask"
+      ]
+    },
+    "hyphen": {
+      "beforeSymbolEncoding": [
+        "registry",
+        "middle",
+        "middle-x"
+      ],
+      "block": true,
+      "dfsWinner": "M",
+      "edges": {
+        "alpha": [
+          "middle-x"
+        ],
+        "course": [
+          "alpha",
+          "middle",
+          "player",
+          "registry"
+        ],
+        "middle": [
+          "registry"
+        ],
+        "middle-x": [
+          "registry"
+        ],
+        "player": [
+          "registry"
+        ],
+        "registry": []
+      },
+      "expected": [
+        "registry",
+        "middle",
+        "middle-x"
+      ],
+      "naiveCollapse": [
+        "registry",
+        "middle",
+        "middle-x"
+      ],
+      "omitted": [],
+      "paths": [
+        "registry",
+        "middle",
+        "middle-x",
+        "alpha",
+        "player",
+        "course"
+      ],
+      "specWinner": "Z",
+      "taskEffects": [
+        "registry",
+        "middle-x",
+        "middle"
+      ],
+      "taskWinner": "M",
+      "tasks": [
+        "registry..inittask",
+        "middle-x..inittask",
+        "alpha..inittask",
+        "middle..inittask",
+        "player..inittask",
+        "course..inittask"
+      ]
+    },
+    "hyphen-fixed": {
+      "beforeSymbolEncoding": [
+        "registry",
+        "middle",
+        "middle-x"
+      ],
+      "block": false,
+      "dfsWinner": "Z",
+      "edges": {
+        "alpha": [
+          "middle-x"
+        ],
+        "course": [
+          "alpha",
+          "middle",
+          "player",
+          "registry"
+        ],
+        "middle": [
+          "registry"
+        ],
+        "middle-x": [
+          "middle",
+          "registry"
+        ],
+        "player": [
+          "registry"
+        ],
+        "registry": []
+      },
+      "expected": [
+        "registry",
+        "middle",
+        "middle-x"
+      ],
+      "naiveCollapse": [
+        "registry",
+        "middle",
+        "middle-x"
+      ],
+      "omitted": [],
+      "paths": [
+        "registry",
+        "middle",
+        "middle-x",
+        "alpha",
+        "player",
+        "course"
+      ],
+      "specWinner": "Z",
+      "taskEffects": [
+        "registry",
+        "middle",
+        "middle-x"
+      ],
+      "taskWinner": "Z",
+      "tasks": [
+        "registry..inittask",
+        "middle..inittask",
+        "middle-x..inittask",
+        "alpha..inittask",
+        "player..inittask",
+        "course..inittask"
+      ]
+    },
+    "order": {
+      "beforeSymbolEncoding": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "block": false,
+      "dfsWinner": "M",
+      "edges": {
+        "alpha": [
+          "zeta"
+        ],
+        "course": [
+          "alpha",
+          "middle",
+          "player",
+          "registry"
+        ],
+        "middle": [
+          "registry"
+        ],
+        "player": [
+          "registry"
+        ],
+        "registry": [],
+        "zeta": [
+          "registry"
+        ]
+      },
+      "expected": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "naiveCollapse": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "omitted": [],
+      "paths": [
+        "registry",
+        "middle",
+        "player",
+        "zeta",
+        "alpha",
+        "course"
+      ],
+      "specWinner": "Z",
+      "taskEffects": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "taskWinner": "Z",
+      "tasks": [
+        "registry..inittask",
+        "middle..inittask",
+        "player..inittask",
+        "zeta..inittask",
+        "alpha..inittask",
+        "course..inittask"
+      ]
+    },
+    "order-fixed": {
+      "beforeSymbolEncoding": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "block": false,
+      "dfsWinner": "Z",
+      "edges": {
+        "alpha": [
+          "zeta"
+        ],
+        "course": [
+          "alpha",
+          "middle",
+          "player",
+          "registry"
+        ],
+        "middle": [
+          "registry"
+        ],
+        "player": [
+          "registry"
+        ],
+        "registry": [],
+        "zeta": [
+          "middle",
+          "registry"
+        ]
+      },
+      "expected": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "naiveCollapse": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "omitted": [],
+      "paths": [
+        "registry",
+        "middle",
+        "player",
+        "zeta",
+        "alpha",
+        "course"
+      ],
+      "specWinner": "Z",
+      "taskEffects": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "taskWinner": "Z",
+      "tasks": [
+        "registry..inittask",
+        "middle..inittask",
+        "player..inittask",
+        "zeta..inittask",
+        "alpha..inittask",
+        "course..inittask"
+      ]
+    },
+    "retained": {
+      "beforeSymbolEncoding": [
+        "registry",
+        "zeta",
+        "middle"
+      ],
+      "block": false,
+      "dfsWinner": "M",
+      "edges": {
+        "alpha": [
+          "zeta"
+        ],
+        "course": [
+          "alpha",
+          "middle",
+          "player",
+          "registry"
+        ],
+        "middle": [
+          "registry",
+          "zz"
+        ],
+        "player": [
+          "registry"
+        ],
+        "registry": [],
+        "zeta": [
+          "registry"
+        ],
+        "zz": [
+          "registry"
+        ]
+      },
+      "expected": [
+        "registry",
+        "zeta",
+        "middle"
+      ],
+      "naiveCollapse": [
+        "registry",
+        "middle",
+        "zeta"
+      ],
+      "omitted": [],
+      "paths": [
+        "registry",
+        "player",
+        "zeta",
+        "alpha",
+        "zz",
+        "middle",
+        "course"
+      ],
+      "specWinner": "M",
+      "taskEffects": [
+        "registry",
+        "zeta",
+        "middle"
+      ],
+      "taskWinner": "M",
+      "tasks": [
+        "registry..inittask",
+        "player..inittask",
+        "zeta..inittask",
+        "alpha..inittask",
+        "zz..inittask",
+        "middle..inittask",
+        "course..inittask"
+      ]
+    },
+    "suffix": {
+      "beforeSymbolEncoding": [
+        "registry",
+        "middle",
+        "middlex"
+      ],
+      "block": false,
+      "dfsWinner": "M",
+      "edges": {
+        "alpha": [
+          "middlex"
+        ],
+        "course": [
+          "alpha",
+          "middle",
+          "player",
+          "registry"
+        ],
+        "middle": [
+          "registry"
+        ],
+        "middlex": [
+          "registry"
+        ],
+        "player": [
+          "registry"
+        ],
+        "registry": []
+      },
+      "expected": [
+        "registry",
+        "middle",
+        "middlex"
+      ],
+      "naiveCollapse": [
+        "registry",
+        "middle",
+        "middlex"
+      ],
+      "omitted": [],
+      "paths": [
+        "registry",
+        "middle",
+        "middlex",
+        "alpha",
+        "player",
+        "course"
+      ],
+      "specWinner": "Z",
+      "taskEffects": [
+        "registry",
+        "middle",
+        "middlex"
+      ],
+      "taskWinner": "Z",
+      "tasks": [
+        "registry..inittask",
+        "middle..inittask",
+        "middlex..inittask",
+        "alpha..inittask",
+        "player..inittask",
+        "course..inittask"
+      ]
+    }
+  },
+  "sweeps": [
+    {
+      "counts": {
+        "after_explicit_precedence": 0,
+        "both_conflict": 93,
+        "cases": 8688,
+        "graphs": 543,
+        "identical_wrong_orders": 93,
+        "naive_disagrees_with_task_model": 12,
+        "task_conflict_only": 4,
+        "traversal_conflict_only": 240,
+        "wrong_last": 78,
+        "wrong_order": 97
+      },
+      "names": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "sha256": "e7020706c36ebb55cc44e1a0e3972dddc91d352f8855a94e1523842a9af29041"
+    },
+    {
+      "counts": {
+        "after_explicit_precedence": 0,
+        "both_conflict": 53,
+        "cases": 8688,
+        "graphs": 543,
+        "identical_wrong_orders": 46,
+        "naive_disagrees_with_task_model": 398,
+        "task_conflict_only": 341,
+        "traversal_conflict_only": 280,
+        "wrong_last": 201,
+        "wrong_order": 394
+      },
+      "names": [
+        "a",
+        "a-x",
+        "b",
+        "c"
+      ],
+      "sha256": "272745bc3dad5b51d93ca346b60e512745a880ab1bc02e85b825d82bda9a8a90"
+    },
+    {
+      "counts": {
+        "after_explicit_precedence": 0,
+        "both_conflict": 53,
+        "cases": 8688,
+        "graphs": 543,
+        "identical_wrong_orders": 46,
+        "naive_disagrees_with_task_model": 398,
+        "task_conflict_only": 341,
+        "traversal_conflict_only": 280,
+        "wrong_last": 201,
+        "wrong_order": 394
+      },
+      "names": [
+        "a",
+        "a.x",
+        "b",
+        "c"
+      ],
+      "sha256": "7d2195d40874eab7cd428e38b27703248848b31830415db237c8f1dd87f9bd64"
+    }
+  ]
+}

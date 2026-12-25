@@ -1,0 +1,218 @@
+{
+ "twin-both": {
+  "events": 1,
+  "warnings": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events"
+ },
+ "twin-left": {
+  "events": 1,
+  "warnings": ""
+ },
+ "twin-right": {
+  "events": 1,
+  "warnings": ""
+ },
+ "twin-swap-both": {
+  "events": 1,
+  "warnings": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events"
+ },
+ "twin-swap-left": {
+  "events": 1,
+  "warnings": ""
+ },
+ "twin-swap-right": {
+  "events": 1,
+  "warnings": ""
+ },
+ "distinct-both": {
+  "events": 2,
+  "warnings": ""
+ },
+ "distinct-left": {
+  "events": 1,
+  "warnings": ""
+ },
+ "distinct-right": {
+  "events": 1,
+  "warnings": ""
+ },
+ "distinct-swap-both": {
+  "events": 2,
+  "warnings": ""
+ },
+ "distinct-swap-left": {
+  "events": 1,
+  "warnings": ""
+ },
+ "distinct-swap-right": {
+  "events": 1,
+  "warnings": ""
+ },
+ "twin-both.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "twin-left.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "twin-right.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "twin-swap-both.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "twin-swap-left.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "twin-swap-right.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-both.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-left.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-right.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-swap-both.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-swap-left.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-swap-right.vtt": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Arial, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "twin-both.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "twin-left.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "twin-right.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "twin-swap-both.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "twin-swap-left.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "twin-swap-right.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-both.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-left.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-right.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-swap-both.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-swap-left.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ],
+ "distinct-swap-right.ass": [
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "libass source: tarball: 0.17.3",
+  "Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)",
+  "fontselect: (Liberation Sans, 400, 0) -> /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf, 0, LiberationSans"
+ ]
+}

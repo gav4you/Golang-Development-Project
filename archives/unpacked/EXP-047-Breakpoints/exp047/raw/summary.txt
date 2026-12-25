@@ -1,0 +1,10 @@
+order-original initial 1000 paged 2765 lost by next-line jump 1 sites 7 hits 9
+order-compact initial 1000 paged 2765 lost by next-line jump 1765 sites 7 hits 9
+override-original initial 1000 paged 2774 lost by next-line jump 1 sites 9 hits 11
+override-compact initial 1000 paged 2774 lost by next-line jump 1774 sites 9 hits 11
+GoESM: 40/40 RHS pauses late, 40/40 span pauses before the expected effect
+sync-A range inside 112 unmapped at pause 0
+sync-A token inside 0 unmapped at pause 111
+async-A range inside 112 unmapped at pause 0
+async-A token inside 0 unmapped at pause 111
+5 boundary controls at 999, 1000, 1001, 1002 and 2004 locations. All 10 empty or ambiguous probes refused.

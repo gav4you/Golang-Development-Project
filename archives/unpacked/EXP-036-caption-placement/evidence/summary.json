@@ -1,0 +1,124 @@
+{
+  "versions": [
+    "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe version 7.1.6-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers",
+    "3.12.16"
+  ],
+  "layouts": {
+    "default": [
+      [
+        0,
+        1000,
+        127920
+      ],
+      [
+        1000,
+        2000,
+        217920
+      ],
+      [
+        2000,
+        3000,
+        307920
+      ]
+    ],
+    "wrap": [
+      [
+        0,
+        1000,
+        8589844592
+      ],
+      [
+        1000,
+        2000,
+        0
+      ],
+      [
+        2000,
+        3000,
+        90000
+      ]
+    ],
+    "two": [
+      [
+        0,
+        2000,
+        127920
+      ],
+      [
+        2000,
+        3000,
+        307920
+      ]
+    ]
+  },
+  "segments": 48,
+  "failedCopies": 32,
+  "required": 330,
+  "copied": 298,
+  "preserved": 330,
+  "checkedMs": 54000,
+  "copyMismatchMs": 28800,
+  "controls": {
+    "same": {
+      "kept": [
+        "left"
+      ],
+      "message": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n"
+    },
+    "differentStart": {
+      "kept": [
+        "left",
+        "right"
+      ],
+      "message": ""
+    },
+    "differentEnd": {
+      "kept": [
+        "left",
+        "right"
+      ],
+      "message": ""
+    },
+    "differentText": {
+      "kept": [
+        "left",
+        "right"
+      ],
+      "message": ""
+    },
+    "sameSettings": {
+      "kept": [
+        "left"
+      ],
+      "message": "[webvtt @ ADDRESS] Dropping 1 duplicated subtitle events\n"
+    }
+  },
+  "mutations": {
+    "swappedSettings": {
+      "cases": 48,
+      "weakAccepted": 48,
+      "strongAccepted": 0
+    },
+    "settingsRemoved": {
+      "cases": 48,
+      "weakAccepted": 48,
+      "strongAccepted": 0
+    },
+    "dropped": {
+      "cases": 48,
+      "weakAccepted": 0,
+      "strongAccepted": 0
+    },
+    "duplicate": {
+      "cases": 48,
+      "weakAccepted": 0,
+      "strongAccepted": 0
+    },
+    "changedText": {
+      "cases": 48,
+      "weakAccepted": 0,
+      "strongAccepted": 0
+    }
+  }
+}

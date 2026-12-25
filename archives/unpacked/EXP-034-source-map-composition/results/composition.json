@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sync-A",
+    "mode": "drop",
+    "bytes": 1907,
+    "wrong": 0,
+    "helper": 111,
+    "lookup": 111,
+    "tokenOffset": 0
+  },
+  {
+    "id": "sync-A",
+    "mode": "fence",
+    "bytes": 1689,
+    "wrong": 0,
+    "helper": 0,
+    "lookup": 0,
+    "tokenOffset": 112
+  },
+  {
+    "id": "sync-A",
+    "mode": "full",
+    "bytes": 3519,
+    "wrong": 0,
+    "helper": 0,
+    "lookup": 0,
+    "tokenOffset": 0
+  },
+  {
+    "id": "sync-A",
+    "mode": "safe",
+    "bytes": 2249,
+    "wrong": 0,
+    "helper": 0,
+    "lookup": 0,
+    "tokenOffset": 0
+  },
+  {
+    "id": "sync-B",
+    "mode": "safe",
+    "bytes": 2249,
+    "wrong": 0,
+    "helper": 0,
+    "lookup": 0,
+    "tokenOffset": 0
+  },
+  {
+    "id": "sync-C",
+    "mode": "safe",
+    "bytes": 2249,
+    "wrong": 0,
+    "helper": 0,
+    "lookup": 0,
+    "tokenOffset": 0
+  },
+  {
+    "id": "async-A",
+    "mode": "drop",
+    "bytes": 1908,
+    "wrong": 0,
+    "helper": 111,
+    "lookup": 111,
+    "tokenOffset": 0
+  },
+  {
+    "id": "async-A",
+    "mode": "fence",
+    "bytes": 1691,
+    "wrong": 0,
+    "helper": 0,
+    "lookup": 0,
+    "tokenOffset": 112
+  },
+  {
+    "id": "async-A",
+    "mode": "full",
+    "bytes": 3527,
+    "wrong": 0,
+    "helper": 0,
+    "lookup": 0,
+    "tokenOffset": 0
+  },
+  {
+    "id": "async-A",
+    "mode": "safe",
+    "bytes": 2251,
+    "wrong": 0,
+    "helper": 0,
+    "lookup": 0,
+    "tokenOffset": 0
+  },
+  {
+    "id": "async-B",
+    "mode": "safe",
+    "bytes": 2251,
+    "wrong": 0,
+    "helper": 0,
+    "lookup": 0,
+    "tokenOffset": 0
+  },
+  {
+    "id": "async-C",
+    "mode": "safe",
+    "bytes": 2251,
+    "wrong": 0,
+    "helper": 0,
+    "lookup": 0,
+    "tokenOffset": 0
+  }
+]

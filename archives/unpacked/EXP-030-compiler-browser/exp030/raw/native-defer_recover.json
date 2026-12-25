@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "defer_recover",
+  "want": "QUAL:defer_recover:caught,after",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:defer_recover:caught,after\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:defer_recover:caught,after",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

@@ -1,0 +1,2490 @@
+{
+  "versions": {
+    "node": "24.24.0",
+    "acorn": "8.19.0",
+    "ada": "4.0.0",
+    "amaro": "1.1.11",
+    "ares": "1.34.9",
+    "brotli": "1.2.1",
+    "cldr": "48.0",
+    "icu": "78.3",
+    "llhttp": "9.5.0",
+    "merve": "1.2.2",
+    "modules": "137",
+    "napi": "10",
+    "nbytes": "0.1.5",
+    "ncrypto": "0.0.1",
+    "nghttp2": "1.71.0",
+    "nghttp3": "",
+    "ngtcp2": "",
+    "openssl": "3.5.10",
+    "simdjson": "5.3.0",
+    "simdutf": "6.4.0",
+    "sqlite": "3.54.1",
+    "tz": "2026e",
+    "undici": "7.30.4",
+    "unicode": "17.0",
+    "uv": "1.52.1",
+    "uvwasi": "0.0.23",
+    "v8": "13.6.233.17-node.66",
+    "zlib": "1.4-02826db",
+    "zstd": "1.6.0"
+  },
+  "wait": 30000,
+  "rows": [
+    {
+      "mode": "module",
+      "base": "/",
+      "fault": "clean",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "first",
+          "url": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7269,
+          "gzip": 3922,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "written": 3922
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 6.750886000001628,
+          "display": 1
+        },
+        {
+          "phase": "second",
+          "ms": 2.6723259999998845,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30008.926255
+    },
+    {
+      "mode": "packed",
+      "base": "/",
+      "fault": "clean",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "first",
+          "url": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 3223
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 19.53038100000049,
+          "display": 1
+        },
+        {
+          "phase": "second",
+          "ms": 0.13707400000203052,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30005.738889
+    },
+    {
+      "mode": "module",
+      "base": "/",
+      "fault": "503",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "first",
+          "url": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 503,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 4,
+          "gzip": 24,
+          "sha256": "c9bc072f4fa8189466c2a8f2c36a56a4ef1e60a2ffa4986ba2f155cd176c128b",
+          "written": 24
+        },
+        {
+          "phase": "second",
+          "url": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7269,
+          "gzip": 3922,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "written": 3922
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "repeat",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 13.609197000001586,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 4.254531999999017,
+          "display": 1
+        },
+        {
+          "phase": "repeat",
+          "ms": 0.5778820000014093,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30006.231100999998
+    },
+    {
+      "mode": "packed",
+      "base": "/",
+      "fault": "503",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "first",
+          "url": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 503,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 4,
+          "gzip": 24,
+          "sha256": "c9bc072f4fa8189466c2a8f2c36a56a4ef1e60a2ffa4986ba2f155cd176c128b",
+          "written": 24
+        },
+        {
+          "phase": "second",
+          "url": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 3223
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "repeat",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 12.689299999998184,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 18.011233999997785,
+          "display": 1
+        },
+        {
+          "phase": "repeat",
+          "ms": 0.1131679999998596,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30006.394436
+    },
+    {
+      "mode": "module",
+      "base": "/",
+      "fault": "short",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "first",
+          "url": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7259,
+          "gzip": 3914,
+          "sha256": "790133bdea121865504fe58651a21895b0ec3bafae3ab6a1f4ef10cc38bd6ebe",
+          "written": 3914
+        },
+        {
+          "phase": "second",
+          "url": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7269,
+          "gzip": 3922,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "written": 3922
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "repeat",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 13.899520000002667,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 13.07289700000183,
+          "display": 1
+        },
+        {
+          "phase": "repeat",
+          "ms": 1.4612899999992806,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30007.142397
+    },
+    {
+      "mode": "packed",
+      "base": "/",
+      "fault": "short",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "first",
+          "url": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3190,
+          "gzip": 3213,
+          "sha256": "05c404e04baa2d27f35bad4ca1017f57568c15b09476c76f86ecae0b10046725",
+          "written": 3213
+        },
+        {
+          "phase": "second",
+          "url": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 3223
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "repeat",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 3.6928569999981846,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 3.121984000001248,
+          "display": 1
+        },
+        {
+          "phase": "repeat",
+          "ms": 0.0954520000013872,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30006.823764
+    },
+    {
+      "mode": "module",
+      "base": "/",
+      "fault": "changed",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "first",
+          "url": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7269,
+          "gzip": 3924,
+          "sha256": "6b4b2617140b8a1cf948339949733d88547bd5ecc5c2f5877e4455a1a340061d",
+          "written": 3924
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "28f18383050b400c97d8d645a123eb363a9565e73a00d7df0ac5f18887ce7761",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "52cbb9799e45a17bbec7f332b32f1e5c9b0ac4df4992ed30b6f1cac688ad157c",
+          "match": -1
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 4.224341000001004,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 0.48206500000014785,
+          "display": -1
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30005.614497
+    },
+    {
+      "mode": "packed",
+      "base": "/",
+      "fault": "changed",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "first",
+          "url": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "d87b22a03a4ffbb93204bb9913745cb5f7295690bc23f0c6dc2625e33c553221",
+          "written": 3223
+        },
+        {
+          "phase": "second",
+          "url": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 3223
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "repeat",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 7.821595000001253,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 3.8513440000024275,
+          "display": 1
+        },
+        {
+          "phase": "repeat",
+          "ms": 0.07710600000064005,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30005.800524
+    },
+    {
+      "mode": "module",
+      "base": "/",
+      "fault": "gone",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "first",
+          "url": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 404,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7,
+          "gzip": 27,
+          "sha256": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f",
+          "written": 27
+        },
+        {
+          "phase": "second",
+          "url": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 404,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7,
+          "gzip": 27,
+          "sha256": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f",
+          "written": 27
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 5.116484000001947,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 3.8700019999996584,
+          "display": -1
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30006.299
+    },
+    {
+      "mode": "packed",
+      "base": "/",
+      "fault": "gone",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "first",
+          "url": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 404,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 7,
+          "gzip": 27,
+          "sha256": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f",
+          "written": 27
+        },
+        {
+          "phase": "second",
+          "url": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 404,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 7,
+          "gzip": 27,
+          "sha256": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f",
+          "written": 27
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 7.427467000001343,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 5.221300000001065,
+          "display": -1
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30006.40121
+    },
+    {
+      "mode": "module",
+      "base": "/",
+      "fault": "cancel",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "cancel",
+          "url": "/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7269,
+          "gzip": 3922,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "written": 3922
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "cancel",
+          "ms": 249.7382839999991,
+          "display": null
+        },
+        {
+          "phase": "first",
+          "ms": 5.343703000005917,
+          "display": 1
+        },
+        {
+          "phase": "second",
+          "ms": 1.3649490000025253,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30005.894264000002,
+      "cancelActive": true
+    },
+    {
+      "mode": "packed",
+      "base": "/",
+      "fault": "cancel",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "cancel",
+          "url": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 256
+        },
+        {
+          "phase": "first",
+          "url": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 3223
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "cancel",
+          "ms": 65.4027139999962,
+          "display": null
+        },
+        {
+          "phase": "first",
+          "ms": 9.163069000001997,
+          "display": 1
+        },
+        {
+          "phase": "second",
+          "ms": 0.11998899999889545,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30007.595634999998,
+      "cancelActive": true
+    },
+    {
+      "mode": "module",
+      "base": "/repo/",
+      "fault": "clean",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "first",
+          "url": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7269,
+          "gzip": 3922,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "written": 3922
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 6.249846999999136,
+          "display": 1
+        },
+        {
+          "phase": "second",
+          "ms": 1.461913999999524,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30005.223019999998
+    },
+    {
+      "mode": "packed",
+      "base": "/repo/",
+      "fault": "clean",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "first",
+          "url": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 3223
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 13.400545000004058,
+          "display": 1
+        },
+        {
+          "phase": "second",
+          "ms": 0.11213700000371318,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30006.413284999995
+    },
+    {
+      "mode": "module",
+      "base": "/repo/",
+      "fault": "503",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "first",
+          "url": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 503,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 4,
+          "gzip": 24,
+          "sha256": "c9bc072f4fa8189466c2a8f2c36a56a4ef1e60a2ffa4986ba2f155cd176c128b",
+          "written": 24
+        },
+        {
+          "phase": "second",
+          "url": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7269,
+          "gzip": 3922,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "written": 3922
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "repeat",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 3.4023830000005546,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 7.656599000001734,
+          "display": 1
+        },
+        {
+          "phase": "repeat",
+          "ms": 1.3965559999996913,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30006.517686
+    },
+    {
+      "mode": "packed",
+      "base": "/repo/",
+      "fault": "503",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "first",
+          "url": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 503,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 4,
+          "gzip": 24,
+          "sha256": "c9bc072f4fa8189466c2a8f2c36a56a4ef1e60a2ffa4986ba2f155cd176c128b",
+          "written": 24
+        },
+        {
+          "phase": "second",
+          "url": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 3223
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "repeat",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 8.428723000004538,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 18.600839999999152,
+          "display": 1
+        },
+        {
+          "phase": "repeat",
+          "ms": 0.4371739999987767,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30005.688915000002
+    },
+    {
+      "mode": "module",
+      "base": "/repo/",
+      "fault": "short",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "first",
+          "url": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7259,
+          "gzip": 3914,
+          "sha256": "790133bdea121865504fe58651a21895b0ec3bafae3ab6a1f4ef10cc38bd6ebe",
+          "written": 3914
+        },
+        {
+          "phase": "second",
+          "url": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7269,
+          "gzip": 3922,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "written": 3922
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "repeat",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 11.332630999997491,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 9.262789000000339,
+          "display": 1
+        },
+        {
+          "phase": "repeat",
+          "ms": 0.6826699999946868,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30005.964281
+    },
+    {
+      "mode": "packed",
+      "base": "/repo/",
+      "fault": "short",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "first",
+          "url": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3190,
+          "gzip": 3213,
+          "sha256": "05c404e04baa2d27f35bad4ca1017f57568c15b09476c76f86ecae0b10046725",
+          "written": 3213
+        },
+        {
+          "phase": "second",
+          "url": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 3223
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "repeat",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 8.08758300000045,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 23.5590680000023,
+          "display": 1
+        },
+        {
+          "phase": "repeat",
+          "ms": 0.13959800000156974,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30009.959087999996
+    },
+    {
+      "mode": "module",
+      "base": "/repo/",
+      "fault": "changed",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "first",
+          "url": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7269,
+          "gzip": 3924,
+          "sha256": "6b4b2617140b8a1cf948339949733d88547bd5ecc5c2f5877e4455a1a340061d",
+          "written": 3924
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "28f18383050b400c97d8d645a123eb363a9565e73a00d7df0ac5f18887ce7761",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "52cbb9799e45a17bbec7f332b32f1e5c9b0ac4df4992ed30b6f1cac688ad157c",
+          "match": -1
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 24.977145999997447,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 6.31735800000024,
+          "display": -1
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30006.126451999997
+    },
+    {
+      "mode": "packed",
+      "base": "/repo/",
+      "fault": "changed",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "first",
+          "url": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "d87b22a03a4ffbb93204bb9913745cb5f7295690bc23f0c6dc2625e33c553221",
+          "written": 3223
+        },
+        {
+          "phase": "second",
+          "url": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 3223
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "repeat",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 9.946460000006482,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 20.83177799999976,
+          "display": 1
+        },
+        {
+          "phase": "repeat",
+          "ms": 0.06244299999525538,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30007.796641
+    },
+    {
+      "mode": "module",
+      "base": "/repo/",
+      "fault": "gone",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "first",
+          "url": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 404,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7,
+          "gzip": 27,
+          "sha256": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f",
+          "written": 27
+        },
+        {
+          "phase": "second",
+          "url": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 404,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7,
+          "gzip": 27,
+          "sha256": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f",
+          "written": 27
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 47.31687700000475,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 17.56866699999955,
+          "display": -1
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30006.389098
+    },
+    {
+      "mode": "packed",
+      "base": "/repo/",
+      "fault": "gone",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "first",
+          "url": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 404,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 7,
+          "gzip": 27,
+          "sha256": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f",
+          "written": 27
+        },
+        {
+          "phase": "second",
+          "url": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 404,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 7,
+          "gzip": 27,
+          "sha256": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f",
+          "written": 27
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        },
+        {
+          "phase": "second",
+          "head": "Unable to load. Retry Play.",
+          "sha256": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+          "match": -1
+        }
+      ],
+      "taps": [
+        {
+          "phase": "first",
+          "ms": 9.009209999996528,
+          "display": -1
+        },
+        {
+          "phase": "second",
+          "ms": 13.172229000003426,
+          "display": -1
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30006.307724
+    },
+    {
+      "mode": "module",
+      "base": "/repo/",
+      "fault": "cancel",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 494,
+          "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+          "written": 494
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 71882,
+          "gzip": 17913,
+          "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+          "written": 17913
+        },
+        {
+          "phase": "cancel",
+          "url": "/repo/action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js",
+          "status": 200,
+          "why": "Play uses 100 cue IDs and lazy code",
+          "decoded": 7269,
+          "gzip": 3922,
+          "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+          "written": 3922
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "cancel",
+          "ms": 259.49352499999804,
+          "display": null
+        },
+        {
+          "phase": "first",
+          "ms": 2.2519049999973504,
+          "display": 1
+        },
+        {
+          "phase": "second",
+          "ms": 1.5220839999965392,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 494,
+          "br": 320,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+          "raw": 71882,
+          "gz": 17913,
+          "br": 16011,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+          "raw": 7269,
+          "gz": 3922,
+          "br": 3577,
+          "why": "Play uses 100 cue IDs and lazy code"
+        }
+      },
+      "idleMs": 30006.629984,
+      "cancelActive": true
+    },
+    {
+      "mode": "packed",
+      "base": "/repo/",
+      "fault": "cancel",
+      "hits": [
+        {
+          "phase": "open",
+          "url": "/repo/course/1/",
+          "status": 200,
+          "why": "Selected course and 100 lesson titles",
+          "decoded": 3314,
+          "gzip": 495,
+          "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+          "written": 495
+        },
+        {
+          "phase": "open",
+          "url": "/repo/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls",
+          "decoded": 72410,
+          "gzip": 18217,
+          "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+          "written": 18217
+        },
+        {
+          "phase": "cancel",
+          "url": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 256
+        },
+        {
+          "phase": "first",
+          "url": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "why": "Play uses 100 cue IDs in original order",
+          "decoded": 3200,
+          "gzip": 3223,
+          "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+          "written": 3223
+        }
+      ],
+      "ui": [
+        {
+          "phase": "open",
+          "head": "Course 1 base|shared|setM|setP|setZ",
+          "sha256": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+          "match": 0
+        },
+        {
+          "phase": "first",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z",
+          "sha256": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+          "match": 1
+        },
+        {
+          "phase": "second",
+          "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+          "sha256": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+          "match": 2
+        }
+      ],
+      "taps": [
+        {
+          "phase": "cancel",
+          "ms": 71.39885000000504,
+          "display": null
+        },
+        {
+          "phase": "first",
+          "ms": 8.058138999993389,
+          "display": 1
+        },
+        {
+          "phase": "second",
+          "ms": 0.05837699999392498,
+          "display": 2
+        }
+      ],
+      "sizes": {
+        "course/1/index.html": {
+          "raw": 3314,
+          "gz": 495,
+          "br": 322,
+          "why": "Selected course and 100 lesson titles"
+        },
+        "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+          "raw": 72410,
+          "gz": 18217,
+          "br": 16271,
+          "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+        },
+        "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+          "raw": 3200,
+          "gz": 3223,
+          "br": 3204,
+          "why": "Play uses 100 cue IDs in original order"
+        }
+      },
+      "idleMs": 30153.927886999998,
+      "cancelActive": true
+    }
+  ]
+}

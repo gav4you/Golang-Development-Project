@@ -1,0 +1,61 @@
+{
+  "tool": "goscript",
+  "name": "defer_recover",
+  "want": "QUAL:defer_recover:caught,after",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/defer_recover/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:03+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/defer_recover/ts/@goscript/example.com/qualification/defer_recover/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/defer_recover/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/defer_recover/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/defer_recover/out.js  429.4kb\n\n\u26a1 Done in 85ms\n"
+    }
+  ],
+  "bytes": 439707,
+  "sha256": "47251b8f3f01d0b3c5a37f5eebfe3ad065fe7a10dfc290dbcf5980c14ddabd54",
+  "observed": "QUAL:defer_recover:caught,after",
+  "messages": [
+    [
+      "log",
+      "QUAL:defer_recover:"
+    ],
+    [
+      "log",
+      "caught,"
+    ],
+    [
+      "log",
+      "after"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

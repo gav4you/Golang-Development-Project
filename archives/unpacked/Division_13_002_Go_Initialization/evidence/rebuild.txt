@@ -1,0 +1,1 @@
+All generated static assets, reports, fixture sources and native outputs matched between independent builds.

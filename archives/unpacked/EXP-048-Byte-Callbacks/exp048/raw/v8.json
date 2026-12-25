@@ -1,0 +1,1129 @@
+{
+ "rows": [
+  {
+   "where": "local",
+   "id": "stream",
+   "mode": "typed",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 3208,
+    "cap": 3208
+   },
+   "length": 3208,
+   "preview": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "extent": 3208,
+   "same": false,
+   "from": 16384,
+   "equal": true,
+   "visible": false
+  },
+  {
+   "where": "local",
+   "id": "stream",
+   "mode": "any",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 3208,
+    "cap": 3208
+   },
+   "length": 3208,
+   "preview": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "extent": 16384,
+   "same": true,
+   "from": 16384,
+   "equal": true,
+   "visible": true
+  },
+  {
+   "where": "local",
+   "id": "stream",
+   "mode": "guard",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 3208,
+    "cap": 3208
+   },
+   "length": 3208,
+   "preview": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "extent": 3208,
+   "same": false,
+   "from": 16384,
+   "equal": true,
+   "visible": false,
+   "entered": true
+  },
+  {
+   "where": "local",
+   "id": "whole",
+   "mode": "typed",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 3208,
+    "cap": 3208
+   },
+   "length": 3208,
+   "preview": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "extent": 3208,
+   "same": false,
+   "from": 3208,
+   "equal": true,
+   "visible": false
+  },
+  {
+   "where": "local",
+   "id": "whole",
+   "mode": "any",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 3208,
+    "cap": 3208
+   },
+   "length": 3208,
+   "preview": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "extent": 3208,
+   "same": true,
+   "from": 3208,
+   "equal": true,
+   "visible": true
+  },
+  {
+   "where": "local",
+   "id": "whole",
+   "mode": "guard",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 3208,
+    "cap": 3208
+   },
+   "length": 3208,
+   "preview": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "extent": 3208,
+   "same": false,
+   "from": 3208,
+   "equal": true,
+   "visible": false,
+   "entered": true
+  },
+  {
+   "where": "local",
+   "id": "part",
+   "mode": "typed",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    41,
+    54
+   ],
+   "extent": 2,
+   "same": false,
+   "from": 4,
+   "equal": true,
+   "visible": false
+  },
+  {
+   "where": "local",
+   "id": "part",
+   "mode": "any",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    41,
+    54
+   ],
+   "extent": 4,
+   "same": true,
+   "from": 4,
+   "equal": true,
+   "visible": true
+  },
+  {
+   "where": "local",
+   "id": "part",
+   "mode": "guard",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    41,
+    54
+   ],
+   "extent": 2,
+   "same": false,
+   "from": 4,
+   "equal": true,
+   "visible": false,
+   "entered": true
+  },
+  {
+   "where": "local",
+   "id": "empty",
+   "mode": "typed",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 0,
+    "cap": 0
+   },
+   "length": 0,
+   "preview": [],
+   "extent": 0,
+   "same": false,
+   "from": 0,
+   "equal": true
+  },
+  {
+   "where": "local",
+   "id": "empty",
+   "mode": "any",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 0,
+    "cap": 0
+   },
+   "length": 0,
+   "preview": [],
+   "extent": 0,
+   "same": true,
+   "from": 0,
+   "equal": true
+  },
+  {
+   "where": "local",
+   "id": "empty",
+   "mode": "guard",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 0,
+    "cap": 0
+   },
+   "length": 0,
+   "preview": [],
+   "extent": 0,
+   "same": false,
+   "from": 0,
+   "equal": true,
+   "entered": true
+  },
+  {
+   "where": "local",
+   "id": "raw",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 0,
+    "cap": 0
+   },
+   "length": 0,
+   "preview": [],
+   "extent": 0
+  },
+  {
+   "where": "local",
+   "id": "raw",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "local",
+   "id": "raw",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "local",
+   "id": "wide",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    1,
+    255
+   ],
+   "extent": 2
+  },
+  {
+   "where": "local",
+   "id": "wide",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "[]uint16"
+   }
+  },
+  {
+   "where": "local",
+   "id": "wide",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "local",
+   "id": "data",
+   "mode": "typed",
+   "localBrand": false,
+   "error": "TypeError"
+  },
+  {
+   "where": "local",
+   "id": "data",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "local",
+   "id": "data",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "local",
+   "id": "clamped",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    4,
+    5
+   ],
+   "extent": 2
+  },
+  {
+   "where": "local",
+   "id": "clamped",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "local",
+   "id": "clamped",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "local",
+   "id": "list",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    4,
+    5
+   ],
+   "extent": 2
+  },
+  {
+   "where": "local",
+   "id": "list",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "[]interface {}"
+   }
+  },
+  {
+   "where": "local",
+   "id": "list",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "local",
+   "id": "fake",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 0,
+    "cap": 0
+   },
+   "length": 0,
+   "preview": [],
+   "extent": 0
+  },
+  {
+   "where": "local",
+   "id": "fake",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "local",
+   "id": "fake",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "local",
+   "id": "proxy",
+   "mode": "typed",
+   "localBrand": true,
+   "error": "TypeError"
+  },
+  {
+   "where": "local",
+   "id": "proxy",
+   "mode": "any",
+   "localBrand": true,
+   "error": "TypeError"
+  },
+  {
+   "where": "local",
+   "id": "proxy",
+   "mode": "guard",
+   "localBrand": true,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "local",
+   "id": "resizable",
+   "mode": "typed",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    0,
+    0
+   ],
+   "extent": 2
+  },
+  {
+   "where": "local",
+   "id": "resizable",
+   "mode": "any",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    0,
+    0
+   ],
+   "extent": 2
+  },
+  {
+   "where": "local",
+   "id": "resizable",
+   "mode": "guard",
+   "localBrand": true,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "local",
+   "id": "detached",
+   "mode": "typed",
+   "localBrand": true,
+   "info": {
+    "type": "bytes",
+    "len": 0,
+    "cap": 0
+   },
+   "length": 0,
+   "preview": [],
+   "extent": 0
+  },
+  {
+   "where": "local",
+   "id": "detached",
+   "mode": "any",
+   "localBrand": true,
+   "error": "TypeError"
+  },
+  {
+   "where": "local",
+   "id": "detached",
+   "mode": "guard",
+   "localBrand": true,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "local",
+   "id": "nil",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "nil"
+   }
+  },
+  {
+   "where": "local",
+   "id": "nil",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "other"
+   }
+  },
+  {
+   "where": "local",
+   "id": "nil",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "foreign",
+   "id": "stream",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 3208,
+    "cap": 3208
+   },
+   "length": 3208,
+   "preview": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "extent": 3208,
+   "same": false,
+   "from": 16384,
+   "equal": true,
+   "visible": false
+  },
+  {
+   "where": "foreign",
+   "id": "stream",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "stream",
+   "mode": "guard",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 3208,
+    "cap": 3208
+   },
+   "length": 3208,
+   "preview": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "extent": 3208,
+   "same": false,
+   "from": 16384,
+   "equal": true,
+   "visible": false,
+   "entered": true
+  },
+  {
+   "where": "foreign",
+   "id": "whole",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 3208,
+    "cap": 3208
+   },
+   "length": 3208,
+   "preview": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "extent": 3208,
+   "same": false,
+   "from": 3208,
+   "equal": true,
+   "visible": false
+  },
+  {
+   "where": "foreign",
+   "id": "whole",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "whole",
+   "mode": "guard",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 3208,
+    "cap": 3208
+   },
+   "length": 3208,
+   "preview": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "extent": 3208,
+   "same": false,
+   "from": 3208,
+   "equal": true,
+   "visible": false,
+   "entered": true
+  },
+  {
+   "where": "foreign",
+   "id": "part",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    41,
+    54
+   ],
+   "extent": 2,
+   "same": false,
+   "from": 4,
+   "equal": true,
+   "visible": false
+  },
+  {
+   "where": "foreign",
+   "id": "part",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "part",
+   "mode": "guard",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    41,
+    54
+   ],
+   "extent": 2,
+   "same": false,
+   "from": 4,
+   "equal": true,
+   "visible": false,
+   "entered": true
+  },
+  {
+   "where": "foreign",
+   "id": "empty",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 0,
+    "cap": 0
+   },
+   "length": 0,
+   "preview": [],
+   "extent": 0,
+   "same": false,
+   "from": 0,
+   "equal": true
+  },
+  {
+   "where": "foreign",
+   "id": "empty",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "empty",
+   "mode": "guard",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 0,
+    "cap": 0
+   },
+   "length": 0,
+   "preview": [],
+   "extent": 0,
+   "same": false,
+   "from": 0,
+   "equal": true,
+   "entered": true
+  },
+  {
+   "where": "foreign",
+   "id": "raw",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 0,
+    "cap": 0
+   },
+   "length": 0,
+   "preview": [],
+   "extent": 0
+  },
+  {
+   "where": "foreign",
+   "id": "raw",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "raw",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "foreign",
+   "id": "wide",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    1,
+    255
+   ],
+   "extent": 2
+  },
+  {
+   "where": "foreign",
+   "id": "wide",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "wide",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "foreign",
+   "id": "data",
+   "mode": "typed",
+   "localBrand": false,
+   "error": "TypeError"
+  },
+  {
+   "where": "foreign",
+   "id": "data",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "data",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "foreign",
+   "id": "clamped",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    4,
+    5
+   ],
+   "extent": 2
+  },
+  {
+   "where": "foreign",
+   "id": "clamped",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "clamped",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "foreign",
+   "id": "list",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    4,
+    5
+   ],
+   "extent": 2
+  },
+  {
+   "where": "foreign",
+   "id": "list",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "list",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "foreign",
+   "id": "fake",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 0,
+    "cap": 0
+   },
+   "length": 0,
+   "preview": [],
+   "extent": 0
+  },
+  {
+   "where": "foreign",
+   "id": "fake",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "fake",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "foreign",
+   "id": "proxy",
+   "mode": "typed",
+   "localBrand": false,
+   "error": "TypeError"
+  },
+  {
+   "where": "foreign",
+   "id": "proxy",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "proxy",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "foreign",
+   "id": "resizable",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 2,
+    "cap": 2
+   },
+   "length": 2,
+   "preview": [
+    0,
+    0
+   ],
+   "extent": 2
+  },
+  {
+   "where": "foreign",
+   "id": "resizable",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "resizable",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "foreign",
+   "id": "detached",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "bytes",
+    "len": 0,
+    "cap": 0
+   },
+   "length": 0,
+   "preview": [],
+   "extent": 0
+  },
+  {
+   "where": "foreign",
+   "id": "detached",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "map[string]interface {}"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "detached",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  },
+  {
+   "where": "foreign",
+   "id": "nil",
+   "mode": "typed",
+   "localBrand": false,
+   "info": {
+    "type": "nil"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "nil",
+   "mode": "any",
+   "localBrand": false,
+   "info": {
+    "type": "other"
+   }
+  },
+  {
+   "where": "foreign",
+   "id": "nil",
+   "mode": "guard",
+   "localBrand": false,
+   "error": "TypeError",
+   "entered": false
+  }
+ ],
+ "outgoing": [
+  {
+   "kind": "ordinary",
+   "len": 4096,
+   "cap": 12601356,
+   "offset": 6144,
+   "backing": 12607500,
+   "original": 77,
+   "snapshot": 41,
+   "snapshotExtent": 4096
+  },
+  {
+   "kind": "limited",
+   "len": 4096,
+   "cap": 4096,
+   "offset": 6144,
+   "backing": 12607500,
+   "original": 77,
+   "snapshot": 41,
+   "snapshotExtent": 4096
+  },
+  {
+   "kind": "copied",
+   "len": 4096,
+   "cap": 4096,
+   "offset": 0,
+   "backing": 4096,
+   "original": 41,
+   "snapshot": 41,
+   "snapshotExtent": 4096
+  },
+  {
+   "kind": "spare",
+   "len": 4096,
+   "cap": 4104,
+   "offset": 0,
+   "backing": 4104,
+   "original": 41,
+   "snapshot": 41,
+   "snapshotExtent": 4096
+  }
+ ],
+ "refused": [
+  "RangeError",
+  "RangeError",
+  "RangeError",
+  "RangeError",
+  "RangeError",
+  "RangeError",
+  "RangeError"
+ ]
+}

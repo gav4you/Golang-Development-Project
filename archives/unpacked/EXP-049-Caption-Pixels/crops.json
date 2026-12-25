@@ -1,0 +1,170 @@
+{
+ "twin-vtt": {
+  "soloLeft_removeLeft_soloRight_removeRight": [
+   [
+    "ambiguous",
+    779
+   ],
+   [
+    "none",
+    0
+   ],
+   [
+    "ambiguous",
+    779
+   ],
+   [
+    "none",
+    0
+   ]
+  ],
+  "placement": false
+ },
+ "distinct-vtt": {
+  "soloLeft_removeLeft_soloRight_removeRight": [
+   [
+    "ambiguous",
+    779
+   ],
+   [
+    "ambiguous",
+    1386
+   ],
+   [
+    "ambiguous",
+    616
+   ],
+   [
+    "ambiguous",
+    616
+   ]
+  ],
+  "placement": false
+ },
+ "twin-swap-vtt": {
+  "soloLeft_removeLeft_soloRight_removeRight": [
+   [
+    "ambiguous",
+    779
+   ],
+   [
+    "none",
+    0
+   ],
+   [
+    "ambiguous",
+    779
+   ],
+   [
+    "none",
+    0
+   ]
+  ],
+  "placement": false
+ },
+ "distinct-swap-vtt": {
+  "soloLeft_removeLeft_soloRight_removeRight": [
+   [
+    "ambiguous",
+    779
+   ],
+   [
+    "ambiguous",
+    1386
+   ],
+   [
+    "ambiguous",
+    616
+   ],
+   [
+    "ambiguous",
+    616
+   ]
+  ],
+  "placement": false
+ },
+ "twin-ass": {
+  "soloLeft_removeLeft_soloRight_removeRight": [
+   [
+    "left",
+    779
+   ],
+   [
+    "left",
+    779
+   ],
+   [
+    "right",
+    779
+   ],
+   [
+    "right",
+    779
+   ]
+  ],
+  "placement": true
+ },
+ "distinct-ass": {
+  "soloLeft_removeLeft_soloRight_removeRight": [
+   [
+    "left",
+    779
+   ],
+   [
+    "left",
+    779
+   ],
+   [
+    "right",
+    616
+   ],
+   [
+    "right",
+    616
+   ]
+  ],
+  "placement": true
+ },
+ "twin-swap-ass": {
+  "soloLeft_removeLeft_soloRight_removeRight": [
+   [
+    "right",
+    779
+   ],
+   [
+    "right",
+    779
+   ],
+   [
+    "left",
+    779
+   ],
+   [
+    "left",
+    779
+   ]
+  ],
+  "placement": false
+ },
+ "distinct-swap-ass": {
+  "soloLeft_removeLeft_soloRight_removeRight": [
+   [
+    "right",
+    779
+   ],
+   [
+    "right",
+    779
+   ],
+   [
+    "left",
+    616
+   ],
+   [
+    "left",
+    616
+   ]
+  ],
+  "placement": false
+ }
+}

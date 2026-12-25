@@ -1,0 +1,5 @@
+old {'n': 2016, 'goesm': 672, 'goesmVia': 0, 'direct': 0, 'via': 0, 'directOnVia': 672, 'drop': 337}
+new {'n': 58128, 'goesm': 899, 'goesmVia': 0, 'direct': 0, 'via': 0, 'directOnVia': 899, 'drop': 886}
+overlap {'layouts': 23372, 'elements': 866052, 'forward': 14081, 'backward': 14172, 'address': 7050, 'both': 6107, 'pivot': 0, 'copy': 0, 'guards': 0}
+aligned example {'forward': [1, 1065353216, 3, 4], 'backward': [1, 2, 4647714815446352000, 4], 'compact': [1, 2, 3, 4], 'snapshot': [1, 2, 3, 4]}
+grid per sign [{'mode': 'direct', 'n': 1050625, 'wrong': 0, 'guards': 0, 'bufferBytes': 8405000, 'outBytes': 4202500}, {'mode': 'via', 'n': 1050625, 'wrong': 0, 'guards': 0, 'bufferBytes': 8405000, 'outBytes': 4202500}]

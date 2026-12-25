@@ -1,0 +1,42 @@
+{
+  "assets": {
+    "action.js": {
+      "decoded": 137,
+      "gzip": 140,
+      "sha256": "cbd1c1b6d4bd0506f9503388ea98c9d67747efd6ad786cf137ff5b5e415c2302",
+      "why": "Play → example.org/div13/player"
+    },
+    "course.js": {
+      "decoded": 480,
+      "gzip": 299,
+      "sha256": "9d8ee7a2f13fbd2218fe4f91abe100de94240c90d33c76c958da752093b1367e",
+      "why": "course.Open + eager initialization + Play binding"
+    },
+    "course/1/index.html": {
+      "decoded": 203,
+      "gzip": 171,
+      "sha256": "cb6c9ecaf93b45b1bc9e8c0e23308c903924e19fae903e3f1be1bac25e5e5809",
+      "why": "direct course navigation"
+    }
+  },
+  "blockers": [
+    "example.org/div13/hook/h.go:5 init()"
+  ],
+  "candidate": [
+    "example.org/div13/hook",
+    "example.org/div13/player"
+  ],
+  "gzipComparison": {
+    "actionJS": 140,
+    "bundleJS": 287,
+    "splitJS": 299
+  },
+  "mode": "unsafe",
+  "order": [
+    "example.org/div13/registry",
+    "example.org/div13/hook",
+    "example.org/div13/player",
+    "example.org/div13/course"
+  ],
+  "split": true
+}

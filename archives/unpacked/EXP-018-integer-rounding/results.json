@@ -1,0 +1,65 @@
+{
+  "env": {
+    "node": "v24.24.0",
+    "v8": "13.6.233.17-node.66",
+    "javascriptCore": "2.54.3",
+    "gcc": "14.2.0",
+    "arch": "x86_64",
+    "python": "3.12.16"
+  },
+  "inputs": 22340,
+  "inputSHA256": "a8fef2c3ba1858df064b0949e4dba9a5948b283537b83bda09e4c6915f84c856",
+  "nativeDifferences": 0,
+  "engineDifferences": 0,
+  "invalidRejected": 6,
+  "groups": {
+    "anchors": {
+      "n": 620,
+      "numberFirstErrors": 0,
+      "truncateErrors": 0,
+      "stickyErrors": 0,
+      "explicitWideErrors": 0
+    },
+    "midpoints": {
+      "n": 1720,
+      "numberFirstErrors": 456,
+      "truncateErrors": 384,
+      "stickyErrors": 0,
+      "explicitWideErrors": 0
+    },
+    "random": {
+      "n": 20000,
+      "numberFirstErrors": 0,
+      "truncateErrors": 0,
+      "stickyErrors": 0,
+      "explicitWideErrors": 0
+    }
+  },
+  "examples": [
+    {
+      "x": "9007199791611905",
+      "direct": "0x5a000001",
+      "via64": "0x5a000000",
+      "difference": 1073741824
+    },
+    {
+      "x": "-9007199791611905",
+      "direct": "0xda000001",
+      "via64": "0xda000000",
+      "difference": 1073741824
+    },
+    {
+      "x": "9007200865353727",
+      "direct": "0x5a000001",
+      "via64": "0x5a000002",
+      "difference": 1073741824
+    },
+    {
+      "x": "18446743523953737727",
+      "direct": "0x5f7fffff",
+      "via64": "0x5f800000",
+      "difference": 1099511627776
+    }
+  ],
+  "wrongIfStickyAppliedToExplicitWide": 456
+}

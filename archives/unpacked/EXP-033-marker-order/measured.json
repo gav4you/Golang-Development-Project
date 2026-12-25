@@ -1,0 +1,1892 @@
+[
+  {
+    "file": "boundary.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "a7aefb79a602ae5a663de03f9fc51dd30eba361656f6a3d7e8dc53c6c101df77",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1550,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      50.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "inconclusive-boundary",
+    "visual_ids": [
+      1,
+      2,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        46,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      2,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        7e-06,
+        0.99971,
+        0.0
+      ],
+      [
+        0.0,
+        9e-06,
+        0.999733
+      ]
+    ],
+    "pair_only": "inconclusive-boundary",
+    "ordered": "inconclusive-boundary"
+  },
+  {
+    "file": "clean.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "a7aefb79a602ae5a663de03f9fc51dd30eba361656f6a3d7e8dc53c6c101df77",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within",
+    "visual_ids": [
+      1,
+      2,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        46,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      2,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        2e-06,
+        0.999576,
+        0.0
+      ],
+      [
+        0.0,
+        4.8e-05,
+        0.999659
+      ]
+    ],
+    "pair_only": "within",
+    "ordered": "within"
+  },
+  {
+    "file": "early.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "a7aefb79a602ae5a663de03f9fc51dd30eba361656f6a3d7e8dc53c6c101df77",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1420,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      -80.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "outside",
+    "visual_ids": [
+      1,
+      2,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        46,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      2,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        2e-06,
+        0.99972,
+        2e-06
+      ],
+      [
+        0.0,
+        9e-06,
+        0.999733
+      ]
+    ],
+    "pair_only": "outside",
+    "ordered": "outside"
+  },
+  {
+    "file": "late.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "a7aefb79a602ae5a663de03f9fc51dd30eba361656f6a3d7e8dc53c6c101df77",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1580,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      80.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "outside",
+    "visual_ids": [
+      1,
+      2,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        46,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      2,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        1e-06,
+        0.999937,
+        3e-06
+      ],
+      [
+        0.0,
+        9e-06,
+        0.999733
+      ]
+    ],
+    "pair_only": "outside",
+    "ordered": "outside"
+  },
+  {
+    "file": "mixedTone.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "a7aefb79a602ae5a663de03f9fc51dd30eba361656f6a3d7e8dc53c6c101df77",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within",
+    "visual_ids": [
+      1,
+      2,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        46,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      0,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        0.49922,
+        0.500754,
+        0.0
+      ],
+      [
+        0.0,
+        4.8e-05,
+        0.999659
+      ]
+    ],
+    "pair_only": "invalid-ID",
+    "ordered": "invalid-ID"
+  },
+  {
+    "file": "replaceFlash.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "ec321161546acc0105618c06922e4074b4d4eb4232856342adf75886aaa9999c",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within",
+    "visual_ids": [
+      1,
+      1,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        46,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      2,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        2e-06,
+        0.999576,
+        0.0
+      ],
+      [
+        0.0,
+        4.8e-05,
+        0.999659
+      ]
+    ],
+    "pair_only": "invalid-ID",
+    "ordered": "invalid-ID"
+  },
+  {
+    "file": "replaceTone.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "a7aefb79a602ae5a663de03f9fc51dd30eba361656f6a3d7e8dc53c6c101df77",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within",
+    "visual_ids": [
+      1,
+      2,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        46,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      1,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        0.999907,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.8e-05,
+        0.999659
+      ]
+    ],
+    "pair_only": "invalid-ID",
+    "ordered": "invalid-ID"
+  },
+  {
+    "file": "reverseTone.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "a7aefb79a602ae5a663de03f9fc51dd30eba361656f6a3d7e8dc53c6c101df77",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within",
+    "visual_ids": [
+      1,
+      2,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        46,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      3,
+      2,
+      1
+    ],
+    "tone_energy": [
+      [
+        0.0,
+        3.8e-05,
+        0.999728
+      ],
+      [
+        2e-06,
+        0.999576,
+        0.0
+      ],
+      [
+        0.999983,
+        0.0,
+        0.0
+      ]
+    ],
+    "pair_only": "invalid-ID",
+    "ordered": "invalid-ID"
+  },
+  {
+    "file": "sameCode.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "a7aefb79a602ae5a663de03f9fc51dd30eba361656f6a3d7e8dc53c6c101df77",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within",
+    "visual_ids": [
+      1,
+      2,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        46,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      2,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.999964,
+        1e-06
+      ],
+      [
+        0.0,
+        4.8e-05,
+        0.999659
+      ]
+    ],
+    "pair_only": "within",
+    "ordered": "within"
+  },
+  {
+    "file": "sharedReplay.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "ec321161546acc0105618c06922e4074b4d4eb4232856342adf75886aaa9999c",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within",
+    "visual_ids": [
+      1,
+      1,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        46,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      1,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        0.999907,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.8e-05,
+        0.999659
+      ]
+    ],
+    "pair_only": "within",
+    "ordered": "invalid-ID"
+  },
+  {
+    "file": "sharedReverse.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "26543ee535b99a9df1db00fd11bca5c906f6ed81938c4f3b221af090c06d2828",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within",
+    "visual_ids": [
+      3,
+      2,
+      1
+    ],
+    "luma": [
+      [
+        15,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        16,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        45,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        46,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        75,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        76,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ]
+    ],
+    "audio_ids": [
+      3,
+      2,
+      1
+    ],
+    "tone_energy": [
+      [
+        0.0,
+        3.8e-05,
+        0.999728
+      ],
+      [
+        2e-06,
+        0.999576,
+        0.0
+      ],
+      [
+        0.999983,
+        0.0,
+        0.0
+      ]
+    ],
+    "pair_only": "within",
+    "ordered": "invalid-ID"
+  },
+  {
+    "file": "unknownTone.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "a7aefb79a602ae5a663de03f9fc51dd30eba361656f6a3d7e8dc53c6c101df77",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within",
+    "visual_ids": [
+      1,
+      2,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        46,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      0,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        2e-06
+      ],
+      [
+        0.0,
+        9e-06,
+        0.999733
+      ]
+    ],
+    "pair_only": "invalid-ID",
+    "ordered": "invalid-ID"
+  },
+  {
+    "file": "unmarked.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "52f93b2ffb4cdd6e3369e0f6230dce347ed3c83a3a9d422462b2cf4b917f72bd",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1500,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within",
+    "visual_ids": [
+      1,
+      0,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          16.0,
+          16.0,
+          16.0
+        ],
+        0
+      ],
+      [
+        46,
+        [
+          16.0,
+          16.0,
+          16.0
+        ],
+        0
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      2,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        2e-06,
+        0.999576,
+        0.0
+      ],
+      [
+        0.0,
+        4.8e-05,
+        0.999659
+      ]
+    ],
+    "pair_only": "invalid-ID",
+    "ordered": "invalid-ID"
+  },
+  {
+    "file": "within.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "codec_type": "video",
+        "width": 7680,
+        "height": 4320,
+        "level": 60,
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "3.000000"
+      }
+    ],
+    "video_sha256": "a7aefb79a602ae5a663de03f9fc51dd30eba361656f6a3d7e8dc53c6c101df77",
+    "frames": 90,
+    "decoded_samples": 144384,
+    "visual_ms": [
+      500.0,
+      1500.0,
+      2500.0
+    ],
+    "audio_ms": [
+      500,
+      1540,
+      2500
+    ],
+    "offsets_ms": [
+      0.0,
+      40.0,
+      0.0
+    ],
+    "metadata_pass": true,
+    "endpoints_pass": true,
+    "signed_average_pass": true,
+    "marker_result": "within",
+    "visual_ids": [
+      1,
+      2,
+      3
+    ],
+    "luma": [
+      [
+        15,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        16,
+        [
+          235.0,
+          16.0,
+          16.0
+        ],
+        1
+      ],
+      [
+        45,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        46,
+        [
+          16.0,
+          235.0,
+          16.0
+        ],
+        2
+      ],
+      [
+        75,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ],
+      [
+        76,
+        [
+          16.0,
+          16.0,
+          235.0
+        ],
+        3
+      ]
+    ],
+    "audio_ids": [
+      1,
+      2,
+      3
+    ],
+    "tone_energy": [
+      [
+        0.999978,
+        0.0,
+        0.0
+      ],
+      [
+        1e-06,
+        0.999968,
+        2e-06
+      ],
+      [
+        0.0,
+        4.8e-05,
+        0.999659
+      ]
+    ],
+    "pair_only": "within",
+    "ordered": "within"
+  }
+]

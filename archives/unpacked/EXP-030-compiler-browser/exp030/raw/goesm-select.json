@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "select",
+  "want": "QUAL:select:7",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/select/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/select/dist/select.js.map\n../../../../../gen030/goesm/select/dist/select.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 212988,
+  "sha256": "6163ed57dd1010dd1281cb98b34afcdf2b7fa4c4902fa0c06b1aa1c11150918b",
+  "observed": "QUAL:select:7",
+  "messages": [
+    [
+      "log",
+      "QUAL:select:7"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

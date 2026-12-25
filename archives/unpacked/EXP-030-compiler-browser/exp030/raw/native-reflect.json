@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "reflect",
+  "want": "QUAL:reflect:N,int,9",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:reflect:N,int,9\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:reflect:N,int,9",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

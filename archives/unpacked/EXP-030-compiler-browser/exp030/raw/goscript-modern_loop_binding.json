@@ -1,0 +1,65 @@
+{
+  "tool": "goscript",
+  "name": "modern_loop_binding",
+  "want": "QUAL:modern_loop_binding:012",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/modern_loop_binding/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:09+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/modern_loop_binding/ts/@goscript/example.com/qualification/modern_loop_binding/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/modern_loop_binding/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/modern_loop_binding/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/modern_loop_binding/out.js  438.3kb\n\n\u26a1 Done in 43ms\n"
+    }
+  ],
+  "bytes": 448806,
+  "sha256": "a6a4aa1aa92c177ca3898099c13af98830fef8e74db00ce43bc229d2b60549f9",
+  "observed": "QUAL:modern_loop_binding:012",
+  "messages": [
+    [
+      "log",
+      "QUAL:modern_loop_binding:"
+    ],
+    [
+      "log",
+      "0"
+    ],
+    [
+      "log",
+      "1"
+    ],
+    [
+      "log",
+      "2"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

@@ -1,0 +1,16 @@
+native hold -
+wasm hold 2560371
+goscript hold 570316
+gopherjs hold 1351917
+goesm hold 383839
+143.0.7499.0
+goesm hold different 5a618ab25a618ab25a618ab2da618ab2da618ab2da618ab25a618ab25a618ab25a618ab2da618ab2da618ab2da618ab25a618ab25a618ab25a618ab3da618ab2da618ab2da618ab35a1c01da5a1c01da5a1c0 []
+gopherjs hold different 5a618ab25a618ab25a618ab2da618ab2da618ab2da618ab25a618ab25a618ab25a618ab2da618ab2da618ab2da618ab25a618ab25a618ab25a618ab3da618ab2da618ab2da618ab35a1c01da5a1c01da5a1c0 []
+goscript hold different 5a618ab25a618ab25a618ab2da618ab2da618ab2da618ab25a618ab25a618ab25a618ab2da618ab2da618ab2da618ab25a618ab25a618ab25a618ab3da618ab2da618ab2da618ab35a1c01da5a1c01da5a1c0 []
+native hold match 5a618ab25a618ab25a618ab2da618ab2da618ab2da618ab25a618ab25a618ab25a618ab2da618ab2da618ab2da618ab25a618ab35a618ab25a618ab3da618ab3da618ab2da618ab35a1c01da5a1c01da5a1c0 []
+wasm hold match 5a618ab25a618ab25a618ab2da618ab2da618ab2da618ab25a618ab25a618ab25a618ab2da618ab2da618ab2da618ab25a618ab35a618ab25a618ab3da618ab3da618ab2da618ab35a1c01da5a1c01da5a1c0 []
+goesm-hold 2016 [672, 0, 0]
+gopherjs-hold 2016 [672, 0, 0]
+goscript-hold 2016 [672, 0, 0]
+native-hold 2016 [0, 0, 0]
+wasm-hold 2016 [0, 0, 0]

@@ -1,0 +1,3 @@
+Source fixtures: 14. Wrong or ambiguous IDs: 8. Accepted by ordinal, agreement, expected sequence: [8, 2, 0]
+Maximum onset error in 1 ms bins: 0
+Splices: 3. Wrong order: 2. Accepted: [2, 2, 0]

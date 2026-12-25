@@ -1,0 +1,4 @@
+Native SDK preflight reported Go: Unknown option: version. Guard wrapper preserved its nonzero exit (gate.log).
+Chromium entry pointed to an absent executable. Local Xorg dummy pilot could not establish listening sockets. No browser measured.
+Initial loopback same-thread hook stalled before import completion. A short probe stopped after 10 seconds. First split harness lacked the server hash helper, then checked the empty client request list before receiving the server log. Fixed by serving in a worker and draining before comparison. The 50 ms smoke test was excluded. Worker is lab instrumentation, not a service worker.
+First guard harness extraction omitted a Python constant. Fixed before collecting raw/guard.json.

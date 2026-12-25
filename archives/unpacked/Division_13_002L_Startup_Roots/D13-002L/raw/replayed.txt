@@ -1,0 +1,22 @@
+{
+  original: {
+    sha: 'b233d1cb2a9e86f655f4ac5e5736ae70a25320706708695d4fbeb3a73094fd7f',
+    bytes: 76987,
+    gzip: 19909
+  },
+  slice: {
+    sha: '7577e1b2ddf3d115269c0a0e05e834209ef5ea2121dc6ea2a2f65ec7927165b1',
+    bytes: 7087,
+    gzip: 2754
+  },
+  graph: {
+    sha: 'f889ef33add98c4d783d84c102245dbe8ddc374e2f49bf1dcb4c75e0db988e70',
+    bytes: 73261,
+    gzip: 18973
+  }
+} 248 10 207
+3e90d12b2f0348d413cf814e3879e46821b93fcbfeff5bdeb99faa23ecd33852 69912 17776
+graph 19534 [('parallel', 4, 16.702, 126.661, 163.026)]
+original 20472 [('parallel', 4, 32.277, 83.003, 169.906), ('serial', 8, 10.284, 16.051, 27.304)]
+page 18338 [('parallel', 4, 26.342, 58.164, 86.794), ('serial', 8, 10.735, 17.278, 39.277)]
+slice 3316 [('parallel', 4, 47.816, 143.567, 209.483)]

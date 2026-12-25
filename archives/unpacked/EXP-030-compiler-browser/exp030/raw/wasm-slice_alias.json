@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "slice_alias",
+  "want": "QUAL:slice_alias:8,8,7",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/slice_alias/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2525733,
+  "sha256": "4b6f2932be737d39dacef323eadd7df4dbce0557608d993352cb0a249d037c00",
+  "observed": "QUAL:slice_alias:8,8,7",
+  "messages": [
+    [
+      "log",
+      "QUAL:slice_alias:8,8,7"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

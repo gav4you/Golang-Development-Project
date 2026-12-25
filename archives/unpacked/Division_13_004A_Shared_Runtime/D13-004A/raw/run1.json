@@ -1,0 +1,3264 @@
+{
+  "versions": {
+    "node": "24.24.0",
+    "acorn": "8.19.0",
+    "ada": "4.0.0",
+    "amaro": "1.1.11",
+    "ares": "1.34.9",
+    "brotli": "1.2.1",
+    "cldr": "48.0",
+    "icu": "78.3",
+    "llhttp": "9.5.0",
+    "merve": "1.2.2",
+    "modules": "137",
+    "napi": "10",
+    "nbytes": "0.1.5",
+    "ncrypto": "0.0.1",
+    "nghttp2": "1.71.0",
+    "nghttp3": "",
+    "ngtcp2": "",
+    "openssl": "3.5.10",
+    "simdjson": "5.3.0",
+    "simdutf": "6.4.0",
+    "sqlite": "3.54.1",
+    "tz": "2026e",
+    "undici": "7.30.4",
+    "unicode": "17.0",
+    "uv": "1.52.1",
+    "uvwasi": "0.0.23",
+    "v8": "13.6.233.17-node.66",
+    "zlib": "1.4-02826db",
+    "zstd": "1.6.0"
+  },
+  "delay": 30000,
+  "rows": [
+    {
+      "base": "/",
+      "n": 1,
+      "c": 1,
+      "mode": "baked",
+      "policy": "retain",
+      "idleMs": 30023.54527,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            111.46240000000034,
+            0.1075700000001234
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": false,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            136.4965430000011,
+            0.05218800000147894
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 495,
+          "sha": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18217,
+          "sha": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 493,
+          "sha": "579734fc920a8ecfe7d3259b079743bf3183abe94416d91b8a7ed3b789f625e6"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course-92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18219,
+          "sha": "92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/cues-cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b"
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "n": 100,
+      "c": 1,
+      "mode": "baked",
+      "policy": "retain",
+      "idleMs": 30010.674265,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            40.45142699999997,
+            0.08665000000110012
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": false,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            175.81728999999905,
+            0.7987810000013269
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 100,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "nextCourse",
+              "hash": "637744a982052852695eddad92ec58df57e7a16a7beb13b458d0ede790925afd",
+              "head": "Course 100 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "469998bab3c9d23972327393bc8f39bfba6cf3647097d8e56e0bf70dd7a5f400",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "9152963da8d0f5d62dfc516825bb3a5e4f23d175739b1197f9888d1bb6099d1c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            53.391967999999906,
+            0.2639039999994566
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 495,
+          "sha": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18217,
+          "sha": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 493,
+          "sha": "579734fc920a8ecfe7d3259b079743bf3183abe94416d91b8a7ed3b789f625e6"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course-92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18219,
+          "sha": "92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/cues-cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 100,
+          "ver": 1,
+          "path": "/course/100/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3518,
+          "gzip": 500,
+          "sha": "99a02eda50763429cc1fd3bc02296cae85ad339f6139765e61ec82d85d52af5d"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 100,
+          "ver": 1,
+          "path": "/course-d89fce4a32093914675c45aad2cb41100d76786a55d6dad154117a9facfdea15.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72412,
+          "gzip": 18220,
+          "sha": "d89fce4a32093914675c45aad2cb41100d76786a55d6dad154117a9facfdea15"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 100,
+          "ver": 1,
+          "path": "/cues-3c3a5e0952f9adb5dcaaa213706cb1c26e23123efd1219f31bab474eab37ec83.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "3c3a5e0952f9adb5dcaaa213706cb1c26e23123efd1219f31bab474eab37ec83"
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "n": 10000,
+      "c": 1,
+      "mode": "baked",
+      "policy": "retain",
+      "idleMs": 30011.644011,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            49.78614999999991,
+            0.08482599999842932
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": false,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            239.13462599999912,
+            0.12446599999748287
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 10000,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "nextCourse",
+              "hash": "d923c05374c8508d93025376b001c8b1a3b0227534b4b870b069d75ba9bb088b",
+              "head": "Course 10000 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61b78f2e2805fe303e5c09e48458e15d0148889c8c690715c8d62aa037294b38",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "99e6dd7da5a99383b40bccc4f873b09cda8e80d57baa95c5a2aace196ff1136d",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            32.77675600000293,
+            0.1039649999984249
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 495,
+          "sha": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18217,
+          "sha": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 493,
+          "sha": "579734fc920a8ecfe7d3259b079743bf3183abe94416d91b8a7ed3b789f625e6"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course-92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18219,
+          "sha": "92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/cues-cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 10000,
+          "ver": 1,
+          "path": "/course/10000/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3722,
+          "gzip": 498,
+          "sha": "38003f3b023cab4e5282f9a70201ae79a80bfa725dbf159abb4ba2fc4343460b"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 10000,
+          "ver": 1,
+          "path": "/course-616b4c047461b42658246ff0851f07e76ff34e6e532c3422ed2d8a3748fdb231.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72414,
+          "gzip": 18218,
+          "sha": "616b4c047461b42658246ff0851f07e76ff34e6e532c3422ed2d8a3748fdb231"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 10000,
+          "ver": 1,
+          "path": "/cues-f76feec05b8cac3713dbe0e81ad92bee65dfb00085dbaafbf405e1e54c4fce08.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "f76feec05b8cac3713dbe0e81ad92bee65dfb00085dbaafbf405e1e54c4fce08"
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "n": 10000,
+      "c": 1,
+      "mode": "baked",
+      "policy": "prune",
+      "idleMs": 30016.285963,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            41.34877200000119
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": false,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            172.01721200000247
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 495,
+          "sha": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18217,
+          "sha": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 404,
+          "reason": "Play cue IDs",
+          "bytes": 7,
+          "gzip": 27,
+          "sha": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 493,
+          "sha": "579734fc920a8ecfe7d3259b079743bf3183abe94416d91b8a7ed3b789f625e6"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course-92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18219,
+          "sha": "92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/cues-cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b.bin",
+          "status": 404,
+          "reason": "Play cue IDs",
+          "bytes": 7,
+          "gzip": 27,
+          "sha": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f"
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "n": 1,
+      "c": 1,
+      "mode": "shared",
+      "policy": "retain",
+      "idleMs": 30021.343227,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            37.79739899999913,
+            0.046408999998675426
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": true,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            266.33342300000004,
+            0.1361429999997199
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 561,
+          "sha": "8ff111976512b33b8c7764098a041cb60f9573e791cb8eaa9354d9d14698a68d"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 564,
+          "sha": "50d2449d65213900375df5cac1772c539bf67c7b9df10290d13b57632fb0ed29"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904"
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "n": 100,
+      "c": 1,
+      "mode": "shared",
+      "policy": "retain",
+      "idleMs": 30014.983156,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            44.82616699999926,
+            0.14181200000166427
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": true,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            203.3002000000015,
+            0.10578799999711919
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 100,
+          "ver": 1,
+          "hit": true,
+          "events": [
+            {
+              "phase": "nextCourse",
+              "hash": "637744a982052852695eddad92ec58df57e7a16a7beb13b458d0ede790925afd",
+              "head": "Course 100 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "469998bab3c9d23972327393bc8f39bfba6cf3647097d8e56e0bf70dd7a5f400",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "9152963da8d0f5d62dfc516825bb3a5e4f23d175739b1197f9888d1bb6099d1c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            219.54457300000286,
+            0.7423280000002705
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 561,
+          "sha": "8ff111976512b33b8c7764098a041cb60f9573e791cb8eaa9354d9d14698a68d"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 564,
+          "sha": "50d2449d65213900375df5cac1772c539bf67c7b9df10290d13b57632fb0ed29"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 100,
+          "ver": 1,
+          "path": "/course/100/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3637,
+          "gzip": 572,
+          "sha": "de9b2d477c43454036424c99a607dde346472a605bad767925f22cb98c537b89"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 100,
+          "ver": 1,
+          "path": "/cues-37f3668feb1bc6ea8d9278bbce1f7a30434f68b3936665aa9f0d2ffe877958f7.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "37f3668feb1bc6ea8d9278bbce1f7a30434f68b3936665aa9f0d2ffe877958f7"
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "n": 10000,
+      "c": 1,
+      "mode": "shared",
+      "policy": "retain",
+      "idleMs": 30014.621812,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            37.72763599999962,
+            0.0506150000001071
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": true,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            238.52977899999678,
+            0.054231000001891516
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 10000,
+          "ver": 1,
+          "hit": true,
+          "events": [
+            {
+              "phase": "nextCourse",
+              "hash": "d923c05374c8508d93025376b001c8b1a3b0227534b4b870b069d75ba9bb088b",
+              "head": "Course 10000 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61b78f2e2805fe303e5c09e48458e15d0148889c8c690715c8d62aa037294b38",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "99e6dd7da5a99383b40bccc4f873b09cda8e80d57baa95c5a2aace196ff1136d",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            228.86023799999748,
+            0.057495000000926666
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 561,
+          "sha": "8ff111976512b33b8c7764098a041cb60f9573e791cb8eaa9354d9d14698a68d"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 564,
+          "sha": "50d2449d65213900375df5cac1772c539bf67c7b9df10290d13b57632fb0ed29"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 10000,
+          "ver": 1,
+          "path": "/course/10000/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3843,
+          "gzip": 571,
+          "sha": "d28a020e29c2c1d5256fb676ad62d97bf6512170c33d4bff643ecd2ed6423c23"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 10000,
+          "ver": 1,
+          "path": "/cues-a8d9b69f01783b7fd786daaa5c303aee536b4c5b70ffe031c8357adc9483ad2a.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "a8d9b69f01783b7fd786daaa5c303aee536b4c5b70ffe031c8357adc9483ad2a"
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "n": 10000,
+      "c": 1,
+      "mode": "shared",
+      "policy": "prune",
+      "idleMs": 30011.127658999998,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            47.787984999999026
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": true,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            215.95073299999785
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 561,
+          "sha": "8ff111976512b33b8c7764098a041cb60f9573e791cb8eaa9354d9d14698a68d"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+          "status": 404,
+          "reason": "Play cue IDs",
+          "bytes": 7,
+          "gzip": 27,
+          "sha": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 564,
+          "sha": "50d2449d65213900375df5cac1772c539bf67c7b9df10290d13b57632fb0ed29"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 404,
+          "reason": "Play cue IDs",
+          "bytes": 7,
+          "gzip": 27,
+          "sha": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f"
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "n": 10000,
+      "c": 1,
+      "mode": "shared",
+      "policy": "swapCourse",
+      "idleMs": 30020.349739,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            57.89393399999972
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 563,
+          "sha": "a0430dc3d39e7f7ac7a7e74d7e04a5866e95c4373a5037a529efacb88916d2e8"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab"
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "n": 10000,
+      "c": 1,
+      "mode": "shared",
+      "policy": "swapRevision",
+      "idleMs": 30012.501538,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            177.32601000000068
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 561,
+          "sha": "9d051bbff1abc74ac5fff69faf46d7541f4143accadefffb17bfda0604e5df1f"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904"
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "n": 10000,
+      "c": 1,
+      "mode": "unbound",
+      "policy": "swapCourse",
+      "idleMs": 30013.537118,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "3dc794602e212e7726264232569081f854b287d85180ada7bfa03896054c6af0",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": -1
+            },
+            {
+              "phase": "repeat",
+              "hash": "1cfdd26e3204a5a1e1e70c0516457fbcf95a809b6d7fa1ee81495a655fe0b7d2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": -1
+            }
+          ],
+          "ms": [
+            57.70798599999762,
+            0.041171000000758795
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 564,
+          "sha": "760380b7644d95d5286163ba5743838d53ed69195785321ca04c49337e8166c3"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-ca98930ebff06a5fa6b47422f6d020108c88955836b69e516a9972747434d3e0.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72775,
+          "gzip": 18354,
+          "sha": "ca98930ebff06a5fa6b47422f6d020108c88955836b69e516a9972747434d3e0"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab"
+        }
+      ]
+    },
+    {
+      "base": "/",
+      "n": 10000,
+      "c": 1,
+      "mode": "unbound",
+      "policy": "swapRevision",
+      "idleMs": 30015.795572000003,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": -1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": -1
+            }
+          ],
+          "ms": [
+            114.39874899999995,
+            0.07160700000167708
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 563,
+          "sha": "3c81517ecd6e2f26b34ef581874ab1b4f89329aac12d833db44f69e122f58a77"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/course-ca98930ebff06a5fa6b47422f6d020108c88955836b69e516a9972747434d3e0.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72775,
+          "gzip": 18354,
+          "sha": "ca98930ebff06a5fa6b47422f6d020108c88955836b69e516a9972747434d3e0"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 1,
+      "c": 1,
+      "mode": "baked",
+      "policy": "retain",
+      "idleMs": 30028.558035,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            200.85836800000106,
+            0.07677399999738554
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": false,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            90.46421099999861,
+            0.2719859999997425
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 495,
+          "sha": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18217,
+          "sha": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 493,
+          "sha": "579734fc920a8ecfe7d3259b079743bf3183abe94416d91b8a7ed3b789f625e6"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course-92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18219,
+          "sha": "92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/cues-cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 100,
+      "c": 1,
+      "mode": "baked",
+      "policy": "retain",
+      "idleMs": 30013.312518,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            194.648967000001,
+            0.2722959999991872
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": false,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            104.96015700000135,
+            0.11559300000226358
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 100,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "nextCourse",
+              "hash": "637744a982052852695eddad92ec58df57e7a16a7beb13b458d0ede790925afd",
+              "head": "Course 100 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "469998bab3c9d23972327393bc8f39bfba6cf3647097d8e56e0bf70dd7a5f400",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "9152963da8d0f5d62dfc516825bb3a5e4f23d175739b1197f9888d1bb6099d1c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            25.34760500000266,
+            0.15814599999794154
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 495,
+          "sha": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18217,
+          "sha": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 493,
+          "sha": "579734fc920a8ecfe7d3259b079743bf3183abe94416d91b8a7ed3b789f625e6"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course-92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18219,
+          "sha": "92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/cues-cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 100,
+          "ver": 1,
+          "path": "/repo/course/100/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3518,
+          "gzip": 500,
+          "sha": "99a02eda50763429cc1fd3bc02296cae85ad339f6139765e61ec82d85d52af5d"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 100,
+          "ver": 1,
+          "path": "/repo/course-d89fce4a32093914675c45aad2cb41100d76786a55d6dad154117a9facfdea15.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72412,
+          "gzip": 18220,
+          "sha": "d89fce4a32093914675c45aad2cb41100d76786a55d6dad154117a9facfdea15"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 100,
+          "ver": 1,
+          "path": "/repo/cues-3c3a5e0952f9adb5dcaaa213706cb1c26e23123efd1219f31bab474eab37ec83.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "3c3a5e0952f9adb5dcaaa213706cb1c26e23123efd1219f31bab474eab37ec83"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 10000,
+      "c": 1,
+      "mode": "baked",
+      "policy": "retain",
+      "idleMs": 30015.259826,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            204.83424699999887,
+            0.08911300000181654
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": false,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            82.74644099999932,
+            0.11536200000045937
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 10000,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "nextCourse",
+              "hash": "d923c05374c8508d93025376b001c8b1a3b0227534b4b870b069d75ba9bb088b",
+              "head": "Course 10000 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61b78f2e2805fe303e5c09e48458e15d0148889c8c690715c8d62aa037294b38",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "99e6dd7da5a99383b40bccc4f873b09cda8e80d57baa95c5a2aace196ff1136d",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            13.552913000003173,
+            0.1507850000016333
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 495,
+          "sha": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18217,
+          "sha": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 493,
+          "sha": "579734fc920a8ecfe7d3259b079743bf3183abe94416d91b8a7ed3b789f625e6"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course-92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18219,
+          "sha": "92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/cues-cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 10000,
+          "ver": 1,
+          "path": "/repo/course/10000/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3722,
+          "gzip": 498,
+          "sha": "38003f3b023cab4e5282f9a70201ae79a80bfa725dbf159abb4ba2fc4343460b"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 10000,
+          "ver": 1,
+          "path": "/repo/course-616b4c047461b42658246ff0851f07e76ff34e6e532c3422ed2d8a3748fdb231.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72414,
+          "gzip": 18218,
+          "sha": "616b4c047461b42658246ff0851f07e76ff34e6e532c3422ed2d8a3748fdb231"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 10000,
+          "ver": 1,
+          "path": "/repo/cues-f76feec05b8cac3713dbe0e81ad92bee65dfb00085dbaafbf405e1e54c4fce08.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3200,
+          "gzip": 3223,
+          "sha": "f76feec05b8cac3713dbe0e81ad92bee65dfb00085dbaafbf405e1e54c4fce08"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 10000,
+      "c": 1,
+      "mode": "baked",
+      "policy": "prune",
+      "idleMs": 30014.601664,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            255.9506169999986
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": false,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            97.40242900000158
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 495,
+          "sha": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18217,
+          "sha": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin",
+          "status": 404,
+          "reason": "Play cue IDs",
+          "bytes": 7,
+          "gzip": 27,
+          "sha": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3314,
+          "gzip": 493,
+          "sha": "579734fc920a8ecfe7d3259b079743bf3183abe94416d91b8a7ed3b789f625e6"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course-92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72410,
+          "gzip": 18219,
+          "sha": "92090a43e565bbab0296e8a5bbc5893beb684563f5345128463b47be75477b81"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/cues-cbaf1ba664ea94f4e186720102607a2e300f14ee59d34664b108f562cc2a553b.bin",
+          "status": 404,
+          "reason": "Play cue IDs",
+          "bytes": 7,
+          "gzip": 27,
+          "sha": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 1,
+      "c": 1,
+      "mode": "shared",
+      "policy": "retain",
+      "idleMs": 30075.561004,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            207.10232100000212,
+            0.03279900000052294
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": true,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            195.55944400000226,
+            0.04590800000005402
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 561,
+          "sha": "8ff111976512b33b8c7764098a041cb60f9573e791cb8eaa9354d9d14698a68d"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 564,
+          "sha": "50d2449d65213900375df5cac1772c539bf67c7b9df10290d13b57632fb0ed29"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 100,
+      "c": 1,
+      "mode": "shared",
+      "policy": "retain",
+      "idleMs": 30085.098139,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            206.57342199999766,
+            0.03508200000214856
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": true,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            212.6186689999995,
+            0.053670000001147855
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 100,
+          "ver": 1,
+          "hit": true,
+          "events": [
+            {
+              "phase": "nextCourse",
+              "hash": "637744a982052852695eddad92ec58df57e7a16a7beb13b458d0ede790925afd",
+              "head": "Course 100 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "469998bab3c9d23972327393bc8f39bfba6cf3647097d8e56e0bf70dd7a5f400",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "9152963da8d0f5d62dfc516825bb3a5e4f23d175739b1197f9888d1bb6099d1c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            79.8093289999997,
+            0.14392399999996996
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 561,
+          "sha": "8ff111976512b33b8c7764098a041cb60f9573e791cb8eaa9354d9d14698a68d"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 564,
+          "sha": "50d2449d65213900375df5cac1772c539bf67c7b9df10290d13b57632fb0ed29"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 100,
+          "ver": 1,
+          "path": "/repo/course/100/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3637,
+          "gzip": 572,
+          "sha": "de9b2d477c43454036424c99a607dde346472a605bad767925f22cb98c537b89"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 100,
+          "ver": 1,
+          "path": "/repo/cues-37f3668feb1bc6ea8d9278bbce1f7a30434f68b3936665aa9f0d2ffe877958f7.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "37f3668feb1bc6ea8d9278bbce1f7a30434f68b3936665aa9f0d2ffe877958f7"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 10000,
+      "c": 1,
+      "mode": "shared",
+      "policy": "retain",
+      "idleMs": 30059.892163,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            207.48095599999942,
+            0.03940900000088732
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": true,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            156.04718700000012,
+            0.04150099999969825
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 10000,
+          "ver": 1,
+          "hit": true,
+          "events": [
+            {
+              "phase": "nextCourse",
+              "hash": "d923c05374c8508d93025376b001c8b1a3b0227534b4b870b069d75ba9bb088b",
+              "head": "Course 10000 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "61b78f2e2805fe303e5c09e48458e15d0148889c8c690715c8d62aa037294b38",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": 1
+            },
+            {
+              "phase": "repeat",
+              "hash": "99e6dd7da5a99383b40bccc4f873b09cda8e80d57baa95c5a2aace196ff1136d",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": 2
+            }
+          ],
+          "ms": [
+            62.910058999998,
+            0.9158260000003793
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 561,
+          "sha": "8ff111976512b33b8c7764098a041cb60f9573e791cb8eaa9354d9d14698a68d"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 564,
+          "sha": "50d2449d65213900375df5cac1772c539bf67c7b9df10290d13b57632fb0ed29"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904"
+        },
+        {
+          "phase": "nextCourse",
+          "active": 1,
+          "course": 10000,
+          "ver": 1,
+          "path": "/repo/course/10000/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3843,
+          "gzip": 571,
+          "sha": "d28a020e29c2c1d5256fb676ad62d97bf6512170c33d4bff643ecd2ed6423c23"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 10000,
+          "ver": 1,
+          "path": "/repo/cues-a8d9b69f01783b7fd786daaa5c303aee536b4c5b70ffe031c8357adc9483ad2a.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "a8d9b69f01783b7fd786daaa5c303aee536b4c5b70ffe031c8357adc9483ad2a"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 10000,
+      "c": 1,
+      "mode": "shared",
+      "policy": "prune",
+      "idleMs": 30066.586988,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            206.16993000000002
+          ],
+          "bindings": 1
+        },
+        {
+          "course": 1,
+          "ver": 2,
+          "hit": true,
+          "events": [
+            {
+              "phase": "openB",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            181.2533259999982
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 561,
+          "sha": "8ff111976512b33b8c7764098a041cb60f9573e791cb8eaa9354d9d14698a68d"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+          "status": 404,
+          "reason": "Play cue IDs",
+          "bytes": 7,
+          "gzip": 27,
+          "sha": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f"
+        },
+        {
+          "phase": "openB",
+          "active": 2,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 564,
+          "sha": "50d2449d65213900375df5cac1772c539bf67c7b9df10290d13b57632fb0ed29"
+        },
+        {
+          "phase": "play",
+          "active": 1,
+          "course": 1,
+          "ver": 2,
+          "path": "/repo/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 404,
+          "reason": "Play cue IDs",
+          "bytes": 7,
+          "gzip": 27,
+          "sha": "5b720147b6918dfc19baa0d7767cab75b76e17998837d04af43f2f3463c5350f"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 10000,
+      "c": 1,
+      "mode": "shared",
+      "policy": "swapCourse",
+      "idleMs": 30040.533509999997,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            203.82953899999848
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 563,
+          "sha": "a0430dc3d39e7f7ac7a7e74d7e04a5866e95c4373a5037a529efacb88916d2e8"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 10000,
+      "c": 1,
+      "mode": "shared",
+      "policy": "swapRevision",
+      "idleMs": 30048.045215000002,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "33f30b64421f8811e6e579ed49d296a01264217c23ec46c10ba0a98a5e26ee79",
+              "head": "Unable to load. Retry Play.",
+              "line": -1
+            }
+          ],
+          "ms": [
+            206.3440899999987
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 561,
+          "sha": "9d051bbff1abc74ac5fff69faf46d7541f4143accadefffb17bfda0604e5df1f"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72843,
+          "gzip": 18377,
+          "sha": "1c730d5977520613ea8a78f99d425d779d84319389129367156ebee122745e91"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 10000,
+      "c": 1,
+      "mode": "unbound",
+      "policy": "swapCourse",
+      "idleMs": 30070.618992,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "3dc794602e212e7726264232569081f854b287d85180ada7bfa03896054c6af0",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": -1
+            },
+            {
+              "phase": "repeat",
+              "hash": "1cfdd26e3204a5a1e1e70c0516457fbcf95a809b6d7fa1ee81495a655fe0b7d2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": -1
+            }
+          ],
+          "ms": [
+            199.46246099999917,
+            1.1015330000009271
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 564,
+          "sha": "760380b7644d95d5286163ba5743838d53ed69195785321ca04c49337e8166c3"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-ca98930ebff06a5fa6b47422f6d020108c88955836b69e516a9972747434d3e0.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72775,
+          "gzip": 18354,
+          "sha": "ca98930ebff06a5fa6b47422f6d020108c88955836b69e516a9972747434d3e0"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab"
+        }
+      ]
+    },
+    {
+      "base": "/repo/",
+      "n": 10000,
+      "c": 1,
+      "mode": "unbound",
+      "policy": "swapRevision",
+      "idleMs": 30029.822679999997,
+      "pages": [
+        {
+          "course": 1,
+          "ver": 1,
+          "hit": false,
+          "events": [
+            {
+              "phase": "open",
+              "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+              "head": "Course 1 base|shared|setM|setP|setZ",
+              "line": 0
+            },
+            {
+              "phase": "play",
+              "hash": "7c719d2605a248f14d4c807556e91ed55b5ae25ab49953bb8c7e5f5391331710",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z",
+              "line": -1
+            },
+            {
+              "phase": "repeat",
+              "hash": "2a0e258244bd4c18cd54322e3806f8ec18e2f0f9bbe67bcd3ce3cdac973acae2",
+              "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+              "line": -1
+            }
+          ],
+          "ms": [
+            203.45605699999942,
+            0.07509199999913108
+          ],
+          "bindings": 1
+        }
+      ],
+      "requests": [
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course/1/",
+          "status": 200,
+          "reason": "selected titles and route",
+          "bytes": 3431,
+          "gzip": 563,
+          "sha": "3c81517ecd6e2f26b34ef581874ab1b4f89329aac12d833db44f69e122f58a77"
+        },
+        {
+          "phase": "open",
+          "active": 1,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/course-ca98930ebff06a5fa6b47422f6d020108c88955836b69e516a9972747434d3e0.js",
+          "status": 200,
+          "reason": "runtime, startup, controls",
+          "bytes": 72775,
+          "gzip": 18354,
+          "sha": "ca98930ebff06a5fa6b47422f6d020108c88955836b69e516a9972747434d3e0"
+        },
+        {
+          "phase": "play",
+          "active": 2,
+          "course": 1,
+          "ver": 1,
+          "path": "/repo/cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+          "status": 200,
+          "reason": "Play cue IDs",
+          "bytes": 3208,
+          "gzip": 3231,
+          "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904"
+        }
+      ]
+    }
+  ]
+}

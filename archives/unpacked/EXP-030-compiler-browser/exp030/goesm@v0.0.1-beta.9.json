@@ -1,0 +1,16 @@
+{
+	"Path": "github.com/goesm-dev/goesm",
+	"Version": "v0.0.1-beta.9",
+	"Error": "github.com/goesm-dev/goesm@v0.0.1-beta.9 requires go \u003e= 1.27 (running go 1.26.12; GOTOOLCHAIN=local)",
+	"Info": "/home/agent/go/pkg/mod/cache/download/github.com/goesm-dev/goesm/@v/v0.0.1-beta.9.info",
+	"GoMod": "/home/agent/go/pkg/mod/cache/download/github.com/goesm-dev/goesm/@v/v0.0.1-beta.9.mod",
+	"Zip": "/home/agent/go/pkg/mod/cache/download/github.com/goesm-dev/goesm/@v/v0.0.1-beta.9.zip",
+	"Sum": "h1:OZaTM+eoiia5aNoBow9QIxup274NsgFqEBgHSU/CHgU=",
+	"GoModSum": "h1:XAlhRWFsSZvLXYuyxnHhUmkUXiFCMSuX1ChG7f4bPQE=",
+	"Origin": {
+		"VCS": "git",
+		"URL": "https://github.com/goesm-dev/goesm",
+		"Hash": "a509ac75df4ebc9d95ac3a9a611730229f0bc2b0",
+		"Ref": "refs/tags/v0.0.1-beta.9"
+	}
+}

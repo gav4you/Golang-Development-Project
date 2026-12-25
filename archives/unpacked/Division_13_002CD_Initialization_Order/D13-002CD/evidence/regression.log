@@ -1,0 +1,7 @@
+panic: /workspace/scratch/efa85694ebc4/regC/unsupported/src/player/extra.go:3:15: unsupported *ast.GoStmt
+diff -r ../d13-002/evidence/build/pure/auto/report.json ../regC/pure/auto/report.json
+21a22,24
+>   "effects": [
+>     "example.org/div13/registry"
+>   ],
+167 matches against 002A/B excluding added effects field. Goroutine rejected.

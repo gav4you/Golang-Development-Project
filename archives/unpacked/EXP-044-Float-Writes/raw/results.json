@@ -1,0 +1,1038 @@
+{
+ "v8-bridge.js": {
+  "bounds": {
+   "blocked": 18,
+   "shared": true,
+   "resize": true,
+   "detached": true,
+   "mixed": true
+  },
+  "example": {
+   "forward": [
+    1,
+    1065353216,
+    3,
+    4
+   ],
+   "backward": [
+    1,
+    2,
+    4647714815446352000,
+    4
+   ],
+   "compact": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "snapshot": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "oldS": {
+   "n": 960,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 320,
+   "directOnVia": 320,
+   "goesm": 320,
+   "goesmVia": 0,
+   "drop": 161,
+   "first": [
+    "-15871092254048257",
+    3663825587,
+    3663825586
+   ]
+  },
+  "oldU": {
+   "n": 1056,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 352,
+   "directOnVia": 352,
+   "goesm": 352,
+   "goesmVia": 0,
+   "drop": 176,
+   "first": [
+    "15871092254048257",
+    1516341939,
+    1516341938
+   ]
+  },
+  "newS": {
+   "n": 33278,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 580,
+   "directOnVia": 580,
+   "goesm": 580,
+   "goesmVia": 0,
+   "drop": 580,
+   "first": [
+    "-2305843146652647425",
+    3724541953,
+    3724541952
+   ]
+  },
+  "layoutsS": {
+   "layouts": 11686,
+   "elements": 433026,
+   "forward": 7056,
+   "backward": 7090,
+   "address": 3524,
+   "both": 3066,
+   "pivot": 0,
+   "copy": 0,
+   "guards": 0,
+   "first": {
+    "n": 3,
+    "src": 19,
+    "dst": 24,
+    "sign": true,
+    "mode": "direct",
+    "input": [
+     22,
+     87,
+     203,
+     11,
+     60,
+     188,
+     109,
+     1,
+     80,
+     186,
+     35,
+     236,
+     255,
+     255,
+     255,
+     255,
+     1,
+     248,
+     207,
+     139,
+     173,
+     231,
+     255,
+     255
+    ],
+    "wanted": [
+     30,
+     222,
+     182,
+     91,
+     46,
+     226,
+     158,
+     205,
+     162,
+     147,
+     194,
+     213
+    ]
+   }
+  },
+  "gridS": [
+   {
+    "mode": "direct",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   },
+   {
+    "mode": "via",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   }
+  ],
+  "newU": {
+   "n": 24850,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 319,
+   "directOnVia": 319,
+   "goesm": 319,
+   "goesmVia": 0,
+   "drop": 306,
+   "first": [
+    "214433535107268609",
+    1547596939,
+    1547596938
+   ]
+  },
+  "layoutsU": {
+   "layouts": 11686,
+   "elements": 433026,
+   "forward": 7025,
+   "backward": 7082,
+   "address": 3526,
+   "both": 3041,
+   "pivot": 0,
+   "copy": 0,
+   "guards": 0,
+   "first": {
+    "n": 4,
+    "src": 23,
+    "dst": 32,
+    "sign": false,
+    "mode": "direct",
+    "input": [
+     1,
+     248,
+     255,
+     253,
+     14,
+     195,
+     3,
+     0,
+     173,
+     0,
+     175,
+     194,
+     172,
+     218,
+     109,
+     225,
+     255,
+     255,
+     255,
+     255,
+     142,
+     150,
+     69,
+     1,
+     207,
+     40,
+     59,
+     205,
+     114,
+     167,
+     179,
+     252
+    ],
+    "wanted": [
+     191,
+     195,
+     112,
+     88,
+     219,
+     109,
+     97,
+     95,
+     71,
+     203,
+     162,
+     91,
+     167,
+     179,
+     124,
+     95
+    ]
+   }
+  },
+  "gridU": [
+   {
+    "mode": "direct",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   },
+   {
+    "mode": "via",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   }
+  ]
+ },
+ "v8-short.js": {
+  "bounds": {
+   "blocked": 18,
+   "shared": true,
+   "resize": true,
+   "detached": true,
+   "mixed": true
+  },
+  "example": {
+   "forward": [
+    1,
+    1065353216,
+    3,
+    4
+   ],
+   "backward": [
+    1,
+    2,
+    4647714815446352000,
+    4
+   ],
+   "compact": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "snapshot": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "oldS": {
+   "n": 960,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 320,
+   "directOnVia": 320,
+   "goesm": 320,
+   "goesmVia": 0,
+   "drop": 161,
+   "first": [
+    "-15871092254048257",
+    3663825587,
+    3663825586
+   ]
+  },
+  "oldU": {
+   "n": 1056,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 352,
+   "directOnVia": 352,
+   "goesm": 352,
+   "goesmVia": 0,
+   "drop": 176,
+   "first": [
+    "15871092254048257",
+    1516341939,
+    1516341938
+   ]
+  },
+  "newS": {
+   "n": 33278,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 580,
+   "directOnVia": 580,
+   "goesm": 580,
+   "goesmVia": 0,
+   "drop": 580,
+   "first": [
+    "-2305843146652647425",
+    3724541953,
+    3724541952
+   ]
+  },
+  "layoutsS": {
+   "layouts": 11686,
+   "elements": 433026,
+   "forward": 7056,
+   "backward": 7090,
+   "address": 3524,
+   "both": 3066,
+   "pivot": 0,
+   "copy": 0,
+   "guards": 0,
+   "first": {
+    "n": 3,
+    "src": 19,
+    "dst": 24,
+    "sign": true,
+    "mode": "direct",
+    "input": [
+     22,
+     87,
+     203,
+     11,
+     60,
+     188,
+     109,
+     1,
+     80,
+     186,
+     35,
+     236,
+     255,
+     255,
+     255,
+     255,
+     1,
+     248,
+     207,
+     139,
+     173,
+     231,
+     255,
+     255
+    ],
+    "wanted": [
+     30,
+     222,
+     182,
+     91,
+     46,
+     226,
+     158,
+     205,
+     162,
+     147,
+     194,
+     213
+    ]
+   }
+  },
+  "gridS": [
+   {
+    "mode": "direct",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   },
+   {
+    "mode": "via",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   }
+  ],
+  "newU": {
+   "n": 24850,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 319,
+   "directOnVia": 319,
+   "goesm": 319,
+   "goesmVia": 0,
+   "drop": 306,
+   "first": [
+    "214433535107268609",
+    1547596939,
+    1547596938
+   ]
+  },
+  "layoutsU": {
+   "layouts": 11686,
+   "elements": 433026,
+   "forward": 7025,
+   "backward": 7082,
+   "address": 3526,
+   "both": 3041,
+   "pivot": 0,
+   "copy": 0,
+   "guards": 0,
+   "first": {
+    "n": 4,
+    "src": 23,
+    "dst": 32,
+    "sign": false,
+    "mode": "direct",
+    "input": [
+     1,
+     248,
+     255,
+     253,
+     14,
+     195,
+     3,
+     0,
+     173,
+     0,
+     175,
+     194,
+     172,
+     218,
+     109,
+     225,
+     255,
+     255,
+     255,
+     255,
+     142,
+     150,
+     69,
+     1,
+     207,
+     40,
+     59,
+     205,
+     114,
+     167,
+     179,
+     252
+    ],
+    "wanted": [
+     191,
+     195,
+     112,
+     88,
+     219,
+     109,
+     97,
+     95,
+     71,
+     203,
+     162,
+     91,
+     167,
+     179,
+     124,
+     95
+    ]
+   }
+  },
+  "gridU": [
+   {
+    "mode": "direct",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   },
+   {
+    "mode": "via",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   }
+  ]
+ },
+ "jsc-bridge.js": {
+  "bounds": {
+   "blocked": 17,
+   "shared": false,
+   "resize": true,
+   "detached": true,
+   "mixed": true
+  },
+  "example": {
+   "forward": [
+    1,
+    1065353216,
+    3,
+    4
+   ],
+   "backward": [
+    1,
+    2,
+    4647714815446352000,
+    4
+   ],
+   "compact": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "snapshot": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "oldS": {
+   "n": 960,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 320,
+   "directOnVia": 320,
+   "goesm": 320,
+   "goesmVia": 0,
+   "drop": 161,
+   "first": [
+    "-15871092254048257",
+    3663825587,
+    3663825586
+   ]
+  },
+  "oldU": {
+   "n": 1056,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 352,
+   "directOnVia": 352,
+   "goesm": 352,
+   "goesmVia": 0,
+   "drop": 176,
+   "first": [
+    "15871092254048257",
+    1516341939,
+    1516341938
+   ]
+  },
+  "newS": {
+   "n": 33278,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 580,
+   "directOnVia": 580,
+   "goesm": 580,
+   "goesmVia": 0,
+   "drop": 580,
+   "first": [
+    "-2305843146652647425",
+    3724541953,
+    3724541952
+   ]
+  },
+  "layoutsS": {
+   "layouts": 11686,
+   "elements": 433026,
+   "forward": 7056,
+   "backward": 7090,
+   "address": 3524,
+   "both": 3066,
+   "pivot": 0,
+   "copy": 0,
+   "guards": 0,
+   "first": {
+    "n": 3,
+    "src": 19,
+    "dst": 24,
+    "sign": true,
+    "mode": "direct",
+    "input": [
+     22,
+     87,
+     203,
+     11,
+     60,
+     188,
+     109,
+     1,
+     80,
+     186,
+     35,
+     236,
+     255,
+     255,
+     255,
+     255,
+     1,
+     248,
+     207,
+     139,
+     173,
+     231,
+     255,
+     255
+    ],
+    "wanted": [
+     30,
+     222,
+     182,
+     91,
+     46,
+     226,
+     158,
+     205,
+     162,
+     147,
+     194,
+     213
+    ]
+   }
+  },
+  "gridS": [
+   {
+    "mode": "direct",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   },
+   {
+    "mode": "via",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   }
+  ],
+  "newU": {
+   "n": 24850,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 319,
+   "directOnVia": 319,
+   "goesm": 319,
+   "goesmVia": 0,
+   "drop": 306,
+   "first": [
+    "214433535107268609",
+    1547596939,
+    1547596938
+   ]
+  },
+  "layoutsU": {
+   "layouts": 11686,
+   "elements": 433026,
+   "forward": 7025,
+   "backward": 7082,
+   "address": 3526,
+   "both": 3041,
+   "pivot": 0,
+   "copy": 0,
+   "guards": 0,
+   "first": {
+    "n": 4,
+    "src": 23,
+    "dst": 32,
+    "sign": false,
+    "mode": "direct",
+    "input": [
+     1,
+     248,
+     255,
+     253,
+     14,
+     195,
+     3,
+     0,
+     173,
+     0,
+     175,
+     194,
+     172,
+     218,
+     109,
+     225,
+     255,
+     255,
+     255,
+     255,
+     142,
+     150,
+     69,
+     1,
+     207,
+     40,
+     59,
+     205,
+     114,
+     167,
+     179,
+     252
+    ],
+    "wanted": [
+     191,
+     195,
+     112,
+     88,
+     219,
+     109,
+     97,
+     95,
+     71,
+     203,
+     162,
+     91,
+     167,
+     179,
+     124,
+     95
+    ]
+   }
+  },
+  "gridU": [
+   {
+    "mode": "direct",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   },
+   {
+    "mode": "via",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   }
+  ]
+ },
+ "jsc-short.js": {
+  "bounds": {
+   "blocked": 17,
+   "shared": false,
+   "resize": true,
+   "detached": true,
+   "mixed": true
+  },
+  "example": {
+   "forward": [
+    1,
+    1065353216,
+    3,
+    4
+   ],
+   "backward": [
+    1,
+    2,
+    4647714815446352000,
+    4
+   ],
+   "compact": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "snapshot": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "oldS": {
+   "n": 960,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 320,
+   "directOnVia": 320,
+   "goesm": 320,
+   "goesmVia": 0,
+   "drop": 161,
+   "first": [
+    "-15871092254048257",
+    3663825587,
+    3663825586
+   ]
+  },
+  "oldU": {
+   "n": 1056,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 352,
+   "directOnVia": 352,
+   "goesm": 352,
+   "goesmVia": 0,
+   "drop": 176,
+   "first": [
+    "15871092254048257",
+    1516341939,
+    1516341938
+   ]
+  },
+  "newS": {
+   "n": 33278,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 580,
+   "directOnVia": 580,
+   "goesm": 580,
+   "goesmVia": 0,
+   "drop": 580,
+   "first": [
+    "-2305843146652647425",
+    3724541953,
+    3724541952
+   ]
+  },
+  "layoutsS": {
+   "layouts": 11686,
+   "elements": 433026,
+   "forward": 7056,
+   "backward": 7090,
+   "address": 3524,
+   "both": 3066,
+   "pivot": 0,
+   "copy": 0,
+   "guards": 0,
+   "first": {
+    "n": 3,
+    "src": 19,
+    "dst": 24,
+    "sign": true,
+    "mode": "direct",
+    "input": [
+     22,
+     87,
+     203,
+     11,
+     60,
+     188,
+     109,
+     1,
+     80,
+     186,
+     35,
+     236,
+     255,
+     255,
+     255,
+     255,
+     1,
+     248,
+     207,
+     139,
+     173,
+     231,
+     255,
+     255
+    ],
+    "wanted": [
+     30,
+     222,
+     182,
+     91,
+     46,
+     226,
+     158,
+     205,
+     162,
+     147,
+     194,
+     213
+    ]
+   }
+  },
+  "gridS": [
+   {
+    "mode": "direct",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   },
+   {
+    "mode": "via",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   }
+  ],
+  "newU": {
+   "n": 24850,
+   "direct": 0,
+   "via": 0,
+   "wordControl": 319,
+   "directOnVia": 319,
+   "goesm": 319,
+   "goesmVia": 0,
+   "drop": 306,
+   "first": [
+    "214433535107268609",
+    1547596939,
+    1547596938
+   ]
+  },
+  "layoutsU": {
+   "layouts": 11686,
+   "elements": 433026,
+   "forward": 7025,
+   "backward": 7082,
+   "address": 3526,
+   "both": 3041,
+   "pivot": 0,
+   "copy": 0,
+   "guards": 0,
+   "first": {
+    "n": 4,
+    "src": 23,
+    "dst": 32,
+    "sign": false,
+    "mode": "direct",
+    "input": [
+     1,
+     248,
+     255,
+     253,
+     14,
+     195,
+     3,
+     0,
+     173,
+     0,
+     175,
+     194,
+     172,
+     218,
+     109,
+     225,
+     255,
+     255,
+     255,
+     255,
+     142,
+     150,
+     69,
+     1,
+     207,
+     40,
+     59,
+     205,
+     114,
+     167,
+     179,
+     252
+    ],
+    "wanted": [
+     191,
+     195,
+     112,
+     88,
+     219,
+     109,
+     97,
+     95,
+     71,
+     203,
+     162,
+     91,
+     167,
+     179,
+     124,
+     95
+    ]
+   }
+  },
+  "gridU": [
+   {
+    "mode": "direct",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   },
+   {
+    "mode": "via",
+    "n": 1050625,
+    "wrong": 0,
+    "guards": 0,
+    "bufferBytes": 8405000,
+    "outBytes": 4202500
+   }
+  ]
+ }
+}

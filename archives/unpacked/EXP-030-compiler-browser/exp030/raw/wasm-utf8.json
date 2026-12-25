@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "utf8",
+  "want": "QUAL:utf8:6,3,195",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/utf8/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2526223,
+  "sha256": "7d8eb4d325e576a89fac82f540e72e75b7265d0cbb66b765cc0552533f5bd13e",
+  "observed": "QUAL:utf8:6,3,195",
+  "messages": [
+    [
+      "log",
+      "QUAL:utf8:6,3,195"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

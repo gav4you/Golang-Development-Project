@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>ForX EXP-023 browser control</title>
+<h1>Response buffer test</h1><p>Run in a dedicated localhost tab. Uses synthetic responses and changes fetch in this page during the run.</p>
+<button type="button">Run</button><pre role="status">Ready</pre>
+<script type="module">
+import {client} from './api.mjs';
+const out=document.querySelector('pre'),button=document.querySelector('button');
+button.onclick=async()=>{
+ button.disabled=true;
+ const saved=window.fetch;
+ const c=client({capacity:1048576,maxActive:4,maxQueue:4});
+ const waiting=[],states=[];
+ let opened=0;
+ try{
+  window.fetch=async id=>{
+   opened++;
+   let step=0;
+   return new Response(new ReadableStream({pull(controller){
+    if(step++===0)controller.enqueue(new TextEncoder().encode('"'+id.repeat(262142)));
+    else if(step===2)controller.enqueue(Uint8Array.of(34));
+    else return new Promise(resolve=>waiting.push(()=>{controller.close();resolve()}));
+   }},{highWaterMark:0}),{headers:{'Content-Type':'application/json'}});
+  };
+  const tasks=Array.from({length:8},(_,i)=>c.call(String(i),{maxBytes:262144,timeout:15000}));
+  const joined=Promise.allSettled(tasks);
+  for(const count of [4,8]){
+   const start=performance.now();
+   while(waiting.length<4){
+    if(performance.now()-start>5000)throw Error('missing responses');
+    await new Promise(r=>setTimeout(r,10));
+   }
+   const s=c.stats();states.push({opened,...s});
+   if(s.written!==1048576||opened!==count||s.queued!==8-count)throw Error('admission mismatch');
+   waiting.splice(0).forEach(f=>f());
+  }
+  const result=await joined;
+  if(!result.every((r,i)=>r.status==='fulfilled'&&r.value===String(i).repeat(262142))||!c.stats().clean)throw Error('content or cleanup mismatch');
+  out.textContent=JSON.stringify({agent:navigator.userAgent,states,end:c.stats()},null,2);
+ }catch(e){out.textContent='Incomplete. '+String(e)+' Reload before retrying.'}
+ finally{window.fetch=saved;waiting.splice(0).forEach(f=>f())}
+};
+</script></html>

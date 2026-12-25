@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "arithmetic.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      8,
+      49
+    ],
+    "got": [
+      "app.mjs",
+      8,
+      49
+    ]
+  },
+  {
+    "id": "arithmetic.go/inline/before",
+    "expected": [
+      "arithmetic.go",
+      11,
+      2
+    ],
+    "got": [
+      "arithmetic.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "arithmetic.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      10,
+      37
+    ],
+    "got": [
+      "app.mjs",
+      10,
+      37
+    ]
+  },
+  {
+    "id": "arithmetic.go/inline/after",
+    "expected": [
+      "arithmetic.go",
+      12,
+      14
+    ],
+    "got": [
+      "arithmetic.go",
+      11,
+      14
+    ]
+  },
+  {
+    "id": "arithmetic.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      12,
+      50
+    ],
+    "got": [
+      "app.mjs",
+      12,
+      50
+    ]
+  },
+  {
+    "id": "arithmetic.go/newline/before",
+    "expected": [
+      "arithmetic.go",
+      11,
+      2
+    ],
+    "got": [
+      "arithmetic.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "arithmetic.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      14,
+      38
+    ],
+    "got": [
+      "app.mjs",
+      14,
+      38
+    ]
+  },
+  {
+    "id": "arithmetic.go/newline/after",
+    "expected": [
+      "arithmetic.go",
+      12,
+      14
+    ],
+    "got": [
+      "arithmetic.go",
+      11,
+      14
+    ]
+  },
+  {
+    "id": "array_copy.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      16,
+      49
+    ],
+    "got": [
+      "app.mjs",
+      16,
+      49
+    ]
+  },
+  {
+    "id": "array_copy.go/inline/before",
+    "expected": [
+      "array_copy.go",
+      11,
+      2
+    ],
+    "got": [
+      "array_copy.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "array_copy.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      18,
+      37
+    ],
+    "got": [
+      "app.mjs",
+      18,
+      37
+    ]
+  },
+  {
+    "id": "array_copy.go/inline/after",
+    "expected": [
+      "array_copy.go",
+      12,
+      32
+    ],
+    "got": [
+      "array_copy.go",
+      11,
+      32
+    ]
+  },
+  {
+    "id": "array_copy.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      20,
+      50
+    ],
+    "got": [
+      "app.mjs",
+      20,
+      50
+    ]
+  },
+  {
+    "id": "array_copy.go/newline/before",
+    "expected": [
+      "array_copy.go",
+      11,
+      2
+    ],
+    "got": [
+      "array_copy.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "array_copy.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      22,
+      38
+    ],
+    "got": [
+      "app.mjs",
+      22,
+      38
+    ]
+  },
+  {
+    "id": "array_copy.go/newline/after",
+    "expected": [
+      "array_copy.go",
+      12,
+      32
+    ],
+    "got": [
+      "array_copy.go",
+      11,
+      32
+    ]
+  },
+  {
+    "id": "channel.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      24,
+      46
+    ],
+    "got": [
+      "app.mjs",
+      24,
+      46
+    ]
+  },
+  {
+    "id": "channel.go/inline/before",
+    "expected": [
+      "channel.go",
+      11,
+      2
+    ],
+    "got": [
+      "channel.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "channel.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      26,
+      34
+    ],
+    "got": [
+      "app.mjs",
+      26,
+      34
+    ]
+  },
+  {
+    "id": "channel.go/inline/after",
+    "expected": [
+      "channel.go",
+      12,
+      69
+    ],
+    "got": [
+      "channel.go",
+      11,
+      69
+    ]
+  },
+  {
+    "id": "channel.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      28,
+      47
+    ],
+    "got": [
+      "app.mjs",
+      28,
+      47
+    ]
+  },
+  {
+    "id": "channel.go/newline/before",
+    "expected": [
+      "channel.go",
+      11,
+      2
+    ],
+    "got": [
+      "channel.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "channel.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      30,
+      35
+    ],
+    "got": [
+      "app.mjs",
+      30,
+      35
+    ]
+  },
+  {
+    "id": "channel.go/newline/after",
+    "expected": [
+      "channel.go",
+      12,
+      69
+    ],
+    "got": [
+      "channel.go",
+      11,
+      69
+    ]
+  },
+  {
+    "id": "closure.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      32,
+      46
+    ],
+    "got": [
+      "app.mjs",
+      32,
+      46
+    ]
+  },
+  {
+    "id": "closure.go/inline/before",
+    "expected": [
+      "closure.go",
+      11,
+      2
+    ],
+    "got": [
+      "closure.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "closure.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      34,
+      34
+    ],
+    "got": [
+      "app.mjs",
+      34,
+      34
+    ]
+  },
+  {
+    "id": "closure.go/inline/after",
+    "expected": [
+      "closure.go",
+      12,
+      12
+    ],
+    "got": [
+      "closure.go",
+      11,
+      12
+    ]
+  },
+  {
+    "id": "closure.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      36,
+      47
+    ],
+    "got": [
+      "app.mjs",
+      36,
+      47
+    ]
+  },
+  {
+    "id": "closure.go/newline/before",
+    "expected": [
+      "closure.go",
+      11,
+      2
+    ],
+    "got": [
+      "closure.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "closure.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      38,
+      35
+    ],
+    "got": [
+      "app.mjs",
+      38,
+      35
+    ]
+  },
+  {
+    "id": "closure.go/newline/after",
+    "expected": [
+      "closure.go",
+      12,
+      12
+    ],
+    "got": [
+      "closure.go",
+      11,
+      12
+    ]
+  },
+  {
+    "id": "defer_lifo.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      40,
+      49
+    ],
+    "got": [
+      "app.mjs",
+      40,
+      49
+    ]
+  },
+  {
+    "id": "defer_lifo.go/inline/before",
+    "expected": [
+      "defer_lifo.go",
+      11,
+      2
+    ],
+    "got": [
+      "defer_lifo.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "defer_lifo.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      42,
+      37
+    ],
+    "got": [
+      "app.mjs",
+      42,
+      37
+    ]
+  },
+  {
+    "id": "defer_lifo.go/inline/after",
+    "expected": [
+      "defer_lifo.go",
+      12,
+      15
+    ],
+    "got": [
+      "defer_lifo.go",
+      11,
+      15
+    ]
+  },
+  {
+    "id": "defer_lifo.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      44,
+      50
+    ],
+    "got": [
+      "app.mjs",
+      44,
+      50
+    ]
+  },
+  {
+    "id": "defer_lifo.go/newline/before",
+    "expected": [
+      "defer_lifo.go",
+      11,
+      2
+    ],
+    "got": [
+      "defer_lifo.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "defer_lifo.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      46,
+      38
+    ],
+    "got": [
+      "app.mjs",
+      46,
+      38
+    ]
+  },
+  {
+    "id": "defer_lifo.go/newline/after",
+    "expected": [
+      "defer_lifo.go",
+      12,
+      15
+    ],
+    "got": [
+      "defer_lifo.go",
+      11,
+      15
+    ]
+  },
+  {
+    "id": "defer_recover.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      48,
+      52
+    ],
+    "got": [
+      "app.mjs",
+      48,
+      52
+    ]
+  },
+  {
+    "id": "defer_recover.go/inline/before",
+    "expected": [
+      "defer_recover.go",
+      11,
+      2
+    ],
+    "got": [
+      "defer_recover.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "defer_recover.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      50,
+      40
+    ],
+    "got": [
+      "app.mjs",
+      50,
+      40
+    ]
+  },
+  {
+    "id": "defer_recover.go/inline/after",
+    "expected": [
+      "defer_recover.go",
+      12,
+      40
+    ],
+    "got": [
+      "defer_recover.go",
+      11,
+      40
+    ]
+  },
+  {
+    "id": "defer_recover.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      52,
+      53
+    ],
+    "got": [
+      "app.mjs",
+      52,
+      53
+    ]
+  },
+  {
+    "id": "defer_recover.go/newline/before",
+    "expected": [
+      "defer_recover.go",
+      11,
+      2
+    ],
+    "got": [
+      "defer_recover.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "defer_recover.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      54,
+      41
+    ],
+    "got": [
+      "app.mjs",
+      54,
+      41
+    ]
+  },
+  {
+    "id": "defer_recover.go/newline/after",
+    "expected": [
+      "defer_recover.go",
+      12,
+      40
+    ],
+    "got": [
+      "defer_recover.go",
+      11,
+      40
+    ]
+  },
+  {
+    "id": "generics.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      56,
+      47
+    ],
+    "got": [
+      "app.mjs",
+      56,
+      47
+    ]
+  },
+  {
+    "id": "generics.go/inline/before",
+    "expected": [
+      "generics.go",
+      11,
+      2
+    ],
+    "got": [
+      "generics.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "generics.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      58,
+      35
+    ],
+    "got": [
+      "app.mjs",
+      58,
+      35
+    ]
+  },
+  {
+    "id": "generics.go/inline/after",
+    "expected": [
+      "generics.go",
+      12,
+      2
+    ],
+    "got": [
+      "generics.go",
+      11,
+      2
+    ]
+  },
+  {
+    "id": "generics.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      60,
+      48
+    ],
+    "got": [
+      "app.mjs",
+      60,
+      48
+    ]
+  },
+  {
+    "id": "generics.go/newline/before",
+    "expected": [
+      "generics.go",
+      11,
+      2
+    ],
+    "got": [
+      "generics.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "generics.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      62,
+      36
+    ],
+    "got": [
+      "app.mjs",
+      62,
+      36
+    ]
+  },
+  {
+    "id": "generics.go/newline/after",
+    "expected": [
+      "generics.go",
+      12,
+      2
+    ],
+    "got": [
+      "generics.go",
+      11,
+      2
+    ]
+  },
+  {
+    "id": "int64.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      64,
+      44
+    ],
+    "got": [
+      "app.mjs",
+      64,
+      44
+    ]
+  },
+  {
+    "id": "int64.go/inline/before",
+    "expected": [
+      "int64.go",
+      11,
+      2
+    ],
+    "got": [
+      "int64.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "int64.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      66,
+      32
+    ],
+    "got": [
+      "app.mjs",
+      66,
+      32
+    ]
+  },
+  {
+    "id": "int64.go/inline/after",
+    "expected": [
+      "int64.go",
+      12,
+      70
+    ],
+    "got": [
+      "int64.go",
+      11,
+      70
+    ]
+  },
+  {
+    "id": "int64.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      68,
+      45
+    ],
+    "got": [
+      "app.mjs",
+      68,
+      45
+    ]
+  },
+  {
+    "id": "int64.go/newline/before",
+    "expected": [
+      "int64.go",
+      11,
+      2
+    ],
+    "got": [
+      "int64.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "int64.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      70,
+      33
+    ],
+    "got": [
+      "app.mjs",
+      70,
+      33
+    ]
+  },
+  {
+    "id": "int64.go/newline/after",
+    "expected": [
+      "int64.go",
+      12,
+      70
+    ],
+    "got": [
+      "int64.go",
+      11,
+      70
+    ]
+  },
+  {
+    "id": "interface_dispatch.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      72,
+      57
+    ],
+    "got": [
+      "app.mjs",
+      72,
+      57
+    ]
+  },
+  {
+    "id": "interface_dispatch.go/inline/before",
+    "expected": [
+      "interface_dispatch.go",
+      11,
+      2
+    ],
+    "got": [
+      "interface_dispatch.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "interface_dispatch.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      74,
+      45
+    ],
+    "got": [
+      "app.mjs",
+      74,
+      45
+    ]
+  },
+  {
+    "id": "interface_dispatch.go/inline/after",
+    "expected": [
+      "interface_dispatch.go",
+      12,
+      63
+    ],
+    "got": [
+      "interface_dispatch.go",
+      11,
+      63
+    ]
+  },
+  {
+    "id": "interface_dispatch.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      76,
+      58
+    ],
+    "got": [
+      "app.mjs",
+      76,
+      58
+    ]
+  },
+  {
+    "id": "interface_dispatch.go/newline/before",
+    "expected": [
+      "interface_dispatch.go",
+      11,
+      2
+    ],
+    "got": [
+      "interface_dispatch.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "interface_dispatch.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      78,
+      46
+    ],
+    "got": [
+      "app.mjs",
+      78,
+      46
+    ]
+  },
+  {
+    "id": "interface_dispatch.go/newline/after",
+    "expected": [
+      "interface_dispatch.go",
+      12,
+      63
+    ],
+    "got": [
+      "interface_dispatch.go",
+      11,
+      63
+    ]
+  },
+  {
+    "id": "json.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      80,
+      43
+    ],
+    "got": [
+      "app.mjs",
+      80,
+      43
+    ]
+  },
+  {
+    "id": "json.go/inline/before",
+    "expected": [
+      "json.go",
+      12,
+      2
+    ],
+    "got": [
+      "json.go",
+      11,
+      2
+    ]
+  },
+  {
+    "id": "json.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      82,
+      31
+    ],
+    "got": [
+      "app.mjs",
+      82,
+      31
+    ]
+  },
+  {
+    "id": "json.go/inline/after",
+    "expected": [
+      "json.go",
+      13,
+      69
+    ],
+    "got": [
+      "json.go",
+      12,
+      69
+    ]
+  },
+  {
+    "id": "json.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      84,
+      44
+    ],
+    "got": [
+      "app.mjs",
+      84,
+      44
+    ]
+  },
+  {
+    "id": "json.go/newline/before",
+    "expected": [
+      "json.go",
+      12,
+      2
+    ],
+    "got": [
+      "json.go",
+      11,
+      2
+    ]
+  },
+  {
+    "id": "json.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      86,
+      32
+    ],
+    "got": [
+      "app.mjs",
+      86,
+      32
+    ]
+  },
+  {
+    "id": "json.go/newline/after",
+    "expected": [
+      "json.go",
+      13,
+      69
+    ],
+    "got": [
+      "json.go",
+      12,
+      69
+    ]
+  },
+  {
+    "id": "map_nil.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      88,
+      46
+    ],
+    "got": [
+      "app.mjs",
+      88,
+      46
+    ]
+  },
+  {
+    "id": "map_nil.go/inline/before",
+    "expected": [
+      "map_nil.go",
+      11,
+      2
+    ],
+    "got": [
+      "map_nil.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "map_nil.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      90,
+      34
+    ],
+    "got": [
+      "app.mjs",
+      90,
+      34
+    ]
+  },
+  {
+    "id": "map_nil.go/inline/after",
+    "expected": [
+      "map_nil.go",
+      12,
+      79
+    ],
+    "got": [
+      "map_nil.go",
+      11,
+      79
+    ]
+  },
+  {
+    "id": "map_nil.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      92,
+      47
+    ],
+    "got": [
+      "app.mjs",
+      92,
+      47
+    ]
+  },
+  {
+    "id": "map_nil.go/newline/before",
+    "expected": [
+      "map_nil.go",
+      11,
+      2
+    ],
+    "got": [
+      "map_nil.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "map_nil.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      94,
+      35
+    ],
+    "got": [
+      "app.mjs",
+      94,
+      35
+    ]
+  },
+  {
+    "id": "map_nil.go/newline/after",
+    "expected": [
+      "map_nil.go",
+      12,
+      79
+    ],
+    "got": [
+      "map_nil.go",
+      11,
+      79
+    ]
+  },
+  {
+    "id": "modern_loop_binding.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      96,
+      58
+    ],
+    "got": [
+      "app.mjs",
+      96,
+      58
+    ]
+  },
+  {
+    "id": "modern_loop_binding.go/inline/before",
+    "expected": [
+      "modern_loop_binding.go",
+      11,
+      2
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "modern_loop_binding.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      98,
+      46
+    ],
+    "got": [
+      "app.mjs",
+      98,
+      46
+    ]
+  },
+  {
+    "id": "modern_loop_binding.go/inline/after",
+    "expected": [
+      "modern_loop_binding.go",
+      12,
+      92
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ]
+  },
+  {
+    "id": "modern_loop_binding.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      100,
+      59
+    ],
+    "got": [
+      "app.mjs",
+      100,
+      59
+    ]
+  },
+  {
+    "id": "modern_loop_binding.go/newline/before",
+    "expected": [
+      "modern_loop_binding.go",
+      11,
+      2
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "modern_loop_binding.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      102,
+      47
+    ],
+    "got": [
+      "app.mjs",
+      102,
+      47
+    ]
+  },
+  {
+    "id": "modern_loop_binding.go/newline/after",
+    "expected": [
+      "modern_loop_binding.go",
+      12,
+      92
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ]
+  },
+  {
+    "id": "modern_range_int.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      104,
+      55
+    ],
+    "got": [
+      "app.mjs",
+      104,
+      55
+    ]
+  },
+  {
+    "id": "modern_range_int.go/inline/before",
+    "expected": [
+      "modern_range_int.go",
+      11,
+      2
+    ],
+    "got": [
+      "modern_range_int.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "modern_range_int.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      106,
+      43
+    ],
+    "got": [
+      "app.mjs",
+      106,
+      43
+    ]
+  },
+  {
+    "id": "modern_range_int.go/inline/after",
+    "expected": [
+      "modern_range_int.go",
+      12,
+      17
+    ],
+    "got": [
+      "modern_range_int.go",
+      11,
+      17
+    ]
+  },
+  {
+    "id": "modern_range_int.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      108,
+      56
+    ],
+    "got": [
+      "app.mjs",
+      108,
+      56
+    ]
+  },
+  {
+    "id": "modern_range_int.go/newline/before",
+    "expected": [
+      "modern_range_int.go",
+      11,
+      2
+    ],
+    "got": [
+      "modern_range_int.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "modern_range_int.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      110,
+      44
+    ],
+    "got": [
+      "app.mjs",
+      110,
+      44
+    ]
+  },
+  {
+    "id": "modern_range_int.go/newline/after",
+    "expected": [
+      "modern_range_int.go",
+      12,
+      17
+    ],
+    "got": [
+      "modern_range_int.go",
+      11,
+      17
+    ]
+  },
+  {
+    "id": "pointer.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      112,
+      46
+    ],
+    "got": [
+      "app.mjs",
+      112,
+      46
+    ]
+  },
+  {
+    "id": "pointer.go/inline/before",
+    "expected": [
+      "pointer.go",
+      11,
+      2
+    ],
+    "got": [
+      "pointer.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "pointer.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      114,
+      34
+    ],
+    "got": [
+      "app.mjs",
+      114,
+      34
+    ]
+  },
+  {
+    "id": "pointer.go/inline/after",
+    "expected": [
+      "pointer.go",
+      12,
+      29
+    ],
+    "got": [
+      "pointer.go",
+      11,
+      29
+    ]
+  },
+  {
+    "id": "pointer.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      116,
+      47
+    ],
+    "got": [
+      "app.mjs",
+      116,
+      47
+    ]
+  },
+  {
+    "id": "pointer.go/newline/before",
+    "expected": [
+      "pointer.go",
+      11,
+      2
+    ],
+    "got": [
+      "pointer.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "pointer.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      118,
+      35
+    ],
+    "got": [
+      "app.mjs",
+      118,
+      35
+    ]
+  },
+  {
+    "id": "pointer.go/newline/after",
+    "expected": [
+      "pointer.go",
+      12,
+      29
+    ],
+    "got": [
+      "pointer.go",
+      11,
+      29
+    ]
+  },
+  {
+    "id": "reflect.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      120,
+      46
+    ],
+    "got": [
+      "app.mjs",
+      120,
+      46
+    ]
+  },
+  {
+    "id": "reflect.go/inline/before",
+    "expected": [
+      "reflect.go",
+      12,
+      2
+    ],
+    "got": [
+      "reflect.go",
+      11,
+      2
+    ]
+  },
+  {
+    "id": "reflect.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      122,
+      34
+    ],
+    "got": [
+      "app.mjs",
+      122,
+      34
+    ]
+  },
+  {
+    "id": "reflect.go/inline/after",
+    "expected": [
+      "reflect.go",
+      13,
+      58
+    ],
+    "got": [
+      "reflect.go",
+      12,
+      58
+    ]
+  },
+  {
+    "id": "reflect.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      124,
+      47
+    ],
+    "got": [
+      "app.mjs",
+      124,
+      47
+    ]
+  },
+  {
+    "id": "reflect.go/newline/before",
+    "expected": [
+      "reflect.go",
+      12,
+      2
+    ],
+    "got": [
+      "reflect.go",
+      11,
+      2
+    ]
+  },
+  {
+    "id": "reflect.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      126,
+      35
+    ],
+    "got": [
+      "app.mjs",
+      126,
+      35
+    ]
+  },
+  {
+    "id": "reflect.go/newline/after",
+    "expected": [
+      "reflect.go",
+      13,
+      58
+    ],
+    "got": [
+      "reflect.go",
+      12,
+      58
+    ]
+  },
+  {
+    "id": "select.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      128,
+      45
+    ],
+    "got": [
+      "app.mjs",
+      128,
+      45
+    ]
+  },
+  {
+    "id": "select.go/inline/before",
+    "expected": [
+      "select.go",
+      11,
+      2
+    ],
+    "got": [
+      "select.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "select.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      130,
+      33
+    ],
+    "got": [
+      "app.mjs",
+      130,
+      33
+    ]
+  },
+  {
+    "id": "select.go/inline/after",
+    "expected": [
+      "select.go",
+      12,
+      46
+    ],
+    "got": [
+      "select.go",
+      11,
+      46
+    ]
+  },
+  {
+    "id": "select.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      132,
+      46
+    ],
+    "got": [
+      "app.mjs",
+      132,
+      46
+    ]
+  },
+  {
+    "id": "select.go/newline/before",
+    "expected": [
+      "select.go",
+      11,
+      2
+    ],
+    "got": [
+      "select.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "select.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      134,
+      34
+    ],
+    "got": [
+      "app.mjs",
+      134,
+      34
+    ]
+  },
+  {
+    "id": "select.go/newline/after",
+    "expected": [
+      "select.go",
+      12,
+      46
+    ],
+    "got": [
+      "select.go",
+      11,
+      46
+    ]
+  },
+  {
+    "id": "slice_alias.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      136,
+      50
+    ],
+    "got": [
+      "app.mjs",
+      136,
+      50
+    ]
+  },
+  {
+    "id": "slice_alias.go/inline/before",
+    "expected": [
+      "slice_alias.go",
+      11,
+      2
+    ],
+    "got": [
+      "slice_alias.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "slice_alias.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      138,
+      38
+    ],
+    "got": [
+      "app.mjs",
+      138,
+      38
+    ]
+  },
+  {
+    "id": "slice_alias.go/inline/after",
+    "expected": [
+      "slice_alias.go",
+      12,
+      53
+    ],
+    "got": [
+      "slice_alias.go",
+      11,
+      53
+    ]
+  },
+  {
+    "id": "slice_alias.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      140,
+      51
+    ],
+    "got": [
+      "app.mjs",
+      140,
+      51
+    ]
+  },
+  {
+    "id": "slice_alias.go/newline/before",
+    "expected": [
+      "slice_alias.go",
+      11,
+      2
+    ],
+    "got": [
+      "slice_alias.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "slice_alias.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      142,
+      39
+    ],
+    "got": [
+      "app.mjs",
+      142,
+      39
+    ]
+  },
+  {
+    "id": "slice_alias.go/newline/after",
+    "expected": [
+      "slice_alias.go",
+      12,
+      53
+    ],
+    "got": [
+      "slice_alias.go",
+      11,
+      53
+    ]
+  },
+  {
+    "id": "struct_copy.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      144,
+      50
+    ],
+    "got": [
+      "app.mjs",
+      144,
+      50
+    ]
+  },
+  {
+    "id": "struct_copy.go/inline/before",
+    "expected": [
+      "struct_copy.go",
+      11,
+      2
+    ],
+    "got": [
+      "struct_copy.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "struct_copy.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      146,
+      38
+    ],
+    "got": [
+      "app.mjs",
+      146,
+      38
+    ]
+  },
+  {
+    "id": "struct_copy.go/inline/after",
+    "expected": [
+      "struct_copy.go",
+      12,
+      28
+    ],
+    "got": [
+      "struct_copy.go",
+      11,
+      28
+    ]
+  },
+  {
+    "id": "struct_copy.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      148,
+      51
+    ],
+    "got": [
+      "app.mjs",
+      148,
+      51
+    ]
+  },
+  {
+    "id": "struct_copy.go/newline/before",
+    "expected": [
+      "struct_copy.go",
+      11,
+      2
+    ],
+    "got": [
+      "struct_copy.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "struct_copy.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      150,
+      39
+    ],
+    "got": [
+      "app.mjs",
+      150,
+      39
+    ]
+  },
+  {
+    "id": "struct_copy.go/newline/after",
+    "expected": [
+      "struct_copy.go",
+      12,
+      28
+    ],
+    "got": [
+      "struct_copy.go",
+      11,
+      28
+    ]
+  },
+  {
+    "id": "timer.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      152,
+      44
+    ],
+    "got": [
+      "app.mjs",
+      152,
+      44
+    ]
+  },
+  {
+    "id": "timer.go/inline/before",
+    "expected": [
+      "timer.go",
+      12,
+      2
+    ],
+    "got": [
+      "timer.go",
+      11,
+      2
+    ]
+  },
+  {
+    "id": "timer.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      154,
+      32
+    ],
+    "got": [
+      "app.mjs",
+      154,
+      32
+    ]
+  },
+  {
+    "id": "timer.go/inline/after",
+    "expected": [
+      "timer.go",
+      13,
+      33
+    ],
+    "got": [
+      "timer.go",
+      12,
+      33
+    ]
+  },
+  {
+    "id": "timer.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      156,
+      45
+    ],
+    "got": [
+      "app.mjs",
+      156,
+      45
+    ]
+  },
+  {
+    "id": "timer.go/newline/before",
+    "expected": [
+      "timer.go",
+      12,
+      2
+    ],
+    "got": [
+      "timer.go",
+      11,
+      2
+    ]
+  },
+  {
+    "id": "timer.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      158,
+      33
+    ],
+    "got": [
+      "app.mjs",
+      158,
+      33
+    ]
+  },
+  {
+    "id": "timer.go/newline/after",
+    "expected": [
+      "timer.go",
+      13,
+      33
+    ],
+    "got": [
+      "timer.go",
+      12,
+      33
+    ]
+  },
+  {
+    "id": "typed_nil.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      160,
+      48
+    ],
+    "got": [
+      "app.mjs",
+      160,
+      48
+    ]
+  },
+  {
+    "id": "typed_nil.go/inline/before",
+    "expected": [
+      "typed_nil.go",
+      11,
+      2
+    ],
+    "got": [
+      "typed_nil.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "typed_nil.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      162,
+      36
+    ],
+    "got": [
+      "app.mjs",
+      162,
+      36
+    ]
+  },
+  {
+    "id": "typed_nil.go/inline/after",
+    "expected": [
+      "typed_nil.go",
+      12,
+      47
+    ],
+    "got": [
+      "typed_nil.go",
+      11,
+      47
+    ]
+  },
+  {
+    "id": "typed_nil.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      164,
+      49
+    ],
+    "got": [
+      "app.mjs",
+      164,
+      49
+    ]
+  },
+  {
+    "id": "typed_nil.go/newline/before",
+    "expected": [
+      "typed_nil.go",
+      11,
+      2
+    ],
+    "got": [
+      "typed_nil.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "typed_nil.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      166,
+      37
+    ],
+    "got": [
+      "app.mjs",
+      166,
+      37
+    ]
+  },
+  {
+    "id": "typed_nil.go/newline/after",
+    "expected": [
+      "typed_nil.go",
+      12,
+      47
+    ],
+    "got": [
+      "typed_nil.go",
+      11,
+      47
+    ]
+  },
+  {
+    "id": "uint64.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      168,
+      45
+    ],
+    "got": [
+      "app.mjs",
+      168,
+      45
+    ]
+  },
+  {
+    "id": "uint64.go/inline/before",
+    "expected": [
+      "uint64.go",
+      11,
+      2
+    ],
+    "got": [
+      "uint64.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "uint64.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      170,
+      33
+    ],
+    "got": [
+      "app.mjs",
+      170,
+      33
+    ]
+  },
+  {
+    "id": "uint64.go/inline/after",
+    "expected": [
+      "uint64.go",
+      12,
+      37
+    ],
+    "got": [
+      "uint64.go",
+      11,
+      37
+    ]
+  },
+  {
+    "id": "uint64.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      172,
+      46
+    ],
+    "got": [
+      "app.mjs",
+      172,
+      46
+    ]
+  },
+  {
+    "id": "uint64.go/newline/before",
+    "expected": [
+      "uint64.go",
+      11,
+      2
+    ],
+    "got": [
+      "uint64.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "uint64.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      174,
+      34
+    ],
+    "got": [
+      "app.mjs",
+      174,
+      34
+    ]
+  },
+  {
+    "id": "uint64.go/newline/after",
+    "expected": [
+      "uint64.go",
+      12,
+      37
+    ],
+    "got": [
+      "uint64.go",
+      11,
+      37
+    ]
+  },
+  {
+    "id": "utf8.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      176,
+      43
+    ],
+    "got": [
+      "app.mjs",
+      176,
+      43
+    ]
+  },
+  {
+    "id": "utf8.go/inline/before",
+    "expected": [
+      "utf8.go",
+      11,
+      2
+    ],
+    "got": [
+      "utf8.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "utf8.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      178,
+      31
+    ],
+    "got": [
+      "app.mjs",
+      178,
+      31
+    ]
+  },
+  {
+    "id": "utf8.go/inline/after",
+    "expected": [
+      "utf8.go",
+      12,
+      12
+    ],
+    "got": [
+      "utf8.go",
+      11,
+      12
+    ]
+  },
+  {
+    "id": "utf8.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      180,
+      44
+    ],
+    "got": [
+      "app.mjs",
+      180,
+      44
+    ]
+  },
+  {
+    "id": "utf8.go/newline/before",
+    "expected": [
+      "utf8.go",
+      11,
+      2
+    ],
+    "got": [
+      "utf8.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "utf8.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      182,
+      32
+    ],
+    "got": [
+      "app.mjs",
+      182,
+      32
+    ]
+  },
+  {
+    "id": "utf8.go/newline/after",
+    "expected": [
+      "utf8.go",
+      12,
+      12
+    ],
+    "got": [
+      "utf8.go",
+      11,
+      12
+    ]
+  },
+  {
+    "id": "extra-ascii.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      184,
+      50
+    ],
+    "got": [
+      "app.mjs",
+      184,
+      50
+    ]
+  },
+  {
+    "id": "extra-ascii.go/inline/before",
+    "expected": [
+      "extra-ascii.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-ascii.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-ascii.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      186,
+      38
+    ],
+    "got": [
+      "app.mjs",
+      186,
+      38
+    ]
+  },
+  {
+    "id": "extra-ascii.go/inline/after",
+    "expected": [
+      "extra-ascii.go",
+      12,
+      12
+    ],
+    "got": [
+      "extra-ascii.go",
+      11,
+      12
+    ]
+  },
+  {
+    "id": "extra-ascii.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      188,
+      51
+    ],
+    "got": [
+      "app.mjs",
+      188,
+      51
+    ]
+  },
+  {
+    "id": "extra-ascii.go/newline/before",
+    "expected": [
+      "extra-ascii.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-ascii.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-ascii.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      190,
+      39
+    ],
+    "got": [
+      "app.mjs",
+      190,
+      39
+    ]
+  },
+  {
+    "id": "extra-ascii.go/newline/after",
+    "expected": [
+      "extra-ascii.go",
+      12,
+      12
+    ],
+    "got": [
+      "extra-ascii.go",
+      11,
+      12
+    ]
+  },
+  {
+    "id": "extra-hebrew.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      192,
+      51
+    ],
+    "got": [
+      "app.mjs",
+      192,
+      51
+    ]
+  },
+  {
+    "id": "extra-hebrew.go/inline/before",
+    "expected": [
+      "extra-hebrew.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-hebrew.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-hebrew.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      194,
+      39
+    ],
+    "got": [
+      "app.mjs",
+      194,
+      39
+    ]
+  },
+  {
+    "id": "extra-hebrew.go/inline/after",
+    "expected": [
+      "extra-hebrew.go",
+      12,
+      13
+    ],
+    "got": [
+      "extra-hebrew.go",
+      11,
+      13
+    ]
+  },
+  {
+    "id": "extra-hebrew.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      196,
+      52
+    ],
+    "got": [
+      "app.mjs",
+      196,
+      52
+    ]
+  },
+  {
+    "id": "extra-hebrew.go/newline/before",
+    "expected": [
+      "extra-hebrew.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-hebrew.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-hebrew.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      198,
+      40
+    ],
+    "got": [
+      "app.mjs",
+      198,
+      40
+    ]
+  },
+  {
+    "id": "extra-hebrew.go/newline/after",
+    "expected": [
+      "extra-hebrew.go",
+      12,
+      13
+    ],
+    "got": [
+      "extra-hebrew.go",
+      11,
+      13
+    ]
+  },
+  {
+    "id": "extra-combining.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      200,
+      54
+    ],
+    "got": [
+      "app.mjs",
+      200,
+      54
+    ]
+  },
+  {
+    "id": "extra-combining.go/inline/before",
+    "expected": [
+      "extra-combining.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-combining.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-combining.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      202,
+      42
+    ],
+    "got": [
+      "app.mjs",
+      202,
+      42
+    ]
+  },
+  {
+    "id": "extra-combining.go/inline/after",
+    "expected": [
+      "extra-combining.go",
+      12,
+      11
+    ],
+    "got": [
+      "extra-combining.go",
+      11,
+      11
+    ]
+  },
+  {
+    "id": "extra-combining.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      204,
+      55
+    ],
+    "got": [
+      "app.mjs",
+      204,
+      55
+    ]
+  },
+  {
+    "id": "extra-combining.go/newline/before",
+    "expected": [
+      "extra-combining.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-combining.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-combining.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      206,
+      43
+    ],
+    "got": [
+      "app.mjs",
+      206,
+      43
+    ]
+  },
+  {
+    "id": "extra-combining.go/newline/after",
+    "expected": [
+      "extra-combining.go",
+      12,
+      11
+    ],
+    "got": [
+      "extra-combining.go",
+      11,
+      11
+    ]
+  },
+  {
+    "id": "extra-astral.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      208,
+      51
+    ],
+    "got": [
+      "app.mjs",
+      208,
+      51
+    ]
+  },
+  {
+    "id": "extra-astral.go/inline/before",
+    "expected": [
+      "extra-astral.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-astral.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-astral.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      210,
+      39
+    ],
+    "got": [
+      "app.mjs",
+      210,
+      39
+    ]
+  },
+  {
+    "id": "extra-astral.go/inline/after",
+    "expected": [
+      "extra-astral.go",
+      12,
+      11
+    ],
+    "got": [
+      "extra-astral.go",
+      11,
+      11
+    ]
+  },
+  {
+    "id": "extra-astral.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      212,
+      52
+    ],
+    "got": [
+      "app.mjs",
+      212,
+      52
+    ]
+  },
+  {
+    "id": "extra-astral.go/newline/before",
+    "expected": [
+      "extra-astral.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-astral.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-astral.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      214,
+      40
+    ],
+    "got": [
+      "app.mjs",
+      214,
+      40
+    ]
+  },
+  {
+    "id": "extra-astral.go/newline/after",
+    "expected": [
+      "extra-astral.go",
+      12,
+      11
+    ],
+    "got": [
+      "extra-astral.go",
+      11,
+      11
+    ]
+  },
+  {
+    "id": "extra-family.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      216,
+      51
+    ],
+    "got": [
+      "app.mjs",
+      216,
+      51
+    ]
+  },
+  {
+    "id": "extra-family.go/inline/before",
+    "expected": [
+      "extra-family.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-family.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-family.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      218,
+      39
+    ],
+    "got": [
+      "app.mjs",
+      218,
+      39
+    ]
+  },
+  {
+    "id": "extra-family.go/inline/after",
+    "expected": [
+      "extra-family.go",
+      12,
+      14
+    ],
+    "got": [
+      "extra-family.go",
+      11,
+      14
+    ]
+  },
+  {
+    "id": "extra-family.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      220,
+      52
+    ],
+    "got": [
+      "app.mjs",
+      220,
+      52
+    ]
+  },
+  {
+    "id": "extra-family.go/newline/before",
+    "expected": [
+      "extra-family.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-family.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-family.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      222,
+      40
+    ],
+    "got": [
+      "app.mjs",
+      222,
+      40
+    ]
+  },
+  {
+    "id": "extra-family.go/newline/after",
+    "expected": [
+      "extra-family.go",
+      12,
+      14
+    ],
+    "got": [
+      "extra-family.go",
+      11,
+      14
+    ]
+  },
+  {
+    "id": "extra-mixed.go/inline/prefix",
+    "expected": [
+      "app.mjs",
+      224,
+      50
+    ],
+    "got": [
+      "app.mjs",
+      224,
+      50
+    ]
+  },
+  {
+    "id": "extra-mixed.go/inline/before",
+    "expected": [
+      "extra-mixed.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-mixed.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-mixed.go/inline/helper",
+    "expected": [
+      "app.mjs",
+      226,
+      38
+    ],
+    "got": [
+      "app.mjs",
+      226,
+      38
+    ]
+  },
+  {
+    "id": "extra-mixed.go/inline/after",
+    "expected": [
+      "extra-mixed.go",
+      12,
+      13
+    ],
+    "got": [
+      "extra-mixed.go",
+      11,
+      13
+    ]
+  },
+  {
+    "id": "extra-mixed.go/newline/prefix",
+    "expected": [
+      "app.mjs",
+      228,
+      51
+    ],
+    "got": [
+      "app.mjs",
+      228,
+      51
+    ]
+  },
+  {
+    "id": "extra-mixed.go/newline/before",
+    "expected": [
+      "extra-mixed.go",
+      11,
+      2
+    ],
+    "got": [
+      "extra-mixed.go",
+      10,
+      2
+    ]
+  },
+  {
+    "id": "extra-mixed.go/newline/helper",
+    "expected": [
+      "app.mjs",
+      230,
+      39
+    ],
+    "got": [
+      "app.mjs",
+      230,
+      39
+    ]
+  },
+  {
+    "id": "extra-mixed.go/newline/after",
+    "expected": [
+      "extra-mixed.go",
+      12,
+      13
+    ],
+    "got": [
+      "extra-mixed.go",
+      11,
+      13
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "course/1/index.html": {
+    "sha256": "2ae73212352a122ed18e7e952bb28e172413e95d47cdf6ecf502129d12c147ea",
+    "decoded": 3314,
+    "gzip9": 496,
+    "why": "Selected course and 100 lesson titles"
+  },
+  "course-d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28.js": {
+    "sha256": "d78f9bfcccda0cae34e28f50f5d453da4ac65db2f0d9abe3d162f9052075bf28",
+    "decoded": 72410,
+    "gzip9": 18116,
+    "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+  },
+  "cues-7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e.bin": {
+    "sha256": "7bb65cc1cee0010e958ebf1cc841823132fac97d05028e536c8612801eb5d74e",
+    "decoded": 3200,
+    "gzip9": 3223,
+    "why": "Play uses 100 cue IDs in original order"
+  }
+}

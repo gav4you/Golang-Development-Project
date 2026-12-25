@@ -1,0 +1,84 @@
+{
+  "counts": {
+    "DAGs": 543,
+    "at_least_two": 5973,
+    "cases": 8688,
+    "chain_wrong_order": 0,
+    "chain_wrong_winner": 0,
+    "dfs_wrong_order": 333,
+    "dfs_wrong_winner": 270,
+    "prune_first_wrong_order": 109,
+    "prune_first_wrong_winner": 90
+  },
+  "examples": {
+    "dfs": [
+      [
+        1,
+        2
+      ],
+      {
+        "active": [
+          "a",
+          "b"
+        ],
+        "actual": [
+          "a",
+          "b"
+        ],
+        "expect": [
+          "b",
+          "a"
+        ],
+        "full": [
+          "b",
+          "c",
+          "a",
+          "d"
+        ],
+        "graph": {
+          "a": [
+            "c"
+          ],
+          "b": [],
+          "c": [],
+          "d": []
+        }
+      }
+    ],
+    "prune_first": [
+      [
+        1,
+        2
+      ],
+      {
+        "active": [
+          "a",
+          "b"
+        ],
+        "actual": [
+          "a",
+          "b"
+        ],
+        "expect": [
+          "b",
+          "a"
+        ],
+        "full": [
+          "b",
+          "c",
+          "a",
+          "d"
+        ],
+        "graph": {
+          "a": [
+            "c"
+          ],
+          "b": [],
+          "c": [],
+          "d": []
+        }
+      }
+    ]
+  },
+  "rows_sha256": "52e20d2bac47f301f72ebe6056639ee7309eefa38460f95a2d93e967a60f6545"
+}

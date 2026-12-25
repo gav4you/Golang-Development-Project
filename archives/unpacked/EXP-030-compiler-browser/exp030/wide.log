@@ -1,0 +1,5 @@
+native sweep -
+wasm sweep 3283774
+goscript sweep 3415935
+gopherjs sweep 4230386
+goesm sweep 4670600

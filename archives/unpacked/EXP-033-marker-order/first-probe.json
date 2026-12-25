@@ -1,0 +1,28 @@
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "width": 7680,
+            "height": 4320,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30000000/988889",
+            "time_base": "1/1000000",
+            "start_time": "0.000000",
+            "duration": "2.966667",
+            "nb_frames": "90"
+        },
+        {
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_time": "0.000000",
+            "duration": "3.000000",
+            "nb_frames": "142"
+        }
+    ]
+}

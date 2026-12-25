@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "timer",
+  "want": "QUAL:timer:fired",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/timer/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1278115,
+  "sha256": "06ed555eec9c4690e36071921b404589b0e92d5f20625e67547582cc51b12616",
+  "observed": "QUAL:timer:fired",
+  "messages": [
+    [
+      "log",
+      "QUAL:timer:fired"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

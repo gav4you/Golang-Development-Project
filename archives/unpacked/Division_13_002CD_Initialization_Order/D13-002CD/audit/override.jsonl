@@ -1,0 +1,6 @@
+{"ImportPath": "example.org/div13/registry", "Dir": "registry", "GoFiles": ["callback.go", "r.go"], "Imports": []}
+{"ImportPath": "example.org/div13/player", "Dir": "player", "GoFiles": ["player.go", "z.go"], "Imports": ["example.org/div13/registry"]}
+{"ImportPath": "example.org/div13/zeta", "Dir": "zeta", "GoFiles": ["a.go"], "Imports": ["example.org/div13/registry"]}
+{"ImportPath": "example.org/div13/alpha", "Dir": "alpha", "GoFiles": ["a.go"], "Imports": ["example.org/div13/zeta"]}
+{"ImportPath": "example.org/div13/middle", "Dir": "middle", "GoFiles": ["a.go"], "Imports": ["example.org/div13/registry"]}
+{"ImportPath": "example.org/div13/course", "Dir": "course", "GoFiles": ["course.go", "extra.go"], "Imports": ["example.org/div13/alpha", "example.org/div13/middle", "example.org/div13/player", "example.org/div13/registry"]}

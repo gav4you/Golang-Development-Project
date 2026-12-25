@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "array_copy",
+  "want": "QUAL:array_copy:1,7",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/array_copy/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2525550,
+  "sha256": "793efacfe9df11cf97bfdbedb32782f603d80b2ab66a2561eda5151252aeee84",
+  "observed": "QUAL:array_copy:1,7",
+  "messages": [
+    [
+      "log",
+      "QUAL:array_copy:1,7"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

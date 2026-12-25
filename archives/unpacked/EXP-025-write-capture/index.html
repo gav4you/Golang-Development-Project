@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>ForX write capture</title>
+<h1>When is a queued write captured?</h1>
+<p>This test uses a temporary echo function in this page. No edits leave the page. Each row should preserve /edit and 7. The earlier queued client is a negative control.</p>
+<button id="run">Compare clients</button><pre role="status" id="out">Ready</pre>
+<script type="module">
+import {call as old} from './legacy.mjs';
+import {client as queued} from './queued.mjs';
+import {client as fixed} from './api.mjs';
+const out=document.getElementById('out'),button=document.getElementById('run');
+button.onclick=async()=>{
+ button.disabled=true;
+ const saved=globalThis.fetch;
+ try{
+  globalThis.fetch=async(url,options)=>new Response(JSON.stringify({
+   path:new URL(url,location.href).pathname,
+   add:JSON.parse(options.body).change.add
+  }),{headers:{'Content-Type':'application/json'}});
+  const rows=[];
+  for(const [name,call] of [['original',old],['queued',queued().call],['snapshot',fixed().call]]){
+   const url=new URL('/edit',location.href),body={change:{add:7}};
+   const sent=call(url,{method:'POST',body});
+   url.pathname='/later';body.change.add=99;
+   const {path,add}=await sent;
+   rows.push({name,path,add,preserved:path==='/edit'&&add===7});
+  }
+  out.textContent=JSON.stringify({agent:navigator.userAgent,rows},null,2);
+ }catch(e){out.textContent='Incomplete. '+String(e)}
+ finally{globalThis.fetch=saved;button.disabled=false}
+};
+</script></html>

@@ -1,0 +1,17 @@
+raw network.jsonl visits 36 GETs 88
+exact failed visits 0 first Play min/median/max ms 12.246 44.26 130.353
+1 openings [18412, 18444, 662] through all plays 47211 HTTP responses 48635
+2 openings [18444, 18412, 668] through all plays 47217 HTTP responses 48641
+shared failed visits 0 first Play min/median/max ms 39.557 116.248 221.724
+1 openings [18503, 671, 668] through all plays 29535 HTTP responses 30781
+2 openings [18506, 668, 671] through all plays 29538 HTTP responses 30784
+winner failed visits 6 first Play min/median/max ms 31.606 81.973 141.84
+1 openings [18412, 665, 662] through all plays 29432 HTTP responses 30678
+2 openings [18415, 662, 665] through all plays 29435 HTTP responses 30681
+raw serial.jsonl visits 48 GETs 120
+exact failed visits 0 first Play min/median/max ms 3.518 6.579 23.921
+1 openings [18412, 18444, 662] through all plays 47211 HTTP responses 48635
+2 openings [18444, 18412, 668] through all plays 47217 HTTP responses 48641
+shared failed visits 0 first Play min/median/max ms 3.401 5.589 21.605
+1 openings [18503, 671, 668] through all plays 29535 HTTP responses 30781
+2 openings [18506, 668, 671] through all plays 29538 HTTP responses 30784

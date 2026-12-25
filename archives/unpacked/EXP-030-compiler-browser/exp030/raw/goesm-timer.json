@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "timer",
+  "want": "QUAL:timer:fired",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/timer/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/timer/dist/timer.js.map\n../../../../../gen030/goesm/timer/dist/timer.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 139041,
+  "sha256": "68bf7d9fe7a3534d608a0c3b24730a0b9ba84c007f4f758e6fec8c46e70cbe0e",
+  "observed": "QUAL:timer:fired",
+  "messages": [
+    [
+      "log",
+      "QUAL:timer:fired"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

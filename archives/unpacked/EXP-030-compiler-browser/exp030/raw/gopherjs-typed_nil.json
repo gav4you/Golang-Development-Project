@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "typed_nil",
+  "want": "QUAL:typed_nil:false,true",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/typed_nil/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1285511,
+  "sha256": "f17bdfd24c295c8246129a91f81e2ec5f0b42072a55131ba55d510e5d62279cd",
+  "observed": "QUAL:typed_nil:false,true",
+  "messages": [
+    [
+      "log",
+      "QUAL:typed_nil:false,true"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

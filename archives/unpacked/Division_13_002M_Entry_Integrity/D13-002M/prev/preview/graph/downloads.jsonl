@@ -1,0 +1,9 @@
+{"path":"course-f889ef33add98c4d783d84c102245dbe8ddc374e2f49bf1dcb4c75e0db988e70.js","sha256":"f889ef33add98c4d783d84c102245dbe8ddc374e2f49bf1dcb4c75e0db988e70","bytes":73261,"why":"Open shared registry and controls"}
+{"path":"cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin","sha256":"cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae","bytes":3208,"why":"Play course 1 revision 1"}
+{"path":"course/1/index.html","sha256":"cfcbcd2ffc110c2c96da6b1511974fc83d0bd261f75eb91c6db24384b250288b","bytes":3431,"why":"Open selected titles"}
+{"path":"heads/1.txt","sha256":"62527860617554ea0aa537896a6c4f3031382b6b8346748b24b46c41155adc53","bytes":79,"why":"Optional navigation"}
+{"path":"cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin","sha256":"d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904","bytes":3208,"why":"Play course 1 revision 2"}
+{"path":"cues-cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab.bin","sha256":"cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab","bytes":3208,"why":"Play course 2 revision 1"}
+{"path":"course/2/index.html","sha256":"babe349621588d7df1f1dc0d65e9eefd7fdd5c1b9c41dff60433f96d30d1a111","bytes":3431,"why":"Open selected titles"}
+{"path":"heads/2.txt","sha256":"70378a2c0a68f8f3093e8502f9c604af583f4fe6cf86b410e8f131afd375b53f","bytes":79,"why":"Optional navigation"}
+{"path":"cues-c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af.bin","sha256":"c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af","bytes":3208,"why":"Play course 2 revision 2"}

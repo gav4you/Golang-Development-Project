@@ -1,0 +1,20 @@
+{
+  "course/1/index.html": {
+    "sha256": "36844d9ceec0be4f42726bc63249e0b042060bf1247b070232c307db712115d7",
+    "decoded": 3500,
+    "gzip9": 632,
+    "why": "Course, lesson titles and one action integrity rule"
+  },
+  "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+    "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+    "decoded": 71882,
+    "gzip9": 17810,
+    "why": "GoESM runtime, startup incl. InstallP, Open and controls"
+  },
+  "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+    "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+    "decoded": 7269,
+    "gzip9": 4245,
+    "why": "Play uses 100 cue IDs and lazy code"
+  }
+}

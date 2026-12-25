@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "int64",
+  "want": "QUAL:int64:-9223372036854775808,9007199254740993",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/int64/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1285120,
+  "sha256": "c385e257e602a122a1c0e3e92a3e95d77fada0116299aa4ba75eed6179039f4f",
+  "observed": "QUAL:int64:-9223372036854775808,9007199254740993",
+  "messages": [
+    [
+      "log",
+      "QUAL:int64:-9223372036854775808,9007199254740993"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

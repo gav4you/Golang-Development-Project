@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "slice_alias",
+  "want": "QUAL:slice_alias:8,8,7",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/slice_alias/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/slice_alias/dist/slice_alias.js.map\n../../../../../gen030/goesm/slice_alias/dist/slice_alias.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 245822,
+  "sha256": "910df309989bba7e923d66ad78fa416bb198159183c1d850b21a3f90314763bf",
+  "observed": "QUAL:slice_alias:8,8,7",
+  "messages": [
+    [
+      "log",
+      "QUAL:slice_alias:8,8,7"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

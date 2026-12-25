@@ -1,0 +1,33 @@
+order repeat goesm native match False Course 1 base|shared|setZ|setM 78399
+order repeat gopherjs native match False Course 1 base|shared|setZ|setM 1277394
+order full goesm native match True Course 1 base|shared|setM|setZ 78399
+order full gopherjs native match True Course 1 base|shared|setM|setZ 1277768
+order effects goesm native match True Course 1 base|shared|setM|setZ 78399
+order effects gopherjs native match True Course 1 base|shared|setM|setZ 1277581
+override repeat goesm native match False Course 1 base|shared|setZ|setM|setP 78580
+override repeat gopherjs native match False Course 1 base|shared|setZ|setM|setP 1277689
+override full goesm native match True Course 1 base|shared|setM|setP|setZ 78580
+override full gopherjs native match True Course 1 base|shared|setM|setP|setZ 1278063
+override effects goesm native match True Course 1 base|shared|setM|setP|setZ 78580
+override effects gopherjs native match True Course 1 base|shared|setM|setP|setZ 1278063
+order-auto-repo True 3 {'open': 582, 'idle': 0, 'tap1': 3929, 'tap2': 0} 8.1
+order-auto-root True 3 {'open': 582, 'idle': 0, 'tap1': 3929, 'tap2': 0} 12.2
+order-bundle-repo True 2 {'open': 4434, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.3
+order-bundle-root True 2 {'open': 4434, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.6
+order-dfs-repo False 7 {'open': 5235, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.4
+order-dfs-root False 7 {'open': 5235, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.6
+order-packages-repo True 7 {'open': 5293, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.3
+order-packages-root True 7 {'open': 5293, 'idle': 0, 'tap1': 0, 'tap2': 0} 1.2
+order-unsafe-repo True 3 {'open': 582, 'idle': 0, 'tap1': 3929, 'tap2': 0} 18.4
+order-unsafe-root True 3 {'open': 582, 'idle': 0, 'tap1': 3929, 'tap2': 0} 11.3
+override-auto-repo True 2 {'open': 4439, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.4
+override-auto-root True 2 {'open': 4439, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.2
+override-bundle-repo True 2 {'open': 4439, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.3
+override-bundle-root True 2 {'open': 4439, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.3
+override-dfs-repo False 7 {'open': 5259, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.6
+override-dfs-root False 7 {'open': 5259, 'idle': 0, 'tap1': 0, 'tap2': 0} 5.4
+override-packages-repo True 7 {'open': 5317, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.4
+override-packages-root True 7 {'open': 5317, 'idle': 0, 'tap1': 0, 'tap2': 0} 0.4
+override-unsafe-repo False 3 {'open': 582, 'idle': 0, 'tap1': 3951, 'tap2': 0} 22.2
+override-unsafe-root False 3 {'open': 582, 'idle': 0, 'tap1': 3951, 'tap2': 0} 18.5
+requests 86

@@ -1,0 +1,17 @@
+order {'opening': 582, 'play': 3929}
+order /action.js Play → example.org/div13/player
+order /course.js course.Open + eager initialization + Play binding
+order /course/1/ direct course navigation
+order /repo/action.js Play → example.org/div13/player
+order /repo/course.js course.Open + eager initialization + Play binding
+order /repo/course/1/ direct course navigation
+override {'opening': 4439, 'play': 0}
+override /course.js course.Open + eager initialization + Play binding
+override /course/1/ direct course navigation
+override /repo/course.js course.Open + eager initialization + Play binding
+override /repo/course/1/ direct course navigation
+rejected unreviewed input graph
+rejected native oracle mismatch
+rejected schedule mismatch
+rejected asset mismatch
+rejected asset mismatch

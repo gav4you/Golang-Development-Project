@@ -1,0 +1,62 @@
+[
+  {
+    "case": "order",
+    "file": "div13.js",
+    "input": "f4e9eb2b7771ed955bd12daf47d0ec2cd6d62b145e4d0ba7777b4a1decd66a6b",
+    "native": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+    "observed": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+    "match": true,
+    "gzip9_Python": 22490,
+    "opening": "Course 1 base|shared|setM|setZ"
+  },
+  {
+    "case": "order",
+    "file": "gopher.js",
+    "input": "6f988bb651800482e3c38fc1bce80fb8f019698197493dde6c413a254ffd4223",
+    "native": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+    "observed": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+    "match": true,
+    "gzip9_Python": 208517,
+    "opening": "Course 1 base|shared|setM|setZ"
+  },
+  {
+    "case": "override",
+    "file": "div13.js",
+    "input": "0e05a2d4122ce56abfa36fcef1d6d43447989f293691aaaf9dc38063d2b33761",
+    "native": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad",
+    "observed": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad",
+    "match": true,
+    "gzip9_Python": 22519,
+    "opening": "Course 1 base|shared|setM|setP|setZ"
+  },
+  {
+    "case": "override",
+    "file": "gopher.js",
+    "input": "4dd11172840b9eecacf115c3d90c9d0920f8ac8a3799406f5267abd14658e978",
+    "native": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad",
+    "observed": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad",
+    "match": true,
+    "gzip9_Python": 208559,
+    "opening": "Course 1 base|shared|setM|setP|setZ"
+  },
+  {
+    "case": "unordered",
+    "file": "div13.js",
+    "input": "361185cab84730071727b61e93dda0f7a8c16347b2e12657480a9e653d10871b",
+    "native": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+    "observed": "33ab1a51cfa314869aa05fbd3ed988fd672532aaddfb9432b17089038063c451",
+    "match": false,
+    "gzip9_Python": 22490,
+    "opening": "Course 1 base|shared|setZ|setM"
+  },
+  {
+    "case": "unordered",
+    "file": "gopher.js",
+    "input": "b08459bf1617aaca37f561a7a235417def6991d617775ed34da18cbb87b0357a",
+    "native": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+    "observed": "33ab1a51cfa314869aa05fbd3ed988fd672532aaddfb9432b17089038063c451",
+    "match": false,
+    "gzip9_Python": 208502,
+    "opening": "Course 1 base|shared|setZ|setM"
+  }
+]

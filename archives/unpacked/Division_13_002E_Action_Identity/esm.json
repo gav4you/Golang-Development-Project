@@ -1,0 +1,146 @@
+[
+  {
+    "mode": "query",
+    "a": "order",
+    "b": "order",
+    "n": 2,
+    "same": true,
+    "values": [
+      "Course 1 base|shared|setM|setZ",
+      "Ready base|shared|setM|setZ|play|Z",
+      "Ready base|shared|setM|setZ|play|Z|play|Z"
+    ]
+  },
+  {
+    "mode": "query",
+    "a": "order",
+    "b": "barrier",
+    "n": 2,
+    "same": false,
+    "values": [
+      "Course 1 base|shared|setM|setZ",
+      "Ready base|shared|setZ|setM|play|M",
+      "Ready base|shared|setZ|setM|play|M|play|M"
+    ]
+  },
+  {
+    "mode": "query",
+    "a": "barrier",
+    "b": "order",
+    "n": 2,
+    "same": false,
+    "values": [
+      "Course 1 base|shared|setZ|setM",
+      "Ready base|shared|setM|setZ|play|Z",
+      "Ready base|shared|setM|setZ|play|Z|play|Z"
+    ]
+  },
+  {
+    "mode": "query",
+    "a": "barrier",
+    "b": "barrier",
+    "n": 2,
+    "same": true,
+    "values": [
+      "Course 1 base|shared|setZ|setM",
+      "Ready base|shared|setZ|setM|play|M",
+      "Ready base|shared|setZ|setM|play|M|play|M"
+    ]
+  },
+  {
+    "mode": "pair",
+    "a": "order",
+    "b": "order",
+    "n": 1,
+    "same": true,
+    "values": [
+      "Course 1 base|shared|setM|setZ",
+      "Ready base|shared|setM|setZ|play|Z",
+      "Ready base|shared|setM|setZ|play|Z|play|Z"
+    ]
+  },
+  {
+    "mode": "pair",
+    "a": "order",
+    "b": "barrier",
+    "n": 1,
+    "same": true,
+    "values": [
+      "Course 1 base|shared|setM|setZ",
+      "Ready base|shared|setM|setZ|play|Z",
+      "Ready base|shared|setM|setZ|play|Z|play|Z"
+    ]
+  },
+  {
+    "mode": "pair",
+    "a": "barrier",
+    "b": "order",
+    "n": 1,
+    "same": true,
+    "values": [
+      "Course 1 base|shared|setZ|setM",
+      "Ready base|shared|setZ|setM|play|M",
+      "Ready base|shared|setZ|setM|play|M|play|M"
+    ]
+  },
+  {
+    "mode": "pair",
+    "a": "barrier",
+    "b": "barrier",
+    "n": 1,
+    "same": true,
+    "values": [
+      "Course 1 base|shared|setZ|setM",
+      "Ready base|shared|setZ|setM|play|M",
+      "Ready base|shared|setZ|setM|play|M|play|M"
+    ]
+  },
+  {
+    "mode": "leaf",
+    "a": "order",
+    "b": "order",
+    "n": 1,
+    "same": true,
+    "values": [
+      "Course 1 base|shared|setM|setZ",
+      "Ready base|shared|setM|setZ|play|Z",
+      "Ready base|shared|setM|setZ|play|Z|play|Z"
+    ]
+  },
+  {
+    "mode": "leaf",
+    "a": "order",
+    "b": "barrier",
+    "n": 1,
+    "same": true,
+    "values": [
+      "Course 1 base|shared|setM|setZ",
+      "Ready base|shared|setM|setZ|play|Z",
+      "Ready base|shared|setM|setZ|play|Z|play|Z"
+    ]
+  },
+  {
+    "mode": "leaf",
+    "a": "barrier",
+    "b": "order",
+    "n": 1,
+    "same": true,
+    "values": [
+      "Course 1 base|shared|setZ|setM",
+      "Ready base|shared|setZ|setM|play|M",
+      "Ready base|shared|setZ|setM|play|M|play|M"
+    ]
+  },
+  {
+    "mode": "leaf",
+    "a": "barrier",
+    "b": "barrier",
+    "n": 1,
+    "same": true,
+    "values": [
+      "Course 1 base|shared|setZ|setM",
+      "Ready base|shared|setZ|setM|play|M",
+      "Ready base|shared|setZ|setM|play|M|play|M"
+    ]
+  }
+]

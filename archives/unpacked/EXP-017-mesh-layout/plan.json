@@ -1,0 +1,11 @@
+{
+  "engine": "v24.24.0",
+  "tested": 5088,
+  "fallback": 96,
+  "firstExtra": 43350,
+  "chunks": 49,
+  "final": {
+    "offset": 12386304,
+    "size": 221196
+  }
+}
