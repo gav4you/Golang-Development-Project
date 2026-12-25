@@ -32,8 +32,10 @@ const (
 // 10 seconds on one computer and more than 20 on another.
 const patience = 10 * time.Minute
 
+// testDriver runs all actions. Only later versions of Go Web have start, which starts the page's packages.
 const testDriver = `export default async (page) => {
-	const { state, browser, actions, event } = page;
+	const { state, browser, actions, event, start } = page;
+	start?.();
 	for (const [name, run] of actions) run(state, browser, Object.assign(event(), { Name: name }));
 	process.stdout.write(state.Out);
 };`
