@@ -14,6 +14,10 @@ on:
         description: Publish the demo on GitHub Pages
         type: boolean
         default: false
+      repeat:
+        description: How many times every browser check runs
+        type: number
+        default: 1
 
 permissions:
   contents: read
@@ -21,6 +25,9 @@ permissions:
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: false # for now, so that an experiment doesn't stop the tests
+
+env:
+  REPEAT: ${{ inputs.repeat || 5 }} # for now, to find what fails only sometimes
 
 jobs:
   go:
@@ -50,7 +57,7 @@ jobs:
   browser:
     name: ${{ matrix.browser }}, ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 45
+    timeout-minutes: 240
     strategy:
       fail-fast: false
       matrix:
@@ -88,7 +95,7 @@ jobs:
       - name: Let the driver control Safari
         if: ${{ matrix.browser == 'safari' }}
         run: sudo safaridriver --enable
-      - run: node run.mjs --browser ${{ matrix.browser }} --out ${{ runner.temp }}/qa
+      - run: node run.mjs --browser ${{ matrix.browser }} --repeat ${{ env.REPEAT }} --out ${{ runner.temp }}/qa
         env:
           COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/upload-artifact@v7
@@ -105,7 +112,7 @@ jobs:
   android:
     name: android, emulated Android ${{ matrix.api }}, part ${{ matrix.part }}
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 240
     strategy:
       fail-fast: false
       matrix:
@@ -136,7 +143,7 @@ jobs:
           echo no | avdmanager create avd -n phone -k "$image" -d pixel_7
           nohup emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 -cores 4 > "$RUNNER_TEMP/emulator.txt" 2>&1 &
           timeout 240 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 1; done'
-      - run: node run.mjs --browser android --part ${{ matrix.part }}/2 --out "$RUNNER_TEMP/qa"
+      - run: node run.mjs --browser android --part ${{ matrix.part }}/2 --repeat "$REPEAT" --out "$RUNNER_TEMP/qa"
         env:
           COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: What the phone says and shows
