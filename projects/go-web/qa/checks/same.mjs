@@ -1,0 +1,201 @@
+// The page code does the same in the browser as in native Go.
+import { readFileSync } from "node:fs";
+import { is, ok, pause, plays, says, sleep, until } from "../lib.mjs";
+
+const checks = "integers small bits floats texts library order slices arrays maps structs pointers embedded closures loops choices several reading writing started names kinds nested variadic copies pairs targets rounds results room empties odds digits lists long echo both late again both started".split(" ");
+const stops = 38;
+
+const steps = (page) => page.evaluate(() => globalThis.gowebSteps);
+const fire = (page, name, times = 1) =>
+	page.evaluate(([name, times]) => {
+		while (times--) dispatchEvent(new Event(name));
+	}, [name, times]);
+const count = (page) => page.evaluate(() => globalThis.gowebSteps.length);
+const stopped = (page) => page.evaluate(() => !document.getElementById("goweb-stopped").hidden);
+
+const conform = async (t, build, ...scripts) => {
+	const site = await t.site("conform", { base: "/" });
+	const page = await (await t.profile({ record: true, scripts })).newPage();
+	page.problems = [];
+	page.on("pageerror", (e) => page.problems.push(e.message));
+	page.on("console", (m) => m.type() == "error" && page.problems.push(m.text()));
+	await page.goto(site.url + build + "/");
+	await until(page, "opening the page", () => globalThis.gowebSteps.length > 0);
+	return page;
+};
+
+export default [
+	...["auto", "bundle", "readable"].map((build) => ({
+		id: "same-" + build,
+		area: "Correctness",
+		name: `Translated code gives the same results as native Go, ${{ auto: "divided into modules", bundle: "in one module", readable: "with readable names" }[build]}`,
+		run: async (t) => {
+			const page = await conform(t, build);
+			for (const name of checks) {
+				const before = await count(page);
+				await fire(page, name);
+				// The first use of a module adds the step "loading".
+				await until(page, "the check " + name, ([n, name]) => globalThis.gowebSteps.slice(n).some((s) => s[0] == name) || !document.getElementById("goweb-stopped").hidden, [before, name]);
+				ok(!(await stopped(page)), `the page stopped at the check ${name}: ${page.problems}`);
+			}
+			is(page.problems, [], "problems in the console");
+			const all = await steps(page);
+			t.notes.steps = all.length;
+			t.notes.values = JSON.stringify(all.at(-1)[3]).split(",").length;
+			await t.replay(t.save("conform-" + build, { page: "conform", steps: all }));
+		},
+	})),
+	{
+		id: "same-grid",
+		area: "Correctness",
+		name: "Every operation that page code can use, with every type and the values that are most likely to go wrong, gives the same as native Go, or stops at a limit that the guide names",
+		sites: ["grid"],
+		run: async (t) => {
+			const site = await t.site("grid", { base: "/" });
+			const page = await (await t.profile()).newPage();
+			await page.goto(site.url);
+			await until(page, "running all cases", () => globalThis.grid, undefined, 150000);
+			const { differences, different, ...counts } = await page.evaluate(() => globalThis.grid);
+			Object.assign(t.notes, counts);
+			ok(!different && !differences.length, `${different} cases differ: ${differences.slice(0, 5).join("; ")}`);
+		},
+	},
+	...["auto", "bundle"].map((build) => ({
+		id: "stops-" + build,
+		area: "Correctness",
+		name: `${stops} cases that can't be exact stop the page instead of giving a wrong answer, ${build == "auto" ? "divided into modules" : "in one module"}`,
+		run: async (t) => {
+			const page = await conform(t, build);
+			for (let n = 1; n <= stops; n++) {
+				await fire(page, "count", n - 1);
+				await until(page, "counting to " + n, (n) => globalThis.gowebSteps.filter((s) => s[0] == "count").length == n - 1, n);
+				await fire(page, "stop");
+				await until(page, `stopping in case ${n}`, () => !document.getElementById("goweb-stopped").hidden);
+				ok((await page.evaluate(() => globalThis.qa.problems.length)) > 0, `case ${n} says nothing in the console`);
+				const before = await count(page);
+				await fire(page, "integers");
+				await sleep(20);
+				is(await count(page), before, `steps after case ${n}`);
+				await page.reload();
+				await until(page, "opening the page again", () => globalThis.gowebSteps.length > 0);
+			}
+			t.notes.cases = stops;
+		},
+	})),
+	{
+		id: "same-long",
+		area: "Correctness",
+		name: "Going through texts with 400,000 bytes takes seconds and not minutes, in every way: byte by byte, from both ends, cutting words off, and with two texts in turn",
+		run: async (t) => {
+			const page = await conform(t, "auto");
+			await fire(page, "count", 4); // see long.go
+			// Every way that takes a time with the square of the length would take
+			// more than 25 seconds here. All of them together take about 2.
+			const limit = t.world.name == "android" ? 100 : 8;
+			const seconds = [];
+			while (seconds.length < 3 && !(seconds.at(-1) < limit)) {
+				seconds.push(await page.evaluate(() => {
+					const began = performance.now();
+					dispatchEvent(new Event("long"));
+					return Math.round(performance.now() - began) / 1000;
+				}));
+			}
+			t.notes.seconds = seconds;
+			ok(seconds.at(-1) < limit, `this took ${seconds.join(", ")} s`);
+			await t.replay(t.save("conform-long", { page: "conform", steps: await steps(page) }));
+		},
+	},
+	{
+		id: "same-month",
+		area: "Correctness",
+		name: "A timer of 30 days runs after 30 days: browsers count up to 24.8 days, and run a longer timer at once",
+		run: async (t) => {
+			// Long timers wait in a list until the check lets them run.
+			const page = await conform(t, "auto", () => {
+				const real = globalThis.setTimeout;
+				const long = (globalThis.long = []);
+				globalThis.setTimeout = (f, ms, ...args) => (ms > 1e6 ? long.push([f, ms]) : real(f, ms, ...args));
+			});
+			await fire(page, "month");
+			const day = 24 * 60 * 60 * 1000;
+			const times = () => page.evaluate(() => globalThis.long.map(([, ms]) => ms));
+			const counts = async () => (await steps(page)).filter(([name]) => name == "count").length;
+			is(await times(), [2 ** 31 - 1, 2 ** 31 - 1], "the timers");
+			is(await counts(), 0, "actions at once");
+			await page.evaluate(() => globalThis.long[0][0]());
+			is((await times())[2], 30 * day - (2 ** 31 - 1), "what is left of 30 days");
+			is(await counts(), 0, "actions after 24.8 days");
+			await page.evaluate(() => globalThis.long[2][0]());
+			is(await counts(), 1, "actions after 30 days");
+		},
+	},
+	...["static", "native"].map((kind) => ({
+		id: "trace-" + kind,
+		area: "Correctness",
+		name: `Every step of a lesson ${kind == "static" ? "from plain files" : "with the Go server"} gives the same state and requests in native Go`,
+		run: async (t) => {
+			const site = kind == "static" ? await t.site("trace") : await t.native("--trace");
+			const context = await t.profile({ record: true });
+			const files = [];
+			const keep = async (page, name, what) => files.push(t.save(`${kind}-${name}`, { page: what, steps: await steps(page) }));
+
+			let page = await t.page(context, site.url + "course/1/");
+			await page.click("#play");
+			await plays(page, 2.5);
+			await page.keyboard.press("ArrowRight");
+			await plays(page, 7);
+			await page.selectOption("#captions", "he");
+			await page.click("#line-3 button");
+			await plays(page, 16.2);
+			await pause(page);
+			if (kind == "native") await says(page, "server", /saved on the server/);
+			await page.click("#open-scene");
+			await until(page, "the model", () => document.getElementById("phase").textContent);
+			for (const key of ["ArrowRight", "ArrowRight", "ArrowUp", "End", "Home", "ArrowDown"]) await page.keyboard.press(key);
+			await page.fill("#day", "15");
+			await page.keyboard.press("Escape");
+			await keep(page, "first-visit", "lesson");
+
+			page = await t.page(context, site.url + "course/1/");
+			await page.click("#play");
+			await plays(page, 16.5);
+			await page.evaluate(() => (document.getElementById("video").currentTime = 23.5));
+			await says(page, "status", /finished/, 20000);
+			await page.click("#clear");
+			if (kind == "native") await says(page, "server", /saved on the server/);
+			await keep(page, "second-visit", "lesson");
+
+			page = await t.page(context, site.url);
+			await page.locator("#query").pressSequentially("Moon ", { delay: 30 });
+			await says(page, "count", /course/);
+			await page.selectOption("#lang", "he");
+			await page.fill("#query", "גשר");
+			await page.fill("#query", "nothing like this");
+			await says(page, "count", /No course/);
+			await page.fill("#query", "");
+			await keep(page, "search", "home");
+
+			await t.replay(...files);
+			t.notes.steps = files.reduce((sum, file) => sum + JSON.parse(readFileSync(file)).steps.length, 0);
+		},
+	})),
+	{
+		id: "trace-control",
+		area: "Correctness",
+		name: "Control: the comparison fails when one value in a recording is changed",
+		run: async (t) => {
+			const page = await conform(t, "auto");
+			await fire(page, "integers");
+			const all = await steps(page);
+			const good = t.save("control-good", { page: "conform", steps: all });
+			await t.replay(good);
+			all.at(-1)[3].Ints[100]++;
+			const bad = t.save("control-bad", { page: "conform", steps: all });
+			const answer = await t.replay(bad).then(
+				() => "",
+				(e) => e.message,
+			);
+			ok(/Ints\[100\]/.test(answer), "the change was not noticed: " + answer);
+		},
+	},
+];
