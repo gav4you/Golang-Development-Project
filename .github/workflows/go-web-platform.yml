@@ -30,7 +30,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # GitHub has few Macs of the newer kind, and the browser checks need two.
+        # GitHub's newer Macs are often all taken, so the tests use Intel ones.
         os: [ubuntu-latest, windows-latest, macos-26-intel]
         go: [stable]
         include:
@@ -50,7 +50,7 @@ jobs:
   browser:
     name: ${{ matrix.browser }}, ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 35
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
@@ -61,8 +61,8 @@ jobs:
           - { os: windows-latest, browser: chrome }
           - { os: windows-latest, browser: msedge }
           - { os: windows-latest, browser: firefox }
-          - { os: macos-latest, browser: webkit }
-          - { os: macos-latest, browser: safari }
+          - { os: macos-26-intel, browser: webkit }
+          - { os: macos-26-intel, browser: safari }
     defaults:
       run:
         working-directory: go-web-platform/qa
