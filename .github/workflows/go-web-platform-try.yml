@@ -12,11 +12,6 @@ permissions:
 
 jobs:
   late:
-    name: late, way ${{ matrix.way }}
-    strategy:
-      fail-fast: false
-      matrix:
-        way: [a, b]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     defaults:
@@ -32,8 +27,6 @@ jobs:
         with:
           node-version: 24
       - run: npm ci --ignore-scripts
-      - run: cp try-media-b.js ../platform/web/media/media.js
-        if: ${{ matrix.way == 'b' }}
       - run: go run ./cmd/goweb export --base /repo/ --out ./out/repo
         working-directory: go-web-platform/platform
       - run: npx playwright install --with-deps webkit
