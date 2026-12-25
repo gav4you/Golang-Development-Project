@@ -169,8 +169,11 @@ Every project goes through seven gates:
 - **What comes first:** the question that could stop the project, and of these the one with the
   cheapest test.
 - **When something fails,** the project goes back to the gate of that question, however far it was.
-- **A project is ready** when it has passed gates 1 to 4. From then on the next one can start beside it.
-  Gates 5 to 7 need devices, people and time, and go on in the meantime.
+- **A project is ready** when it has passed gates 1 to 4, and every question that the board has for it is
+  answered. From then on the next one can start beside it.
+- **Some questions need more than GitHub's computers:** a real device, a person who didn't build the
+  project, or the owner. The board marks them and says what to do, so that nobody waits without
+  knowing for whom.
 - **A day in the lab:** first what is broken, then what waits for a review, then the next question on
   the board. At the end the board is up to date.
 

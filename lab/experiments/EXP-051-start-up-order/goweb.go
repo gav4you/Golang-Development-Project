@@ -21,7 +21,8 @@ var versions = []version{
 
 type version struct{ title, commit string }
 
-const platformPath = "github.com/gav4you/Golang-Development-Project/go-web-platform/platform"
+// platformPath stands for the name of the platform's module, which its go.mod has.
+const platformPath = "PLATFORM"
 
 // In all of these programs, the packages middle and zeta write to the same place when they start, and
 // neither imports the other. A page then shows what is there. The last one is a control: there, zeta
@@ -251,6 +252,15 @@ func askGoWeb(dir, platform string) ([]answer, error) {
 	if err != nil {
 		return nil, err
 	}
+	text, err := os.ReadFile(filepath.Join(platform, "go.mod"))
+	if err != nil {
+		return nil, err
+	}
+	_, module, _ := strings.Cut(string(text), "module ")
+	module, _, _ = strings.Cut(module, "\n")
+	write := func(name, text string) error {
+		return writeFile(name, strings.ReplaceAll(text, platformPath, strings.TrimSpace(module)))
+	}
 	mod := func(name string) string {
 		return fmt.Sprintf("module %s\n\ngo 1.26\n\nrequire %s v0.0.0\n\nreplace %s => %q\n", name, platformPath, platformPath, filepath.ToSlash(platform))
 	}
@@ -269,17 +279,17 @@ func askGoWeb(dir, platform string) ([]answer, error) {
 			"middle/m.go":   "package middle\n\nimport \"site/registry\"\n\nfunc init() { registry.Set(\"middle\") }\n",
 			"zeta/z.go":     zeta,
 		} {
-			if err := writeFile(filepath.Join(d, name), text); err != nil {
+			if err := write(filepath.Join(d, name), text); err != nil {
 				return nil, err
 			}
 		}
 		dirs = append(dirs, d)
 	}
 	tool := filepath.Join(dir, "translate")
-	if err := writeFile(filepath.Join(tool, "go.mod"), mod("example.test/translate")); err != nil {
+	if err := write(filepath.Join(tool, "go.mod"), mod("example.test/translate")); err != nil {
 		return nil, err
 	}
-	if err := writeFile(filepath.Join(tool, "main.go"), translate); err != nil {
+	if err := write(filepath.Join(tool, "main.go"), translate); err != nil {
 		return nil, err
 	}
 	if _, err := command(tool, "go", append([]string{"run", "."}, dirs...)...); err != nil {

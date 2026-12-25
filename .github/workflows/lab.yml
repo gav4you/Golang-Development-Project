@@ -21,6 +21,7 @@ on:
 
 permissions:
   contents: read
+  actions: read # to see what has passed already
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}-${{ inputs.experiment }}
@@ -41,7 +42,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          fetch-depth: 2 # to see what changed
+          fetch-depth: 0 # to see what changed
       - uses: actions/setup-go@v7
         with:
           go-version: stable
@@ -55,11 +56,25 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
           EXPERIMENT: ${{ inputs.experiment }}
+          BRANCH: ${{ github.head_ref }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           case "$EVENT" in
             schedule) plan=$(go run . plan -weekly) ;;
             workflow_dispatch) plan=$(go run . plan -only "$EXPERIMENT") ;;
-            *) plan=$(git diff --name-only HEAD^1 HEAD | go run . plan -changed) ;;
+            *)
+              since=HEAD^1
+              if [ "$EVENT" = pull_request ]; then
+                # What passed on this branch before doesn't have to run again.
+                passed=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/lab.yml/runs" -f event=pull_request \
+                  -f "branch=$BRANCH" -f status=success -f per_page=1 --jq '.workflow_runs[0].head_sha // empty' || true)
+                if [ -n "$passed" ] && git merge-base --is-ancestor "$passed" HEAD; then
+                  since=$passed
+                fi
+              fi
+              echo "What changed since $since?"
+              plan=$(git diff --name-only "$since" HEAD | go run . plan -changed)
+              ;;
           esac
           echo "plan=$plan" | tee -a "$GITHUB_OUTPUT"
 

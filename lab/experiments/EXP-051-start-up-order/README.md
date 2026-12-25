@@ -95,6 +95,6 @@ different names, which is common and harmless. An import from one of them to the
 To see whether a later version of Go Web still gets this right, or what an older Go does:
 
 ```sh
-go run . -goweb ../../../go-web-platform   # the 11 pages, with the Go Web in this folder
+go run . -goweb DIR                        # the 11 pages, with the Go Web in this folder
 go run . -go go1.21.13                     # the 12 programs, with this version of Go
 ```

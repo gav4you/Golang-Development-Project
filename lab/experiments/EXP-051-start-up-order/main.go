@@ -4,7 +4,7 @@
 //	go run .                 compare everything with result.txt
 //	go run . -update         write result.txt
 //	go run . -go go1.21.13   only ask Go, in this version
-//	go run . -goweb DIR      only ask the Go Web Platform in DIR, such as ../../../go-web-platform
+//	go run . -goweb DIR      only ask the Go Web Platform in DIR
 package main
 
 import (
