@@ -2,6 +2,8 @@
 
 2026-12-22 | Initial archival pass; incomplete.
 
+2026-12-25 | The [lab](../lab) goes on from here: the [open questions](../lab/QUESTIONS.md), the rules, and new experiments from EXP-050.
+
 ## Archived originals
 - [Engineering lab v0.2](web-platform/Go_Web_Lab_v0.2.md)
 - [Donor register v0.1](web-platform/Go_Web_Platform_Donor_Register_v0.1.md)

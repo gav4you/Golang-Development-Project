@@ -1,0 +1,27 @@
+Program     Go starts                     The specification says        The linker's rule says
+order       middle, zeta                  the same                      the same
+empty       middle, zeta                  zeta, middle                  the same
+retained    zeta, zz, middle              the same                      the same
+hyphen      middle-x, middle              middle, middle-x              the same
+dot         middle.x, middle              middle, middle.x              the same
+suffix      middle, middlex               the same                      the same
+library     two, one                      the same                      the same
+random 1    66 packages                   another one in 48 places      the same
+random 2    72 packages                   another one in 68 places      the same
+random 3    70 packages                   another one in 55 places      the same
+random 4    80 packages                   another one in 64 places      the same
+random 5    68 packages                   another one in 55 places      the same
+
+Both packages change  Go says               Go Web says           After the repair
+a variable            zeta                  refused               refused
+a map's key           zeta                  middle, WRONG         refused
+a map of functions    zeta                  middle, WRONG         refused
+the first one wins    middle                zeta, WRONG           refused
+a slice's element     zeta                  middle, WRONG         refused
+copy into a slice     zeta                  middle, WRONG         refused
+an array's element    zeta                  middle, WRONG         refused
+a struct's field      zeta                  middle, WRONG         refused
+through a pointer     zeta                  middle, WRONG         refused
+by a method           zeta                  middle, WRONG         refused
+Control: one order    zeta                  zeta                  zeta
+Wrong, of 11                                9                     0

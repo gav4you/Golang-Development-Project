@@ -1,0 +1,93 @@
+# Checks the lab's records and repeats its experiments, see lab/README.md.
+name: Lab
+
+on:
+  pull_request:
+    paths: [lab/**, .github/workflows/lab.yml]
+  push:
+    branches: [main]
+    paths: [lab/**, .github/workflows/lab.yml]
+  schedule:
+    - cron: "17 5 * * 1" # Mondays: the experiments that say "every week"
+  workflow_dispatch:
+    inputs:
+      experiment:
+        description: Which experiment, such as EXP-051
+        required: true
+      runs:
+        description: How many times
+        type: number
+        default: 1
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}-${{ inputs.experiment }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+    working-directory: lab
+
+jobs:
+  check:
+    name: Records and links
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      plan: ${{ steps.plan.outputs.plan }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2 # to see what changed
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false # there is nothing to download
+      - run: test -z "$(gofmt -l . | tee /dev/stderr)"
+      - run: go vet ./...
+      - run: go test ./...
+      - run: go run . check
+      - name: Which experiments have to run?
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          EXPERIMENT: ${{ inputs.experiment }}
+        run: |
+          case "$EVENT" in
+            schedule) plan=$(go run . plan -weekly) ;;
+            workflow_dispatch) plan=$(go run . plan -only "$EXPERIMENT") ;;
+            *) plan=$(git diff --name-only HEAD^1 HEAD | go run . plan -changed) ;;
+          esac
+          echo "plan=$plan" | tee -a "$GITHUB_OUTPUT"
+
+  repeat:
+    name: ${{ matrix.experiment }}, ${{ matrix.system }}
+    needs: check
+    if: ${{ needs.check.outputs.plan != '[]' }}
+    runs-on: ${{ matrix.machine }}
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 3 # the projects' own tests need computers, too
+      matrix:
+        include: ${{ fromJSON(needs.check.outputs.plan) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          check-latest: true # the weekly runs are for the newest Go
+          cache: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Run it
+        env:
+          EXPERIMENT: ${{ matrix.experiment }}
+          RUNS: ${{ inputs.runs || 1 }}
+        run: |
+          set -o pipefail
+          { echo '```'; go run . run -n "$RUNS" "$EXPERIMENT" 2>&1; result=$?; echo '```'; exit $result; } | tee -a "$GITHUB_STEP_SUMMARY"

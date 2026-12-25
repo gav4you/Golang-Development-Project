@@ -1,0 +1,22 @@
+name: Ask the lab
+description: A question that an experiment could answer, about Go or about a project here
+title: "Question: "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want to know?
+      description: A good question can also have an answer that you wouldn't like.
+      placeholder: Does Go Web still work when a page has 500 buttons?
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: What would settle it?
+      description: What could be compared or measured, and which result would change your mind? Leave it empty if you don't know.
+  - type: textarea
+    id: known
+    attributes:
+      label: What is known already?
+      description: Links to a page, an issue or a program that shows the problem.

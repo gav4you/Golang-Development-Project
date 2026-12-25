@@ -1,0 +1,203 @@
+# The lab
+
+This is how the projects in this repository find out what is true about a problem with Go, and
+whether what they build is any good. It serves the
+[Go Web Platform](https://github.com/gav4you/Golang-Development-Project/pull/4) now, and every
+project after it.
+
+A good scientist tries to prove their own idea wrong before somebody else does. Everything here
+follows from that.
+
+| | |
+|---|---|
+| [QUESTIONS.md](QUESTIONS.md) | The board: what we want to know, what comes next, and what has been answered |
+| [experiments](experiments) | One folder for each experiment, with its record, its programs and its result. One command repeats it |
+| [lab.yml](../.github/workflows/lab.yml) | What GitHub checks and repeats by itself |
+
+**In this page:** [the questions](#1-the-questions), [creating](#2-creating), [testing](#3-testing),
+[the rules](#4-the-rules), [the pipelines](#5-the-pipelines),
+[the order of operations](#6-the-order-of-operations),
+[what comes from the notebook](#7-what-comes-from-the-notebook), [commands](#8-commands).
+
+## 1. The questions
+
+Thirteen questions decide whether something is worth using. A question counts as answered when the
+thing in the last column exists, and not before.
+
+| | Is it worth making? | Answered when |
+|---|---|---|
+| 1 | Who has this problem, and what does it cost them? | We can point to them, and have measured the cost ourselves |
+| 2 | What do they use today, and how good is that? | The best existing way has gone through the same test as ours |
+| 3 | What is the smallest thing that would already help? | One real program or page uses it |
+| 4 | Which result would make us stop? | It was written down before the first test |
+| | **Is it right?** | |
+| 5 | Does it give the same answer as something that we trust and didn't make? | A program compares the two, and notices a mistake that we plant |
+| 6 | When it can't give the right answer, does it say so? | Every known limit ends in a clear message, and none in a wrong answer |
+| | **Does it always work?** | |
+| 7 | How often does it fail? | We know how many runs in a row had no failure, see [what 100% means](#what-100-means) |
+| 8 | What happens when something around it breaks? | We broke it on purpose: a slow or lost connection, two clicks at once, a closed tab, a new release, a full disk. No work is lost, and people are told within five seconds |
+| | **Is it better?** | |
+| 9 | Where is it better, and where is it worse? | Both are measured on the same page or program and the same computer, for the whole visit, and published |
+| 10 | How far does it go? | We made it bigger until it stopped working, and its documentation says where that is |
+| | **Can others rely on it?** | |
+| 11 | Can a stranger use it? | Somebody who didn't build it made something with only its documentation |
+| 12 | Can a stranger repeat our results? | One command does it, on a computer that has never seen the project |
+| 13 | What will break it next year? | It runs every week with the newest Go and the newest browsers |
+
+[Where Go Web stands](QUESTIONS.md#where-go-web-stands) has its answers so far.
+
+## 2. Creating
+
+An experiment answers one question. It has ten steps:
+
+| Step | As an example, [EXP-051](experiments/EXP-051-start-up-order) |
+|---|---|
+| 1. **Ask** one question that can have an answer you won't like | Does Go Web start packages in the same order as Go? |
+| 2. **Look it up.** Somebody may know already. Read the specification, the source and the earlier experiments | Go's specification has a rule. The source of Go's linker has another one |
+| 3. **Predict.** Write down what you expect and what would change your mind, before the first run | On 18 December the notebook had written down what each rule predicts, and that they disagree |
+| 4. **Build** the smallest test that can prove you wrong | Seven programs of a few lines each |
+| 5. **Compare** with something that you trust, and add a case that has to come out differently | Go itself |
+| 6. **Try to break it**, with hard cases and with random ones | Five random programs with 200 packages each |
+| 7. **Repeat it** on other systems and with other versions | Linux, Windows and Mac, and five versions of Go |
+| 8. **Decide**: keep it, change it or drop it. Say what the test doesn't show | Go follows the linker's rule. Go Web gave another answer for 9 of 11 pages, and refuses them since its repair |
+| 9. **Leave a check behind** that runs without you | The experiment runs every week, with the newest Go |
+| 10. **Ask the next question** | How much ordinary Go does Go Web accept, and is all of that right? |
+
+**From an experiment to a tool.** An experiment's code is made to be thrown away, and stays in its
+folder. A tool gets a folder of its own that could be a repository of its own: with its own Go
+module, documentation, tests and licence. It starts with the smallest version that helps one real
+program. After that, every new ability is one change that brings three things: the comparison with
+what we trust, a list of what it refuses, and what it costs in bytes and time.
+
+## 3. Testing
+
+**What we trust.** Every project names something that it didn't make and that decides what is right.
+For Go Web it's Go itself: the same code runs in both, and the answers have to be equal. The
+[board](QUESTIONS.md#the-next-projects) names it for the other projects.
+
+**How sure we are.** Every record says how good its evidence is, and claims no more than that:
+
+| Level | What we have | What we may say |
+|---|---|---|
+| 0 | An idea | We think so |
+| 1 | A model or a calculation | It should |
+| 2 | A run of the real thing | It did, here |
+| 3 | The same on other systems, and with cases that we hadn't seen | It does |
+| 4 | The same on the phones, computers and connections that people have | It does for people |
+| 5 | People use it, and we notice when it breaks | It still does |
+
+### What 100% means
+
+Go Web has to be 100% right and 100% reliable. No number of tests can prove that, so the lab says
+exactly what it stands for:
+
+- **Right:** every program gets the same answer as from Go, or is refused with a reason. As long as
+  we know one wrong answer without a message, it isn't 100%.
+- **Reliable:** one failure in any run is a failure, and there is no second try. A run without a
+  failure shows only as much as the number of runs allows:
+
+| Runs in a row without a failure | It can still fail this often (95% confidence) |
+|---|---|
+| 3 | 63 of 100 times |
+| 40 | 7 of 100 times |
+| 300 | 1 of 100 times |
+| 3,000 | 1 of 1,000 times |
+| 30,000 | 1 of 10,000 times |
+
+Three runs are enough for a calculation that gives the same result every time. For what can fail now
+and then, such as a page in a browser, the lab asks for 300 before a release.
+
+## 4. The rules
+
+| Rule | What taught us |
+|---|---|
+| 1. **Predict before the first run.** Afterwards, every result looks expected | On 18 December the notebook had two rules for the order in which Go starts packages, and wrote down what each predicts. So one run of Go could settle it a week later ([EXP-051](experiments/EXP-051-start-up-order)) |
+| 2. **A model is not evidence** | The notebook had no Go that day. Two of its kits, D13-002D and D13-002E, were built on a model of the first rule, and Go follows the second one |
+| 3. **Every test needs a case that has to fail** | In EXP-033, a check of sound against picture passed all eight damaged clips, because both had the same damage |
+| 4. **Test with cases that you didn't build with**, hard ones and random ones | EXP-009: a repair without a flaw for one camera had flaws in 24 of 36 pictures from another. EXP-018: 20,000 random numbers found no mistake, and 1,720 chosen ones found 456 |
+| 5. **One failure is a failure.** Find the cause before the next run | Until 25 December, a browser check of Go Web could pass on its second try |
+| 6. **Report the worst case, not the average** | EXP-012: sound that starts 80 ms late and ends 80 ms early is perfect on average. EXP-019: 120 of 120 requests were answered, and 44 of them had left at least 100 ms late |
+| 7. **Measure the whole visit** | D13-001: two versions opened with the same 3,125 bytes. One of them then fetched 280,530 more in the background |
+| 8. **Check the measuring instrument first** | EXP-043: one of two decoders moved every sound by 21 ms |
+| 9. **Measure speed on a computer that does nothing else**, many times and in different orders | EXP-029: one of two ways to draw a landscape was faster in 6 of 6 rounds. When the lab repeated it ([EXP-050](experiments/EXP-050-repeat-the-archive)), it was in 10 of 18 |
+| 10. **Refuse rather than guess** | EXP-051: with Go Web, 9 of 11 small pages gave another answer than with Go, and nobody was told. Now they are refused |
+| 11. **Write down everything that the result depends on**, and take it from a place that keeps it | EXP-014 didn't name its Hebrew font, so 924 widths of words come out 1 or 2 pixels different today |
+| 12. **Never change what is archived.** Add a correction with its date, and keep the failed runs | Private links were taken out of two old files, and five kits stopped working |
+| 13. **Keep private things out**: keys, addresses, names of private computers, other people's data | This repository is public |
+
+## 5. The pipelines
+
+| When | What runs | Where |
+|---|---|---|
+| The lab changes | The records are complete, their links work, and every experiment that changed gives its recorded result, on each system that it names | [lab.yml](../.github/workflows/lab.yml) |
+| A project changes | Its own tests: Go tests, real browsers, sizes, and the comparison with what we trust | The project's own workflow |
+| Every Monday | The experiments that watch Go, with the newest version | lab.yml |
+| Somebody wants to know | Any experiment, as many times as they like: *Actions*, *Lab*, *Run workflow* | lab.yml |
+| GitHub's computers aren't enough | Phones, graphics cards, 4K and 8K screens, sound | By hand, on a real device |
+
+A result from a real device needs its model, the versions of its system and browser, charger or
+battery, the connection, what you did and what happened. It doesn't need names, accounts or
+addresses.
+
+An idea goes this way: a question on the board, a folder with a prediction, a pull request, the
+checks, a review, and then the weekly runs. Nothing merges by itself. The owner of the repository
+does that.
+
+## 6. The order of operations
+
+Every project goes through seven gates:
+
+| Gate | Questions | Passed when |
+|---|---|---|
+| 1. The problem is real | 1 to 4 | One page says who has it, what it costs, what exists, and what would make us stop |
+| 2. It is right | 5, 6 | No known wrong answer without a message, also for programs that we didn't write for it |
+| 3. It is reliable | 7, 8 | 300 runs in a row without a failure on every system, and every accident on the list ends well |
+| 4. It is better | 9, 10 | It wins against the best existing way in what it's for, and says where it loses |
+| 5. It works on real devices | Level 4 | Measured on a cheap Android phone, an iPhone, a Mac and a computer with a graphics card |
+| 6. Others can use it | 11, 12 | It's published, and somebody who didn't build it made something with it |
+| 7. It is watched | 13 | It runs every week with the newest versions, and somebody repairs what breaks |
+
+- **What comes first:** the question that could stop the project, and of these the one with the
+  cheapest test.
+- **When something fails,** the project goes back to the gate of that question, however far it was.
+- **A project is ready** when it has passed gates 1 to 4. From then on the next one can start beside it.
+  Gates 5 to 7 need devices, people and time, and go on in the meantime.
+- **A day in the lab:** first what is broken, then what waits for a review, then the next question on
+  the board. At the end the board is up to date.
+
+## 7. What comes from the notebook
+
+The lab goes on with the [notebook](../research/web-platform/live-notebook-2026-12-21.txt) of
+December 2026 and with [Division 13](../research/division-13/charter-and-experiment-log.txt).
+
+**Kept**
+
+- The numbers. The lab starts at EXP-050, after the notebook's last experiment.
+- The release tests [G1 to D1](../research/web-platform/Go_Web_Lab_v0.2.md#proposed-release-tests) and D2, and
+  Division 13's budgets. They are the targets for gates 3 to 6.
+- "Each research cycle starts from an unresolved decision", with a look at what exists, a search for
+  a counterexample, and a test that could disprove the idea.
+- "A high score cannot override a failed required test."
+- Measurements, claims of others, proposals and failed attempts are kept apart, and corrections get
+  a date instead of replacing the old text.
+
+**New**
+
+- Go and browsers. The notebook's computers had neither for most of its experiments, so much of it
+  rests on models. EXP-050 repeated all 66 kits, now with both.
+- One command repeats an experiment, and GitHub does it on Linux, Windows and Mac.
+- The levels of evidence, and a number of runs that fits the claim instead of always three.
+- The board, and the gates that say what comes next.
+
+## 8. Commands
+
+With Go 1.26 or newer, in this folder:
+
+```sh
+go run . check                      # are the records complete, and do their links work?
+go run . run EXP-051                # repeat an experiment on this computer
+go run . run -n 300 EXP-051         # repeat it 300 times, and say what that shows
+go run . new NAME "QUESTION?"       # start an experiment
+```
+
+No Go at hand? [Ask the lab a question, or tell us what you found](https://github.com/gav4you/Golang-Development-Project/issues/new/choose).
