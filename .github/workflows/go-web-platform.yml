@@ -30,7 +30,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        # GitHub has few Macs of the newer kind, and the browser checks need two.
+        os: [ubuntu-latest, windows-latest, macos-26-intel]
         go: [stable]
         include:
           - { os: ubuntu-latest, go: oldstable }
@@ -80,11 +81,15 @@ jobs:
         run: npx playwright install --with-deps ${{ matrix.browser }}
       - name: Install what Firefox draws 3D with
         if: ${{ matrix.browser == 'firefox' && runner.os == 'Linux' }}
-        run: sudo apt-get install -y --no-install-recommends libegl1 libgl1-mesa-dri libgles2
+        run: |
+          sudo apt-get install -y --no-install-recommends libegl1 libgl1-mesa-dri libgles2
+          echo EGL_PLATFORM=surfaceless >> "$GITHUB_ENV" # there is no screen
       - name: Let the driver control Safari
         if: ${{ matrix.browser == 'safari' }}
         run: sudo safaridriver --enable
       - run: node run.mjs --browser ${{ matrix.browser }} --out ${{ runner.temp }}/qa
+        env:
+          COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/upload-artifact@v7
         if: ${{ !cancelled() }}
         with:
