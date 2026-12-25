@@ -27,6 +27,11 @@ const (
 	useless = "can't be compared, because it doesn't build for a browser"
 )
 
+// patience is how long a page, a program or 60 translations may take. Nothing here takes forever, and a slow
+// computer isn't a wrong answer: one of Go's tests has a list of 100 million bytes, which takes a page
+// 10 seconds on one computer and more than 20 on another.
+const patience = 10 * time.Minute
+
 const testDriver = `export default async (page) => {
 	const { state, browser, actions, event } = page;
 	for (const [name, run] of actions) run(state, browser, Object.assign(event(), { Name: name }));
@@ -94,7 +99,7 @@ func (p *platform) compare(dir string, tests []*test) error {
 			pages = append(pages, ask(i))
 		}
 	}
-	answers, err := p.translate(dir, testDriver, slices.Collect(slices.Chunk(pages, 60)), 3*time.Minute)
+	answers, err := p.translate(dir, testDriver, slices.Collect(slices.Chunk(pages, 60)), patience)
 	if err != nil {
 		return err
 	}
@@ -111,8 +116,8 @@ func (p *platform) compare(dir string, tests []*test) error {
 			}
 			return nil
 		}
-		js, jsErr := timed(20*time.Second, dir, nil, "node", folder(i)+"/page.mjs")
-		native, nativeErr := timed(2*time.Minute, dir, nil, "go", "run", "./"+folder(i)+"/main")
+		js, jsErr := timed(patience, dir, nil, "node", folder(i)+"/page.mjs")
+		native, nativeErr := timed(patience, dir, nil, "go", "run", "./"+folder(i)+"/main")
 		switch {
 		case jsErr == nil && nativeErr == nil && js == native, jsErr != nil && nativeErr != nil:
 			t.result = right
