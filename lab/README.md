@@ -128,7 +128,7 @@ and then, such as a page in a browser, the lab asks for 300 before a release.
 | 6. **Report the worst case, not the average** | EXP-012: sound that starts 80 ms late and ends 80 ms early is perfect on average. EXP-019: 120 of 120 requests were answered, and 44 of them had left at least 100 ms late |
 | 7. **Measure the whole visit** | D13-001: two versions opened with the same 3,125 bytes. One of them then fetched 280,530 more in the background |
 | 8. **Check the measuring instrument first** | EXP-043: one of two decoders moved every sound by 21 ms |
-| 9. **Measure speed on a computer that does nothing else**, many times and in different orders | EXP-029: one of two ways to draw a landscape was faster in 6 of 6 rounds. When the lab repeated it ([EXP-050](experiments/EXP-050-repeat-the-archive)), it was in 10 of 18 |
+| 9. **Measure speed on more than one computer**, while it does nothing else, many times and in different orders | EXP-029: one of two ways to draw a landscape was faster in 6 of 6 rounds. When the lab repeated it ([EXP-050](experiments/EXP-050-repeat-the-archive)), it was in 6 of 6 on one computer and in 10 of 18 on another |
 | 10. **Refuse rather than guess** | EXP-051: with Go Web, 9 of 11 small pages gave another answer than with Go, and nobody was told. Now they are refused |
 | 11. **Write down everything that the result depends on**, and take it from a place that keeps it | EXP-014 didn't name its Hebrew font, so 924 widths of words come out 1 or 2 pixels different today |
 | 12. **Never change what is archived.** Add a correction with its date, and keep the failed runs | Private links were taken out of two old files, and five kits stopped working |

@@ -138,8 +138,10 @@ func TestPlan(t *testing.T) {
 		want   string
 	}{
 		{record.weekly, `[{"experiment":"EXP-050","system":"Linux","machine":"ubuntu-latest"},{"experiment":"EXP-050","system":"Windows","machine":"windows-latest"}]`},
-		{touched([]string{"README.md", "lab/experiments/EXP-051-two/main.go"}), `[{"experiment":"EXP-051","system":"Mac","machine":"macos-26-intel"}]`},
-		{touched([]string{"lab/README.md", "lab/experiments/EXP-051-two-more/main.go"}), `[]`},
+		{touched([]string{"README.md", "lab/experiments/EXP-050-one/main.go"}), `[{"experiment":"EXP-050","system":"Linux","machine":"ubuntu-latest"},{"experiment":"EXP-050","system":"Windows","machine":"windows-latest"}]`},
+		{touched([]string{"lab/README.md", "lab/experiments/EXP-050-one-more/main.go"}), `[]`},
+		{touched([]string{"lab/experiments/EXP-051-two/main.go"}), `[]`}, // it is still open
+		{func(r record) bool { return r.id() == "EXP-051" }, `[{"experiment":"EXP-051","system":"Mac","machine":"macos-26-intel"}]`},
 	} {
 		if got, _ := json.Marshal(plan(all, test.wanted)); string(got) != test.want {
 			t.Errorf("got %s, want %s", got, test.want)

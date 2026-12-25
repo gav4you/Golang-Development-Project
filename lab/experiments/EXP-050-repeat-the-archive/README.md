@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | **Question** | Do the 66 kits in the archive give their recorded results on a computer that has never seen them, also with the Go that the notebook didn't have? |
-| **Answer** | Yes, except for two findings. D13-002D and D13-002E predicted another start-up order than Go has. And EXP-029's faster 3D grid isn't reliably faster: it was in 6 of 6 rounds in December, and in 10 of 18 now |
-| **Evidence** | Level 2: the same container on two computers, one in the cloud and one of GitHub's |
+| **Answer** | Yes, except for one finding: D13-002D and D13-002E predicted another start-up order than Go has. And one depends on the computer: EXP-029's faster 3D grid was faster in 6 of 6 rounds in December and on GitHub, and in 10 of 18 on a third computer |
+| **Evidence** | Level 2: the same container on two computers, one in the cloud and [one of GitHub's](https://github.com/gav4you/Golang-Development-Project/actions/runs/51749841032) |
 | **Decision** | The archive can be used, for what its kits claim. For the start-up order, [EXP-051](../EXP-051-start-up-order) counts from now on. Whoever chooses between the two grids has to measure them again, on a real graphics card |
 | **Repeat it** | `bash run.sh` on Linux |
 | **Date** | 25 December 2026 |
@@ -38,23 +38,26 @@ and three compilers with known mistakes.
 
 ## Result
 
-All 91 steps ran, and 89 gave the recorded result. The other two measure speed.
+All 91 steps ran on both computers, and 89 gave the recorded result. The other two measure speed.
 
-**Two findings don't hold**
+**A finding that doesn't hold**
 
 - **Start-up order.** D13-002D had a model of Go's specification instead of Go. For its third program it
   predicted that the package `zeta` starts before `middle`, and D13-002E was built on that. Real Go starts
   `middle` first. The two steps of the kind go expect that now, so they fail if Go ever changes its mind.
+
+**A finding that depends on the computer**
+
 - **The faster grid.** EXP-029 draws a landscape with or without a list of its triangles. Without the
-  list it was faster in 6 of 6 rounds, so it was recommended for the tests in a browser. Three new runs
-  gave 3, 2 and 5 of 6. The rounds differ more from each other than the two ways do. That both give the
-  same picture is confirmed.
+  list it was faster in 6 of 6 rounds, so it was recommended for the tests in a browser. On GitHub's
+  computer it was again, in 6 of 6. On the one in the cloud it was in 3, 2 and 5 of 6, and there the
+  rounds differ more from each other than the two ways do. That both give the same picture is confirmed.
 
 **A finding that holds under a harder test**
 
 - EXP-019 reads ten times per second while it draws. With one thread for both, 44 of 120 requests left
-  at least 100 ms late in December, and 79, 93 and 97 in three new runs. With a second thread it was none,
-  every time.
+  at least 100 ms late in December, 79, 93 and 97 in three runs in the cloud, and 118 on GitHub. With a
+  second thread it was none, every time.
 
 **What had to be repaired first**
 

@@ -155,13 +155,31 @@ func page(dir string) error {
 }
 `
 
-// get writes the platform's code of a version into dir, without touching the files here.
-func (v version) get(dir string) error {
-	if err := exec.Command("git", "cat-file", "-e", v.commit).Run(); err != nil {
-		if out, err := exec.Command("git", "fetch", "--no-tags", "--depth=1", "origin", v.commit).CombinedOutput(); err != nil {
-			return fmt.Errorf("can't get commit %s: %w\n%s", v.commit, err, out)
+// fetch gets the commits that are not here yet, all at once: Git can't do it twice at the same time.
+func fetch() error {
+	args := []string{"fetch", "--no-tags", "origin"}
+	if shallow, err := exec.Command("git", "rev-parse", "--is-shallow-repository").Output(); err != nil {
+		return fmt.Errorf("this needs the repository, not only its files: %w", err)
+	} else if strings.TrimSpace(string(shallow)) == "true" {
+		args = append(args, "--depth=1")
+	}
+	known := len(args)
+	for _, v := range versions {
+		if exec.Command("git", "cat-file", "-e", v.commit).Run() != nil {
+			args = append(args, v.commit)
 		}
 	}
+	if len(args) == known {
+		return nil
+	}
+	if out, err := exec.Command("git", args...).CombinedOutput(); err != nil {
+		return fmt.Errorf("git %s: %w\n%s", strings.Join(args, " "), err, out)
+	}
+	return nil
+}
+
+// get writes the platform's code of a version into dir, without touching the files here.
+func (v version) get(dir string) error {
 	// The paths of git archive start in the current directory, so it runs at the top.
 	top, err := exec.Command("git", "rev-parse", "--show-toplevel").Output()
 	if err != nil {
@@ -200,6 +218,9 @@ func (v version) get(dir string) error {
 
 // askVersions asks every version, and puts the answers next to each other.
 func askVersions(dir string) (string, error) {
+	if err := fetch(); err != nil {
+		return "", err
+	}
 	all := make([][]answer, len(versions))
 	errs := make([]error, len(versions))
 	var titles []string

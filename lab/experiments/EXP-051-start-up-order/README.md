@@ -75,6 +75,10 @@ two packages set. When they changed something *inside* a variable, it didn't not
 
 [result.txt](result.txt) has the complete output.
 
+The first run on GitHub failed on all three systems. Two parts of the test fetched the old versions of
+Go Web at the same time, which Git refuses. On the computer where the test was written, both were there
+already. Now one command fetches them, and that was tried in a fresh copy of the repository, too.
+
 ## What this doesn't show
 
 - Whether real programs depend on this order. It takes two packages that change the same thing and

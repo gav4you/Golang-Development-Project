@@ -61,7 +61,7 @@ func (r record) systems() []string {
 }
 
 // weekly says that GitHub repeats the experiment every week.
-func (r record) weekly() bool { return strings.Contains(r.row("Repeat it"), "every week") }
+func (r record) weekly() bool { return !r.open() && strings.Contains(r.row("Repeat it"), "every week") }
 
 // records reads all experiments. The root of repo is the root of the repository.
 func records(repo fs.FS) ([]record, error) {

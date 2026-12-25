@@ -30,7 +30,7 @@ It's ready when gates 1 to 4 are passed.
 
 | | Question | How we find out | What it needs |
 |---|---|---|---|
-| Q-01 | Does Go Web ever give another answer than Go, without a message? | A program writes thousands of random pages, and each one runs with Go and with Go Web. To show that it would notice, it also has to find the mistakes that are known from older versions | Nothing |
+| Q-01 | Does Go Web ever give another answer than Go, without a message? | A program writes thousands of random pages, and each one runs with Go and with Go Web. To show that it would notice, it also has to find the mistakes that are known from older versions. [EXP-052](experiments/EXP-052-random-pages) is at it | Nothing |
 | Q-02 | How often does one of its checks fail? | All of them 300 times in a row, in every browser | Hours on GitHub |
 | Q-03 | How much ordinary Go does it accept, and is all of that right? | Go's own test programs and the examples in its documentation: how many are right, how many are refused, and how many are wrong | Nothing |
 | Q-04 | Can a stranger make a page with it? | The [landing page of 24 December](../research/implementation/landing-page-test-2026-12-24.md) again: three examples to switch between and a form with seven questions. The first prototype could make one button of it | Somebody who didn't build Go Web |
@@ -63,7 +63,7 @@ repository of its own.
 | Question | Answer | Experiment |
 |---|---|---|
 | In which order does Go start packages that don't need each other? | In the order of its linker, which isn't the order in Go's specification | [EXP-051](experiments/EXP-051-start-up-order) |
-| Do the results of the notebook still come out? | Yes, all but two: a prediction about Go's start-up order, and a 3D grid that was said to be faster | [EXP-050](experiments/EXP-050-repeat-the-archive) |
+| Do the results of the notebook still come out? | Yes, all but a prediction about Go's start-up order. And whether one of two 3D grids is faster depends on the computer | [EXP-050](experiments/EXP-050-repeat-the-archive) |
 
 The answers from before the lab are in the
 [notebook](../research/web-platform/live-notebook-2026-12-21.txt) and in the

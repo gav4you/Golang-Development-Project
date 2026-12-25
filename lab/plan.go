@@ -24,7 +24,7 @@ func planCommand(args []string) error {
 	flags := flag.NewFlagSet("plan", flag.ExitOnError)
 	only := flags.String("only", "", "this experiment")
 	weekly := flags.Bool("weekly", false, "the experiments that say \"every week\"")
-	changed := flags.Bool("changed", false, "the experiments with one of the files that standard input names")
+	changed := flags.Bool("changed", false, "the experiments with a result, and one of the files that standard input names")
 	flags.Parse(args)
 	all, err := records(os.DirFS(".."))
 	if err != nil {
@@ -55,11 +55,12 @@ func planCommand(args []string) error {
 	return err
 }
 
-// touched says whether one of the files, named from the root of the repository, belongs to an experiment.
+// touched says whether one of the files, named from the root of the repository, belongs to an experiment
+// that has a result already.
 func touched(files []string) func(record) bool {
 	return func(r record) bool {
 		for _, file := range files {
-			if strings.HasPrefix(file, "lab/experiments/"+r.folder+"/") {
+			if !r.open() && strings.HasPrefix(file, "lab/experiments/"+r.folder+"/") {
 				return true
 			}
 		}
