@@ -1,5 +1,6 @@
-# An experiment, not part of the tests. This file goes away once the answer is
-# known: does WebKit on Linux go on after late data every time?
+# Experiments, not part of the tests. This file goes away once the answers are
+# known: how does Safari play a video again after its end, and is Firefox right
+# every time when it is busy?
 name: Go Web Platform, try
 
 on:
@@ -11,9 +12,9 @@ permissions:
   contents: read
 
 jobs:
-  late:
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
+  safari:
+    runs-on: macos-15-intel
+    timeout-minutes: 30
     defaults:
       run:
         working-directory: go-web-platform/qa
@@ -29,7 +30,30 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: go run ./cmd/goweb export --base /repo/ --out ./out/repo
         working-directory: go-web-platform/platform
-      - run: npx playwright install --with-deps webkit
-      - run: node try-late.mjs --browser webkit
-      - run: for i in 1 2; do node run.mjs --browser webkit --only fail-video,captions,tabs || bad=1; done; exit ${bad:-0}
+      - run: sudo safaridriver --enable
+      - run: node try-replay.mjs --browser safari
+      - run: node run.mjs --browser safari --only static,same-grid
         if: always()
+
+  firefox:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    defaults:
+      run:
+        working-directory: go-web-platform/qa
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps firefox
+      - run: node run.mjs --browser firefox --only static,native,fail-video,wasm-off,trace --repeat 10
