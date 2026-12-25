@@ -24,10 +24,10 @@ permissions:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: false # for now, so that an experiment doesn't stop the tests
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
-  REPEAT: ${{ inputs.repeat || 5 }} # for now, to find what fails only sometimes
+  REPEAT: ${{ inputs.repeat || 1 }}
 
 jobs:
   go:
