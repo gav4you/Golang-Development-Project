@@ -1,6 +1,5 @@
-# Experiments, not part of the tests. This file goes away once the answers are
-# known: do the checks also run in the iPhone Simulator? And what does Safari do
-# when the data of a video comes late?
+# An experiment, not part of the tests. This file goes away once the answer is
+# known: do the checks also run in the iPhone Simulator?
 name: Go Web Platform, try
 
 on:
@@ -20,8 +19,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { what: video, os: macos-latest }
-          - { what: video, os: ubuntu-latest }
+          - { what: iphone, os: macos-latest }
     defaults:
       run:
         working-directory: go-web-platform/qa
@@ -39,12 +37,6 @@ jobs:
         if: runner.os == 'macOS'
       - run: go run ./cmd/goweb export --base /repo/ --out ./out/repo
         working-directory: go-web-platform/platform
-      - run: node try-video.mjs --browser safari
-        if: matrix.what == 'video' && runner.os == 'macOS'
-      - run: npx playwright install --with-deps webkit
-        if: always() && matrix.what == 'video'
-      - run: node try-video.mjs --browser webkit
-        if: always() && matrix.what == 'video'
       - run: node try-iphone.mjs
         if: matrix.what == 'iphone'
       - run: node run.mjs --browser iphone --only static,captions,fail-video,keyboard,mobile,play,rtl,scene,tabs,transcript
