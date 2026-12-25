@@ -22,6 +22,7 @@ jobs:
         include:
           - { what: paint, os: macos-latest }
           - { what: paint, os: macos-26-intel }
+          - { what: video, os: macos-latest }
           - { what: iphone, os: macos-latest }
     defaults:
       run:
@@ -45,6 +46,10 @@ jobs:
         if: always() && matrix.what == 'paint'
       - run: node try-paint.mjs --browser webkit
         if: always() && matrix.what == 'paint'
+      - run: node try-video.mjs --browser safari
+        if: matrix.what == 'video'
+      - run: node run.mjs --browser safari --only fail-video,captions,static,scene,rtl
+        if: always() && matrix.what == 'video'
       - run: node try-iphone.mjs
         if: matrix.what == 'iphone'
       - uses: actions/upload-artifact@v7
