@@ -8,7 +8,7 @@ EXP-012-8K-sync-controls	exp012	again	sh replay.sh
 EXP-013-export-order	exp013	again	sh verify.sh
 EXP-013-export-order	exp013	go	GOTOOLCHAIN=local GOPROXY=off GO111MODULE=off go test manifest_test.go
 EXP-014-RTL-request-IDs	exp014	again	sha256sum -c SHA256SUMS && node collect.mjs > $out/ids.json && cmp ids.json $out/ids.json && /usr/bin/python3 outside.py > $out/outside.json && cmp outside.json $out/outside.json && /usr/bin/python3 measure.py $out/ids.json > $out/results.json && python3 -c 'import json, sys; a, b = (json.load(open(f)) for f in sys.argv[1:]); strip = lambda d: [{k: [v[0], v[2]] if k.isdigit() else v for k, v in r.items()} for r in d["observations"]]; assert a["summary"] == b["summary"] and strip(a) == strip(b)' results.json $out/results.json
-EXP-015-worker-recovery	exp015	again	python3 verify.py && node run.mjs > $out/replay.json && python3 verify.py $out/replay.json
+EXP-015-worker-recovery	exp015	again	python3 verify.py && node run.mjs > $out/replay.json && inorder $out/replay.json && python3 verify.py $out/replay.json
 EXP-016-ordered-writes	exp016	again	sed -i "s/3\.55\.0/$(python3 -c 'import sqlite3; print(sqlite3.sqlite_version)')/" trial[123].json && sed -i '/trial[123]/d' SHA256SUMS && sh verify.sh
 EXP-017-mesh-layout	exp017	again	sh replay.sh
 EXP-018-integer-rounding	exp018	again	sh verify.sh

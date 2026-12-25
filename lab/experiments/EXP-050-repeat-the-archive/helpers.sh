@@ -6,6 +6,14 @@ unpack() { python3 -I -m zipfile -e "/kits/$1.zip" "$2"; }
 # columns FILE...: tables of rendered frames without their sixth column, the time.
 columns() { cut -d, -f1-5,7- "$@"; }
 
+# inorder FILE: a result of EXP-015 with the pauses of its workers in the order of their names. Two of
+# them stop at once, and its check expects A before B, but on a busy computer B can be first.
+inorder() {
+	node -e 'const fs = require("fs"), file = process.argv[1], result = JSON.parse(fs.readFileSync(file));
+		for (const trial of result.trials) trial.pauses.sort();
+		fs.writeFileSync(file, JSON.stringify(result))' "$1"
+}
+
 # Five kits check the folder app against a digest. When private links were taken out of the published
 # archive, two files in that folder changed and one was added, so these kits stop at once. With the two
 # original hashes from archives/EDITS.csv the digest comes out exactly: nothing else is different.

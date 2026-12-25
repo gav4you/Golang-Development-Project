@@ -59,6 +59,14 @@ All 91 steps ran on both computers, and 89 gave the recorded result. The other t
   at least 100 ms late in December, 79, 93 and 97 in three runs in the cloud, and 118 on GitHub. With a
   second thread it was none, every time.
 
+**A check that failed now and then**
+
+- EXP-015 stops two workers at the same moment, and its check expects one of them to be first. The
+  [second run on GitHub](https://github.com/gav4you/Golang-Development-Project/actions/runs/51753062099)
+  failed because of that, after four runs that had passed. On a busy computer the other worker was first
+  in 11 of 32 tries. The finding is right, both workers stop. [helpers.sh](helpers.sh) sorts the two now,
+  and a wrong result still fails.
+
 **What had to be repaired first**
 
 - **Five kits stopped at once**: D13-002K, L and M, and the Go parts of N and O. They compare a folder
