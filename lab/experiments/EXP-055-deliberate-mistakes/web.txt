@@ -1,0 +1,70 @@
+68 of 203 mistakes in web.js: 53 are noticed
+
+line 26: 0 -> 1: noticed by cancel-module
+line 34: s.toWellFormed -> !(s.toWellFormed): NOT NOTICED
+line 38: !e -> false: NOT NOTICED
+line 44: running -> true: noticed by keyboard
+line 45: true -> false: NOT NOTICED
+line 48: queue.shift()(); -> ;: noticed by keyboard
+line 51: console.error(e); -> ;: noticed by stops-auto
+line 56: running = false; -> ;: noticed by cancel-module
+line 63: config.trace -> true: NOT NOTICED
+line 65: !effects[e.Op] -> effects[e.Op]: noticed by keyboard
+line 66: e.Num = Number(e.Num); -> ;: noticed by same-month
+line 75: !a -> true: noticed by cancel-module
+line 77: typeof a[1] != "string" -> true: noticed by cancel-module
+line 77: != -> ==: noticed by cancel-module
+line 78: 1 -> 2: noticed by keyboard
+line 79: f.actions -> true: noticed by cancel-module
+line 80: f.waiting.push(event); -> ;: noticed by keyboard
+line 81: step(p.loading, "loading", { Feature: f.name, Failed: fal… -> ;: noticed by cancel-module
+line 82: !f.busy -> true: noticed by cancel-module
+line 92: + -> -: noticed by cancel-module
+line 94: true -> false: noticed by cancel-module
+line 98: f.tries++ -> false: noticed by fail-search
+line 103: link.rel = "modulepreload"; -> ;: noticed by cancel-module
+line 106: link.onload = yes; -> ;: noticed by delivery-change
+line 110: await Promise.race([checked, late]); -> ;: NOT NOTICED
+line 114: run(() => { for (const x of f.waiting.splice(0)) fire(x.N… -> ;: noticed by delivery-change
+line 118: run(() => { if (f.waiting.splice(0).length && p.loading) … -> ;: noticed by fail-search
+line 119: 0 -> 1: noticed by fail-search
+line 119: true -> false: noticed by fail-search
+line 123: false -> true: noticed by fail-search
+line 131: - -> +: noticed by same-month
+line 133: timer = setTimeout(ms ? wait : f, now); -> ;: noticed by same-month
+line 136: return () => clearTimeout(timer); -> return;: noticed by keyboard
+line 144: return () => set.delete(stop); -> return;: noticed by keyboard
+line 151: set.delete(stop); -> ;: noticed by cancel-data
+line 154: != -> ==: NOT NOTICED
+line 162: true -> false: NOT NOTICED
+line 167: wanted() -> true: noticed by cancel-data
+line 169: fetch(e.Name, { ...init, signal: abort.signal }) .then(as… -> ;: noticed by cancel-module
+line 178: x.textContent != e.Text -> true: NOT NOTICED
+line 178: x.textContent = e.Text; -> ;: noticed by cancel-data
+line 183: !e.On -> e.On: noticed by keyboard
+line 191: false -> true: NOT NOTICED
+line 200: true -> false: NOT NOTICED
+line 214: Object.assign(effects, make({ find, fire, text, leaving })); -> ;: noticed by keyboard
+line 220: !on -> true: noticed by cancel-module
+line 221: id -> !(id): noticed by keyboard
+line 224: on == "storage" -> false: noticed by tabs
+line 225: e.key != config.key -> false: NOT NOTICED
+line 226: || -> &&: noticed by tabs
+line 228: x.Value = e.key == " " ? "Space" : text(e.key); -> ;: noticed by keyboard
+line 229: keys -> true: NOT NOTICED
+line 230: e.ctrlKey || e.metaKey || e.altKey || !keys.split(" ").in… -> false: noticed by keyboard
+line 230: || -> &&: noticed by keyboard
+line 233: on == "click" -> true: noticed by fail-search
+line 235: b -> true: noticed by cancel-module
+line 236: on == "submit" -> true: noticed by fail-search
+line 237: e.preventDefault(); -> ;: NOT NOTICED
+line 238: == -> !=: noticed by fail-search
+line 240: t.currentTime >= 0 -> false: NOT NOTICED
+line 241: x.Num = Math.round(t.currentTime * 1000); -> ;: NOT NOTICED
+line 242: typeof t.value == "string" -> true: noticed by static-leave
+line 243: x.Value = text(t.value); -> ;: noticed by fail-search
+line 244: == -> !=: noticed by trace-static
+line 252: false -> true: noticed by tabs
+line 256: Saved = text(localStorage.getItem(config.key) || ""); -> ;: noticed by storage-damaged
+line 258: true -> false: noticed by storage-blocked
+line 260: 36 -> 37: noticed by delivery-change
