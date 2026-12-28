@@ -20,6 +20,7 @@ Original ZIPs are kept unchanged in private storage.
 - After the edits, every `SHA256SUMS` / `*.sha256` list in the published kits was checked on a fresh extraction: no mismatches. 12 listed files are absent from their kit, the same 12 as in the untouched originals.
 - A pattern scan found no keys, tokens or passwords. Such a scan can miss things. Not every media clip was viewed or played.
 - The full experiment replays were **not** rerun. They need Linux x86-64 and pinned Go, Node and Python versions.
+- Added 25 December 2026: the lab has now repeated all 66 kits with one command, see [EXP-050](../lab/experiments/EXP-050-repeat-the-archive). Taking out the private links stopped five of them, and the experiment repairs that in its own copies.
 
 ## Early experiments (EXP-001 to EXP-006)
 
