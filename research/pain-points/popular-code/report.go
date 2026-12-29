@@ -38,6 +38,7 @@ var tables = []struct {
 		{"interfaces promised by hand", "1000"},
 		{"type assertions", "1000"}, {"type assertions that can panic", "type assertions"},
 		{"type switches", "1000"}, {"type switches without default", "type switches"},
+		{"pointers returned as an error", ""}, {"wrappers of a ResponseWriter", ""}, {"wrappers of a ResponseWriter that can't flush", "wrappers of a ResponseWriter"},
 	}},
 	{"Enums and nil", []row{
 		{"enums", "1000"}, {"switches over an enum", "1000"}, {"switches over an enum, with default", "switches over an enum"},
@@ -47,19 +48,23 @@ var tables = []struct {
 	{"Language", []row{
 		{"generic functions", "functions"}, {"function literals", "1000"}, {"function literals that only return", "function literals"},
 		{"goroutines started", "1000"}, {"conversions that can change a number", "1000"},
-		{"exported variables", ""}, {"exported variables that hold an error", "exported variables"},
+		{"exported variables", ""}, {"exported variables that hold an error", "exported variables"}, {"variables of other packages changed", ""},
+		{"sets made of maps", "1000"}, {"appends that go to another variable", "1000"}, {"memory pools", ""},
 	}},
 	{"Library", []row{
 		{"files with encoding/json", "files"}, {"files with encoding/json/v2", "files"}, {"files with encoding/xml", "files"}, {"files with regexp", "files"}, {"files with reflect", "files"},
-		{"files with text/template", "files"}, {"files with html/template", "files"}, {"files with database/sql", "files"}, {"files with os/exec", "files"}, {"files with plugin", "files"}, {"files with C", ""},
+		{"files with text/template", "files"}, {"files with html/template", "files"}, {"files with database/sql", "files"}, {"files with os/exec", "files"}, {"files with plugin", "files"}, {"files with net/http/pprof", "files"}, {"files with container/heap", "files"}, {"files with C", ""},
 		{"patterns", ""}, {"struct tags", "1000"}, {"struct tags with a mistake", ""}, {"money in a float", ""},
-		{"time layouts", ""}, {"time layouts that look wrong", ""}, {"waits of less than a microsecond", ""},
+		{"time layouts", ""}, {"time layouts that look wrong", ""}, {"waits of less than a microsecond", ""}, {"days added as 24 hours", ""},
+		{"rows read by hand", ""}, {"columns read by hand", ""}, {"checks for a private address", ""},
 		{"web requests without a time limit", ""}, {"HTTP clients made", ""}, {"HTTP clients made without a time limit", "HTTP clients made"},
 	}},
 	{"Project", []row{
 		{"exported names", ""}, {"exported names without a comment", "exported names"},
 		{"modules", ""}, {"modules through others", ""}, {"all modules", ""}, {"replaced modules", ""},
 		{"folder cmd", ""}, {"folder internal", ""}, {"folder pkg", ""}, {"folder src", ""},
+		{"with TypeScript, Vue or Svelte", ""}, {"with Tailwind", ""}, {"with a linter set up", ""}, {"with a tool to build", ""}, {"with air", ""},
+		{"that test with -race", ""}, {"that set a time limit for tests", ""}, {"that switch C off", ""},
 	}},
 }
 

@@ -1,0 +1,8 @@
+4 <nil>
+<nil>
+<nil>
+can't open it
+panic: runtime error: invalid memory address or nil pointer dereference
+save: %!w(<nil>)
+panic: errors: target must be a non-nil pointer
+open missing: no such file or directory

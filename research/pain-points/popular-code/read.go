@@ -79,7 +79,7 @@ func read(name string, code fs.FS, std *standard) (*count, error) {
 		if d.IsDir() {
 			switch base := path.Base(file); {
 			case base == "vendor", base == "testdata", base == "third_party", base == "node_modules",
-				file != "." && (strings.HasPrefix(base, ".") || strings.HasPrefix(base, "_")):
+				file != "." && base != ".github" && strings.HasPrefix(base, "."), strings.HasPrefix(base, "_"):
 				return fs.SkipDir
 			}
 			if !strings.Contains(file, "/") && file != "." {
@@ -87,7 +87,10 @@ func read(name string, code fs.FS, std *standard) (*count, error) {
 			}
 			return nil
 		}
-		if path.Ext(file) != ".go" || strings.HasSuffix(file, "_test.go") {
+		if path.Ext(file) != ".go" {
+			return c.other(code, file, d)
+		}
+		if strings.HasSuffix(file, "_test.go") || strings.HasPrefix(file, ".github/") {
 			return nil
 		}
 		if text, err := fs.ReadFile(code, file); err == nil && importsC.Match(text) {

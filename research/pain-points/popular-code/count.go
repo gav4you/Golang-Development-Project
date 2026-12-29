@@ -8,11 +8,13 @@ import (
 	"go/scanner"
 	"go/token"
 	"go/types"
+	"io/fs"
 	"reflect"
 	"regexp"
 	"slices"
 	"strconv"
 	"strings"
+	"time"
 	"unicode"
 )
 
@@ -84,6 +86,45 @@ func (c *count) dependencies(mod string) (module string) {
 	return module
 }
 
+var otherFiles = []struct {
+	what       string
+	name, text *regexp.Regexp // text is nil if the name is enough
+}{
+	{"with TypeScript, Vue or Svelte", regexp.MustCompile(`\.(ts|tsx|vue|svelte)$`), nil},
+	{"with Tailwind", regexp.MustCompile(`(^|/)package\.json$`), regexp.MustCompile(`"tailwindcss"`)},
+	{"with a linter set up", regexp.MustCompile(`(^|/)\.golangci\.(ya?ml|toml|json)$`), nil},
+	{"with a tool to build", regexp.MustCompile(`^(GNUm|M|m)akefile$|^[Tt]askfile\.ya?ml$|^\.?[Jj]ustfile$|^magefile\.go$|^\.?mise\.toml$`), nil},
+	{"with air", regexp.MustCompile(`(^|/)\.?air\.(toml|conf)$`), nil},
+	{"that test with -race", scripts, regexp.MustCompile(`(?m)^[^#\n]*(go |gotestsum|FLAGS|flags|ARGS|args)[^#\n]* ?-race\b`)},
+	{"that set a time limit for tests", scripts, regexp.MustCompile(`(?m)^[^#\n]*(go test|gotestsum|TEST)[^#\n]* -(test\.)?timeout\b`)},
+	{"that switch C off", scripts, regexp.MustCompile(`CGO_ENABLED[=:] ?"?'?0`)},
+}
+
+var scripts = regexp.MustCompile(`(^|/)([Mm]akefile[^/]*|[^/]*\.mk|[^/]*Dockerfile[^/]*|[^/]*\.(ya?ml|sh|ps1|bash)|[Jj]ustfile|build|[^/]*\.toml)$`)
+
+// other looks at a file that isn't Go.
+func (c *count) other(code fs.FS, file string, d fs.DirEntry) error {
+	for _, o := range otherFiles {
+		if c.n[o.what] > 0 && o.text != nil || !o.name.MatchString(file) {
+			continue
+		}
+		if o.text != nil {
+			if info, err := d.Info(); err != nil || info.Size() > 1<<20 {
+				continue
+			}
+			text, err := fs.ReadFile(code, file)
+			if err != nil {
+				return err
+			}
+			if !o.text.Match(text) {
+				continue
+			}
+		}
+		c.n[o.what]++
+	}
+	return nil
+}
+
 // count adds one package.
 func (c *count) count(g *goPackage, p *project) {
 	c.fset, c.info = p.fset, g.info
@@ -101,7 +142,7 @@ func (c *count) count(g *goPackage, p *project) {
 			case "fmt":
 				c.n["files with fmt"]++
 				fmtHere = true
-			case "encoding/json", "encoding/json/v2", "encoding/xml", "regexp", "text/template", "html/template", "database/sql", "reflect", "plugin", "os/exec", "image", "math/big":
+			case "encoding/json", "encoding/json/v2", "encoding/xml", "regexp", "text/template", "html/template", "database/sql", "reflect", "plugin", "os/exec", "net/http/pprof", "container/heap":
 				c.n["files with "+path]++
 			}
 		}
@@ -204,6 +245,23 @@ func (c *count) node(n ast.Node, stack []ast.Node) {
 		c.dropped(n.Call, "deferred ")
 	case *ast.AssignStmt:
 		c.blank(n)
+		for i, left := range n.Lhs {
+			if sel, ok := left.(*ast.SelectorExpr); ok {
+				if x, ok := sel.X.(*ast.Ident); ok {
+					if _, ok := c.info.Uses[x].(*types.PkgName); ok {
+						c.n["variables of other packages changed"]++
+					}
+				}
+			}
+			if len(n.Lhs) != len(n.Rhs) {
+				continue
+			}
+			if call, ok := n.Rhs[i].(*ast.CallExpr); ok && len(call.Args) > 1 && types.ExprString(call.Fun) == "append" && !call.Ellipsis.IsValid() {
+				if from, to := types.ExprString(call.Args[0]), types.ExprString(left); from != to && isVariable(call.Args[0]) {
+					c.n["appends that go to another variable"]++
+				}
+			}
+		}
 	case *ast.CallExpr:
 		c.call(n)
 	case *ast.TypeAssertExpr:
@@ -236,7 +294,23 @@ func (c *count) node(n ast.Node, stack []ast.Node) {
 		}
 	case *ast.StructType:
 		c.fields(n)
+	case *ast.ReturnStmt:
+		c.pointerAsError(n, stack)
+	case *ast.MapType:
+		switch t := c.info.TypeOf(n.Value).(type) {
+		case *types.Basic:
+			if t.Kind() == types.Bool {
+				c.n["sets made of maps"]++
+			}
+		case *types.Struct:
+			if t.NumFields() == 0 {
+				c.n["sets made of maps"]++
+			}
+		}
 	case *ast.CompositeLit:
+		if t := c.info.TypeOf(n); t != nil && t.String() == "sync.Pool" {
+			c.n["memory pools"]++
+		}
 		if t := c.info.TypeOf(n); t != nil && t.String() == "net/http.Client" {
 			c.n["HTTP clients made"]++
 			if !slices.ContainsFunc(n.Elts, func(e ast.Expr) bool {
@@ -246,6 +320,46 @@ func (c *count) node(n ast.Node, stack []ast.Node) {
 				c.n["HTTP clients made without a time limit"]++
 			}
 		}
+	}
+}
+
+func isVariable(e ast.Expr) bool {
+	switch e := e.(type) {
+	case *ast.Ident:
+		return e.Name != "nil"
+	case *ast.SelectorExpr:
+		return isVariable(e.X)
+	}
+	return false
+}
+
+// pointerAsError looks for "return p" where p is a pointer variable and the
+// function promises an error. If p is nil, the caller still gets an error.
+func (c *count) pointerAsError(n *ast.ReturnStmt, stack []ast.Node) {
+	if len(n.Results) == 0 {
+		return
+	}
+	last := n.Results[len(n.Results)-1]
+	if !isVariable(last) {
+		return
+	}
+	if _, ok := c.info.TypeOf(last).(*types.Pointer); !ok {
+		return
+	}
+	for _, s := range slices.Backward(stack) {
+		var results *ast.FieldList
+		switch f := s.(type) {
+		case *ast.FuncDecl:
+			results = f.Type.Results
+		case *ast.FuncLit:
+			results = f.Type.Results
+		default:
+			continue
+		}
+		if t := c.info.TypeOf(results.List[len(results.List)-1].Type); t != nil && types.Identical(t, errorType) {
+			c.n["pointers returned as an error"]++
+		}
+		return
 	}
 }
 
@@ -362,6 +476,15 @@ func (c *count) call(n *ast.CallExpr) {
 		}
 	case "time":
 		c.timeCall(n, f)
+	case "database/sql":
+		if f.Name() == "Scan" && f.Signature().Recv() != nil {
+			c.n["rows read by hand"]++
+			c.n["columns read by hand"] += len(n.Args)
+		}
+	case "net", "net/netip":
+		if f.Name() == "IsPrivate" {
+			c.n["checks for a private address"]++
+		}
 	case "regexp":
 		if strings.HasPrefix(f.Name(), "MustCompile") || strings.HasPrefix(f.Name(), "Compile") {
 			c.n["patterns"]++
@@ -454,6 +577,12 @@ func (c *count) timeCall(n *ast.CallExpr, f *types.Func) {
 		arg = 0
 	case "AppendFormat":
 		arg = 1
+	case "Add":
+		if v := c.info.Types[n.Args[0]].Value; v != nil && f.Signature().Recv() != nil {
+			if d, ok := constant.Int64Val(v); ok && d != 0 && d%(24*int64(time.Hour)) == 0 {
+				c.n["days added as 24 hours"]++
+			}
+		}
 	}
 	if arg < 0 || arg >= len(n.Args) {
 		return
@@ -674,9 +803,36 @@ func (c *count) packageLevel(g *goPackage) {
 				}
 			}
 		case *types.TypeName:
-			if named, ok := obj.Type().(*types.Named); ok && !obj.IsAlias() && len(enumValues(named)) >= 2 {
+			named, ok := obj.Type().(*types.Named)
+			if !ok || obj.IsAlias() {
+				continue
+			}
+			if len(enumValues(named)) >= 2 {
 				c.n["enums"]++
 			}
+			c.writer(named)
+		}
+	}
+}
+
+// writer counts wrappers around an http.ResponseWriter, and those that hide
+// from a handler that the one inside can send at once.
+func (c *count) writer(named *types.Named) {
+	t, ok := named.Underlying().(*types.Struct)
+	if !ok {
+		return
+	}
+	for f := range t.Fields() {
+		if !f.Embedded() || f.Type().String() != "net/http.ResponseWriter" {
+			continue
+		}
+		c.n["wrappers of a ResponseWriter"]++
+		has := func(name string) bool {
+			m, _, _ := types.LookupFieldOrMethod(types.NewPointer(named), true, named.Obj().Pkg(), name)
+			return m != nil
+		}
+		if !has("Flush") && !has("Unwrap") {
+			c.n["wrappers of a ResponseWriter that can't flush"]++
 		}
 	}
 }

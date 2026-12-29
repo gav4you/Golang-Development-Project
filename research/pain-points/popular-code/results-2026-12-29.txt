@@ -94,6 +94,9 @@ type assertions                                               33151 4.18/1000   
 type assertions that can panic                                 9836     29.7%     26.8%        49
 type switches                                                  4301 0.54/1000      0.49        50
 type switches without default                                  1983     46.1%     38.5%        49
+pointers returned as an error                                   711                   2        36
+wrappers of a ResponseWriter                                     64                   0        19
+wrappers of a ResponseWriter that can't flush                    24     37.5%     28.6%        11
 
 ENUMS AND NIL                                                 total     share    middle  projects
 enums                                                          3187 0.40/1000      0.38        50
@@ -111,6 +114,10 @@ goroutines started                                             6112 0.77/1000   
 conversions that can change a number                          12646 1.59/1000      0.72        50
 exported variables                                            11726                 120        50
 exported variables that hold an error                          3175     27.1%     33.1%        46
+variables of other packages changed                             731                   4        41
+sets made of maps                                             12959 1.63/1000      1.11        49
+appends that go to another variable                             221 0.03/1000      0.02        36
+memory pools                                                    218                   1        29
 
 LIBRARY                                                       total     share    middle  projects
 files with encoding/json                                       5706     13.8%     10.0%        46
@@ -123,6 +130,8 @@ files with html/template                                        165      0.4%   
 files with database/sql                                         410      1.0%      0.0%        22
 files with os/exec                                              802      1.9%      1.3%        43
 files with plugin                                                 1      0.0%      0.0%         1
+files with net/http/pprof                                        42      0.1%      0.0%        25
+files with container/heap                                        48      0.1%      0.0%        18
 files with C                                                    183                   0        12
 patterns                                                       2949                  34        47
 struct tags                                                  110631 13.94/1000     10.20        49
@@ -131,6 +140,10 @@ money in a float                                                150             
 time layouts                                                   2526                  22        48
 time layouts that look wrong                                      0                   0         0
 waits of less than a microsecond                                  1                   0         1
+days added as 24 hours                                          203                   0        24
+rows read by hand                                              1203                   0        17
+columns read by hand                                           3445                   0        17
+checks for a private address                                     80                   0        21
 web requests without a time limit                                78                   0        23
 HTTP clients made                                               724                   8        44
 HTTP clients made without a time limit                          312     43.1%     45.0%        38
@@ -146,6 +159,14 @@ folder cmd                                                       36             
 folder internal                                                  33                   1        33
 folder pkg                                                       15                   0        15
 folder src                                                        1                   0         1
+with TypeScript, Vue or Svelte                                 7119                   0        22
+with Tailwind                                                    11                   0        11
+with a linter set up                                             29                   1        29
+with a tool to build                                             36                   1        35
+with air                                                          3                   0         3
+that test with -race                                             29                   1        29
+that set a time limit for tests                                  22                   0        22
+that switch C off                                                37                   1        37
 
 VERBS OF FMT AND ITS FUNCTIONS
 %s                    74462   40.8%
