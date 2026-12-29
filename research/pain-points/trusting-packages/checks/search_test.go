@@ -43,10 +43,10 @@ type module struct {
 // site knows of a hole in them that nobody has repaired.
 //
 // It asks the site about 350 times and its answers change every day, so it only
-// runs with ASK_PKG_GO_DEV=1. That takes some minutes.
+// runs with ASK_THE_INTERNET=1. That takes some minutes.
 func TestSearch(t *testing.T) {
-	if os.Getenv("ASK_PKG_GO_DEV") == "" {
-		t.Skip("it asks pkg.go.dev, with ASK_PKG_GO_DEV=1")
+	if os.Getenv("ASK_THE_INTERNET") == "" {
+		t.Skip("it asks pkg.go.dev, with ASK_THE_INTERNET=1")
 	}
 	found := make([]search, len(tasks))
 	each(len(tasks), func(i int) error {
@@ -63,7 +63,9 @@ func TestSearch(t *testing.T) {
 		}
 	}
 	each(len(paths), func(i int) error { return ask("module/"+paths[i], modules[paths[i]]) }, t)
-	each(len(paths), func(i int) error { return ask("vulns/"+paths[i], &modules[paths[i]].holes) }, t)
+	each(len(paths), func(i int) error {
+		return ask("vulns/"+paths[i]+"?module="+url.QueryEscape(paths[i]), &modules[paths[i]].holes)
+	}, t)
 
 	var all, rare, old, givenUp, open, mostUsedFirst int
 	for i, task := range tasks {

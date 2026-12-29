@@ -21,3 +21,4 @@ And before we asked [deps.dev](https://deps.dev), which knows for most modules w
 |---|---|---|
 | Of the modules that the [50 popular projects](../popular-code) name themselves, archived | 5 of 100 | |
 | Popular projects with at least one of them | 40 of 50 | |
+| Of these archived modules, marked as given up on pkg.go.dev | 1 of 8 | |
