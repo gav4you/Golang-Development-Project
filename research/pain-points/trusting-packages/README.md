@@ -13,3 +13,4 @@ Written down before the first run. For 20 ordinary tasks we search on pkg.go.dev
 | Results that are marked as given up | 1 of 20 | |
 | Searches whose first result is also the most used one | 10 of 20 | |
 | Searches with a result that looks like the most used one and isn't, such as a copy of it | 5 of 20 | |
+| Results with a known hole that nobody has repaired, added after a first look at two packages | 1 of 50 | |
