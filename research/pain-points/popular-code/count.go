@@ -108,10 +108,17 @@ var otherFiles = []struct {
 	{"with Mage", regexp.MustCompile(`^magefile\.go$`), nil},
 	{"with just", regexp.MustCompile(`^\.?[Jj]ustfile$`), nil},
 	{"with air", regexp.MustCompile(`(^|/)\.?air\.(toml|conf)$`), nil},
+	{"with a container", containers, regexp.MustCompile(`(?mi)^\s*FROM\s`)},
+	{"with an empty container", containers, regexp.MustCompile(`(?mi)^\s*FROM\s+(--platform=\S+\s+)?scratch\b`)},
+	{"with a container from distroless", containers, regexp.MustCompile(`(?mi)^\s*FROM\s[^\n]*distroless`)},
+	{"with a container from Alpine", containers, regexp.MustCompile(`(?mi)^\s*FROM\s+(--platform=\S+\s+)?\S*alpine`)},
+	{"that add certificates or time zones to one", containers, regexp.MustCompile(`(?im)^[^#\n]*\bapk\s(?:[^\n]|\\\n)*\b(ca-certificates|tzdata)\b`)},
 	{"that test with -race", scripts, regexp.MustCompile(`(?m)^[^#\n]*(go |gotestsum|FLAGS|flags|ARGS|args)[^#\n]* ?-race\b`)},
 	{"that set a time limit for tests", scripts, regexp.MustCompile(`(?m)^[^#\n]*(go test|gotestsum|TEST)[^#\n]* -(test\.)?timeout\b`)},
 	{"that switch C off", scripts, regexp.MustCompile(`CGO_ENABLED[=:] ?"?'?0`)},
 }
+
+var containers = regexp.MustCompile(`(?i)(^|/)[^/]*(docker|container)file[^/]*$`)
 
 var scripts = regexp.MustCompile(`(^|/)([Mm]akefile[^/]*|[^/]*\.mk|[^/]*Dockerfile[^/]*|[^/]*\.(ya?ml|sh|ps1|bash)|[Jj]ustfile|build|[^/]*\.toml)$`)
 
@@ -156,7 +163,7 @@ func (c *count) count(g *goPackage, p *project) {
 			case "fmt":
 				c.n["files with fmt"]++
 				fmtHere = true
-			case "encoding/json", "encoding/json/v2", "encoding/xml", "regexp", "text/template", "html/template", "database/sql", "reflect", "plugin", "os/exec", "net/http/pprof", "container/heap":
+			case "encoding/json", "encoding/json/v2", "encoding/xml", "regexp", "text/template", "html/template", "database/sql", "reflect", "plugin", "os/exec", "net/http/pprof", "container/heap", "time/tzdata":
 				c.n["files with "+path]++
 			}
 		}
@@ -490,6 +497,9 @@ func (c *count) call(n *ast.CallExpr) {
 			}
 		}
 	case "time":
+		if f.Name() == "LoadLocation" {
+			c.n["time zones loaded by name"]++
+		}
 		c.timeCall(n, f)
 	case "database/sql":
 		if f.Name() == "Scan" && f.Signature().Recv() != nil {

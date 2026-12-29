@@ -58,7 +58,7 @@ And one more, before its first run:
 |---|---|---|
 | How many comments above a function or a type begin with the name of another one in the same package, as after copying it? | 300 in 35 projects, and of 30 that we read, 25 are mistakes | 359 in 29 projects, and 24 of the 30 that we read were mistakes |
 
-Two more questions were predicted in [the folder about the garbage collector](../garbage-collector). For what isn't in these tables, such as single functions of `fmt` or which packages the projects use, we wrote down nothing before.
+Four more questions were predicted in the folders about the [garbage collector](../garbage-collector) and about [empty containers](../empty-containers), two in each. For what isn't in these tables, such as single functions of `fmt` or which packages the projects use, we wrote down nothing before.
 
 ## Which projects
 

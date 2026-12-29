@@ -2,11 +2,15 @@
 Node 22.24.0
 Python 3.13.18
 
-$ go test -v .
+$ go test -count=1 -v .
 === RUN   TestReading
-    databases_test.go:77: two columns swapped: [{First:Lee Last:Ana City:Rome} {First:Ray Last:Bob City:}] <nil>
-    databases_test.go:83: the connection breaks: [{First:Lee Last:Ana City:Rome}] <nil>
-    databases_test.go:97: somebody without a city: sql: Scan error on column index 2, name "city": converting NULL to string is unsupported
---- PASS: TestReading (0.08s)
+    databases_test.go:78: two columns swapped: [{First:Lee Last:Ana City:Rome} {First:Ray Last:Bob City:}] <nil>
+    databases_test.go:84: the connection breaks: [{First:Lee Last:Ana City:Rome}] <nil>
+    databases_test.go:98: somebody without a city: sql: Scan error on column index 2, name "city": converting NULL to string is unsupported
+--- PASS: TestReading (0.13s)
+=== RUN   TestTransactionWaitsForItself
+    databases_test.go:141: 1 connections: context deadline exceeded after 1s
+    databases_test.go:141: 2 connections: <nil> after 0s
+--- PASS: TestTransactionWaitsForItself (1.00s)
 PASS
-ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/databases/checks	0.087s
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/databases/checks	1.133s

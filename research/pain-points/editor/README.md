@@ -10,7 +10,7 @@ Go's help in the editor comes from one program, gopls. It knows the whole projec
 
 10% name a slow editor among their top three frustrations in the [Go team's survey](https://go.dev/blog/survey2025), and 6% missing functions.
 
-The reports are about large projects. The Go team calls the memory of gopls [a known and difficult problem](https://golang.org/issue/54268). In 2023, version 0.12 [stopped keeping everything in memory](https://go.dev/blog/gopls-scalability) and made that much better.
+The reports are about large projects. In 2022, the Go team called the memory of gopls [a known and difficult problem](https://github.com/golang/go/issues/54268). In 2023, version 0.12 [stopped keeping everything in memory](https://go.dev/blog/gopls-scalability) and made that much better.
 
 ## 2. What do they use today, and how good is that?
 

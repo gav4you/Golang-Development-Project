@@ -4,7 +4,7 @@ An interface in Go works with every type that has the right methods, and no type
 
 | Who can end it | How sure we are | Project |
 |---|---|---|
-| The Go team for the rules, a project for a checker | [Level 2](../../../lab/README.md#3-testing): we ran it here | None yet |
+| The Go team for the rules, a project for a checker | [Level 2](../../../lab/README.md#3-testing): we ran it here | None yet. [Q-41](../../../lab/QUESTIONS.md#the-next-projects) on the board |
 
 ## 1. Who has this problem, and what does it cost them?
 

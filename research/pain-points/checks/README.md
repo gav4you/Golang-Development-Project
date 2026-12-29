@@ -1,27 +1,15 @@
-# Checks behind the pain-points page
+# Where the checks are now
 
-[The page](../README.md)'s own measurements come from here. A test passes while Go behaves as the page says. If one fails, Go has changed and the page needs an update.
+On 23 December 2026, this folder held the checks of all pain points. Since 29 December 2026, each is in the folder of its own pain point:
 
-    go test -v ./...
-
-This needs Go 1.27. If Node is installed, it confirms the JavaScript answers.
-
-| File | Shows |
+| Was here | Is now in |
 |---|---|
-| [`javascript_test.go`](javascript_test.go) | Twelve questions that JavaScript and Go answer differently |
-| [`request_test.go`](request_test.go) | A timeout that hides whether the request was sent, a retry that pays five times, a body that's read after `Do` returned |
-| [`picture_test.go`](picture_test.go) | WebP pictures with wrong colours |
-| [`plural_test.go`](plural_test.go) | Plural forms from 2017 |
-| [`address_test.go`](address_test.go) | Internal addresses that look public |
-| [`html_test.go`](html_test.go) | A template that fails halfway, and link attributes in another order |
+| `javascript_test.go` | [javascript-and-go](../javascript-and-go/checks) |
+| `request_test.go` | [failed-requests](../failed-requests/checks) |
+| `picture_test.go` | [pictures-and-video](../pictures-and-video/checks) |
+| `plural_test.go` | [other-languages](../other-languages/checks) |
+| `address_test.go` | [internal-addresses](../internal-addresses/checks) |
+| `html_test.go` | [templates](../templates/checks) and [xml](../xml/checks) |
+| `browser` | [interactive-web-pages](../interactive-web-pages/checks) |
 
-## In the browser
-
-    cd browser
-    ./build.sh go1.27.5
-    node sizes.js out/go1.27.5
-    node browser.js out/go1.27.5
-
-`sizes.js` prints what each program weighs. `browser.js` times how long a visitor waits for the button and shows what one panic does. It needs [Playwright](https://playwright.dev) with Chromium. To compare Go versions, build with `./build.sh go1.26.5`; to leave out Go 1.27's new JSON package, use `./build.sh go1.27.5 nojsonv2`.
-
-[The results of 23 December 2026](results-2026-12-23.txt)
+[`test.sh`](../test.sh) runs the checks of all folders, or of those that you name. [The results of 23 December 2026](results-2026-12-23.txt) stay here as they were recorded.

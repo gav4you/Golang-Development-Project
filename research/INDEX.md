@@ -16,7 +16,7 @@
 | JS behavioral compatibility | Reported 633 comparisons, 43 discrepancies, 28 corrected, 15 remaining | Recover original fixtures and raw results |
 | Division 13 on-demand delivery | Reported prototype 274 KB full versus 3.13 KB initial on-demand; measurement conditions need recovery | Recover lab archive and reproduce |
 | npm-to-Go | Architecture research; native translation, generated helpers and JS bridge are distinct | Recover specifications and test corpus |
-| Go pain points | Ranked on 23 December 2026, with checks that can be run again | Start with interactive web pages |
+| Go pain points | 45 folders since 29 December 2026, 38 of them with checks that can be run again | Start with interactive web pages |
 | GC and runtime stability | Early research; no replacement qualified | Compare latency, memory safety and throughput against Go and Rust baselines |
 | Implementation handoff | Historical build authorization; execution not verified | Recover sanitized build package and test evidence |
 
@@ -45,3 +45,9 @@ All ten research files have been retrieved from GitHub. This verifies presence, 
 ## Pain points ranked — 23 December 2026
 
 [Go's biggest pain points](pain-points/README.md): eight problems in order, with what exists and a first test for each, and the complaints that only the Go team can settle. The [checks](pain-points/checks/README.md) hold the test programs and raw results. The extracted report of 18 December is unchanged. Its [original PDF](pain-points/Go_Pain_Points_Research.pdf) was added on 25 December, which supersedes the notes above that it's missing.
+
+## A folder for each pain point — 29 December 2026
+
+[Go's biggest pain points](pain-points/README.md) now names 45, and each has a folder of its own: 23 that a project can solve, 15 that only the Go team can end, and 7 that the Go team is already working on. `fmt` and interfaces are among the first. This supersedes the list of eight above, whose numbers stay.
+
+The checks moved into these folders, and [the old place](pain-points/checks/README.md) says where. [Popular code](pain-points/popular-code) counts how often each problem turns up in 50 popular projects. The folder about the [garbage collector](pain-points/garbage-collector) has the first measurements for the lane "GC and runtime stability".

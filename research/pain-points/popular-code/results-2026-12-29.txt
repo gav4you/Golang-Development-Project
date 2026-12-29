@@ -137,6 +137,7 @@ files with os/exec                                              802      1.9%   
 files with plugin                                                 1      0.0%      0.0%         1
 files with net/http/pprof                                        42      0.1%      0.0%        25
 files with container/heap                                        48      0.1%      0.0%        18
+files with time/tzdata                                           10      0.0%      0.0%         8
 files with C                                                    183                   0        12
 patterns                                                       2949                  34        47
 patterns made at run time                                       372     12.6%     15.4%        44
@@ -147,6 +148,7 @@ time layouts                                                   2526             
 time layouts that look wrong                                      0                   0         0
 waits of less than a microsecond                                  1                   0         1
 days added as 24 hours                                          203                   0        24
+time zones loaded by name                                        41                   0        17
 rows read by hand                                              1203                   0        17
 columns read by hand                                           3445                   0        17
 checks for a private address                                     80                   0        21
@@ -176,6 +178,11 @@ with Task                                                         1             
 with Mage                                                         0                   0         0
 with just                                                         1                   0         1
 with air                                                          3                   0         3
+with a container                                                 39                   1        39
+with an empty container                                           8                   0         8
+with a container from distroless                                  3                   0         3
+with a container from Alpine                                     31                   1        31
+that add certificates or time zones to one                       21                   0        21
 that test with -race                                             29                   1        29
 that set a time limit for tests                                  22                   0        22
 that switch C off                                                37                   1        37

@@ -4,7 +4,7 @@
 
 | Who can end it | How sure we are | Project |
 |---|---|---|
-| A project | [Level 2](../../../lab/README.md#3-testing): we ran it here | None yet |
+| A project | [Level 2](../../../lab/README.md#3-testing): we ran it here | None yet. [Q-40](../../../lab/QUESTIONS.md#the-next-projects) on the board |
 
 ## 1. Who has this problem, and what does it cost them?
 

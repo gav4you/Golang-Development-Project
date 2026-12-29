@@ -53,9 +53,9 @@ var tables = []struct {
 	}},
 	{"Library", []row{
 		{"files with encoding/json", "files"}, {"files with encoding/json/v2", "files"}, {"files with encoding/xml", "files"}, {"files with regexp", "files"}, {"files with reflect", "files"},
-		{"files with text/template", "files"}, {"files with html/template", "files"}, {"files with database/sql", "files"}, {"files with os/exec", "files"}, {"files with plugin", "files"}, {"files with net/http/pprof", "files"}, {"files with container/heap", "files"}, {"files with C", ""},
+		{"files with text/template", "files"}, {"files with html/template", "files"}, {"files with database/sql", "files"}, {"files with os/exec", "files"}, {"files with plugin", "files"}, {"files with net/http/pprof", "files"}, {"files with container/heap", "files"}, {"files with time/tzdata", "files"}, {"files with C", ""},
 		{"patterns", ""}, {"patterns made at run time", "patterns"}, {"struct tags", "1000"}, {"struct tags with a mistake", ""}, {"money in a float", ""},
-		{"time layouts", ""}, {"time layouts that look wrong", ""}, {"waits of less than a microsecond", ""}, {"days added as 24 hours", ""},
+		{"time layouts", ""}, {"time layouts that look wrong", ""}, {"waits of less than a microsecond", ""}, {"days added as 24 hours", ""}, {"time zones loaded by name", ""},
 		{"rows read by hand", ""}, {"columns read by hand", ""}, {"checks for a private address", ""},
 		{"web requests without a time limit", ""}, {"HTTP clients made", ""}, {"HTTP clients made without a time limit", "HTTP clients made"},
 	}},
@@ -65,6 +65,7 @@ var tables = []struct {
 		{"modules", ""}, {"modules through others", ""}, {"all modules", ""}, {"replaced modules", ""},
 		{"folder cmd", ""}, {"folder internal", ""}, {"folder pkg", ""}, {"folder src", ""},
 		{"with TypeScript, Vue or Svelte", ""}, {"with Tailwind", ""}, {"with a linter set up", ""}, {"with a tool to build", ""}, {"with make", ""}, {"with Task", ""}, {"with Mage", ""}, {"with just", ""}, {"with air", ""},
+		{"with a container", ""}, {"with an empty container", ""}, {"with a container from distroless", ""}, {"with a container from Alpine", ""}, {"that add certificates or time zones to one", ""},
 		{"that test with -race", ""}, {"that set a time limit for tests", ""}, {"that switch C off", ""},
 	}},
 }

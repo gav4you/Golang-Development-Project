@@ -1,6 +1,6 @@
 # Program size: one line can add three megabytes
 
-A Go program brings everything that it needs in one file. That makes it easy to install. It also means that the smallest program is more than a megabyte, and that a single line can add half as much again.
+A Go program brings everything that it needs in one file. That makes it easy to install. It also means that the smallest program is more than a megabyte, and that a single page template makes a web server half as large again.
 
 | Who can end it | How sure we are | Project |
 |---|---|---|

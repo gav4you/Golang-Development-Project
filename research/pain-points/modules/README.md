@@ -8,7 +8,7 @@ In Go, version 2 of a library has another address than version 1 and counts as a
 
 ## 1. Who has this problem, and what does it cost them?
 
-Everybody who uses other people's modules. The middle one of the [50 popular projects](../popular-code) names 52 of them.
+Everybody who uses other people's modules. The middle one of the [50 popular projects](../popular-code) names 52 of them. 12% of Go developers name learning how modules and packages work [among their three largest frustrations](https://go.dev/blog/survey2025).
 
 | [What we did](checks/modules_test.go) | What Go does |
 |---|---|
@@ -27,7 +27,7 @@ Everybody who uses other people's modules. The middle one of the [50 popular pro
 - **[pkg.go.dev](https://pkg.go.dev/github.com/golang-jwt/jwt/v4)** says on the page of an old version which main version is the highest. You have to go there and look.
 - **[gomajor](https://github.com/icholy/gomajor)** lists newer main versions and changes the program to use them. We haven't tested it.
 - **[Renovate](https://docs.renovatebot.com/golang/)** proposes updates, and with one setting it also changes the program for a new main version.
-- **The Go command.** A [proposal](https://github.com/golang/go/issues/40323) to tell people about newer main versions had 90 votes, and was declined in May 2024. Go's documentation says that a new main version [is a new module](https://go.dev/doc/modules/major-version). To install a program from a changed copy is [an open request](https://github.com/golang/go/issues/50278).
+- **The Go command.** A [proposal](https://github.com/golang/go/issues/40323) to tell people about newer main versions had 90 votes, and was declined in May 2024. Go's documentation says that a new main version [is a new module](https://go.dev/doc/modules/major-version). To install a program from a changed copy is [an open request](https://github.com/golang/go/issues/50278) with 134 votes.
 
 ## 3. What is the smallest thing that would already help?
 

@@ -1,132 +1,95 @@
 # Go's biggest pain points
 
-23 December 2026, for Go 1.27.5. What it says about go4wind is from 29 December 2026.
+29 December 2026, for Go 1.27.5
 
 The loudest complaints about Go are about the language, and only the Go team can settle those. Among the problems that a separate project can solve, the biggest is building interactive web pages: a team needs a second language, or its visitors download a whole Go program before one button works.
 
-| | Pain point | Who meets it | Is there a good answer today? | Project |
-|---|---|---|---|---|
-| 1 | [Interactive web pages need another language](#1-interactive-web-pages-need-another-language) | 46% build websites, 43% have TypeScript in the same project | No | [Go Web Platform](https://github.com/gav4you/go-web) |
-| 2 | [Tailwind needs Node](#2-tailwind-needs-node) | Teams that style Go pages with Tailwind | Nearly | [go4wind](https://github.com/gav4you/go-tailwind) |
-| 3 | [Pictures and video need C](#3-pictures-and-video-need-c) | Programs that take in people's pictures | In parts | None yet |
-| 4 | [A failed request may have worked](#4-a-failed-request-may-have-worked) | 73% build API services | In parts | None yet |
-| 5 | [JavaScript and Go disagree](#5-javascript-and-go-disagree) | 43% have TypeScript in the same project | In parts | None yet |
-| 6 | [It's hard to tell which packages to trust](#6-its-hard-to-tell-which-packages-to-trust) | 26% name it in their top three frustrations | In parts | None yet |
-| 7 | [Tests are slow, and one can hang them all](#7-tests-are-slow-and-one-can-hang-them-all) | 15% name thorough testing in their top three | In parts | None yet |
-| 8 | [Some languages get wrong plurals](#8-some-languages-get-wrong-plurals) | Programs in Spanish, French, Italian, Portuguese and others | On its way | Not needed |
+Each pain point has a folder of its own with the research. 38 of the 45 also have small programs that anybody can run again:
 
-The order is a judgement. It weighs how many developers meet a problem, what it costs them, whether a good answer exists, and whether a project outside the Go team can give one. The numbers come from two surveys, the Go issue tracker and [small programs that anyone can run again](checks/README.md).
+- [23 that a project can solve](#a-project-can-solve-these)
+- [15 that only the Go team can end](#only-the-go-team-can-end-these), where a project can still help
+- [7 that the Go team is already working on](#the-go-team-is-already-on-it)
 
-## 1. Interactive web pages need another language
+## A project can solve these
 
-Go is good at making pages on the server. To react to a visitor inside the browser, a page needs JavaScript, or a Go program compiled to WebAssembly. That program is one file with Go's runtime in it, and nothing works until all of it has arrived.
+| | Pain point | What hurts | What exists today |
+|---|---|---|---|
+| 1 | [Interactive web pages](interactive-web-pages) | One button is a download of 435 KiB in Go and 0.1 KiB in JavaScript. 46% of Go developers build websites, and no good answer exists | [Go Web](https://github.com/gav4you/go-web), our project for this |
+| 2 | [Tailwind](tailwind) | A Go project installs Node, or a program of 104 MB, to make one stylesheet | [go4wind](https://github.com/gav4you/go-tailwind), our project for this. It has no release yet |
+| 3 | [Pictures and video](pictures-and-video) | Go can't write WebP, reads its colours wrong, and has nothing for AVIF or video | C libraries |
+| 4 | [Failed requests](failed-requests) | After a time-out, nobody knows whether the payment arrived. One package for retries turned one payment into five | An `Idempotency-Key`, if the other server knows it |
+| 5 | [JavaScript and Go](javascript-and-go) | The same rule gives two answers: 👍 has a length of 2 in JavaScript and 4 in Go | JavaScript that runs inside Go |
+| 6 | [Trusting packages](trusting-packages) | 36 of 50 popular projects need a package whose owner has closed it, and Go's site doesn't say so | deps.dev knows most of it, package by package |
+| 7 | [Slow tests](slow-tests) | One test that hangs stops all the others, and the race detector makes them several times slower | One time limit for a whole package |
+| 8 | [Other languages](other-languages) | Plurals are wrong in 26 of 214 locales, Spanish and French among them | A repair in Go is on its way |
+| 9 | [fmt](fmt) | A wrong format isn't an error. It becomes part of the text: `%!d(string=three) items` | `go vet` finds 5 of the 12 mistakes that we tried |
+| 10 | [Interfaces](interfaces) | A type that stops fitting still compiles, and what it could do before is gone without a word | `go vet` finds 1 of the 6 mistakes that we tried |
+| 11 | [Databases](databases) | Nobody checks that the columns of a query and the variables of the program are in the same order | pgx and sqlc, for some databases and queries |
+| 12 | [Regular expressions](regular-expressions) | They take 4 to 94 times as long as in Node, and some patterns are refused. In return, none can take for ever | regexp2, without that promise |
+| 13 | [Numbers and money](numbers-and-money) | 0.10 added ten times isn't 1.00, and a number that gets too large starts again from the other end | Counting in cents, and packages for decimals |
+| 14 | [Dates and time zones](dates-and-time-zones) | 31 January and one month is 3 March, and a day is taken for 24 hours | JavaScript has a good answer. We found none for Go |
+| 15 | [XML and HTML](xml) | Go reads a document and writes it again, and 5 of 6 are different then | Other packages, which we haven't tested |
+| 16 | [Templates](templates) | A misspelled name breaks a page in the middle, after its first half was sent | templ, if all pages are written anew |
+| 17 | [Internal addresses](internal-addresses) | Go's own questions miss 6 of 10 kinds of address that a server must not fetch | Two good packages, for those who know them |
+| 18 | [Diagnosing programs](diagnosing-programs) | The usual tool shows what a program calculates, and not what it waits for | Several tools, each for a part |
+| 19 | [Dependency updates](dependency-updates) | `go get` takes a version that is a minute old, and doesn't say so | Dependabot waits three days |
+| 20 | [Documentation](documentation) | 37 of 100 names have no comment, and by our estimate 290 comments describe the function next door | Nothing that looks for that |
+| 21 | [Desktop and mobile apps](desktop-and-mobile-apps) | The Go team has nothing for windows and buttons | Fyne, Gio and Wails, made by volunteers |
+| 22 | [Machine learning](machine-learning) | Go takes 14 to 34 times as long as Python's NumPy for the arithmetic of a model | C++ libraries, and GoMLX |
+| 23 | [Empty containers](empty-containers) | A Go program is one file. Alone in a container, it can't use HTTPS or time zones | Google's nearly empty container has what's missing |
 
-| Page | Download, compressed |
-|---|---|
-| One button, in JavaScript | 0.1 KiB |
-| One button, in Go | 435 KiB |
-| A Go program that reads JSON | 877 KiB |
-| A Go program that makes a web request with `net/http` | 2,000 KiB |
+**The order is a judgement.** It weighs how many developers meet a problem, what it costs them, whether a good answer exists, and whether a project outside the Go team can give one. Numbers 1 to 8 are from 23 December 2026. Numbers 9 to 23 came six days later and are in order among themselves, so 9 doesn't matter less than 8.
 
-On a simulated phone, the JavaScript button appears after 0.37 seconds and the Go button after 1.09. One mistake can also stop everything: if the code behind one button panics and nothing recovers it, the whole program ends and every other button fails from then on.
+**fmt and interfaces** also came up in Go Web, which can't turn them into JavaScript yet. That's a gap of Go Web and no fault of Go. Both folders keep the two apart.
 
-- **It grew this year.** Go 1.27's new JSON package took the JSON program from 668 to 877 KiB. [Others report it too](https://github.com/golang/go/issues/81067).
-- **Teams use two languages instead.** [JetBrains found](https://blog.jetbrains.com/go/2026/11/10/state-of-golang-2026/) that full-stack work among Go developers grew from 30% to 40% in a year, and TypeScript in the same project from 24% to 43% in two.
-- **Few go all the way in Go.** [5% deploy to WebAssembly](https://go.dev/blog/survey2025) at all. Dagger rebuilt its web interface in Go, a [4.6 MB download](https://dagger.io/blog/replaced-react-with-go/), and says it is "not generally recommending making front-ends in Go".
-- **TinyGo's programs are smaller, but it isn't all of Go.** One that formats text is [a sixth of the size](https://github.com/xgo-dev/llgo/issues/2480). Packages such as `encoding/json` and `regexp` [don't pass Go's tests](https://tinygo.org/docs/reference/lang-support/stdlib/) on it.
-- **Compilers from Go to JavaScript are behind or young.** [GopherJS](https://github.com/gopherjs/gopherjs) follows Go 1.21, and [GoESM](https://pkg.go.dev/github.com/goesm-dev/goesm) calls itself experimental. [GoScript](https://github.com/s4wave/goscript) is another.
-- **Loading a program in parts is just starting.** NSGo [added it](https://github.com/nsgo-dev/nsgo/pull/3732) for Go on 10 December 2026. In Rust, [Leptos](https://book.leptos.dev/deployment/binary_size.html) has had it since 2025. We found no plan for it in Go itself, where an experiment in the coming [Go 1.28](https://tip.golang.org/doc/go1.28) makes programs about 7% smaller.
+## Only the Go team can end these
 
-**First test.** An app with two screens, written only in Go. The first screen downloads less than 50 KiB, the second is fetched when it's opened, and both work with WebAssembly switched off.
-
-## 2. Tailwind needs Node
-
-Tailwind reads a project's files and writes the CSS for the classes it finds. It runs on JavaScript, so a Go project installs Node or downloads [Tailwind's own program](https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.5), which is 104 MB for Linux. A [templ user describes](https://github.com/a-h/templ/issues/982) running Tailwind, templ and a live-reload tool side by side under a task runner.
-
-- **What exists.** [go4wind](https://github.com/gav4you/go-tailwind) is Tailwind 3 and 4 rewritten in Go. It reads the project's own `tailwind.config.js`, finds the classes in templ, `html/template` and Go files, serves the CSS from a Go web app and needs no Node. Its tests compare its CSS with the real Tailwind's byte for byte, and all of them passed here on 29 December 2026.
-- **What's missing.** A first release. Projects that also use Sass still need a second tool.
-
-**First test.** A templ project with a typical Tailwind config builds and reloads with only Go installed, and its CSS equals the real Tailwind's.
-
-## 3. Pictures and video need C
-
-Go reads and writes JPEG, PNG and GIF. Its extra package for WebP gets [the colours](https://github.com/golang/go/issues/40173) of ordinary, lossy pictures wrong: pure white (255, 255, 255) comes back as grey (235, 235, 235). That was reported in 2020 and is still open.
-
-The package can't write WebP. On 9 December 2026 the Go team [declined to add it](https://github.com/golang/go/issues/45121), a request with 251 votes, because it lacks the resources to maintain a good encoder. AVIF, HEIC from phones and video have no package from the Go team at all.
-
-- **What exists.** The C libraries, called through cgo or run as a second program. Several WebP encoders in pure Go, named in the declined request. [AVIF](https://pkg.go.dev/github.com/gen2brain/avif), as C code compiled to WebAssembly that runs inside the Go program. We haven't tested these.
-
-**First test.** 1,000 public WebP and AVIF pictures, read in Go and by the reference libraries, with every pixel compared.
-
-## 4. A failed request may have worked
-
-When a request times out, Go's client gives the same message whether the request never left or the server received it and acted on it. A payment, an e-mail or a post can safely be sent again only in the first case.
-
-In our test both cases say `context deadline exceeded (Client.Timeout exceeded while awaiting headers)`. Only the low-level package [`net/http/httptrace`](https://pkg.go.dev/net/http/httptrace) tells them apart. A widely used retry library makes it worse: by default, [go-retryablehttp](https://pkg.go.dev/github.com/hashicorp/go-retryablehttp) turned one POST into five payments when the connection broke before each answer.
-
-- **It happens.** Until October 2026, one Go SDK [could repeat commands and file changes](https://github.com/opensandbox-group/OpenSandbox/issues/2340).
-- **There is a limit.** Once a request has left, nobody can be sure that it arrived. A Go maintainer called it ["impossible to know precisely"](https://github.com/golang/go/issues/22158). But the client does know when it never connected, and its error doesn't say so.
-- **What exists.** Some services accept an `Idempotency-Key` and ignore repeats. At least [one client library](https://httpclient.go.phpboyscout.uk/explanation/limitations/) repeats a POST only when it provably never arrived.
-
-**First test.** A client that marks every failure as "not sent", "may have arrived" or "answered", against a server that breaks the connection at each stage. No payment is taken twice.
-
-## 5. JavaScript and Go disagree
-
-A rule that applies in the browser and on the server, such as a text limit or a price, is often written in both languages. So is everything in a product that moves from Node to Go. The obvious ways to write a rule give different answers:
-
-| Question | JavaScript | Go |
+| Pain point | What hurts | What a project could still do |
 |---|---|---|
-| Length of 👍 | 2 | 4 |
-| −2.5 rounded | −2 | −3 |
-| 0.125 with two decimals | 0.13 | 0.12 |
-| 30 February 2026 | 2 March | An error |
-| "straße" in capitals | STRASSE | STRAßE |
-| 123456789 from JSON, as text | 123456789 | 1.23456789e+08 |
-| `{"zeta":1,"alpha":2}`, read and written again | Unchanged | Keys sorted |
+| [Idioms](idioms) | What does good Go look like? 33% struggle with that, more than with anything else | Count what popular projects do |
+| [Error handling](error-handling) | 1 line in 10 checks an error. A check that is missing still compiles, and `go vet` finds 2 of 8 such mistakes | Errors that know in which line they began |
+| [Enums and sum types](enums-and-sum-types) | Go can't say "one of these, and nothing else". 36 of 100 switches leave values out without saying so | One tool that checks them all |
+| [nil](nil) | Anything can be empty, and its type doesn't show it. `go vet` finds none of our examples | A checker for the one case that is nearly always wrong |
+| [Generics](generics) | Generic code can't treat one type differently from the others. In popular code, 0.5% of the functions are generic | Show which generic calls are slow |
+| [Mistakes that compile](mistakes-that-compile) | 12 well-known mistakes all compile, and `go vet` finds 2 | A list of which tool finds which |
+| [Read-only values](read-only-values) | A list can't be constant, and any package can replace `io.EOF` | A checker for lists that others can change |
+| [Data races](data-races) | Four goroutines counted to 400,000 together, and half of it got lost without a word | A guide for finding them in real traffic |
+| [Garbage collector](garbage-collector) | With a lot in memory, it took a third of the work, and 1 request in 1,000 was at least 155 times as slow | Say what it costs, and what another setting would cost |
+| [Memory](memory) | A map that was once large keeps its 101 MB, and Go doesn't know the limit of its container | Set that limit, and warn before it's reached |
+| [Program size](program-size) | One page template adds 3.1 MB to a web server | Turn templates into Go code |
+| [Modules](modules) | No Go command says that a library has a version 2. 38 of 50 projects use one that has | List them, with what would have to change |
+| [Wordiness](wordiness) | Go has only the long form for small functions, conditions and errors | Nothing that we know of |
+| [Plugins](plugins) | They work on 14 of 47 systems, and Windows isn't one of them | Compare the four other ways |
+| [Editor](editor) | In large projects, Go's help in the editor is slow and takes much memory | Measure it, so that everybody can compare |
 
-[The check](checks/javascript_test.go) has twelve such cases.
+## The Go team is already on it
 
-- **It takes real work.** Microsoft's Go version of the TypeScript compiler has [a package of its own](https://github.com/microsoft/typescript-go/tree/main/internal/jsnum) for "JS-like number handling". The [text-counter kit](../../archives/kits/Go_JS_Compatibility_v0.1.zip) in this repository reported 43 differences in 633 comparisons, and 15 of them are left.
-- **What exists.** Pieces: [goja](https://github.com/dop251/goja) runs JavaScript inside Go, and [regexp2](https://pkg.go.dev/github.com/dlclark/regexp2) reads patterns that Go's own package refuses. Keeping the order of JSON keys is [an open request](https://github.com/golang/go/issues/27179) with 104 votes.
-
-**First test.** One shared list of inputs for text length, rounding, dates, sorting, web addresses and JSON, with equal answers from Node and Go.
-
-## 6. It's hard to tell which packages to trust
-
-This is the most common frustration that isn't about the language itself. The [Go team's survey](https://go.dev/blog/survey2025) describes two sides of it: so many packages are mediocre that good ones don't stand out, and it's hard to see which ones are widely used. The Go team suggests "quality signals" on pkg.go.dev. We found no sign of them there yet.
-
-It ranks sixth because pkg.go.dev is where developers look. A separate list would first have to earn trust of its own.
-
-**First test.** A score made from public signals, checked against packages that were later abandoned or reported unsafe.
-
-## 7. Tests are slow, and one can hang them all
-
-Go's race detector, which finds unsafe sharing between goroutines, makes tests [2 to 20 times slower](https://go.dev/doc/articles/race_detector). All tests of a package share one time limit, 10 minutes by default, so one test that hangs ends the rest. A limit for each test was [accepted](https://github.com/golang/go/issues/48157), with 151 votes, and isn't built yet.
-
-**First test.** The tests of a project with a real database, with one shared database server instead of one for each test: the same results, and the time saved.
-
-## 8. Some languages get wrong plurals
-
-`golang.org/x/text` picks plural forms with data from September 2017, and is wrong for [26 of 214 locales](https://github.com/golang/go/issues/80753). In Spanish, French, Italian and Portuguese, for example, 1,000,000 has a form of its own that Go doesn't know. A fix is under way in the Go project.
-
-## Only the Go team can settle these
-
-| Complaint | Evidence | Where it stands |
+| Pain point | What hurts | What the Go team does |
 |---|---|---|
-| It's hard to know what good Go looks like | 33%, the most common frustration | Developers ask for more official guidance |
-| Features of other languages are missing, mostly error handling, enums, sum types and nil safety | 28% | The Go team ["will stop pursuing"](https://go.dev/blog/error-syntax) new error syntax for the foreseeable future. [Sum types](https://github.com/golang/go/issues/19412), with 1,048 votes, have been open since 2017 |
-| Plugins don't work on Windows | [470 votes](https://github.com/golang/go/issues/19282) | Open. A Go maintainer: "They barely work anywhere" |
-| The standard library has no HTTP/3 | [382 votes](https://github.com/golang/go/issues/32204) | Open |
-| Calling a C library takes a C compiler | [116 votes](https://github.com/golang/go/issues/81450) | An experiment in Go 1.28 |
+| [JSON](json) | `{"isadmin":true}` fills the field `IsAdmin` | A second version of the package came with Go 1.27 |
+| [Goroutine leaks](goroutine-leaks) | Work that waits for ever, and no test fails | Go 1.27 can list it, and misses one kind |
+| [Collections](collections) | No set, and no map that keeps its order | Accepted in November 2026, and planned for Go 1.29 |
+| [C libraries](c-libraries) | With one of them, every computer that builds the program needs a C compiler | An experiment in Go 1.28 |
+| [The go command](go-command) | `go test` has 65 flags, on three pages | Go 1.28 prints them with `-help` |
+| [HTTP/3](http3) | Go's web server doesn't speak it | It's being written |
+| [Small devices](small-devices) | Go needs an operating system | A proposal that is "in fairly good shape" |
 
-## Smaller traps
+## In each folder
 
-Each has a [check](checks/README.md).
+A page answers the [lab's](../../lab/README.md#1-the-questions) first four questions: who has the problem and what it costs them, what they use today, what would already help, and which result would make us stop. It also says how sure we are, and most say what we expected before the first run. The folder `checks` holds the small programs and their output, so that a folder can move out and become a project of its own.
 
-- **Internal addresses.** A server that fetches an address typed by a user has to refuse its own network. The tests in `net/netip` miss six of the ten kinds of address we tried, such as 100.64.0.0/10. IANA's [IPv4](https://www.iana.org/assignments/iana-ipv4-special-registry/iana-ipv4-special-registry.xhtml) and [IPv6](https://www.iana.org/assignments/iana-ipv6-special-registry/iana-ipv6-special-registry.xhtml) lists mark all ten as not reachable from the internet. Go's documentation says that `IsPrivate` "should not be used for access control".
-- **Templates.** `html/template` finds a misspelled field only when it makes the page, after part of the page has been sent.
-- **Request bodies.** Go's client may still be reading a request's body after `Do` has returned. The documentation says so, and a program that uses the body again too early has a data race.
-- **HTML attributes.** `golang.org/x/net/html` writes a link's attributes in another order than it read them.
+    ./test.sh                   runs the checks of all folders
+    ./test.sh fmt interfaces    runs those of two
+
+A check passes while Go behaves as its page says. If one fails, Go has changed, and the page needs an update. Most need only Go 1.27, and some Node, Python or a C compiler. [Those for the browser](interactive-web-pages/checks/README.md) are run by hand.
+
+**[Popular code](popular-code)** counts how often all this turns up in 50 popular Go projects with 7.9 million lines. Many pages quote it.
+
+## Looked at, without a folder
+
+- **Misspelled struct tags.** 4 mistakes in 110,631 tags, all of them in one project.
+- **WebSockets, compression, logs and command lines.** Packages for them are common: for each, 21 to 26 of the 50 projects use one.
+- **Not looked at yet:** generated code, `context` and debuggers.
 
 ## What rebuilding Postiz in Go ran into
 
@@ -143,23 +106,46 @@ Each has a [check](checks/README.md).
 
 It also met a problem that isn't in the ranking: time zones. Go, the server's system and the browser each have their own copy of the world's time zone rules. Where the copies differ, a post is shown an hour off for part of the year.
 
+This part is from 24 December 2026. Dates and time zones are in the ranking since, as [number 14](dates-and-time-zones).
+
 ## The report of 18 December
 
-[That report](Go_Pain_Points_Research.pdf), also here [as text](Go_Pain_Points_Research.extracted.txt), describes 31 situations and what to test in each. It ranks none of them and says nothing about Tailwind. Its scenarios that go with this page:
+[That report](Go_Pain_Points_Research.pdf), also here [as text](Go_Pain_Points_Research.extracted.txt), describes 31 situations and what to test in each. It ranks none of them. This is where each one is now:
 
-| Here | In the report |
+| In the report | Here |
 |---|---|
-| 1 | 19, 20 and 31 |
-| 3 | 16 and 24 |
-| 4 | 10 |
-| 5 | 4 and 21 |
-| 6 | 13 |
-| 7 | 8 |
+| 1 Project structure | [Idioms](idioms) and [modules](modules) |
+| 2 Error handling | [Error handling](error-handling) |
+| 3 Domain models | [Enums and sum types](enums-and-sum-types) |
+| 4 Nil and missing data | [nil](nil), [interfaces](interfaces) and [JSON](json) |
+| 5 Reusable libraries | [Generics](generics) |
+| 6 Tool use and onboarding | [The go command](go-command) |
+| 7 APIs and background jobs | [Goroutine leaks](goroutine-leaks) |
+| 8 Shared caches and state | [Data races](data-races) |
+| 9 Databases and transactions | [Databases](databases) |
+| 10 Remote calls and messages | [Failed requests](failed-requests) |
+| 11 Containers and serverless, 12 streaming and large files | [Memory](memory) |
+| 13 Package selection | [Trusting packages](trusting-packages) |
+| 14 Monorepos and private code | [Modules](modules) and [editor](editor) |
+| 15 Security and authentication | [Dependency updates](dependency-updates), for known holes. The rest is up to each program |
+| 16 Native libraries | [C libraries](c-libraries) |
+| 17 Plugins and extensions | [Plugins](plugins) |
+| 18 Command lines and distribution | [Empty containers](empty-containers) and [program size](program-size) |
+| 19 Go to JavaScript, 20 WebAssembly, 31 static hosting | [Interactive web pages](interactive-web-pages) |
+| 21 npm to Go | [JavaScript and Go](javascript-and-go) |
+| 24 8K video and editing | [Pictures and video](pictures-and-video) |
+| 25 AI, 26 scientific computing | [Machine learning](machine-learning) |
+| 27 Desktop, 28 Android and iOS | [Desktop and mobile apps](desktop-and-mobile-apps) |
+| 29 Small devices | [Small devices](small-devices) |
+| 30 Audio, robotics and trading | [Garbage collector](garbage-collector) |
+
+Numbers 22 and 23, a browser engine and 3D, are about browsers and graphics cards. They aren't shortcomings of Go.
 
 ## How sure this is
 
-- The percentages are from the [Go team's 2025 survey](https://go.dev/blog/survey2025) (5,379 people) and, for TypeScript and full-stack work, [JetBrains' 2026 survey](https://blog.jetbrains.com/go/2026/11/10/state-of-golang-2026/) (about 1,500 Go developers). Both reached people who already use Go, so they miss anyone a problem kept away.
-- Votes are thumbs-up on the Go issue tracker on 23 December 2026.
+- The percentages, here and in the folders, are from the [Go team's 2025 survey](https://go.dev/blog/survey2025) (5,379 people) and, for TypeScript and full-stack work, [JetBrains' 2026 survey](https://blog.jetbrains.com/go/2026/11/10/state-of-golang-2026/) (about 1,500 Go developers). Both reached people who already use Go, so they miss anyone a problem kept away.
+- Votes are thumbs-up on the Go issue tracker, on 23 or 29 December 2026.
 - The measurements are from one Linux computer and a simulated phone.
-- We tested go4wind and go-retryablehttp for this page. The other tools it names we only read about.
-- The tests under "First test" are proposals. None had been run on 23 December 2026. Those for 3, 4, 5 and 7 are on the [lab's board](../../lab/QUESTIONS.md#the-next-projects).
+- Where a page says what we expected, that was written down before the first run. For [popular code](popular-code) and for 6, 18, 19, 22, 23, the garbage collector, modules and the go command, the history of this repository shows it. For the others, [our notes](predictions-2026-12-29.txt) were added afterwards, so there you have only our word.
+- Most of the tools that the pages name we only read about. Each page says which ones we tested.
+- The tests under "First test" are proposals. Those for 3, 4, 5, 7, 9 and 10 are on the [lab's board](../../lab/QUESTIONS.md#the-next-projects).

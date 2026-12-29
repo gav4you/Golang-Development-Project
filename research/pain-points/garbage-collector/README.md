@@ -8,7 +8,7 @@ Go looks for memory that nobody needs any more while the program runs. The progr
 
 ## 1. Who has this problem, and what does it cost them?
 
-Programs that keep a lot in memory, such as caches, databases and chats.
+Programs that keep a lot in memory, such as caches, databases and chats. 6% of Go developers name long answer times [among their three largest frustrations](https://go.dev/blog/survey2025), and 14% the use of memory and processors.
 
 - **Discord** moved a service [from Go to Rust](https://discord.com/blog/why-discord-is-switching-from-go-to-rust) in 2020. Go was slow "roughly every 2 minutes", while it went through "tens of millions" of entries. That was Go 1.9.2, and the collector is better since.
 - **Uber** says that a better setting [saved around 70,000 processor cores](https://www.uber.com/blog/how-we-saved-70k-cores-across-30-mission-critical-services/) in 30 services. That was in 2021.

@@ -15,8 +15,9 @@ Every program that keeps its data in an SQL database. 17 of the [50 popular proj
 | First and last name are swapped | Everybody has the wrong name. No error |
 | The connection breaks after the first of two people | The list has one person. No error |
 | Somebody has no city | An error, at the first such person |
+| The program may use one connection. A transaction holds it and calls a function that asks for another | It waits until its time is up. The error is `context deadline exceeded`, and nobody says why |
 
-`go vet` finds none of the three. The one that comes with Go 1.28 [will find the second](https://tip.golang.org/doc/go1.28), and [gopls does already](https://go.dev/gopls/release/v0.23.0).
+`go vet` finds none of the four. The one that comes with Go 1.28 [will find the second](https://tip.golang.org/doc/go1.28), and [gopls does already](https://go.dev/gopls/release/v0.23.0).
 
 Requests to let `database/sql` [fill a struct by itself](https://github.com/golang/go/issues/61637) have 141 votes. A Go maintainer sees little appetite for that.
 
@@ -48,7 +49,7 @@ Written down before the first run:
 |---|---|---|
 | Swapped columns and a broken connection | No error, and `go vet` is silent | The same |
 | Columns that are read by hand from one row | 5 | 3 |
-| A program may have one connection, holds a transaction and asks for something outside of it | It waits until its time is up, and the error doesn't say why | |
+| A program may have one connection, holds a transaction and asks for something outside of it | It waits until its time is up, and the error doesn't say why | The same |
 
 ## How sure this is
 

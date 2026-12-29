@@ -8,6 +8,7 @@ import (
 	"io"
 	"os/exec"
 	"testing"
+	"time"
 )
 
 // A database with one table of two people. The connection breaks after the
@@ -101,5 +102,45 @@ func TestReading(t *testing.T) {
 
 	if out, err := exec.Command("go", "vet", ".").CombinedOutput(); err != nil {
 		t.Errorf("go vet finds something now: %s", out)
+	}
+}
+
+// A database that knows transactions, and nothing else.
+type simple struct{}
+
+func (simple) Connect(context.Context) (driver.Conn, error) { return simpleConn{}, nil }
+func (simple) Driver() driver.Driver                        { return nil }
+
+type simpleConn struct{ conn }
+
+func (simpleConn) Begin() (driver.Tx, error) { return simpleConn{}, nil }
+func (simpleConn) Commit() error             { return nil }
+func (simpleConn) Rollback() error           { return nil }
+
+// A transaction holds the only connection that the program may have, and a
+// function that it calls asks for another one.
+func TestTransactionWaitsForItself(t *testing.T) {
+	for _, connections := range []int{1, 2} {
+		db := sql.OpenDB(simple{})
+		defer db.Close()
+		db.SetMaxOpenConns(connections)
+		ctx, cancel := context.WithTimeout(t.Context(), time.Second)
+		defer cancel()
+
+		tx, err := db.BeginTx(ctx, nil)
+		if err != nil {
+			t.Fatal(err)
+		}
+		start := time.Now()
+		rows, err := db.QueryContext(ctx, "SELECT first, last, city FROM people") // db in place of tx
+		if err == nil {
+			rows.Close()
+		}
+		took := time.Since(start).Round(100 * time.Millisecond)
+		tx.Rollback()
+		t.Logf("%d connections: %v after %v", connections, err, took)
+		if waits := errors.Is(err, context.DeadlineExceeded); waits != (connections == 1) {
+			t.Error("it's different now")
+		}
 	}
 }
