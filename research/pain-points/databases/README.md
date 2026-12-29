@@ -48,6 +48,7 @@ Written down before the first run:
 |---|---|---|
 | Swapped columns and a broken connection | No error, and `go vet` is silent | The same |
 | Columns that are read by hand from one row | 5 | 3 |
+| A program may have one connection, holds a transaction and asks for something outside of it | It waits until its time is up, and the error doesn't say why | |
 
 ## How sure this is
 
