@@ -7,6 +7,7 @@ import (
 	"net/url"
 	"os"
 	"strings"
+	"sync"
 	"testing"
 	"time"
 )
@@ -17,7 +18,19 @@ var tasks = []string{
 	"cron", "cache", "rate limit", "websocket", "mysql", "sqlite", "redis", "s3", "logging", "cli",
 }
 
-const site = "https://pkg.go.dev/v1/"
+const (
+	site  = "https://pkg.go.dev/v1/"
+	years = 365 * 24 * time.Hour
+)
+
+type result struct {
+	PackagePath, ModulePath string
+	ImportedByCounts        struct{ Packages int }
+
+	// Of its module. Empty if the site had no answer.
+	CommitTime time.Time
+	Deprecated bool
+}
 
 // What somebody sees who searches for each of them on pkg.go.dev: how many
 // other packages use the first ten results, and how old they are.
@@ -28,66 +41,90 @@ func TestSearch(t *testing.T) {
 	if os.Getenv("ASK_PKG_GO_DEV") == "" {
 		t.Skip("it asks pkg.go.dev, with ASK_PKG_GO_DEV=1")
 	}
-	var all, rare, old, givenUp, mostUsedFirst int
-	for _, task := range tasks {
-		var found struct {
-			Total int
-			Items []struct {
-				PackagePath, ModulePath, Version string
-				ImportedByCounts                 struct{ Packages int }
+	found := make([]struct {
+		Total int
+		Items []result
+	}, len(tasks))
+	var wait sync.WaitGroup
+	atOnce := make(chan bool, 4)
+	for i, task := range tasks {
+		wait.Go(func() {
+			atOnce <- true
+			defer func() { <-atOnce }()
+			if err := ask("search?limit=10&q="+url.QueryEscape(task), &found[i]); err != nil {
+				t.Error(err)
 			}
+			for j := range found[i].Items {
+				if err := ask("module/"+found[i].Items[j].ModulePath, &found[i].Items[j]); err != nil {
+					t.Log(err)
+				}
+			}
+		})
+	}
+	wait.Wait()
+
+	var all, rare, old, givenUp, unknown, mostUsedFirst int
+	for i, task := range tasks {
+		if len(found[i].Items) == 0 {
+			t.Errorf("%s: no results", task)
+			continue
 		}
-		ask(t, "search?limit=10&q="+url.QueryEscape(task), &found)
-		if len(found.Items) == 0 {
-			t.Fatalf("no answer for %q", task)
-		}
-		var line []string
+		var lines []string
 		most := 0
-		for i, p := range found.Items {
-			var m struct {
-				CommitTime time.Time
-				Deprecated bool
-			}
-			ask(t, "module/"+p.ModulePath, &m)
+		for j, p := range found[i].Items {
+			n := p.ImportedByCounts.Packages
+			line := fmt.Sprintf("%7d %s", n, p.PackagePath)
 			all++
-			mark := ""
-			if p.ImportedByCounts.Packages < 10 {
+			if n < 10 {
 				rare++
 			}
-			if time.Since(m.CommitTime) > 2*365*24*time.Hour {
+			switch age := time.Since(p.CommitTime); {
+			case p.CommitTime.IsZero():
+				unknown++
+				line += ", age unknown"
+			case age > 2*years:
 				old++
-				mark = " old"
+				line += fmt.Sprintf(", %d years old", age/years)
 			}
-			if m.Deprecated {
+			if p.Deprecated {
 				givenUp++
-				mark = " given up"
+				line += ", given up"
 			}
-			if p.ImportedByCounts.Packages > found.Items[most].ImportedByCounts.Packages {
-				most = i
+			if n > found[i].Items[most].ImportedByCounts.Packages {
+				most = j
 			}
-			line = append(line, fmt.Sprintf("%s (%d%s)", p.PackagePath, p.ImportedByCounts.Packages, mark))
+			lines = append(lines, line)
 		}
 		if most == 0 {
 			mostUsedFirst++
 		}
-		t.Logf("%s, %d results:\n%s", task, found.Total, strings.Join(line, "\n"))
+		t.Logf("%s, %d results\n%s", task, found[i].Total, strings.Join(lines, "\n"))
 	}
-	t.Logf("of %d results, fewer than ten packages use %d, %d had no new version for two years, and %d are marked as given up", all, rare, old, givenUp)
+	t.Logf("of the first %d results, %d are used by fewer than ten packages, %d had no new version for two years, and %d are marked as given up; the age of %d is unknown", all, rare, old, givenUp, unknown)
 	t.Logf("in %d of %d searches, the first result is also the most used of the ten", mostUsedFirst, len(tasks))
 }
 
-func ask(t *testing.T, what string, answer any) {
-	t.Helper()
-	time.Sleep(100 * time.Millisecond)
-	resp, err := http.Get(site + what)
+// The site sometimes answers with an error, or that it has too much to do. Then
+// it's asked again, a little later each time.
+func ask(what string, answer any) (err error) {
+	for wait := range 5 {
+		time.Sleep(time.Duration(wait*wait) * 2 * time.Second)
+		if err = askOnce(what, answer); err == nil {
+			return nil
+		}
+	}
+	return err
+}
+
+func askOnce(what string, answer any) error {
+	client := http.Client{Timeout: 20 * time.Second}
+	resp, err := client.Get(site + what)
 	if err != nil {
-		t.Fatal(err)
+		return err
 	}
 	defer resp.Body.Close()
 	if resp.StatusCode != http.StatusOK {
-		t.Fatalf("%s: %s", what, resp.Status)
+		return fmt.Errorf("%s: %s", what, resp.Status)
 	}
-	if err := json.UnmarshalRead(resp.Body, answer, json.MatchCaseInsensitiveNames(true)); err != nil {
-		t.Fatalf("%s: %v", what, err)
-	}
+	return json.UnmarshalRead(resp.Body, answer, json.MatchCaseInsensitiveNames(true))
 }
