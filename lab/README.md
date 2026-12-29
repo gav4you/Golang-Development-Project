@@ -153,7 +153,7 @@ addresses.
 
 An idea goes this way: a question on the board, a folder with a prediction, a pull request, the
 checks, a review, and then the weekly runs. Nothing merges by itself. The owner of the repository
-does that.
+does that, or whoever the owner allows to. The board says so then.
 
 ## 6. The order of operations
 
