@@ -1,0 +1,16 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestMistakes
+    templates_test.go:25: no mistake: status 200, sent "<h1>Hello</h1><p>Ana</p>", then <nil>
+    templates_test.go:25: a misspelled name: status 200, sent "<h1>Hello</h1><p>", then template: page:1:24: executing "page" at <.Autor>: can't evaluate field Autor in type checks.article
+    templates_test.go:25: a text where a list was meant: status 200, sent "<h1>Hello</h1>", then template: page:1:27: executing "page" at <.Author>: range can't iterate over Ana
+    templates_test.go:25: a function with too many values: status 200, sent "<h1>Hello</h1>", then template: page:1:21: executing "page" at <len>: wrong number of args for len: want 1 got 2
+--- PASS: TestMistakes (0.15s)
+=== RUN   TestSafe
+    templates_test.go:42: <a href="#ZgotmplZ" onclick="say(&#34;\u003cscript\u003ex\u003c/script\u003e&#34;)">&lt;script&gt;x&lt;/script&gt;</a>
+--- PASS: TestSafe (0.00s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/templates/checks	0.157s

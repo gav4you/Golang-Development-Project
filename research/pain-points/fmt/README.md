@@ -24,9 +24,9 @@ Nearly every Go program. In [50 popular projects](../popular-code), 44 of 100 fi
 
 **A program that waits for ever.** Printing a value calls its `String` method. If that needs a lock which the caller holds, both wait. In the same way, printing a value reads what other goroutines may be changing: [etcd had such a data race](https://github.com/etcd-io/etcd/pull/7816).
 
-**Time.** `fmt.Sprintf("%d items", n)` takes 108 to 127 ns and 3 allocations, the same with `strconv` 44 to 48 ns and 2.
+**Time.** `fmt.Sprintf("%d items", n)` takes 109 to 118 ns and 3 allocations, the same with `strconv` 48 to 50 ns and 2.
 
-**Size.** 204 KiB in a small program for Linux, which is 16% more. A web server doesn't get any larger, because `net/http` needs `fmt` itself, like 87 of the 180 packages in the standard library. In a browser `fmt` is 114 of 528 KiB, compressed.
+**Size.** 204 KiB in a small program for Linux, which is 16% more. A web server doesn't get any larger, because `net/http` needs `fmt` itself, like 87 of the 180 packages in the standard library. In a browser `fmt` is 115 of 528 KiB, compressed.
 
 **No values inside the text.** Go has nothing like `` `${n} items` ``. A request with 438 votes was [declined](https://github.com/golang/go/issues/34174), and so was [a simpler one](https://github.com/golang/go/issues/57616): it "doesn't pull its weight in the language, compared to what is already available in the standard library".
 
@@ -69,9 +69,9 @@ Written down before the first run:
 | Mistakes that `go vet` finds | 5 of 8 | 5 of 12 |
 | What `fmt` adds to a small program | 50% | 16% |
 | Packages of the standard library that need it | More than half | 87 of 180, just under half |
-| `Sprintf` against `strconv` | 4 times as slow | 2.4 times |
+| `Sprintf` against `strconv` | 4 times as slow | 2.3 times |
 
 ## How sure this is
 
-- [The checks](checks) ran on one Linux computer with Go 1.27.5. [Their output](checks/results-2026-12-29.txt) is from 29 December 2026, and the size in the browser [from 23 December](../checks/results-2026-12-23.txt).
+- [The checks](checks) ran on one Linux computer with Go 1.27.5. [Their output](checks/results-2026-12-29.txt) is kept with them. The size in the browser is from [the folder about web pages](../interactive-web-pages/checks/results-2026-12-29.txt).
 - We made the twelve mistakes up. How often each of them happens in real code isn't known, and is the next thing to find out.

@@ -24,15 +24,15 @@ The first two matter for security: a program that checks a request with one pack
 
 **No line numbers.** Both name the field that is wrong. Neither says in which line of the file it stands.
 
-**Speed.** On our computer, the old package reads 109 to 117 MB in a second and the new one 143 to 147.
+**Speed.** On our computer, the old package reads 105 to 107 MB in a second and the new one 113 to 133.
 
-**Size.** In a browser, the new package makes a program larger: from 668 to 877 KiB for one that reads JSON. Since Go 1.27, the old package is built on the new one, so that everybody has this.
+**Size.** In a browser, the new package makes a program larger: from 668 to 879 KiB for one that reads JSON. Since Go 1.27, the old package is built on the new one, so that everybody has this.
 
 ## 2. What do they use today, and how good is that?
 
 - **`encoding/json/v2`** is the answer to the first two, and it's there now.
 - **Options.** Both packages can refuse names that they don't know, if the program asks for it.
-- **Other packages.** 15 of the 50 projects use one, mostly to read a single value without a struct.
+- **Other packages.** 15 of the 50 projects use one. The most common, in 6 of them, is gjson, which reads a single value without a struct.
 - **JSON Schema** checks what arrives against a description. It's a second description of what the Go struct says already.
 
 ## 3. What is the smallest thing that would already help?
@@ -51,4 +51,4 @@ Written down before the first run: the old package accepts a wrong case and doub
 
 ## How sure this is
 
-- [The checks](checks) ran on one Linux computer with Go 1.27.5: [their output](checks/results-2026-12-29.txt). The sizes are [from 23 December](../checks/results-2026-12-23.txt).
+- [The checks](checks) ran on one Linux computer with Go 1.27.5: [their output](checks/results-2026-12-29.txt). The sizes are from [the folder about web pages](../interactive-web-pages/checks/results-2026-12-29.txt).

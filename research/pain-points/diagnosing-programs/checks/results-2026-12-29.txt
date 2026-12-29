@@ -1,0 +1,14 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestWaiting
+    waiting_test.go:68: 20 requests took 2.0 s
+    waiting_test.go:69: without a setting, the profile for waiting has 0 entries, the one for locks 0
+    waiting_test.go:55: the CPU profile                               names the waiting: false names the calculating: true
+    waiting_test.go:55: the profile for waiting, when it's switched on names the waiting: true  names the calculating: false
+    waiting_test.go:55: the flight recorder, read without a browser   names the waiting: true  names the calculating: false
+--- PASS: TestWaiting (3.00s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/diagnosing-programs/checks	3.003s

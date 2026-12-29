@@ -1,0 +1,12 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestWebPColours
+    pictures_test.go:33: white was saved as [255 255 255], Go reads [235 235 235]
+    pictures_test.go:33: red   was saved as [200 30 60], Go reads [190 40 67]
+    pictures_test.go:33: dark  was saved as [16 16 16], Go reads [30 30 30]
+--- PASS: TestWebPColours (0.00s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/pictures-and-video/checks	0.003s

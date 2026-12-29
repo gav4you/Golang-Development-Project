@@ -1,6 +1,6 @@
 # Goroutine leaks: work that waits for ever
 
-A goroutine that waits for something that never comes stays until the program ends, with everything that it holds. No test fails because of it. Go 1.27 can find such goroutines, and misses one of the most common kinds.
+A goroutine that waits for something that never comes stays until the program ends, with everything that it holds. No test fails because of it. Go 1.27 can find such goroutines, and misses a kind that looks just like those that it finds.
 
 | Who can end it | How sure we are | Project |
 |---|---|---|

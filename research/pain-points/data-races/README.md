@@ -10,7 +10,7 @@ Two goroutines that use the same variable without a lock are a data race. The pr
 
 Every program with goroutines, and all of the [50 popular projects](../popular-code) start some: 6,112 places.
 
-- **A lost count.** In [our test](checks), four goroutines add to one number 400,000 times. 225,918 arrived.
+- **A lost count.** In [our test](checks), four goroutines add to one number 400,000 times. 201,983 arrived.
 - **A program that ends.** Two goroutines that write to one map stop the whole program: `fatal error: concurrent map writes`. `recover` doesn't help against it.
 - **A race nobody meets.** The detector finds the first case at once. It says nothing about the same mistake in a part of the program that didn't run.
 

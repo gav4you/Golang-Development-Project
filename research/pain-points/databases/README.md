@@ -8,7 +8,7 @@ Go's `database/sql` hands over one row at a time, and the program says which col
 
 ## 1. Who has this problem, and what does it cost them?
 
-73% of Go developers build API services, and most of these have a database. 17 of the [50 popular projects](../popular-code) read rows by hand, in 1,203 places with 3,445 columns.
+Every program that keeps its data in an SQL database. 17 of the [50 popular projects](../popular-code) read rows by hand, in 1,203 places with 3,445 columns.
 
 | [Our test](checks/databases_test.go) | What happens |
 |---|---|

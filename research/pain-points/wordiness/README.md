@@ -1,6 +1,6 @@
 # Wordiness: Go has the long form only
 
-Go has one way to write most things, and it's the long one. That's meant to keep code easy to read, and most people like Go for it. It also means that a function of three letters needs its types spelled out, and that "one of two values" takes four lines.
+Go has one way to write most things, and it's the long one. That's meant to keep code easy to read, and many people like Go for it. It also means that a function of three letters needs its types spelled out, and that "one of two values" takes four lines.
 
 | Who can end it | How sure we are | Project |
 |---|---|---|

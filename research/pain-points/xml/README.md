@@ -17,11 +17,12 @@ A program that opens a document, changes one thing and saves it should leave the
 | `<s:Body xmlns:s="urn:x">` | `<Body xmlns="urn:x" xmlns:_xmlns="xmlns" _xmlns:s="urn:x">` |
 | `<a xmlns:l="urn:l" l:href="b">` | `<a xmlns:_xmlns="xmlns" _xmlns:l="urn:l" xmlns:_="urn:l" _:href="b">` |
 | `<![CDATA[1 < 2]]>` | `1 &lt; 2` |
+| `<p class='x'>` | `<p class="x">` |
 
-- **It was a security problem.** Signed documents could be changed without breaking the signature: [CVE-2020-29509](https://nvd.nist.gov/vuln/detail/CVE-2020-29509) and two others. The Go team decided not to repair it, because programs rely on how it is.
+- **It was a security problem.** Signed documents could be changed without breaking the signature: [CVE-2020-29509](https://nvd.nist.gov/vuln/detail/CVE-2020-29509) and two others. A [safe mode](https://github.com/golang/go/issues/43168) for Go's own package was proposed and declined in 2022.
 - **Requests** for [short empty elements](https://github.com/golang/go/issues/21399) (54 votes) and for [right prefixes](https://github.com/golang/go/issues/13400) (42) are open. On the second: "Unfortunately we don't have a plan for how to do that without breaking existing working programs."
 - **Old documents** that aren't in UTF-8 are refused, unless the program brings a function for that.
-- **Speed.** 8 MB with 100,000 books take 265 to 280 ms into Go's structs. Python builds a whole tree from it in 121 to 131 ms.
+- **Speed.** 8 MB with 100,000 books take 254 to 271 ms into Go's structs. Python builds a whole tree from it in 104 to 128 ms.
 - **HTML.** Go's `golang.org/x/net/html` reads as browsers do. It writes the attributes of links in another order: `href` moves behind `class`.
 
 ## 2. What do they use today, and how good is that?
@@ -36,7 +37,7 @@ We haven't tested these. 2 of the 50 projects use another package for XML.
 
 A reader and a writer that give back the same bytes, if nothing was changed. Everything else can be built on top of that.
 
-**First test.** The W3C has [a test suite for XML](https://www.w3.org/XML/Test/) with about 2,000 documents. Each one is read and written again, and has to come out the same, byte for byte. Those that are broken on purpose have to be refused.
+**First test.** The W3C has [a test suite for XML](https://www.w3.org/XML/Test/) with over 2,000 files. Each one is read and written again, and has to come out the same, byte for byte. Those that are broken on purpose have to be refused.
 
 ## 4. Which result would make us stop?
 
@@ -49,7 +50,7 @@ Written down before the first run:
 | | We expected | It was |
 |---|---|---|
 | Prefixes | Lost | Lost, and names that nobody wrote |
-| Speed against Python | 5 times as slow | 2 times |
+| Speed against Python | 5 times as slow | 2 to 3 times |
 
 ## How sure this is
 

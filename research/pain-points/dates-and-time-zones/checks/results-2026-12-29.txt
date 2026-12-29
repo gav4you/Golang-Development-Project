@@ -1,0 +1,37 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestCalendar
+    dates_test.go:46: 15 January plus a month                2026-02-15, the same
+    dates_test.go:46: 31 January plus a month                2026-03-03, people mean 2026-02-28
+    dates_test.go:46: 29 February plus a year                2029-03-01, people mean 2029-02-28
+    dates_test.go:46: tomorrow at noon, as 24 hours          2026-03-29 13:00, people mean 2026-03-29 12:00
+    dates_test.go:46: tomorrow at noon, with AddDate         2026-03-29 12:00, the same
+    dates_test.go:46: half past two in a night without it    2026-03-29 03:30, people mean an error
+    dates_test.go:46: 30 February                            2026-03-02, people mean an error
+    dates_test.go:46: a birthday, seen in New York           2000-05-16, people mean 2000-05-17
+    dates_test.go:46: a date written with YYYY-MM-DD         YYYY-MM-DD, people mean 2026-12-29
+--- PASS: TestCalendar (0.00s)
+=== RUN   TestReading
+    dates_test.go:63: duration 1 day  0s time: unknown unit " day" in duration "1 day"
+    dates_test.go:63: duration 36h    36h0m0s <nil>
+    dates_test.go:63: duration 1d     0s time: unknown unit "d" in duration "1d"
+    dates_test.go:63: duration P1D    0s time: invalid duration "P1D"
+    dates_test.go:63: duration PT36H  0s time: invalid duration "PT36H"
+    dates_test.go:73: in JSON "2026-12-29 10:00:00"    parsing time "2026-12-29 10:00:00" as "2006-01-02T15:04:05Z07:00": cannot parse " 10:00:00" as "T"
+    dates_test.go:73: in JSON "2026-12-29T10:00:00Z"   <nil>
+    dates_test.go:73: in JSON "2026-12-29"             parsing time "2026-12-29" as "2006-01-02T15:04:05Z07:00": cannot parse "" as "T"
+    dates_test.go:73: in JSON "2026-12-29T10:00"       parsing time "2026-12-29T10:00" as "2006-01-02T15:04:05Z07:00": cannot parse "" as ":"
+--- PASS: TestReading (0.00s)
+=== RUN   TestCopiesOfTheZones
+    dates_test.go:116: America/Havana                133 days, first on 2026-11-01
+    dates_test.go:119: 1 of 418 zones differ between Go's copy and that of Node v22.24.0 (2026e)
+--- PASS: TestCopiesOfTheZones (3.44s)
+=== RUN   TestWithoutZones
+    dates_test.go:129: the zone: unknown time zone Europe/Berlin
+        with UTC: 10:00 and in Berlin it's 12:00
+--- PASS: TestWithoutZones (0.07s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/dates-and-time-zones/checks	3.509s

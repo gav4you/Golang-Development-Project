@@ -1,0 +1,16 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestHeap
+    collections_test.go:34: a text in a queue of numbers: interface conversion: interface {} is string, not int
+--- PASS: TestHeap (0.11s)
+=== RUN   TestOrder
+    collections_test.go:56: 4 orders in 50 rounds
+--- PASS: TestOrder (0.00s)
+=== RUN   TestSet
+    collections_test.go:72: [ana] from map[ana:{} bob:{}]
+--- PASS: TestSet (0.00s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/collections/checks	0.110s

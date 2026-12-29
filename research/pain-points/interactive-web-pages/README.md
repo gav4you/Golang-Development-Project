@@ -14,12 +14,12 @@ Go is good at making pages on the server. To react to a visitor inside the brows
 |---|---|
 | One button, in JavaScript | 0.1 KiB |
 | One button, in Go | 435 KiB |
-| A Go program that reads JSON | 877 KiB |
-| A Go program that makes a web request with `net/http` | 2,000 KiB |
+| A Go program that reads JSON | 879 KiB |
+| A Go program that makes a web request with `net/http` | 1,998 KiB |
 
-- **Time.** On a simulated phone, the JavaScript button appears after 0.37 seconds and the Go button after 1.09.
+- **Time.** On a simulated phone, the JavaScript button appears after 0.38 seconds and the Go button after 1.10.
 - **One mistake stops everything.** If the code behind one button panics and nothing recovers it, the whole program ends, and every other button fails from then on.
-- **It grew this year.** Go 1.27's new JSON package took the JSON program from 668 to 877 KiB. [Others report it too](https://github.com/golang/go/issues/81067).
+- **It grew this year.** Go 1.27's new JSON package took the JSON program from 668 to 879 KiB. Without that package, it's 645. [Others report it too](https://github.com/golang/go/issues/81067).
 
 ## 2. What do they use today, and how good is that?
 
@@ -45,5 +45,5 @@ We didn't write down a prediction for the sizes. For the 50 projects we expected
 
 ## How sure this is
 
-- [The checks](checks) ran on one Linux computer and a simulated phone, with Go 1.27.5: [their output](../checks/results-2026-12-23.txt), from 23 December 2026.
+- [The checks](checks) ran on one Linux computer and a simulated phone, with Go 1.27.5 and 1.26.5: [their output](checks/results-2026-12-29.txt). [An earlier run](../checks/results-2026-12-23.txt), on 23 December 2026, gave nearly the same.
 - The surveys reached people who already use Go. They miss everybody who chose another language because of this problem.

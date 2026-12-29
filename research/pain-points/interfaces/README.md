@@ -28,7 +28,7 @@ A value taken out of an interface can also be another one than expected. 30 of 1
 - **A method that returns something more precise** than the interface asks for.
 - **A method with a type parameter.** Types may have them since Go 1.27, interfaces may not: ["we don't know how to implement"](https://github.com/golang/go/issues/77273) calls of them efficiently, says the Go team.
 
-**Speed isn't the problem.** A call takes 1.5 ns through an interface and 1.25 ns directly. Putting a number into an `any` takes 12 to 14 ns and an allocation.
+**Speed isn't the problem.** A call takes 1.4 ns through an interface and 1.3 ns directly. Putting a number into an `any` takes 13 ns and an allocation.
 
 ## 2. What do they use today, and how good is that?
 
@@ -65,6 +65,7 @@ Written down before the first run:
 | Pointer variables handed out as an error | 30 places in 15 projects | 711 in 36 |
 | Wrappers that can't send at once | Half of 80 | 24 of 64 |
 | Putting a number into an `any` | One allocation | One allocation |
+| A call through an interface, against a direct one | 1.5 to 2 ns against 0.3 | 1.4 ns against 1.3 |
 
 ## How sure this is
 

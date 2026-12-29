@@ -17,7 +17,7 @@ Go's `html/template` puts values into a page and makes sure that no visitor can 
 | A text where a list was meant | The same |
 | A function with too many values | The same |
 
-The program starts without a complaint in all four cases, and `go vet` is silent. The status 200 says that everything is fine, so nobody who watches the server sees it either.
+With all three mistakes, the program starts without a complaint, and `go vet` is silent. The status 200 says that everything is fine, so counting failed answers doesn't show it either.
 
 A server with templates is also [3.1 MB larger](../program-size).
 
@@ -40,7 +40,7 @@ A checker for the templates that exist: it finds the call that makes a page, tak
 
 ## What we expected
 
-Written down before the first run: `go vet` finds none of the three, and the error comes after a part of the page has gone out. That's how it was.
+Written down before the first run: `go vet` finds none of the three, and the error comes after a part of the page has gone out. That's how it was. We also expected that a value of a wrong type is printed. The text in place of a list wasn't, and ended the page.
 
 ## How sure this is
 

@@ -12,9 +12,9 @@ Go frees memory by itself. What it keeps, and for how long, is easy to get wrong
 
 | What we did | Memory |
 |---|---|
-| A map with a million entries | 100 MB |
-| The same map, all entries deleted | 100 MB |
-| The same after `clear` | 100 MB |
+| A map with a million entries | 101 MB |
+| The same map, all entries deleted | 101 MB |
+| The same after `clear` | 101 MB |
 | A new map | 0 MB |
 | One byte of each of 100 files | 101 MB |
 | A copy of each of these bytes | 0 MB |

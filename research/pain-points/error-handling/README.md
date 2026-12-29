@@ -15,7 +15,7 @@ Go hands errors back as ordinary values, and the program checks each one itself.
 | Lines that check an error | 787,499 of 7.9 million, or 9.9% |
 | Checks that hand the error on without a word added | 45% |
 | Functions that can return an error | 30% |
-| Errors that nobody looks at | 45,630, or 6 in 1,000 lines. Two thirds don't matter much: printing, or writing to memory, which never fails |
+| Errors that nobody looks at | 45,630, or 6 in 1,000 lines. 62% don't matter much: printing, or writing to memory, which never fails |
 | The rest of them, without `Close` | 9,590, in 49 projects |
 
 What goes wrong without a message: an error that nobody looks at, one that the next error overwrites, one that disappears because an inner block has its own `err`, `==` where `!=` was meant, a program that reports the error and goes on, and an error made from none. `go vet` finds an error that is made and dropped, and a wrong target for `errors.As`.

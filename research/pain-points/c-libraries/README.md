@@ -17,7 +17,7 @@ Programs with pictures, video, databases or machine learning. 12 of the [50 popu
 | For Windows, from Linux | `build constraints exclude all Go files`, and not a word about C |
 | For a small container, with C switched off | The same |
 | A pointer that C mustn't have | The program stops while it runs. `go vet` is silent |
-| One call | 31 ns, against 2 ns in Go |
+| One call | 30 ns, against 2 ns in Go |
 
 A build [without a C compiler](https://github.com/golang/go/issues/81450) has 116 votes.
 
@@ -25,7 +25,7 @@ A build [without a C compiler](https://github.com/golang/go/issues/81450) has 11
 
 - **Go 1.28** has [an experiment](https://tip.golang.org/doc/go1.28) that calls C libraries which are built already, without a C compiler.
 - **[purego](https://github.com/ebitengine/purego)** does that today, and calls itself beta. 2 of the 50 projects use it.
-- **C turned into Go or WebAssembly**, such as `modernc.org/sqlite`. It builds everywhere, and is slower.
+- **C turned into Go or WebAssembly**, such as `modernc.org/sqlite`. It builds without a C compiler.
 - **Faster calls.** They got about [30% faster](https://go.dev/doc/go1.26) in Go 1.26.
 
 ## 3. What is the smallest thing that would already help?

@@ -1,0 +1,24 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestJavaScriptAndGoDisagree
+    javascript_test.go:45: length of a thumbs-up        JavaScript 2                      Go 4
+    javascript_test.go:45: -2.5 rounded                 JavaScript -2                     Go -3
+    javascript_test.go:45: 0.125 with two decimals      JavaScript 0.13                   Go 0.12
+    javascript_test.go:45: 123456789 in JSON, as text   JavaScript 123456789              Go 1.23456789e+08
+    javascript_test.go:45: an empty text as a number    JavaScript 0                      Go strconv.ParseFloat: parsing "": invalid syntax
+    javascript_test.go:45: 30 February 2026             JavaScript 2026-03-02             Go parsing time "2026-02-30": day out of range
+    javascript_test.go:45: straße in capitals           JavaScript STRASSE                Go STRAßE
+    javascript_test.go:45: ～ and 👍 sorted               JavaScript 👍 ～                    Go ～ 👍
+    javascript_test.go:45: a byte-order mark trimmed    JavaScript true                   Go false
+    javascript_test.go:45: a word after an @            JavaScript go                     Go error parsing regexp: invalid named capture: `(?<=@)\w+`
+    javascript_test.go:45: JSON read and written again  JavaScript {"zeta":1,"alpha":2}   Go {"alpha":2,"zeta":1}
+    javascript_test.go:45: half an emoji in JSON        JavaScript "\ud83d"               Go "�"
+--- PASS: TestJavaScriptAndGoDisagree (0.31s)
+=== RUN   TestNewJSONRefusesHalfAnEmoji
+    javascript_test.go:102: jsontext: invalid surrogate pair `\ud83d"` in string after offset 1
+--- PASS: TestNewJSONRefusesHalfAnEmoji (0.00s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/javascript-and-go/checks	0.313s

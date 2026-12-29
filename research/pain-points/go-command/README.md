@@ -24,7 +24,7 @@
 
 ## 2. What do they use today, and how good is that?
 
-- **`make`**, in 34 of the 50. Windows doesn't bring it along. [Task](https://taskfile.dev), [Mage](https://magefile.org) and [just](https://just.systems) work on every system, and one project uses each of them.
+- **`make`**, in 34 of the 50. Windows doesn't bring it along. [Task](https://taskfile.dev), [Mage](https://magefile.org) and [just](https://just.systems) work on every system. One of the 50 uses Task, one just, and none Mage.
 - **`go tool`** runs tools that `go.mod` names, in the same version for everybody, since Go 1.24.
 - **The Go team.** From [Go 1.28](https://tip.golang.org/doc/go1.28) on, `-help` prints the flags of a command and what they do.
 

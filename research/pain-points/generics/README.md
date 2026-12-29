@@ -21,7 +21,7 @@ People who write packages for others, more than those who use them. Go 1.27 brou
 | Leave out a type that is clear from the left side | It has to be written |
 | Let the caller choose the size of a grid | Not possible |
 
-**It can be slower.** Finding the least of 1,000 values takes 2.4 to 2.9 µs if the method is called through a type parameter, and 0.4 to 0.9 µs if the type is known. The compiler makes one version for all pointers, and that one has to look the method up at every call.
+**It can be slower.** Finding the least of 1,000 values takes 2.6 to 2.9 µs if the method is called through a type parameter, and 0.45 µs if the type is known. The compiler makes one version for all pointers, and that one has to look the method up at every call.
 
 ## 2. What do they use today, and how good is that?
 
@@ -46,7 +46,7 @@ Written down before the first run:
 | | We expected | It was |
 |---|---|---|
 | Functions that are generic | 3 of 100 | 0.5 |
-| Calling a method through a type parameter | Twice as slow | 3 to 6 times |
+| Calling a method through a type parameter | Twice as slow | 6 times |
 
 ## How sure this is
 

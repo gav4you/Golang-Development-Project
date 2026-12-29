@@ -1,0 +1,47 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -count=5 -v .
+=== RUN   TestOneHangs
+    slow_test.go:23: TestBefore started: true  passed: true
+    slow_test.go:23: TestHangs  started: true  passed: false
+    slow_test.go:23: TestAfter  started: false passed: false
+--- PASS: TestOneHangs (2.19s)
+=== RUN   TestRace
+    slow_test.go:42: without 0.16 s, with 0.88 s: 5.5 times as long
+--- PASS: TestRace (2.63s)
+=== RUN   TestOneHangs
+    slow_test.go:23: TestBefore started: true  passed: true
+    slow_test.go:23: TestHangs  started: true  passed: false
+    slow_test.go:23: TestAfter  started: false passed: false
+--- PASS: TestOneHangs (2.17s)
+=== RUN   TestRace
+    slow_test.go:42: without 0.14 s, with 0.87 s: 6.2 times as long
+--- PASS: TestRace (2.43s)
+=== RUN   TestOneHangs
+    slow_test.go:23: TestBefore started: true  passed: true
+    slow_test.go:23: TestHangs  started: true  passed: false
+    slow_test.go:23: TestAfter  started: false passed: false
+--- PASS: TestOneHangs (2.19s)
+=== RUN   TestRace
+    slow_test.go:42: without 0.12 s, with 0.92 s: 7.7 times as long
+--- PASS: TestRace (2.49s)
+=== RUN   TestOneHangs
+    slow_test.go:23: TestBefore started: true  passed: true
+    slow_test.go:23: TestHangs  started: true  passed: false
+    slow_test.go:23: TestAfter  started: false passed: false
+--- PASS: TestOneHangs (2.18s)
+=== RUN   TestRace
+    slow_test.go:42: without 0.13 s, with 0.83 s: 6.4 times as long
+--- PASS: TestRace (2.38s)
+=== RUN   TestOneHangs
+    slow_test.go:23: TestBefore started: true  passed: true
+    slow_test.go:23: TestHangs  started: true  passed: false
+    slow_test.go:23: TestAfter  started: false passed: false
+--- PASS: TestOneHangs (2.18s)
+=== RUN   TestRace
+    slow_test.go:42: without 0.13 s, with 0.83 s: 6.4 times as long
+--- PASS: TestRace (2.42s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/slow-tests/checks	23.260s

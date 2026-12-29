@@ -1,0 +1,59 @@
+2026-12-29, go1.27.5 linux/amd64, Node 22.24.0, Chromium 159.0.8154.112
+
+$ ./build.sh go1.27.5
+$ node sizes.js out/go1.27.5
+out/go1.27.5
+KiB               plain   brotli
+button.js           0.2      0.1
+button.wasm      1930.8    435.1
+empty.wasm       1812.3    413.2
+fmt.wasm         2392.3    527.8
+http.wasm        9987.2   1997.6
+json.wasm        4286.1    878.8
+panic.wasm       1930.3    434.5
+regexp.wasm      2538.5    552.1
+template.wasm    7477.7   1380.3
+url.wasm         2748.5    593.5
+wasm_exec.js       16.6      3.7
+
+$ ./build.sh go1.26.5
+$ node sizes.js out/go1.26.5
+out/go1.26.5
+KiB               plain   brotli
+button.js           0.2      0.1
+button.wasm      1880.1    431.4
+empty.wasm       1758.2    408.1
+fmt.wasm         2527.2    552.1
+http.wasm        9851.6   1921.1
+json.wasm        3177.9    667.8
+panic.wasm       1879.7    431.4
+regexp.wasm      2497.3    550.7
+template.wasm    6302.5   1188.4
+url.wasm         2746.2    593.9
+wasm_exec.js       16.6      3.7
+
+$ ./build.sh go1.27.5 nojsonv2
+$ node sizes.js out/go1.27.5-nojsonv2
+button.js           0.2      0.1
+button.wasm      1930.8    434.7
+empty.wasm       1812.4    412.7
+fmt.wasm         2392.3    527.9
+http.wasm        9987.3   1991.9
+json.wasm        3035.7    645.2
+panic.wasm       1930.4    434.9
+regexp.wasm      2538.4    552.4
+template.wasm    6367.8   1186.9
+url.wasm         2748.5    592.9
+wasm_exec.js       16.6      3.7
+
+[exited with code 0]
+
+$ node browser.js out/go1.27.5
+Chromium 159.0.8154.112, out/go1.27.5, middle of 7 visits
+this computer, javascript: button after 15 ms (14 14 14 15 16 17 48), 0.5 KiB downloaded
+this computer, go: button after 60 ms (57 57 58 60 63 70 82), 439.5 KiB downloaded
+simulated phone, javascript: button after 377 ms (368 371 373 377 378 378 379), 0.5 KiB downloaded
+simulated phone, go: button after 1099 ms (1077 1085 1092 1099 1107 1107 1112), 439.5 KiB downloaded
+good(): works
+bad(): undefined
+good(): error: Go program has already exited

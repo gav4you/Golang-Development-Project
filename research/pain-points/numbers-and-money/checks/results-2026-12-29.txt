@@ -1,0 +1,19 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestMistakes
+    mistakes_test.go:31: go vet finds 0
+    mistakes_test.go:42: the program prints
+        5,000,000,000 in 32 bits: 705032704
+        3 - 4, never below zero: true
+        the lowest number without its sign: -9223372036854775808
+        one view more than the most: true
+        ten times 0.10 is 1.00: false
+        3 at 1.10: 3.3000000000000007
+        2.675 with two places: 2.67
+        the exact kind of number that Go has shows 1.10 as 11/10
+--- PASS: TestMistakes (0.16s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/numbers-and-money/checks	0.161s

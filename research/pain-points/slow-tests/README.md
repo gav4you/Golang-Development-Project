@@ -11,7 +11,7 @@ All tests of a package share one time limit, 10 minutes by default. If one test 
 [15% of Go developers](https://go.dev/blog/survey2025) name thorough testing among their three largest frustrations.
 
 - **One test hangs.** In [our example](checks/slow_test.go), the first of three tests passes, the second waits for ever, and the third never starts. The report shows where the second one waits. It doesn't say that the third one is missing.
-- **The race detector.** Our test takes RACE times as long with it. The Go team says [2 to 20 times](https://go.dev/doc/articles/race_detector). Of the [50 popular projects](../popular-code), 29 test with it.
+- **The race detector.** Our test takes 5.5 to 7.7 times as long with it. The Go team says [2 to 20 times](https://go.dev/doc/articles/race_detector). Of the [50 popular projects](../popular-code), 29 test with it.
 - **A database for each test.** That keeps tests apart, and starting a server takes seconds. 6 of the 50 projects use a package that starts servers in containers.
 - **Tests that fail now and then** cost a second look each time. [Marking them](https://github.com/golang/go/issues/62244) was accepted, with 88 votes, and isn't built yet.
 
@@ -39,11 +39,11 @@ Written down before the first run:
 
 | | We expected | It was |
 |---|---|---|
-| Tests with the race detector | 5 times as slow | RACE times |
+| Tests with the race detector | 5 times as slow | 5.5 to 7.7 times |
 | Projects that test with it | 35 of 50 | 29 |
 | Projects that set a time limit | 25 of 50 | 22 |
 
 ## How sure this is
 
 - [The checks](checks) ran on one Linux computer with Go 1.27.5: [their output](checks/results-2026-12-29.txt).
-- The factor for the race detector is from one short test that shares memory all the time. It differs from run to run.
+- The factor for the race detector is from five runs of one short test that shares memory all the time.

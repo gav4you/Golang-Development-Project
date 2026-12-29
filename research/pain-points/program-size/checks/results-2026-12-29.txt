@@ -1,0 +1,14 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestSize
+    size_test.go:29: prints one line with println                           1188 KiB
+    size_test.go:31: answers web requests                                   5712 KiB
+    size_test.go:33: answers them with a page from html/template            8896 KiB
+    size_test.go:35: answers them, and calls a method by a name it reads    7304 KiB
+    size_test.go:36: the same as the second, as go build makes it           8415 KiB
+--- PASS: TestSize (2.06s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/program-size/checks	2.067s

@@ -1,0 +1,15 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestSystems
+    plugins_test.go:60: 14 of 47 systems can: linux/amd64 linux/arm64 linux/arm linux/386 linux/loong64 linux/riscv64 linux/ppc64 linux/ppc64le linux/s390x android/amd64 android/386 darwin/amd64 darwin/arm64 freebsd/amd64
+    plugins_test.go:61: of those that the Go team supports first, these can't: windows/386 windows/amd64
+--- PASS: TestSystems (1.39s)
+=== RUN   TestSameFlags
+    plugins_test.go:84: -buildmode=plugin -trimpath: plugin.Open("FOLDER"): plugin was built with a different version of package internal/goarch exit status 1
+    plugins_test.go:84: -buildmode=plugin: hello ana <nil>
+--- PASS: TestSameFlags (1.88s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/plugins/checks	3.272s

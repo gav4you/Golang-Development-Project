@@ -1,0 +1,122 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -count=5 -v .
+=== RUN   TestWhatGoRefuses
+    regexp_test.go:28: a word                                                     \b[a-z]+\b         <nil>
+    regexp_test.go:28: a price without its sign (lookbehind)                      (?<=€)\d+          error parsing regexp: invalid named capture: `(?<=€)\d+`
+    regexp_test.go:28: a password with a digit in it (lookahead)                  ^(?=.*\d).{8,}$    error parsing regexp: invalid or unsupported Perl syntax: `(?=`
+    regexp_test.go:28: a word that isn't followed by a dot (negative lookahead)   \w+(?!\.)          error parsing regexp: invalid or unsupported Perl syntax: `(?!`
+    regexp_test.go:28: the same word twice (backreference)                        \b(\w+) \1\b       error parsing regexp: invalid escape sequence: `\1`
+--- PASS: TestWhatGoRefuses (0.00s)
+=== RUN   TestVetSaysNothing
+    regexp_test.go:42: panic: regexp: Compile(`(\d{4})-(\d{2}`): error parsing regexp: missing closing ): `(\d{4})-(\d{2}`
+        
+        goroutine 1 [runnin
+--- PASS: TestVetSaysNothing (0.11s)
+=== RUN   TestSpeed
+    regexp_test.go:95: a fixed word         7000 found, Go    2.6 ms, Node    0.4 ms, 5.8 times as long
+    regexp_test.go:95: one of five words    7000 found, Go  134.5 ms, Node    1.9 ms, 69.8 times as long
+    regexp_test.go:95: an e-mail address    7000 found, Go   68.7 ms, Node   15.9 ms, 4.3 times as long
+    regexp_test.go:95: a date               7000 found, Go   42.0 ms, Node    1.5 ms, 27.5 times as long
+    regexp_test.go:95: words in ing        49000 found, Go   86.6 ms, Node    6.9 ms, 12.6 times as long
+--- PASS: TestSpeed (1.97s)
+=== RUN   TestSafe
+    regexp_test.go:114: (a+)+ on 24 letters: Go 65.797µs
+    regexp_test.go:123: Node: 592 ms, and twice that for every letter more 
+--- PASS: TestSafe (0.63s)
+=== RUN   TestWhatGoRefuses
+    regexp_test.go:28: a word                                                     \b[a-z]+\b         <nil>
+    regexp_test.go:28: a price without its sign (lookbehind)                      (?<=€)\d+          error parsing regexp: invalid named capture: `(?<=€)\d+`
+    regexp_test.go:28: a password with a digit in it (lookahead)                  ^(?=.*\d).{8,}$    error parsing regexp: invalid or unsupported Perl syntax: `(?=`
+    regexp_test.go:28: a word that isn't followed by a dot (negative lookahead)   \w+(?!\.)          error parsing regexp: invalid or unsupported Perl syntax: `(?!`
+    regexp_test.go:28: the same word twice (backreference)                        \b(\w+) \1\b       error parsing regexp: invalid escape sequence: `\1`
+--- PASS: TestWhatGoRefuses (0.00s)
+=== RUN   TestVetSaysNothing
+    regexp_test.go:42: panic: regexp: Compile(`(\d{4})-(\d{2}`): error parsing regexp: missing closing ): `(\d{4})-(\d{2}`
+        
+        goroutine 1 [runnin
+--- PASS: TestVetSaysNothing (0.09s)
+=== RUN   TestSpeed
+    regexp_test.go:95: an e-mail address    7000 found, Go   71.5 ms, Node   16.4 ms, 4.4 times as long
+    regexp_test.go:95: a date               7000 found, Go   44.5 ms, Node    1.5 ms, 29.5 times as long
+    regexp_test.go:95: words in ing        49000 found, Go   89.9 ms, Node    6.7 ms, 13.5 times as long
+    regexp_test.go:95: a fixed word         7000 found, Go    2.3 ms, Node    0.4 ms, 6.2 times as long
+    regexp_test.go:95: one of five words    7000 found, Go  138.6 ms, Node    1.9 ms, 73.5 times as long
+--- PASS: TestSpeed (1.93s)
+=== RUN   TestSafe
+    regexp_test.go:114: (a+)+ on 24 letters: Go 84.596µs
+    regexp_test.go:123: Node: 600 ms, and twice that for every letter more 
+--- PASS: TestSafe (0.63s)
+=== RUN   TestWhatGoRefuses
+    regexp_test.go:28: a word                                                     \b[a-z]+\b         <nil>
+    regexp_test.go:28: a price without its sign (lookbehind)                      (?<=€)\d+          error parsing regexp: invalid named capture: `(?<=€)\d+`
+    regexp_test.go:28: a password with a digit in it (lookahead)                  ^(?=.*\d).{8,}$    error parsing regexp: invalid or unsupported Perl syntax: `(?=`
+    regexp_test.go:28: a word that isn't followed by a dot (negative lookahead)   \w+(?!\.)          error parsing regexp: invalid or unsupported Perl syntax: `(?!`
+    regexp_test.go:28: the same word twice (backreference)                        \b(\w+) \1\b       error parsing regexp: invalid escape sequence: `\1`
+--- PASS: TestWhatGoRefuses (0.00s)
+=== RUN   TestVetSaysNothing
+    regexp_test.go:42: panic: regexp: Compile(`(\d{4})-(\d{2}`): error parsing regexp: missing closing ): `(\d{4})-(\d{2}`
+        
+        goroutine 1 [runnin
+--- PASS: TestVetSaysNothing (0.09s)
+=== RUN   TestSpeed
+    regexp_test.go:95: a fixed word         7000 found, Go    2.4 ms, Node    0.4 ms, 6.5 times as long
+    regexp_test.go:95: one of five words    7000 found, Go  139.5 ms, Node    1.5 ms, 93.5 times as long
+    regexp_test.go:95: an e-mail address    7000 found, Go   57.4 ms, Node   12.7 ms, 4.5 times as long
+    regexp_test.go:95: a date               7000 found, Go   34.7 ms, Node    1.2 ms, 29.7 times as long
+    regexp_test.go:95: words in ing        49000 found, Go   70.2 ms, Node    5.4 ms, 13.0 times as long
+--- PASS: TestSpeed (1.81s)
+=== RUN   TestSafe
+    regexp_test.go:114: (a+)+ on 24 letters: Go 74.062µs
+    regexp_test.go:123: Node: 610 ms, and twice that for every letter more 
+--- PASS: TestSafe (0.64s)
+=== RUN   TestWhatGoRefuses
+    regexp_test.go:28: a word                                                     \b[a-z]+\b         <nil>
+    regexp_test.go:28: a price without its sign (lookbehind)                      (?<=€)\d+          error parsing regexp: invalid named capture: `(?<=€)\d+`
+    regexp_test.go:28: a password with a digit in it (lookahead)                  ^(?=.*\d).{8,}$    error parsing regexp: invalid or unsupported Perl syntax: `(?=`
+    regexp_test.go:28: a word that isn't followed by a dot (negative lookahead)   \w+(?!\.)          error parsing regexp: invalid or unsupported Perl syntax: `(?!`
+    regexp_test.go:28: the same word twice (backreference)                        \b(\w+) \1\b       error parsing regexp: invalid escape sequence: `\1`
+--- PASS: TestWhatGoRefuses (0.00s)
+=== RUN   TestVetSaysNothing
+    regexp_test.go:42: panic: regexp: Compile(`(\d{4})-(\d{2}`): error parsing regexp: missing closing ): `(\d{4})-(\d{2}`
+        
+        goroutine 1 [runnin
+--- PASS: TestVetSaysNothing (0.08s)
+=== RUN   TestSpeed
+    regexp_test.go:95: a fixed word         7000 found, Go    2.4 ms, Node    0.4 ms, 6.3 times as long
+    regexp_test.go:95: one of five words    7000 found, Go  138.5 ms, Node    1.9 ms, 72.1 times as long
+    regexp_test.go:95: an e-mail address    7000 found, Go   71.7 ms, Node   16.2 ms, 4.4 times as long
+    regexp_test.go:95: a date               7000 found, Go   44.6 ms, Node    1.6 ms, 28.3 times as long
+    regexp_test.go:95: words in ing        49000 found, Go   83.2 ms, Node    6.9 ms, 12.1 times as long
+--- PASS: TestSpeed (1.92s)
+=== RUN   TestSafe
+    regexp_test.go:114: (a+)+ on 24 letters: Go 72.765µs
+    regexp_test.go:123: Node: 600 ms, and twice that for every letter more 
+--- PASS: TestSafe (0.63s)
+=== RUN   TestWhatGoRefuses
+    regexp_test.go:28: a word                                                     \b[a-z]+\b         <nil>
+    regexp_test.go:28: a price without its sign (lookbehind)                      (?<=€)\d+          error parsing regexp: invalid named capture: `(?<=€)\d+`
+    regexp_test.go:28: a password with a digit in it (lookahead)                  ^(?=.*\d).{8,}$    error parsing regexp: invalid or unsupported Perl syntax: `(?=`
+    regexp_test.go:28: a word that isn't followed by a dot (negative lookahead)   \w+(?!\.)          error parsing regexp: invalid or unsupported Perl syntax: `(?!`
+    regexp_test.go:28: the same word twice (backreference)                        \b(\w+) \1\b       error parsing regexp: invalid escape sequence: `\1`
+--- PASS: TestWhatGoRefuses (0.00s)
+=== RUN   TestVetSaysNothing
+    regexp_test.go:42: panic: regexp: Compile(`(\d{4})-(\d{2}`): error parsing regexp: missing closing ): `(\d{4})-(\d{2}`
+        
+        goroutine 1 [runnin
+--- PASS: TestVetSaysNothing (0.10s)
+=== RUN   TestSpeed
+    regexp_test.go:95: words in ing        49000 found, Go   76.7 ms, Node    5.4 ms, 14.1 times as long
+    regexp_test.go:95: a fixed word         7000 found, Go    1.9 ms, Node    0.3 ms, 6.0 times as long
+    regexp_test.go:95: one of five words    7000 found, Go  132.6 ms, Node    1.5 ms, 90.3 times as long
+    regexp_test.go:95: an e-mail address    7000 found, Go   71.9 ms, Node   12.8 ms, 5.6 times as long
+    regexp_test.go:95: a date               7000 found, Go   44.9 ms, Node    1.2 ms, 36.3 times as long
+--- PASS: TestSpeed (1.87s)
+=== RUN   TestSafe
+    regexp_test.go:114: (a+)+ on 24 letters: Go 80.342µs
+    regexp_test.go:123: Node: 599 ms, and twice that for every letter more 
+--- PASS: TestSafe (0.63s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/regular-expressions/checks	13.121s

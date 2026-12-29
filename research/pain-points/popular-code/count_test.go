@@ -72,6 +72,7 @@ import (
 	"io"
 	"net/http"
 	"os"
+	"regexp"
 	"time"
 
 	"example.com/one"
@@ -178,6 +179,8 @@ func use(x any, file *os.File, c color.Color, n int, format string, list []int) 
 	more := append(list, 1)
 	list = append(list, 2) // not
 	_, _ = more, seen
+	_ = regexp.MustCompile("a+")
+	_, _ = regexp.Compile("^" + format)
 	return nil
 }
 
@@ -214,18 +217,19 @@ func TestCount(t *testing.T) {
 		"files": 4, "packages": 3, "functions": 11, "generic functions": 1, "functions with an error": 4,
 		"error checks": 3, "lines that check an error": 10, "errors handed on as they are": 1, "errors handed on with a note": 1,
 		"errors dropped": 4, "errors dropped, deferred Close": 1, "errors dropped, printing": 1, "errors dropped, that never come": 1, "errors dropped, others": 1,
-		"errors left out with _": 2,
+		"errors left out with _": 3,
 		"interfaces":             2, "interfaces with one method": 1, "interfaces with two or three methods": 1, "interfaces promised by hand": 1,
 		"type assertions": 2, "type assertions that can panic": 1, "type switches": 1, "type switches without default": 1,
 		"enums": 1, "switches over an enum": 3, "switches over an enum, with default": 1, "switches over an enum, complete": 1, "switches over an enum, not complete and without default": 1,
 		"checks for nil": 1, "sets made of maps": 2, "appends that go to another variable": 1, "days added as 24 hours": 1, "variables of other packages changed": 1,
 		"pointers returned as an error": 1, "wrappers of a ResponseWriter": 2, "wrappers of a ResponseWriter that can't flush": 1,
-		"with TypeScript, Vue or Svelte": 1, "with Tailwind": 1, "with a tool to build": 1, "that test with -race": 0, "that set a time limit for tests": 1, "that switch C off": 1, "conversions that can change a number": 3,
+		"with TypeScript, Vue or Svelte": 1, "with Tailwind": 1, "with a tool to build": 1, "with make": 1, "with Task": 0, "that test with -race": 0, "that set a time limit for tests": 1, "that switch C off": 1, "conversions that can change a number": 3,
 		"goroutines started": 1, "function literals": 1, "function literals that only return": 1,
 		"exported variables": 3, "exported variables that hold an error": 1,
 		"struct tags": 3, "struct tags with a mistake": 2, "money in a float": 1,
 		"time layouts": 2, "time layouts that look wrong": 1, "waits of less than a microsecond": 1,
 		"HTTP clients made": 2, "HTTP clients made without a time limit": 1, "web requests without a time limit": 1,
+		"patterns": 2, "patterns made at run time": 1,
 		"calls of fmt": 5, "formats": 4, "formats made at run time": 1, "formats without a verb": 1, "formats with only plain %s %d %v %q %w": 1,
 		"verbs": 4, "verbs with a flag, width or index": 2, "%d": 1, "%f": 1, "%+v": 1, "%w": 1,
 		"exported names": 6, "exported names without a comment": 4,

@@ -1,0 +1,23 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestNewestVersion
+    updates_test.go:89: go get example.com/lib: go: downloading example.com/lib v1.0.1
+        go: added example.com/lib v1.0.1
+--- PASS: TestNewestVersion (0.01s)
+=== RUN   TestOthersChangeToo
+    updates_test.go:98: go get example.com/app:    go: downloading example.com/app v1.0.0
+        go: downloading example.com/lib v1.0.0
+        go: added example.com/app v1.0.0
+        go: added example.com/lib v1.0.0
+    updates_test.go:100: go get -u example.com/app: go: downloading example.com/lib v1.0.1
+        go: upgraded example.com/lib v1.0.0 => v1.0.1
+--- PASS: TestOthersChangeToo (0.02s)
+=== RUN   TestOnePackage
+    updates_test.go:111: in go.mod and what it leads to: mine, example.com/heavy v1.0.0, example.com/tools v1.0.0
+    updates_test.go:112: in a program with that package: example.com/tools/small
+--- PASS: TestOnePackage (0.02s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/dependency-updates/checks	0.059s

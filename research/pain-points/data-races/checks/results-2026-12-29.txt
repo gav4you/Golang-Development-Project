@@ -1,0 +1,21 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestLost
+    races_test.go:25: without a lock: 201983 of 400000
+        with a lock: 400000 of 400000
+--- PASS: TestLost (0.14s)
+=== RUN   TestDetector
+    races_test.go:34: found: true (exit status 1)
+    races_test.go:39: in code that doesn't run today: false (<nil>)
+    races_test.go:44: without C: go: -race requires cgo; enable cgo by setting CGO_ENABLED=1
+--- PASS: TestDetector (2.29s)
+=== RUN   TestMap
+    races_test.go:54: fatal error: concurrent map writes
+        
+        goroutine 19 [running]:
+--- PASS: TestMap (0.05s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/data-races/checks	2.479s

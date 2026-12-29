@@ -1,0 +1,51 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestPrintingWaitsForever
+    fmt_test.go:37: still waiting after 200 ms
+    fmt_test.go:40: without the lock: closing ana
+--- PASS: TestPrintingWaitsForever (0.20s)
+=== RUN   TestSize
+    fmt_test.go:57: println          1188 KiB
+    fmt_test.go:57: text             1280 KiB
+    fmt_test.go:57: fmt              1484 KiB
+    fmt_test.go:57: http             5712 KiB
+    fmt_test.go:57: http-and-fmt     5712 KiB
+--- PASS: TestSize (1.42s)
+=== RUN   TestWhoNeedsFmt
+    fmt_test.go:91: 87 of 180 packages need fmt. These don't: bufio bytes cmp compress/bzip2 container/heap container/list container/ring context crypto crypto/aes crypto/cipher crypto/des crypto/ecdh crypto/fips140 crypto/hkdf crypto/hmac crypto/md5 crypto/mldsa crypto/mlkem crypto/mlkem/mlkemtest crypto/pbkdf2 crypto/rc4 crypto/sha1 crypto/sha256 crypto/sha3 crypto/sha512 crypto/subtle embed encoding encoding/ascii85 encoding/base32 encoding/base64 encoding/binary encoding/json/jsontext encoding/pem errors fmt go/build/constraint go/version hash hash/adler32 hash/crc32 hash/crc64 hash/fnv hash/maphash html image image/color image/color/palette image/draw image/jpeg index/suffixarray io io/fs io/ioutil iter maps math math/bits math/cmplx math/rand math/rand/v2 net net/netip os os/exec os/signal path path/filepath plugin reflect regexp regexp/syntax runtime runtime/cgo runtime/metrics runtime/race slices sort strconv strings structs sync sync/atomic syscall time time/tzdata unicode unicode/utf16 unicode/utf8 unique unsafe weak
+--- PASS: TestWhoNeedsFmt (0.41s)
+=== RUN   TestMistakes
+    mistakes_test.go:31: go vet finds 5
+    mistakes_test.go:42: the program prints
+        %!d(string=three) items
+        one and %!s(MISSING)
+        one
+        %!(EXTRA string=two)%d items 3
+        %!d(string=three) items
+        %!s(int=3) Teile
+        %!d(string=three) items
+        %!d(string=three) items
+        <address> items
+        signing in as {ana hunter2}
+        it is 21
+        missing: false
+--- PASS: TestMistakes (0.11s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/fmt/checks	2.147s
+
+$ go test -run '^$' -bench . -benchmem -count 3 .
+goos: linux
+goarch: amd64
+pkg: github.com/gav4you/Golang-Development-Project/research/pain-points/fmt/checks
+cpu: Intel(R) Xeon(R) Processor @ 2.10GHz
+BenchmarkSprintf-4   	11028894	       108.8 ns/op	      40 B/op	       3 allocs/op
+BenchmarkSprintf-4   	11901426	       112.0 ns/op	      40 B/op	       3 allocs/op
+BenchmarkSprintf-4   	11642094	       117.7 ns/op	      40 B/op	       3 allocs/op
+BenchmarkStrconv-4   	23637237	        48.11 ns/op	      16 B/op	       2 allocs/op
+BenchmarkStrconv-4   	28431429	        47.82 ns/op	      16 B/op	       2 allocs/op
+BenchmarkStrconv-4   	27596830	        50.33 ns/op	      16 B/op	       2 allocs/op
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/fmt/checks	7.807s

@@ -103,6 +103,10 @@ var otherFiles = []struct {
 	{"with Tailwind", regexp.MustCompile(`(^|/)package\.json$`), regexp.MustCompile(`"tailwindcss"`)},
 	{"with a linter set up", regexp.MustCompile(`(^|/)\.golangci\.(ya?ml|toml|json)$`), nil},
 	{"with a tool to build", regexp.MustCompile(`^(GNUm|M|m)akefile$|^[Tt]askfile\.ya?ml$|^\.?[Jj]ustfile$|^magefile\.go$|^\.?mise\.toml$`), nil},
+	{"with make", regexp.MustCompile(`^(GNUm|M|m)akefile$`), nil},
+	{"with Task", regexp.MustCompile(`^[Tt]askfile\.ya?ml$`), nil},
+	{"with Mage", regexp.MustCompile(`^magefile\.go$`), nil},
+	{"with just", regexp.MustCompile(`^\.?[Jj]ustfile$`), nil},
 	{"with air", regexp.MustCompile(`(^|/)\.?air\.(toml|conf)$`), nil},
 	{"that test with -race", scripts, regexp.MustCompile(`(?m)^[^#\n]*(go |gotestsum|FLAGS|flags|ARGS|args)[^#\n]* ?-race\b`)},
 	{"that set a time limit for tests", scripts, regexp.MustCompile(`(?m)^[^#\n]*(go test|gotestsum|TEST)[^#\n]* -(test\.)?timeout\b`)},
@@ -499,6 +503,9 @@ func (c *count) call(n *ast.CallExpr) {
 	case "regexp":
 		if strings.HasPrefix(f.Name(), "MustCompile") || strings.HasPrefix(f.Name(), "Compile") {
 			c.n["patterns"]++
+			if len(n.Args) > 0 && c.info.Types[n.Args[0]].Value == nil {
+				c.n["patterns made at run time"]++
+			}
 		}
 	}
 }

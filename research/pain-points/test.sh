@@ -5,7 +5,8 @@
 #   ./test.sh fmt interfaces
 #
 # A check passes while Go behaves as its page says. With RECORD=2026-12-29,
-# the output is kept in checks/results-2026-12-29.txt of each folder.
+# the output is kept in checks/results-2026-12-29.txt of each folder. With
+# COUNT=5, each check runs five times.
 #
 # It needs Go 1.27, and for some folders Node, Python or a C compiler. What
 # isn't there is skipped, and the output says so. The pages in a browser have
@@ -24,7 +25,7 @@ failed=
 for name; do
 	echo "== $name"
 	out=$(mktemp)
-	(cd "$name/checks" && go vet ./*.go && go test -count=1 -v .) >"$out" 2>&1 || failed="$failed $name"
+	(cd "$name/checks" && go vet ./*.go && go test -count="${COUNT:-1}" -v .) >"$out" 2>&1 || failed="$failed $name"
 	if [ -n "$RECORD" ]; then
 		{
 			echo "$RECORD, $(go version | cut -d' ' -f3-)"
@@ -32,9 +33,14 @@ for name; do
 				command -v "${program%% *}" >/dev/null && $program | sed 's/^v/Node /'
 			done
 			echo
-			echo '$ go test -v .'
+			echo "$ go test -count=${COUNT:-1} -v ."
 			# Folders and addresses of the computer aren't part of a result.
 			sed -E -e "s#$here/##g" -e "s#$(go env GOROOT)#GOROOT#g" -e 's#/tmp/[A-Za-z0-9_./-]*#FOLDER#g' "$out"
+			if grep -q '^func Benchmark' "$name"/checks/*_test.go; then
+				echo
+				echo "$ go test -run '^\$' -bench . -benchmem -count 3 ."
+				(cd "$name/checks" && go test -run '^$' -bench . -benchmem -count 3 .)
+			fi
 		} >"$name/checks/results-$RECORD.txt"
 	fi
 	cat "$out"
