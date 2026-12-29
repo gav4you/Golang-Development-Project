@@ -1,13 +1,13 @@
 # Go's biggest pain points
 
-23 December 2026, for Go 1.27.5
+23 December 2026, for Go 1.27.5. What it says about go4wind is from 29 December 2026.
 
 The loudest complaints about Go are about the language, and only the Go team can settle those. Among the problems that a separate project can solve, the biggest is building interactive web pages: a team needs a second language, or its visitors download a whole Go program before one button works.
 
 | | Pain point | Who meets it | Is there a good answer today? | Project |
 |---|---|---|---|---|
-| 1 | [Interactive web pages need another language](#1-interactive-web-pages-need-another-language) | 46% build websites, 43% have TypeScript in the same project | No | [Go Web Platform](../web-platform/) |
-| 2 | [Tailwind needs Node](#2-tailwind-needs-node) | Teams that style Go pages with Tailwind | Nearly | [go-tailwind](https://github.com/gav4you/go-tailwind) |
+| 1 | [Interactive web pages need another language](#1-interactive-web-pages-need-another-language) | 46% build websites, 43% have TypeScript in the same project | No | [Go Web Platform](https://github.com/gav4you/go-web) |
+| 2 | [Tailwind needs Node](#2-tailwind-needs-node) | Teams that style Go pages with Tailwind | Nearly | [go4wind](https://github.com/gav4you/go-tailwind) |
 | 3 | [Pictures and video need C](#3-pictures-and-video-need-c) | Programs that take in people's pictures | In parts | None yet |
 | 4 | [A failed request may have worked](#4-a-failed-request-may-have-worked) | 73% build API services | In parts | None yet |
 | 5 | [JavaScript and Go disagree](#5-javascript-and-go-disagree) | 43% have TypeScript in the same project | In parts | None yet |
@@ -43,8 +43,8 @@ On a simulated phone, the JavaScript button appears after 0.37 seconds and the G
 
 Tailwind reads a project's files and writes the CSS for the classes it finds. It runs on JavaScript, so a Go project installs Node or downloads [Tailwind's own program](https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.5), which is 104 MB for Linux. A [templ user describes](https://github.com/a-h/templ/issues/982) running Tailwind, templ and a live-reload tool side by side under a task runner.
 
-- **What exists.** [go-tailwind](https://github.com/gav4you/go-tailwind) is Tailwind 3.4.17 rewritten in Go. It reads the project's own `tailwind.config.js`, serves the CSS from a Go web app and needs no Node. Its tests compare its CSS with the real Tailwind's byte for byte, and all of them passed here on 23 December 2026.
-- **What's missing.** A first release, and Tailwind 4 from start to finish: its compiler is in, but the part that finds the classes in files isn't. Projects that also use Sass still need a second tool.
+- **What exists.** [go4wind](https://github.com/gav4you/go-tailwind) is Tailwind 3 and 4 rewritten in Go. It reads the project's own `tailwind.config.js`, finds the classes in templ, `html/template` and Go files, serves the CSS from a Go web app and needs no Node. Its tests compare its CSS with the real Tailwind's byte for byte, and all of them passed here on 29 December 2026.
+- **What's missing.** A first release. Projects that also use Sass still need a second tool.
 
 **First test.** A templ project with a typical Tailwind config builds and reloads with only Go installed, and its CSS equals the real Tailwind's.
 
@@ -145,7 +145,7 @@ It also met a problem that isn't in the ranking: time zones. Go, the server's sy
 
 ## The report of 18 December
 
-[That report](Go_Pain_Points_Research.extracted.txt) describes 31 situations and what to test in each. It ranks none of them and says nothing about Tailwind. Its scenarios that go with this page:
+[That report](Go_Pain_Points_Research.pdf), also here [as text](Go_Pain_Points_Research.extracted.txt), describes 31 situations and what to test in each. It ranks none of them and says nothing about Tailwind. Its scenarios that go with this page:
 
 | Here | In the report |
 |---|---|
@@ -161,5 +161,5 @@ It also met a problem that isn't in the ranking: time zones. Go, the server's sy
 - The percentages are from the [Go team's 2025 survey](https://go.dev/blog/survey2025) (5,379 people) and, for TypeScript and full-stack work, [JetBrains' 2026 survey](https://blog.jetbrains.com/go/2026/11/10/state-of-golang-2026/) (about 1,500 Go developers). Both reached people who already use Go, so they miss anyone a problem kept away.
 - Votes are thumbs-up on the Go issue tracker on 23 December 2026.
 - The measurements are from one Linux computer and a simulated phone.
-- We tested go-tailwind and go-retryablehttp for this page. The other tools it names we only read about.
-- The tests under "First test" are proposals. None has been run.
+- We tested go4wind and go-retryablehttp for this page. The other tools it names we only read about.
+- The tests under "First test" are proposals. None had been run on 23 December 2026. Those for 3, 4, 5 and 7 are on the [lab's board](../../lab/QUESTIONS.md#the-next-projects).
