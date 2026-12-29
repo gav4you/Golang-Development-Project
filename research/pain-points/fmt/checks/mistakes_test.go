@@ -35,7 +35,10 @@ func TestMistakes(t *testing.T) {
 		t.Fatal(err)
 	}
 	out, _ = exec.Command("go", "run", "./testdata/mistakes").CombinedOutput()
-	got := regexp.MustCompile(`\d{9,}`).ReplaceAllString(string(out), "<address>")
+	got := string(out)
+	if strings.Contains(string(want), "<address>") { // of a number in memory, another one in each run
+		got = regexp.MustCompile(`\d{9,}`).ReplaceAllString(got, "<address>")
+	}
 	t.Logf("the program prints\n%s", got)
 	if got != string(want) {
 		t.Errorf("not\n%s", want)
