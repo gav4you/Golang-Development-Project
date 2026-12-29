@@ -1,0 +1,29 @@
+name: I repeated an experiment
+description: The same result or another one, both help
+title: "Repeated: EXP-"
+body:
+  - type: input
+    id: experiment
+    attributes:
+      label: Which experiment?
+      placeholder: EXP-051
+    validations:
+      required: true
+  - type: dropdown
+    id: same
+    attributes:
+      label: Did it give the recorded result?
+      options:
+        - "Yes"
+        - "No"
+        - It didn't run
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What did it print?
+      description: The output of "go run . run EXP-051" in the folder lab begins with your system and versions. Leave out names, addresses and other private things.
+      render: text
+    validations:
+      required: true

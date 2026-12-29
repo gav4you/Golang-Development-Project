@@ -1,0 +1,298 @@
+// What the checks share: browsers, a server for each check, and ways to look at
+// a page.
+import { spawn, execFile } from "node:child_process";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { createRequire } from "node:module";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { promisify } from "node:util";
+import { launchAndroid } from "./android.mjs";
+import { launchSafari, NotHere } from "./safari.mjs";
+import { serve, sleep } from "./server.mjs";
+
+export { NotHere, sleep };
+export const playwright = createRequire(import.meta.url)("playwright");
+export const platform = join(dirname(fileURLToPath(import.meta.url)), "..", "platform");
+const recorder = readFileSync(join(platform, "web", "webtest", "record.js"), "utf8");
+const execute = promisify(execFile);
+
+/** Runs a program and returns what it printed. */
+export async function run(program, ...args) {
+	const { stdout } = await execute(program, args, { cwd: platform, maxBuffer: 1 << 26 });
+	return stdout;
+}
+
+const engines = { chromium: "chromium", chrome: "chromium", msedge: "chromium", firefox: "firefox", webkit: "webkit", safari: "safari", android: "chromium" };
+
+/** Starts a browser, if wanted without WebAssembly or without graphics card. */
+export function launch(name, { wasm = true, gpu = true } = {}) {
+	const engine = engines[name];
+	if (!engine) throw Error("unknown browser " + name + ", choose one of " + Object.keys(engines).join(", "));
+	if (engine == "safari") return launchSafari();
+	const options = {};
+	if (name != engine) options.channel = name;
+	if (engine == "chromium") {
+		// Without a graphics card, Chromium draws in software only when asked to.
+		options.args = [gpu ? "--enable-unsafe-swiftshader" : name == "android" ? "--disable-3d-apis" : "--disable-gpu"];
+		if (!wasm) options.args.push("--js-flags=--noexpose-wasm");
+		if (name == "android") return launchAndroid(playwright._android, options.args);
+	} else if (engine == "firefox") {
+		// Firefox draws in software only when told to.
+		options.firefoxUserPrefs = { "javascript.options.wasm": wasm, "webgl.disabled": !gpu, "webgl.force-enabled": gpu };
+	} else if (!wasm) {
+		options.env = { ...process.env, JSC_useWebAssembly: "0", __XPC_JSC_useWebAssembly: "0" };
+	}
+	return playwright[engine].launch(options);
+}
+
+export function ok(value, what) {
+	if (!value) throw Error(what);
+}
+
+export function is(got, want, what) {
+	const sorted = (_, v) => (v && typeof v == "object" && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort()) : v);
+	const [a, b] = [JSON.stringify(got, sorted), JSON.stringify(want, sorted)];
+	if (a !== b) throw Error(`${what}: got ${a}, want ${b}`);
+}
+
+export function match(got, pattern, what) {
+	if (!pattern.test(got)) throw Error(`${what}: got ${JSON.stringify(got)}, want ${pattern}`);
+}
+
+// watch runs before the page's own code. It counts every use of WebAssembly and
+// every worker, and notes when a click showed its first result and the first
+// picture of the video.
+const watch = () => {
+	const seen = (globalThis.qa = { wasm: [], workers: [], marks: {}, problems: [], video: [], skips: [] });
+	addEventListener("error", (e) => seen.problems.push(String(e.message)));
+	addEventListener("unhandledrejection", (e) => seen.problems.push(String(e.reason)));
+	addEventListener("securitypolicyviolation", (e) => {
+		// Safari 27 sets a style inside its own list box, and blames the page for it.
+		if (e.violatedDirective == "style-src-attr" && e.target.localName == "select" && !e.target.hasAttribute("style")) return;
+		seen.problems.push(`${e.violatedDirective} forbids ${e.blockedURI} in ${e.target.outerHTML?.slice(0, 200)} from ${e.sourceFile}:${e.lineNumber}`);
+	});
+	const { error } = console;
+	console.error = (...args) => (seen.problems.push(args.join(" ")), error.apply(console, args));
+	const count = (object, name, list) => {
+		const real = object?.[name];
+		if (typeof real != "function") return;
+		object[name] = new Proxy(real, {
+			apply: (f, self, args) => (list.push(name), Reflect.apply(f, self, args)),
+			construct: (f, args, target) => (list.push(name), Reflect.construct(f, args, target)),
+		});
+	};
+	for (const name of ["compile", "compileStreaming", "instantiate", "instantiateStreaming", "validate", "Module", "Instance", "Memory", "Table"]) count(globalThis.WebAssembly, name, seen.wasm);
+	for (const name of ["Worker", "SharedWorker", "AudioWorkletNode"]) count(globalThis, name, seen.workers);
+	count(globalThis.ServiceWorkerContainer?.prototype, "register", seen.workers);
+	addEventListener("click", () => (seen.marks = { click: performance.now() }), true);
+	new MutationObserver(() => (seen.ready ??= performance.now())).observe(document, { subtree: true, attributeFilter: ["disabled"] });
+	document.addEventListener("DOMContentLoaded", () => {
+		const screen = document.getElementById("screen");
+		if (!screen) return;
+		new MutationObserver(() => requestAnimationFrame(() => setTimeout(() => (seen.marks.shown ??= performance.now())))).observe(document.getElementById("status"), { childList: true });
+		// The first Play adds the video.
+		new MutationObserver(([{ addedNodes: [video] }]) => {
+			video.addEventListener("error", (e) => seen.video.push(`error ${video.error?.code} at ${video.currentTime} in ${(e.target.src || video.currentSrc).split("/").at(-1)}: ${video.error?.message}`), true);
+			// Where it was moved to, and where it began to play, however late a check looks.
+			let at = 0;
+			let starts = false;
+			const begins = () => ((seen.began = video.currentTime), (starts = false));
+			video.addEventListener("timeupdate", () => (at = video.currentTime));
+			video.addEventListener("seeking", () => (seen.skips.push(video.currentTime - at), begins()));
+			video.addEventListener("play", () => (starts = true));
+			video.addEventListener("playing", () => starts && begins());
+			const frame = () => (seen.marks.frame ??= performance.now());
+			const next = () => (video.requestVideoFrameCallback ? video.requestVideoFrameCallback(() => (frame(), next())) : video.addEventListener("playing", frame));
+			next();
+		}).observe(screen, { childList: true });
+	});
+};
+
+/** One check: what it opened gets closed at the end, and what it noted is kept. */
+export class Test {
+	constructor(world) {
+		this.world = world;
+		this.notes = {};
+		this.open = [];
+	}
+
+	/** Serves one of the built sites. */
+	async site(name, options = {}) {
+		const site = await serve({ dir: join(this.world.out, "sites", name), base: this.world.bases[name] ?? "/repo/", ...options });
+		this.open.push(site);
+		await this.world.browser.reach?.(site);
+		return site;
+	}
+
+	/** Starts the native Go server with a server in front that can lose things. */
+	async native(...args) {
+		const child = spawn(this.world.goweb, ["serve", "--addr", "127.0.0.1:0", "--base", "/repo/", ...args], { cwd: platform });
+		this.open.push({ close: () => child.kill() });
+		const to = await new Promise((done, fail) => {
+			let text = "";
+			child.stdout.on("data", (data) => {
+				text += data;
+				const found = /open (http:\S+)/.exec(text);
+				if (found) done(found[1]);
+			});
+			child.on("exit", () => fail(Error("the native server stopped: " + text)));
+		});
+		const site = await serve({ to, base: "/repo/" });
+		this.open.push(site);
+		await this.world.browser.reach?.(site);
+		return site;
+	}
+
+	/** Opens a browser profile of its own. With keeps, it has a cache on disk like
+	 * the profile of a person, which WebKit otherwise goes without. */
+	async profile({ browser = this.world.browser, record = false, scripts = [], keeps = false, ...options } = {}) {
+		options = { viewport: { width: 1100, height: 900 }, ...options };
+		const onDisk = keeps && this.world.name == "webkit";
+		const context = onDisk ? await playwright.webkit.launchPersistentContext("", options) : await browser.newContext(options);
+		this.open.push(context);
+		context.setDefaultTimeout(15000);
+		// The first page of a browser that just started can take long on a busy
+		// computer. The notes say so then.
+		context.setDefaultNavigationTimeout(60000);
+		await context.addInitScript(watch);
+		if (record) await context.addInitScript(recorder);
+		for (const script of scripts) await context.addInitScript(script);
+		return context;
+	}
+
+	/** Opens a page and waits until its code has run. */
+	async page(where, url) {
+		const context = where?.newPage ? where : await this.profile(where);
+		this.step = "opening a window";
+		const page = await context.newPage();
+		page.test = this;
+		page.problems = [];
+		page.on("pageerror", (e) => page.problems.push(e.message));
+		// WebKit on a Mac reports missing pictures of its own video controls, and that
+		// a virtual Mac can't draw in 3D. The page shows pictures then.
+		page.on("console", (m) => m.type() == "error" && !/^(Button failed to load, iconName|WebGL: context lost)/.test(m.text()) && page.problems.push(m.text()));
+		this.step = "opening " + url;
+		const start = performance.now();
+		await page.goto(url);
+		await ready(page);
+		const seconds = Math.round((performance.now() - start) / 1000);
+		if (seconds > 5) (this.notes.slow ??= []).push(`${seconds} s for ${url.replace(/^\w+:\/\/[^/]+/, "")}`);
+		return page;
+	}
+
+	/** Keeps something that a browser recorded next to the results. */
+	save(name, data) {
+		const file = join(this.world.out, "traces", this.world.name, name + ".json");
+		mkdirSync(dirname(file), { recursive: true });
+		writeFileSync(file, JSON.stringify(data) + "\n");
+		return file;
+	}
+
+	/** Runs recorded steps again in Go. */
+	replay(...files) {
+		return run(this.world.replay, "check", ...files);
+	}
+
+	async end() {
+		// A page that a check closed itself, or a browser that crashed, is no news.
+		for (const x of this.open.reverse()) await Promise.resolve(x.close()).catch(() => {});
+		await this.world.browser.reset?.();
+	}
+}
+
+/** Waits for something in the page, and says what was missing if it never comes.
+ * It looks by the clock, because a browser on a busy computer may not draw for a
+ * while, and Playwright would look only when it does. */
+export async function until(page, what, f, arg, timeout = 15000) {
+	if (page.test) page.test.step = what;
+	try {
+		await page.waitForFunction(f, arg, { timeout, polling: 50 });
+	} catch (e) {
+		if (!/Timeout/.test(e.message)) throw e;
+		const state = page.evaluate(() => {
+			const video = document.getElementById("video");
+			const text = ["play", "status", "server", "count", "scene-status"].map((id) => document.getElementById(id)?.textContent).filter(Boolean);
+			return JSON.stringify({ page: document.readyState, scripts: performance.getEntriesByType("resource").filter((e) => /js$/.test(e.name)).map((e) => `${e.name.split("/").at(-1)} ${Math.round(e.startTime)}-${Math.round(e.responseEnd)}`), now: Math.round(performance.now()), steps: globalThis.gowebSteps?.length, text, time: video?.currentTime, paused: video?.paused, state: video?.readyState, file: video?.currentSrc.split("/").at(-1), errors: globalThis.qa?.video });
+		});
+		const now = await Promise.race([state, sleep(5000).then(() => "the page doesn't answer")]);
+		if (await Promise.race([page.evaluate(f, arg), sleep(5000)]).catch(() => false)) throw Error(`${what} took longer than ${timeout / 1000} s: ${now}`);
+		throw Error(`${what} did not happen in ${timeout / 1000} s: ${now}${page.problems?.length ? " " + page.problems.join("; ") : ""}`);
+	}
+}
+
+/** Waits for something that happens outside of the page. */
+export async function eventually(what, f, timeout = 5000) {
+	for (const end = performance.now() + timeout; !(await f()); await sleep(50)) {
+		if (performance.now() > end) throw Error(`${typeof what == "function" ? what() : what} did not happen in ${timeout / 1000} s`);
+	}
+}
+
+/** Waits until the opening code of a page has run. */
+export const ready = (page) =>
+	until(page, "opening the page", () => {
+		const first = document.getElementById("play") ?? document.getElementById("query");
+		return !first || !first.disabled;
+	});
+
+export const text = (page, id) => page.evaluate((id) => document.getElementById(id).textContent, id);
+export const says = (page, id, pattern, timeout) => until(page, `#${id} saying ${pattern}`, ([id, pattern]) => RegExp(pattern).test(document.getElementById(id).textContent), [id, pattern.source ?? pattern], timeout);
+export const shown = (page, id) => page.evaluate((id) => !!document.getElementById(id)?.checkVisibility(), id);
+
+/** Waits until the video plays and has reached a time in seconds. */
+export const plays = (page, seconds = 0.1) =>
+	until(
+		page,
+		`playing up to ${seconds} s`,
+		(seconds) => {
+			const v = document.getElementById("video");
+			return v && !v.hidden && !v.paused && v.currentTime >= seconds;
+		},
+		seconds,
+		20000 + seconds * 1000,
+	);
+
+export const time = (page) => page.evaluate(() => document.getElementById("video").currentTime);
+/** Checks where the video began to play, or was moved to since. */
+export const beganAt = async (page, seconds) => {
+	const began = await page.evaluate(() => qa.began);
+	ok(began > seconds - 0.5 && began < seconds + 1, `the video began at ${began} s, and not at ${seconds} s`);
+};
+/** Writes a time in seconds as the pages do. */
+export const clock = (seconds) => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
+export const pause = async (page) => {
+	await page.evaluate(() => document.getElementById("video").pause());
+	await says(page, "status", /Paused|בהשהיה/);
+};
+
+/** What the browser stores for a course. */
+export const stored = (page) =>
+	page.evaluate(() => {
+		const { key } = JSON.parse(document.getElementById("goweb").textContent);
+		return JSON.parse(localStorage.getItem(key));
+	});
+
+/** The page works and nothing went wrong on the way. */
+export async function healthy(page) {
+	is(page.problems, [], "problems in the console");
+	ok(!(await shown(page, "goweb-stopped")), "the page stopped");
+	const { wasm, workers, problems } = await page.evaluate(() => globalThis.qa);
+	is(problems, [], "problems in the page");
+	is(wasm, [], "uses of WebAssembly");
+	is(workers, [], "workers");
+}
+
+const film = (entry) => /\.(webm|mp4)$/.test(entry.path);
+const plain = (path, base) => path.slice(base.length).replace(/-[0-9a-f]{16}(?=\.)/, "") || "home page";
+
+/** The requests since the last time this was called, without video. */
+export function requests(site) {
+	const list = site.log.slice(site.read ?? 0);
+	site.read = site.log.length;
+	const rest = list.filter((entry) => !film(entry) && !/icon/.test(entry.path));
+	return {
+		names: rest.map((entry) => plain(entry.path, site.base) + (entry.status == 304 ? " (not changed)" : "")).sort(),
+		bytes: rest.reduce((sum, entry) => sum + entry.bytes, 0),
+		script: rest.filter((entry) => /\.js/.test(entry.path)).reduce((sum, entry) => sum + entry.bytes, 0),
+		video: list.filter(film).map(({ path, range, status, bytes, left }) => ({ file: plain(path, site.base), range, status, bytes, left })),
+	};
+}

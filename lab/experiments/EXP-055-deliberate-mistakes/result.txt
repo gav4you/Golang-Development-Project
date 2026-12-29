@@ -1,0 +1,163 @@
+The Go Web Platform at 52701c2
+
+899 mistakes in 97 pieces: 764 are noticed, 135 are not.
+~ 41 are noticed because the program takes ten times as long, or never ends.
+26 of the others could make an answer wrong. The page in _places notices 26 of these.
+Without a mistake, that page says the same as Go.
+
+Could be wrong: how much room a list has left. Two lists then share elements where Go's don't, or the other way round (14)
+  $room 30: 2 -> 3
+  $room 43: n<=2*c&&c>255 -> false
+  $room 44: <= -> <
+  $room 46: 2 -> 3
+  $room 47: * -> /
+  $room 71: 768 -> 769
+  $room 78: < -> <=
+  $room 117: > -> >=
+  $room 148: > -> >=
+  $room 166: / -> *
+  $room 167: 8192 -> 8193
+  $room 173: 8192 -> 8193
+  $rlist 265: 1 -> 2
+  $write 390: 1 -> 2
+
+Could be wrong: where a letter stands in a text after U+0080, U+0800 or U+10000, the first letters that need one more byte (6)
+  $width 50: < -> <=
+  $width 51: 128 -> 129
+  $width 58: < -> <=
+  $width 59: 2048 -> 2049
+  $width 67: < -> <=
+  $width 68: 65536 -> 65537
+
+Could be wrong: a float far below zero, turned into int. It has to stop the page (2)
+  $whole 54: 2 -> 3
+  $whole 57: 63 -> 64
+
+Could be wrong: a float between 0 and 1, turned into uint (1)
+  $whole 50: 0 -> 1
+
+Could be wrong: append to a list that was cut from another one and is full (1)
+  $cut 278: - -> +
+
+Could be wrong: the end of a text whose length is a multiple of 64 bytes (1)
+  $unit 182: <= -> <
+
+Could be wrong: JSON read into a list that was cut from another one (1)
+  $rlist 247: l.o=0; -> ;
+
+No difference (47)
+  $mod 87: 4 -> 5
+  $shl 65: 63 -> 64
+  $shl 104: .5 -> 1.5
+  $shr 61: > -> >=
+  $shr 62: 64 -> 65
+  $shr 65: 64 -> 65
+  $shr 128: > -> >=
+  $shr 129: 0 -> 1
+  $least 38: < -> <=
+  $most 37: > -> >=
+  $low 54: 32 -> 33
+  $whole 63: 18446744073709549568 -> 18446744073709550000
+  $whole 84: 9223372036854774784 -> 9223372036854775000
+  $nil 25: 0 -> 1
+  $room 29: > -> >=
+  $room 52: > -> >=
+  $room 53: 255 -> 256
+  $room 112: < -> <=
+  $room 113: 0 -> 1
+  $room 118: 512 -> 513
+  $room 149: 32760 -> 32761
+  $move 69: < -> <=
+  $utf8 154: 1 -> 2
+  $unit 61: < -> <=
+  $unit 167: 0 -> 1
+  $sub 204: i==j -> false
+  $less 220: < -> <=
+  $less 221: 0 -> 1
+  $trim 73: < -> <=
+  $trim 101: < -> <=
+  $index 50: < -> <=
+  $index 51: 0 -> 1
+  $case 145: < -> <=
+  $atoi 242: < -> <=
+  $atoi 243: 0 -> 1
+  $quote 213: < -> <=
+  $quote 214: 32 -> 33
+  $quote 235: < -> <=
+  $quote 236: 65536 -> 65537
+  $read 136: 0 -> 1
+  $scan 102: 0 -> 1
+  $scan 259: 1 -> 2
+  $scan 325: - -> +
+  $wfloat 117: > -> >=
+  $wfloat 118: 0 -> 1
+  $wmap 117: 1 -> 2
+  $wmap 119: 1 -> 2
+
+Only slower (44)
+  $add 24: typeof a=="number"&&typeof b=="number" -> false
+  $add 79: Number.isSafeInteger(n) -> false
+  $dif 24: typeof a=="number"&&typeof b=="number" -> false
+  $dif 79: Number.isSafeInteger(n)&&!(u&&n<0) -> false
+  $dif 107: && -> ||
+  $dif 110: < -> <=
+  $dif 111: 0 -> 1
+  $mul 24: typeof a=="number"&&typeof b=="number" -> false
+  $mul 79: Number.isSafeInteger(n) -> false
+  $short 21: >= -> >
+  $short 37: <= -> <
+  $short 52: >= -> >
+  $short 68: <= -> <
+  $as 38: && -> ||
+  $as 41: < -> <=
+  $as 42: 0 -> 1
+  $utf8 71: x?.s===s -> false
+  $utf8 81: x.s=s; -> ;
+  $utf8 115: > -> >=
+  $utf8 116: 64 -> 65
+  $utf8 121: long -> !(long)
+  $utf8 164: < -> <=
+  $utf8 165: 0 -> 1
+  $utf8 240: long -> true
+  $utf8 240: long -> false
+  $utf8 246: i<0||last.splice(i,1); -> ;
+  $utf8 247: < -> <=
+  $utf8 248: 0 -> 1
+  $utf8 249: || -> &&
+  $utf8 265: 1 -> 2
+  $utf8 268: last.unshift(e)>8&&last.pop() -> ;
+  $utf8 283: > -> >=
+  $utf8 284: 8 -> 9
+  $utf8 285: && -> ||
+  $sub 275: r.length>64 -> true
+  $sub 275: r.length>64 -> false
+  $sub 283: > -> >=
+  $sub 284: 64 -> 65
+  $sub 287: $utf8(r,"",b&&b.subarray(i,j)); -> ;
+  $case 40: $ascii(s) -> false
+  $atoi 149: Number.isSafeInteger(n) -> false
+  $str 14: s.toWellFormed -> !(s.toWellFormed)
+  $scan 108: false -> true
+  $scan 658: > -> >=
+
+Only the text of an error (17)
+  $big 26: k>2&&!b -> false
+  $big 28: 2 -> 3
+  $big 34: $panic("integer divide by zero"); -> ;
+  $cut 27: || -> &&
+  $quote 183: > -> >=
+  $quote 188: < -> <=
+  $quote 189: 14 -> 15
+  $read 28: return $error("json: Unmarshal(nil)"); -> return;
+  $read 90: return $error("invalid JSON") -> return;
+  $read 204: x===null -> !(x===null)
+  $read 205: === -> !==
+  $read 220: Array.isArray(x) -> !(Array.isArray(x))
+  $read 376: return $error("exceeded max depth"); -> return;
+  $write 95: new Set(open.map(x=>x[4])).size<1e4 -> !(new Set(open.map(x=>x[4])).size<1e4)
+  $write 117: 4 -> 5
+  $write 126: < -> <=
+  $write 127: 1e4 -> 10001
+
+No difference that Go promises: with the bytes of an empty text, Go itself does the one or the other (1)
+  $wide 58: 0 -> 1

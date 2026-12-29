@@ -1,0 +1,123 @@
+# The Go that page code can use
+
+This package turns page code into JavaScript modules. It is a translator for a typed part of Go,
+not a general Go compiler. It reads your packages with Go's own parser and type checker, translates
+what it can translate exactly, and refuses everything else with the file, the line and usually a way
+around it. When anything is refused, no file is written.
+
+## What works
+
+| | |
+|---|---|
+| Types | `bool`, `string`, every integer type except `uintptr`, `float32`, `float64`, structs, pointers to structs, slices, arrays, maps with string, integer or boolean keys, functions, `error` |
+| Statements | assignments, `if`, `for`, `range` over integers, slices, arrays, maps and strings, `switch`, `break` and `continue`, with labels where needed, `return` |
+| Functions | functions, methods, closures, several results, variadic arguments, functions and methods as values |
+| Built in | `append`, `clear` (maps), `copy`, `delete`, `len`, `make`, `max`, `min`, `new`, `panic` |
+| Packages | your own packages and other modules, their variables, and `init` functions in Go's order |
+| `strings` | `Contains`, `Fields`, `HasPrefix`, `HasSuffix`, `Index`, `Join`, `Repeat`, `ReplaceAll`, `Split`, `ToLower`, `ToUpper`, `TrimSpace` |
+| `strconv` | `Atoi`, `Itoa` |
+| `math` | `Abs`, `Ceil`, `Floor`, `IsNaN`, `Sqrt`, `Trunc`, and all constants |
+| `encoding/json` | `Marshal`, and `Unmarshal` into a struct |
+| `errors`, `unicode/utf8` | `errors.New`, `utf8.RuneCountInString` |
+
+Assigning a struct or an array copies it, two slices can share their elements, a missing map key
+gives the zero value, and an index out of range is an error: what you know from Go stays true.
+
+## What is refused
+
+* **Waiting:** `go`, channels, `select`, `defer`, `recover`. Ask the `Browser` for something and
+  handle the event that follows.
+* **Types:** generic types and functions, interfaces other than `error`, type switches and
+  assertions, complex numbers, `uintptr`, `unsafe.Pointer`, pointers to anything but structs, maps
+  with other keys, and types from the standard library, except plain numbers such as
+  `time.Duration`.
+* **Statements:** `goto`, labels on anything but loops and `switch`, `switch` on structs, `range`
+  over functions or into existing variables, and expressions where Go leaves open which part runs
+  first.
+* **Start-up code:** two packages that don't import each other, if one changes something at the
+  start that the other can get to. Go doesn't say which of them starts first. An import does.
+* **Slices:** `cap`, slices of arrays (`a[:]`), three-index slices, `clear` on a slice.
+* **Calls:** a function with several results as all the arguments of `append`, `copy` and the other
+  built-in functions.
+* **JSON:** embedded fields, the option `string`, types with their own JSON methods, `[]byte`,
+  `float32`, and names with characters other than letters, digits, `_` and `-`.
+* **Libraries:** every standard function that is not in the table, assignments to variables of the
+  standard library, cgo, assembly, and modules or files that ask for Go 1.21 or older, where loops
+  meant something else.
+
+`testdata/refused/page.go` shows each of these with its message, and a test keeps the list true.
+
+## Where a browser differs from Go
+
+A JavaScript number is exact for integers up to 2⁵³ − 1. Where a 64-bit integer goes beyond that,
+page code goes on with a `BigInt`. So `int`, `int64`, `uint` and `uint64` give the same results as in
+Go, also when they wrap around. But such large numbers are slow: one operation takes about 50
+nanoseconds, where others take less than 3.
+
+A JavaScript string has no bytes, so page code works them out and remembers them for the last eight
+long texts. A loop over the bytes of a text takes time in proportion to its length, as in Go. Only a
+loop that goes back and forth between more than eight long texts reads them again and again.
+
+A JavaScript string can't hold every byte, and a browser has less room than Go. Page code stops with
+an error in these cases. It never goes on with a different answer:
+
+* a string cut in the middle of a character, or made from bytes that are not valid UTF-8,
+* a slice extended past its length,
+* a float that doesn't fit the integer type it is converted to, where Go doesn't say what comes out,
+* calls inside of calls that fill the browser's stack. 5,000 always fit. Chrome stops at about
+  10,000, where Go goes on for millions.
+
+These differences remain:
+
+* `range` over a map gives the keys in the order in which they were added. Go gives them in a
+  different order each time.
+* `append` makes the same room as Go 1.27, which shows when two slices share their elements. Go
+  promises none of it, and sometimes chooses otherwise for slices of up to 32 bytes.
+* Go may round `x*y + z` once instead of twice on computers with ARM processors. Browsers always
+  round twice, as Go does on Intel and AMD.
+* The words of errors from `encoding/json` differ. An error from `strconv.Atoi` that repeats a
+  character of a newer Unicode version than the browser's may show its number instead. Whether there
+  is an error is the same.
+* An adapter gets `Effect.Num` as a JavaScript number, rounded if it is beyond 2⁵³ − 1.
+
+Two tests look for more of these. `../internal/grid` tries every operation that page code can use,
+with every type, at every place and with the values that are most likely to go wrong. `../internal/conform`
+has longer page code, in the style of ordinary programs. Both compare what the browser gives with
+native Go. A difference that is not in the lists above is a mistake in this package.
+
+## What is written in JavaScript by hand
+
+Page code is only Go. These pieces connect it to the browser, and each page downloads only those it
+uses:
+
+| File | What it does |
+|---|---|
+| `../web/web.js` | Starts the page, turns browser events into `web.Event`, runs one handler at a time, and carries out what the handler asked for: text, attributes, elements, focus, timers, stored data, requests. Downloads the modules that come later, with their digests and a time limit. |
+| `../web/media/media.js` | Plays, pauses and seeks a video, switches captions, and tells page code what the video does and when the browser switched captions itself. Tells the end of a video from a jump over a damaged part, which browsers also report as the end. Reports a video that waits as broken after 15 seconds without anything new. Makes Safari, and WebKit on Linux, wait for data that comes late. |
+| `../web/gl/gl.js` | Opens a canvas for WebGL 2, runs one shader, and cleans up. |
+| `runtime.go` | Small functions for what JavaScript does differently: exact integers, slices, maps, bytes of strings, order of strings, upper and lower case. |
+| `json.go` | Reads and writes JSON with Go's rules. |
+| `../web/webtest/record.js` | Records the steps of a page for tests. No site contains it. |
+| `../internal/grid/grid.js` | Runs the cases of the first test above. No site contains it. |
+
+A package can bring its own adapter: a comment `//goweb:adapter file.js` names a file next to the Go
+code. Its default export takes `{ find, fire, text, leaving }` and returns an object that has a
+function for each `Effect.Op` that the package sends. `web/media` is an example, and
+`internal/conform/echo` a very short one.
+
+## How the code is divided
+
+What the page's own package needs opens with the page. An action whose function is in another
+package can wait: its package becomes a module of its own, which the browser gets the first time one
+of its events happens. That is only done when both of these are true:
+
+* It can't be noticed. A package with start-up code that others can see stays in the opening
+  module, so that everything starts in the order of Go.
+* It pays off. The opening gets smaller after compression, also counting what two modules share.
+
+`goweb report` shows the result for each module, with the reason and the chain of uses that brought
+each function in. `--delivery bundle` puts everything into one module, for comparison.
+
+The files are chosen as for `GOOS=js` and `GOARCH=wasm`, because the `go` command knows no other
+system for browsers. So `page_js.go` is for the browser alone, and the output is the same on every
+computer. Nothing is compiled to WebAssembly.
