@@ -20,3 +20,18 @@ Written down on 29 December 2026, before the first run on any of the projects:
 | How many projects make web requests without a time limit? | 25 of 50 |
 | How many other modules does the middle project need? | 60 of its own choice, and 200 with those that they need |
 | How many exported functions and types have no comment? | 35 of 100 |
+
+Added later that day, also before their first run:
+
+| Question | We expect |
+|---|---|
+| How often does a function hand out a pointer variable as an `error`, which isn't nil then even if the pointer is? | 30 places in 15 projects |
+| How many wrappers around an `http.ResponseWriter` lose the ability to send at once? | Half of 80 |
+| How often is a day taken for 24 hours when it's added to a time? | 60 places in 20 projects |
+| How many columns does a program read by hand from one row of a database? | 5 |
+| How many projects change a variable of another package? | 25 of 50 |
+| How many projects make sets out of maps? | All |
+| How many projects have a part in TypeScript, Vue or Svelte, and how many use Tailwind? | 25 and 10 of 50 |
+| How many projects set up a linter, and how many need a tool such as Make to build? | 35 and 42 of 50 |
+| How many projects test with the race detector, and how many change the time limit of tests? | 35 and 25 of 50 |
+| How many projects switch C off when they build? | 35 of 50 |

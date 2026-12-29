@@ -70,6 +70,7 @@ func (c *count) dependencies(mod string) (module string) {
 		case "module":
 			module = strings.Trim(f[0], `"`)
 		case "require":
+			c.n["all modules"]++
 			if strings.TrimSpace(comment) == "indirect" {
 				c.n["modules through others"]++
 			} else {
@@ -85,7 +86,7 @@ func (c *count) dependencies(mod string) (module string) {
 
 // count adds one package.
 func (c *count) count(g *goPackage, p *project) {
-	c.fset, c.info = p.std.fset, g.info
+	c.fset, c.info = p.fset, g.info
 	c.own = func(pkg *types.Package) bool { return pkg != nil && p.own(pkg.Path()) }
 	if len(g.files) == 0 {
 		return

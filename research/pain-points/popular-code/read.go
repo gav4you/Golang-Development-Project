@@ -19,14 +19,12 @@ import (
 // standard reads packages of Go's standard library, one at a time.
 type standard struct {
 	mu   sync.Mutex
-	fset *token.FileSet
 	from types.ImporterFrom
 }
 
 func newStandard() *standard {
 	build.Default.CgoEnabled = false // no C compiler needed
-	fset := token.NewFileSet()
-	return &standard{fset: fset, from: importer.ForCompiler(fset, "source", nil).(types.ImporterFrom)}
+	return &standard{from: importer.ForCompiler(token.NewFileSet(), "source", nil).(types.ImporterFrom)}
 }
 
 func (s *standard) load(path string) (*types.Package, error) {
@@ -41,6 +39,7 @@ func (s *standard) load(path string) (*types.Package, error) {
 type project struct {
 	path     string
 	std      *standard
+	fset     *token.FileSet
 	context  build.Context
 	code     fs.FS
 	folders  map[string][]string // import path: Go files
@@ -57,6 +56,8 @@ type goPackage struct {
 	done  bool
 }
 
+var importsC = regexp.MustCompile(`(?m)^import "C"|^\t"C"$`)
+
 var generated = regexp.MustCompile(`(?m)^// Code generated .* DO NOT EDIT\.\r?$`)
 
 // read counts everything in one module.
@@ -65,7 +66,7 @@ func read(name string, code fs.FS, std *standard) (*count, error) {
 	if err != nil {
 		return nil, err
 	}
-	p := &project{std: std, context: build.Default, code: code, folders: map[string][]string{}, packages: map[string]*goPackage{}}
+	p := &project{std: std, fset: token.NewFileSet(), context: build.Default, code: code, folders: map[string][]string{}, packages: map[string]*goPackage{}}
 	p.context.OpenFile = func(name string) (io.ReadCloser, error) { return code.Open(name) }
 	p.context.JoinPath = path.Join
 	c := newCount(name)
@@ -89,6 +90,9 @@ func read(name string, code fs.FS, std *standard) (*count, error) {
 		if path.Ext(file) != ".go" || strings.HasSuffix(file, "_test.go") {
 			return nil
 		}
+		if text, err := fs.ReadFile(code, file); err == nil && importsC.Match(text) {
+			c.n["files with C"]++
+		}
 		importPath := path.Join(p.path, path.Dir(file))
 		if len(p.folders[importPath]) == 0 {
 			p.order = append(p.order, importPath)
@@ -106,6 +110,7 @@ func read(name string, code fs.FS, std *standard) (*count, error) {
 		}
 		c.count(g, p)
 	}
+	c.fset, c.info, c.own, c.lines = nil, nil, nil, nil // lets the code go
 	return c, nil
 }
 
@@ -133,7 +138,7 @@ func (p *project) load(importPath string) (*goPackage, error) {
 		if err != nil {
 			return nil, err
 		}
-		f, err := parser.ParseFile(p.std.fset, file, text, parser.ParseComments|parser.SkipObjectResolution)
+		f, err := parser.ParseFile(p.fset, file, text, parser.ParseComments|parser.SkipObjectResolution)
 		if err != nil || len(all) > 0 && f.Name.Name != all[0].Name.Name {
 			continue
 		}
@@ -151,7 +156,7 @@ func (p *project) load(importPath string) (*goPackage, error) {
 		Uses:  map[*ast.Ident]types.Object{},
 	}
 	conf := types.Config{Importer: p, Error: func(error) {}, FakeImportC: true}
-	g.types, _ = conf.Check(importPath, p.std.fset, all, g.info)
+	g.types, _ = conf.Check(importPath, p.fset, all, g.info)
 	return g, nil
 }
 

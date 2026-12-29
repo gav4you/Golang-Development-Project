@@ -1,0 +1,55 @@
+# The first 50 of the most starred Go repositories on GitHub, in the order of
+# https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Go.md on 29 December 2026,
+# that Go's module proxy serves in a version from 2026, that have a go.mod file at
+# their top and that hold at least 10,000 lines of Go. Tests, generated files and
+# files that aren't for Linux don't count.
+github.com/ollama/ollama@v0.40.26
+k8s.io/kubernetes@v1.38.0
+github.com/microsoft/typescript-go@v0.0.0-20260820064610-89d5d5b2849a
+github.com/fatedier/frp@v0.73.0
+github.com/infiniflow/ragflow@v1.1.0
+github.com/gohugoio/hugo@v0.173.2
+github.com/junegunn/fzf@v0.77.0
+github.com/jesseduffield/lazygit@v0.69.0
+github.com/caddyserver/caddy/v2@v2.11.9
+github.com/nektos/act@v0.2.99
+github.com/moby/moby/v2@v2.0.0-beta.31
+github.com/prometheus/prometheus@v0.317.0
+github.com/traefik/traefik/v3@v3.8.3
+github.com/usememos/memos@v0.31.0
+github.com/alibaba/open-code-review@v1.15.5
+github.com/rclone/rclone@v1.76.1
+github.com/pocketbase/pocketbase@v0.40.6
+github.com/router-for-me/CLIProxyAPI/v8@v8.1.40
+github.com/minio/minio@v0.0.0-20260212201848-7aac2a2c5b7c
+gitea.dev@v1.27.3
+github.com/BaaRai/ARTEX@v0.7.2
+github.com/QuantumNous/new-api@v0.13.2
+github.com/yetone/magpie@v0.1.8024
+go.etcd.io/etcd/server/v3@v3.7.5
+github.com/mhsanaei/3x-ui/v3@v3.13.0
+github.com/ethereum/go-ethereum@v1.17.12
+github.com/hashicorp/terraform@v1.17.3
+github.com/alist-org/alist/v3@v3.70.0
+github.com/cli/cli/v2@v2.108.0
+github.com/juanfont/headscale@v0.29.9
+github.com/danielmiessler/fabric@v1.4.695
+github.com/xtls/xray-core@v1.260327.0
+tailscale.com@v1.106.8
+github.com/aquasecurity/trivy@v0.77.0
+github.com/sagernet/sing-box@v1.14.12
+github.com/gofiber/fiber/v3@v3.8.0
+github.com/photoprism/photoprism@v0.0.0-20261229070401-05e51ba98589
+github.com/evanw/esbuild@v0.28.2
+github.com/Tencent/WeKnora@v0.9.3
+gorm.io/gorm@v1.31.2
+github.com/AdguardTeam/AdGuardHome@v1.0.3
+github.com/docker/compose/v5@v5.8.1
+istio.io/istio@v1.32.2
+github.com/restic/restic@v0.20.0
+github.com/wailsapp/wails/v3@v3.2.0
+github.com/seaweedfs/seaweedfs@v0.0.0-20261229162136-c35e314f3525
+github.com/hashicorp/vault@v1.21.4
+heckel.io/ntfy/v2@v2.40.0
+github.com/kovidgoyal/kitty@v0.51.1
+github.com/esengine/DeepSeek-Reasonix@v1.39.11

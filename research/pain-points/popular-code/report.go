@@ -51,14 +51,14 @@ var tables = []struct {
 	}},
 	{"Library", []row{
 		{"files with encoding/json", "files"}, {"files with encoding/json/v2", "files"}, {"files with encoding/xml", "files"}, {"files with regexp", "files"}, {"files with reflect", "files"},
-		{"files with text/template", "files"}, {"files with html/template", "files"}, {"files with database/sql", "files"}, {"files with os/exec", "files"}, {"files with plugin", "files"},
+		{"files with text/template", "files"}, {"files with html/template", "files"}, {"files with database/sql", "files"}, {"files with os/exec", "files"}, {"files with plugin", "files"}, {"files with C", ""},
 		{"patterns", ""}, {"struct tags", "1000"}, {"struct tags with a mistake", ""}, {"money in a float", ""},
 		{"time layouts", ""}, {"time layouts that look wrong", ""}, {"waits of less than a microsecond", ""},
 		{"web requests without a time limit", ""}, {"HTTP clients made", ""}, {"HTTP clients made without a time limit", "HTTP clients made"},
 	}},
 	{"Project", []row{
 		{"exported names", ""}, {"exported names without a comment", "exported names"},
-		{"modules", ""}, {"modules through others", ""}, {"replaced modules", ""},
+		{"modules", ""}, {"modules through others", ""}, {"all modules", ""}, {"replaced modules", ""},
 		{"folder cmd", ""}, {"folder internal", ""}, {"folder pkg", ""}, {"folder src", ""},
 	}},
 }
@@ -97,7 +97,7 @@ var tools = []struct{ point, modules string }{
 func report(w io.Writer, counts []*count) {
 	fmt.Fprintf(w, "%-52s %12s %9s %9s\n", "PROJECT", "lines", "modules", "all")
 	for _, c := range counts {
-		fmt.Fprintf(w, "%-52s %12d %9d %9d\n", c.name, c.n["lines"], c.n["modules"], c.n["modules"]+c.n["modules through others"])
+		fmt.Fprintf(w, "%-52s %12d %9d %9d\n", c.name, c.n["lines"], c.n["modules"], c.n["all modules"])
 	}
 	fmt.Fprintf(w, "\nThe share is of all projects together, the middle that of the middle project.\n")
 	total := map[string]int{}

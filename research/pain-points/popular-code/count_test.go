@@ -41,6 +41,10 @@ var Test struct{ Price float64 } // not
 
 var Windows struct{ Price float64 } // not
 `)},
+	"internal/color/c.go": {Data: []byte(`package color
+
+import "C"
+`)},
 	"internal/color/color.go": {Data: []byte(`// Package color has an enum.
 package color
 
@@ -160,9 +164,9 @@ func TestCount(t *testing.T) {
 		t.Fatal(err)
 	}
 	for name, want := range map[string]int{
-		"modules": 2, "modules through others": 1, "replaced modules": 1,
+		"modules": 2, "modules through others": 1, "all modules": 3, "files with C": 1, "replaced modules": 1,
 		"folder cmd": 1, "folder internal": 1, "folder pkg": 0,
-		"files": 3, "packages": 3, "functions": 4, "generic functions": 1, "functions with an error": 2,
+		"files": 4, "packages": 3, "functions": 4, "generic functions": 1, "functions with an error": 2,
 		"error checks": 3, "lines that check an error": 10, "errors handed on as they are": 1, "errors handed on with a note": 1,
 		"errors dropped": 4, "errors dropped, deferred Close": 1, "errors dropped, printing": 1, "errors dropped, that never come": 1, "errors dropped, others": 1,
 		"errors left out with _": 2,
