@@ -14,3 +14,10 @@ Written down before the first run. For 20 ordinary tasks we search on pkg.go.dev
 | Searches whose first result is also the most used one | 10 of 20 | |
 | Searches with a result that looks like the most used one and isn't, such as a copy of it | 5 of 20 | |
 | Results with a known hole that nobody has repaired, added after a first look at two packages | 1 of 50 | |
+
+And before we asked [deps.dev](https://deps.dev), which knows for most modules whether their repository was archived, which means that its owner has closed it:
+
+| | We expected | It was |
+|---|---|---|
+| Of the modules that the [50 popular projects](../popular-code) name themselves, archived | 5 of 100 | |
+| Popular projects with at least one of them | 40 of 50 | |

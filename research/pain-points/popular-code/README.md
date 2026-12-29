@@ -35,3 +35,9 @@ Added later that day, also before their first run:
 | How many projects set up a linter, and how many need a tool such as Make to build? | 35 and 42 of 50 |
 | How many projects test with the race detector, and how many change the time limit of tests? | 35 and 25 of 50 |
 | How many projects switch C off when they build? | 35 of 50 |
+
+And one more, before its first run:
+
+| Question | We expect |
+|---|---|
+| How many comments above a function or a type begin with the name of another one in the same package, as after copying it? | 300 in 35 projects, and of 30 that we read, 25 are mistakes |

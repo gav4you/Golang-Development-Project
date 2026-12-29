@@ -61,6 +61,7 @@ var tables = []struct {
 	}},
 	{"Project", []row{
 		{"exported names", ""}, {"exported names without a comment", "exported names"},
+		{"functions and types with a comment", ""}, {"comments that begin with another name", "functions and types with a comment"},
 		{"modules", ""}, {"modules through others", ""}, {"all modules", ""}, {"replaced modules", ""},
 		{"folder cmd", ""}, {"folder internal", ""}, {"folder pkg", ""}, {"folder src", ""},
 		{"with TypeScript, Vue or Svelte", ""}, {"with Tailwind", ""}, {"with a linter set up", ""}, {"with a tool to build", ""}, {"with air", ""},

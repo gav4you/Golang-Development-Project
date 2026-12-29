@@ -9,6 +9,7 @@ import (
 	"go/token"
 	"go/types"
 	"io/fs"
+	"os"
 	"reflect"
 	"regexp"
 	"slices"
@@ -34,6 +35,14 @@ type count struct {
 
 func newCount(name string) *count {
 	return &count{name: name, n: map[string]int{}, uses: map[string]bool{}}
+}
+
+// place counts something of a kind, and with -show lists where it is.
+func (c *count) place(pos token.Pos, kind string) {
+	c.n[kind]++
+	if kind == *show {
+		fmt.Fprintf(os.Stderr, "%s/%s\n", c.name, c.fset.Position(pos))
+	}
 }
 
 func (c *count) note(n ast.Node, format string, args ...any) {
@@ -134,6 +143,7 @@ func (c *count) count(g *goPackage, p *project) {
 	}
 	c.n["packages"]++
 	fmtHere := false
+	names := declared(g.files)
 	for i, f := range g.files {
 		c.n["files"]++
 		c.n["lines"] += codeLines(g.texts[i])
@@ -152,6 +162,7 @@ func (c *count) count(g *goPackage, p *project) {
 			return true
 		})
 		c.n["lines that check an error"] += len(c.lines)
+		c.wrongComments(f, names)
 		if f.Name.Name != "main" && !strings.Contains("/"+g.path+"/", "/internal/") {
 			c.comments(f)
 		}
@@ -357,7 +368,7 @@ func (c *count) pointerAsError(n *ast.ReturnStmt, stack []ast.Node) {
 			continue
 		}
 		if t := c.info.TypeOf(results.List[len(results.List)-1].Type); t != nil && types.Identical(t, errorType) {
-			c.n["pointers returned as an error"]++
+			c.place(n.Pos(), "pointers returned as an error")
 		}
 		return
 	}
@@ -761,6 +772,73 @@ func (c *count) comments(f *ast.File) {
 			}
 		}
 	}
+}
+
+// wrongComments counts comments above a function or a type that begin with the
+// name of another one, as after copying it.
+func (c *count) wrongComments(f *ast.File, names map[string]bool) {
+	add := func(name *ast.Ident, receiver string, doc *ast.CommentGroup) {
+		text := strings.TrimSpace(doc.Text())
+		if text == "" {
+			return
+		}
+		c.n["functions and types with a comment"]++
+		first, _, _ := strings.Cut(text, " ")
+		first = strings.Trim(first, "`*:,.;()[]")
+		if names[first] && first != receiver && aboutAnother(name.Name, first) {
+			c.place(name.Pos(), "comments that begin with another name")
+		}
+	}
+	for _, d := range f.Decls {
+		switch d := d.(type) {
+		case *ast.FuncDecl:
+			if d.Recv == nil {
+				add(d.Name, "", d.Doc)
+			} else {
+				add(d.Name, receiver(d), d.Doc)
+			}
+		case *ast.GenDecl:
+			for _, s := range d.Specs {
+				if t, ok := s.(*ast.TypeSpec); ok {
+					doc := t.Doc
+					if doc == nil && len(d.Specs) == 1 {
+						doc = d.Doc
+					}
+					add(t.Name, "", doc)
+				}
+			}
+		}
+	}
+}
+
+// inCode finds names that can't be a word of a sentence, as "Client" can.
+var inCode = regexp.MustCompile(`[a-z0-9][A-Z]`)
+
+// aboutAnother says whether a comment that begins with other isn't about name.
+// "HTTPClient returns" above NewHTTPClient is.
+func aboutAnother(name, other string) bool {
+	a, b := strings.ToLower(name), strings.ToLower(other)
+	return inCode.MatchString(other) && !strings.Contains(a, b) && !strings.Contains(b, a)
+}
+
+// declared has the names of all functions, methods and types.
+func declared(files []*ast.File) map[string]bool {
+	names := map[string]bool{}
+	for _, f := range files {
+		for _, d := range f.Decls {
+			switch d := d.(type) {
+			case *ast.FuncDecl:
+				names[d.Name.Name] = true
+			case *ast.GenDecl:
+				for _, s := range d.Specs {
+					if t, ok := s.(*ast.TypeSpec); ok {
+						names[t.Name.Name] = true
+					}
+				}
+			}
+		}
+	}
+	return names
 }
 
 func receiver(d *ast.FuncDecl) string {

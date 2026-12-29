@@ -103,6 +103,17 @@ func (Item) Buy() error { return nil }
 
 var _ One = Item{}
 
+// newItem was copied from below, and nobody changed its first word.
+func oldItem() Item { return Item{} }
+
+// newItem has its own name, and the next one speaks of what it makes.
+func newItem() Item { return Item{} }
+
+type fullItem struct{}
+
+// fullItem comes out of here.
+func newFullItem() fullItem { return fullItem{} }
+
 // Map has a comment.
 func Map[T, U any](list []T, f func(T) U) []U { return nil }
 
@@ -200,7 +211,7 @@ func TestCount(t *testing.T) {
 	for name, want := range map[string]int{
 		"modules": 2, "modules through others": 1, "all modules": 3, "files with C": 1, "replaced modules": 1,
 		"folder cmd": 1, "folder internal": 1, "folder pkg": 0,
-		"files": 4, "packages": 3, "functions": 8, "generic functions": 1, "functions with an error": 4,
+		"files": 4, "packages": 3, "functions": 11, "generic functions": 1, "functions with an error": 4,
 		"error checks": 3, "lines that check an error": 10, "errors handed on as they are": 1, "errors handed on with a note": 1,
 		"errors dropped": 4, "errors dropped, deferred Close": 1, "errors dropped, printing": 1, "errors dropped, that never come": 1, "errors dropped, others": 1,
 		"errors left out with _": 2,
@@ -218,6 +229,7 @@ func TestCount(t *testing.T) {
 		"calls of fmt": 5, "formats": 4, "formats made at run time": 1, "formats without a verb": 1, "formats with only plain %s %d %v %q %w": 1,
 		"verbs": 4, "verbs with a flag, width or index": 2, "%d": 1, "%f": 1, "%+v": 1, "%w": 1,
 		"exported names": 6, "exported names without a comment": 4,
+		"functions and types with a comment": 4, "comments that begin with another name": 1,
 	} {
 		if c.n[name] != want {
 			t.Errorf("%s: %d, want %d", name, c.n[name], want)

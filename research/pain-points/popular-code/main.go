@@ -22,6 +22,8 @@ import (
 	"unicode"
 )
 
+var show = flag.String("show", "", "also list where these are: \"pointers returned as an error\" or \"comments that begin with another name\"")
+
 func main() {
 	log.SetFlags(0)
 	log.SetPrefix("popular-code: ")
