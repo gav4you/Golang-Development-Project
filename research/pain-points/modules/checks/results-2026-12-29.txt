@@ -1,0 +1,169 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -count=1 -v .
+=== RUN   TestMajorVersion
+    modules_test.go:100: go get example.com/lib: go: downloading example.com/lib v1.0.0
+        go: added example.com/lib v1.0.0 <nil>
+    modules_test.go:108: go list -m -u all: mine, example.com/lib v1.0.0 <nil>
+    modules_test.go:113: go get example.com/lib/v2: go: downloading example.com/lib/v2 v2.0.0
+        go: added example.com/lib/v2 v2.0.0 <nil>
+--- PASS: TestMajorVersion (0.04s)
+=== RUN   TestInstall
+    modules_test.go:123: go install example.com/plain@latest: go: downloading example.com/plain v1.0.0
+        go: downloading example.com/lib v1.0.0 <nil>
+    modules_test.go:128: go install example.com/tool@latest: go: downloading example.com/tool v1.0.0
+        go: example.com/tool@latest (in example.com/tool@v1.0.0):
+        	The go.mod file for the module providing named packages contains one or
+        	more replace directives. It must not contain directives that would cause
+        	it to be interpreted differently than if it were the main module. exit status 1
+--- PASS: TestInstall (0.20s)
+=== RUN   TestCycle
+    modules_test.go:149: go build ./...: package mine/orders
+        	imports mine/users from a.go
+        	imports mine/orders from a.go: import cycle not allowed exit status 1
+--- PASS: TestCycle (0.02s)
+=== RUN   TestPrivateName
+    modules_test.go:161: GOPRIVATE=: the server was asked for ["/git.company.example/@v/list" "/git.company.example/secret-project/@v/list"] (exit status 1)
+    modules_test.go:161: GOPRIVATE=git.company.example: the server was asked for [] (exit status 1)
+--- PASS: TestPrivateName (0.03s)
+=== RUN   TestNewerMajorVersion
+    newer_test.go:75:  10 github.com/yuin/goldmark, and there is github.com/yuin/goldmark/v2 v2.2.1
+    newer_test.go:75:   6 github.com/cenkalti/backoff/v4, and there is github.com/cenkalti/backoff/v6 v6.0.1
+    newer_test.go:75:   5 github.com/alecthomas/chroma/v2, and there is github.com/alecthomas/chroma/v3 v3.1.1
+    newer_test.go:75:   5 github.com/charmbracelet/bubbletea, and there is github.com/charmbracelet/bubbletea/v2 v2.4.2
+    newer_test.go:75:   5 github.com/charmbracelet/lipgloss, and there is github.com/charmbracelet/lipgloss/v2 v2.1.2
+    newer_test.go:75:   4 github.com/cenkalti/backoff/v5, and there is github.com/cenkalti/backoff/v7 v7.1.5
+    newer_test.go:75:   4 github.com/golang-jwt/jwt/v4, and there is github.com/golang-jwt/jwt/v5 v5.4.0
+    newer_test.go:75:   4 gopkg.in/yaml.v2, and there is gopkg.in/yaml.v3 v3.0.1
+    newer_test.go:75:   3 connectrpc.com/connect, and there is connectrpc.com/connect/v2 v2.2.0
+    newer_test.go:75:   3 github.com/charmbracelet/bubbles, and there is github.com/charmbracelet/bubbles/v2 v2.2.2
+    newer_test.go:75:   3 github.com/hashicorp/consul/api, and there is github.com/hashicorp/consul/api/v2 v2.0.0
+    newer_test.go:75:   3 github.com/openai/openai-go/v3, and there is github.com/openai/openai-go/v4 v4.16.1
+    newer_test.go:75:   3 github.com/posener/complete, and there is github.com/posener/complete/v2 v2.1.0
+    newer_test.go:75:   3 github.com/shirou/gopsutil/v3, and there is github.com/shirou/gopsutil/v4 v4.26.11
+    newer_test.go:75:   3 github.com/swaggo/files, and there is github.com/swaggo/files/v2 v2.0.2
+    newer_test.go:75:   3 github.com/urfave/cli/v2, and there is github.com/urfave/cli/v3 v3.17.1
+    newer_test.go:75:   2 github.com/deckarep/golang-set/v2, and there is github.com/deckarep/golang-set/v3 v3.0.0
+    newer_test.go:75:   2 github.com/dlclark/regexp2, and there is github.com/dlclark/regexp2/v2 v2.19.0
+    newer_test.go:75:   2 github.com/elastic/go-elasticsearch/v7, and there is github.com/elastic/go-elasticsearch/v9 v9.6.0
+    newer_test.go:75:   2 github.com/elastic/go-elasticsearch/v8, and there is github.com/elastic/go-elasticsearch/v9 v9.6.0
+    newer_test.go:75:   2 github.com/hashicorp/go-getter, and there is github.com/hashicorp/go-getter/v2 v2.2.6
+    newer_test.go:75:   2 github.com/hashicorp/hcl, and there is github.com/hashicorp/hcl/v2 v2.26.0
+    newer_test.go:75:   2 github.com/jsimonetti/rtnetlink, and there is github.com/jsimonetti/rtnetlink/v2 v2.3.0
+    newer_test.go:75:   2 github.com/lithammer/shortuuid/v4, and there is github.com/lithammer/shortuuid/v5 v5.0.0
+    newer_test.go:75:   2 github.com/opensearch-project/opensearch-go/v4, and there is github.com/opensearch-project/opensearch-go/v5 v5.2.3
+    newer_test.go:75:   2 github.com/ory/dockertest/v3, and there is github.com/ory/dockertest/v4 v4.0.1
+    newer_test.go:75:   2 github.com/pion/rtp, and there is github.com/pion/rtp/v2 v2.0.0
+    newer_test.go:75:   2 github.com/pion/stun/v3, and there is github.com/pion/stun/v4 v4.0.1
+    newer_test.go:75:   2 github.com/yuin/goldmark-highlighting/v2, and there is github.com/yuin/goldmark-highlighting/v3 v3.1.2
+    newer_test.go:75:   2 go.mongodb.org/mongo-driver, and there is go.mongodb.org/mongo-driver/v2 v2.11.0
+    newer_test.go:75:   2 go.yaml.in/yaml/v2, and there is go.yaml.in/yaml/v4 v4.0.0
+    newer_test.go:75:   2 go.yaml.in/yaml/v3, and there is go.yaml.in/yaml/v4 v4.0.0
+    newer_test.go:75:   1 cloud.google.com/go/pubsub, and there is cloud.google.com/go/pubsub/v2 v2.10.0
+    newer_test.go:75:   1 github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v12, and there is github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v13 v13.0.0
+    newer_test.go:75:   1 github.com/IGLOU-EU/go-wildcard, and there is github.com/IGLOU-EU/go-wildcard/v2 v2.1.1
+    newer_test.go:75:   1 github.com/JohannesKaufmann/html-to-markdown, and there is github.com/JohannesKaufmann/html-to-markdown/v2 v2.5.3
+    newer_test.go:75:   1 github.com/MakeNowJust/heredoc, and there is github.com/MakeNowJust/heredoc/v2 v2.0.1
+    newer_test.go:75:   1 github.com/Masterminds/semver, and there is github.com/Masterminds/semver/v3 v3.5.0
+    newer_test.go:75:   1 github.com/ProtonMail/gopenpgp/v2, and there is github.com/ProtonMail/gopenpgp/v3 v3.5.2
+    newer_test.go:75:   1 github.com/a1ex3/zstd-seekable-format-go/pkg, and there is github.com/a1ex3/zstd-seekable-format-go/pkg/v2 v2.0.1
+    newer_test.go:75:   1 github.com/alecthomas/chroma, and there is github.com/alecthomas/chroma/v3 v3.1.1
+    newer_test.go:75:   1 github.com/alecthomas/participle, and there is github.com/alecthomas/participle/v2 v2.1.4
+    newer_test.go:75:   1 github.com/anthropics/anthropic-sdk-go, and there is github.com/anthropics/anthropic-sdk-go/v2 v2.27.0
+    newer_test.go:75:   1 github.com/arangodb/go-driver, and there is github.com/arangodb/go-driver/v2 v2.5.0
+    newer_test.go:75:   1 github.com/avast/retry-go, and there is github.com/avast/retry-go/v3 v3.1.1
+    newer_test.go:75:   1 github.com/bmatcuk/doublestar, and there is github.com/bmatcuk/doublestar/v3 v3.0.0
+    newer_test.go:75:   1 github.com/caarlos0/env/v9, and there is github.com/caarlos0/env/v11 v11.4.2
+    newer_test.go:75:   1 github.com/cenkalti/backoff/v6, and there is github.com/cenkalti/backoff/v7 v7.1.5
+    newer_test.go:75:   1 github.com/charmbracelet/glamour, and there is github.com/charmbracelet/glamour/v2 v2.3.0
+    newer_test.go:75:   1 github.com/charmbracelet/huh, and there is github.com/charmbracelet/huh/v2 v2.0.3
+    newer_test.go:75:   1 github.com/cheggaaa/pb, and there is github.com/cheggaaa/pb/v3 v3.3.0
+    newer_test.go:75:   1 github.com/cloudflare/cloudflare-go, and there is github.com/cloudflare/cloudflare-go/v3 v3.1.0
+    newer_test.go:75:   1 github.com/cockroachdb/pebble, and there is github.com/cockroachdb/pebble/v2 v2.1.7
+    newer_test.go:75:   1 github.com/coreos/go-oidc, and there is github.com/coreos/go-oidc/v3 v3.22.0
+    newer_test.go:75:   1 github.com/docker/distribution, and there is github.com/docker/distribution/v3 v3.1.5
+    newer_test.go:75:   1 github.com/gdamore/tcell/v2, and there is github.com/gdamore/tcell/v3 v3.6.0
+    newer_test.go:75:   1 github.com/go-jose/go-jose/v3, and there is github.com/go-jose/go-jose/v4 v4.1.9
+    newer_test.go:75:   1 github.com/go-redis/redis/v8, and there is github.com/go-redis/redis/v9 v9.24.1
+    newer_test.go:75:   1 github.com/gocql/gocql, and there is github.com/gocql/gocql/v2 v2.2.0
+    newer_test.go:75:   1 github.com/gocsaf/csaf/v3, and there is github.com/gocsaf/csaf/v4 v4.0.0
+    newer_test.go:75:   1 github.com/google/go-github/v62, and there is github.com/google/go-github/v64 v64.0.0
+    newer_test.go:75:   1 github.com/google/go-github/v83, and there is github.com/google/go-github/v85 v85.0.0
+    newer_test.go:75:   1 github.com/google/go-github/v88, and there is github.com/google/go-github/v90 v90.0.0
+    newer_test.go:75:   1 github.com/google/go-github/v90, and there is github.com/google/go-github/v92 v92.0.0
+    newer_test.go:75:   1 github.com/hashicorp/go-immutable-radix, and there is github.com/hashicorp/go-immutable-radix/v2 v2.1.0
+    newer_test.go:75:   1 github.com/hashicorp/go-kms-wrapping/wrappers/awskms/v2, and there is github.com/hashicorp/go-kms-wrapping/wrappers/awskms/v4 v4.0.4
+    newer_test.go:75:   1 github.com/hashicorp/go-secure-stdlib/awsutil, and there is github.com/hashicorp/go-secure-stdlib/awsutil/v2 v2.1.4
+    newer_test.go:75:   1 github.com/hashicorp/go-tfe, and there is github.com/hashicorp/go-tfe/v2 v2.16.0
+    newer_test.go:75:   1 github.com/hashicorp/golang-lru, and there is github.com/hashicorp/golang-lru/v2 v2.0.7
+    newer_test.go:75:   1 github.com/jackc/pgx/v4, and there is github.com/jackc/pgx/v5 v5.14.1
+    newer_test.go:75:   1 github.com/jdkato/prose, and there is github.com/jdkato/prose/v3 v3.4.2
+    newer_test.go:75:   1 github.com/jhump/protoreflect, and there is github.com/jhump/protoreflect/v2 v2.0.1
+    newer_test.go:75:   1 github.com/k0kubun/pp, and there is github.com/k0kubun/pp/v3 v3.5.6
+    newer_test.go:75:   1 github.com/karlseguin/ccache/v2, and there is github.com/karlseguin/ccache/v3 v3.0.8
+    newer_test.go:75:   1 github.com/kovidgoyal/go-shm/v2, and there is github.com/kovidgoyal/go-shm/v3 v3.0.0
+    newer_test.go:75:   1 github.com/lestrrat-go/jwx, and there is github.com/lestrrat-go/jwx/v3 v3.6.1
+    newer_test.go:75:   1 github.com/linode/linodego, and there is github.com/linode/linodego/v3 v3.1.0
+    newer_test.go:75:   1 github.com/logrusorgru/aurora, and there is github.com/logrusorgru/aurora/v3 v3.0.0
+    newer_test.go:75:   1 github.com/michaelklishin/rabbit-hole/v2, and there is github.com/michaelklishin/rabbit-hole/v3 v3.6.0
+    newer_test.go:75:   1 github.com/milvus-io/milvus-proto/go-api/v2, and there is github.com/milvus-io/milvus-proto/go-api/v3 v3.0.8
+    newer_test.go:75:   1 github.com/milvus-io/milvus/client/v2, and there is github.com/milvus-io/milvus/client/v3 v3.0.1
+    newer_test.go:75:   1 github.com/minio/madmin-go/v3, and there is github.com/minio/madmin-go/v4 v4.11.1
+    newer_test.go:75:   1 github.com/mitchellh/hashstructure, and there is github.com/mitchellh/hashstructure/v2 v2.0.2
+    newer_test.go:75:   1 github.com/mmcdole/gofeed, and there is github.com/mmcdole/gofeed/v2 v2.0.1
+    newer_test.go:75:   1 github.com/natefinch/lumberjack, and there is github.com/natefinch/lumberjack/v2 v2.2.1
+    newer_test.go:75:   1 github.com/ncw/swift, and there is github.com/ncw/swift/v2 v2.0.5
+    newer_test.go:75:   1 github.com/nikolalohinski/gonja, and there is github.com/nikolalohinski/gonja/v2 v2.10.0
+    newer_test.go:75:   1 github.com/okta/okta-sdk-golang/v5, and there is github.com/okta/okta-sdk-golang/v7 v7.0.0
+    newer_test.go:75:   1 github.com/ory/dockertest, and there is github.com/ory/dockertest/v3 v3.12.0
+    newer_test.go:75:   1 github.com/oschwald/maxminddb-golang, and there is github.com/oschwald/maxminddb-golang/v2 v2.10.1
+    newer_test.go:75:   1 github.com/outscale/osc-sdk-go/v2, and there is github.com/outscale/osc-sdk-go/v3 v3.0.0
+    newer_test.go:75:   1 github.com/owenrumney/go-sarif/v2, and there is github.com/owenrumney/go-sarif/v3 v3.3.2
+    newer_test.go:75:   1 github.com/pelletier/go-toml, and there is github.com/pelletier/go-toml/v2 v2.4.3
+    newer_test.go:75:   1 github.com/pion/dtls/v3, and there is github.com/pion/dtls/v4 v4.0.4
+    newer_test.go:75:   1 github.com/puzpuzpuz/xsync/v3, and there is github.com/puzpuzpuz/xsync/v4 v4.6.0
+    newer_test.go:75:   1 github.com/sgtdi/fswatcher, and there is github.com/sgtdi/fswatcher/v2 v2.1.0
+    newer_test.go:75:   1 github.com/shirou/gopsutil, and there is github.com/shirou/gopsutil/v3 v3.24.5
+    newer_test.go:75:   1 github.com/stripe/stripe-go/v74, and there is github.com/stripe/stripe-go/v76 v76.25.0
+    newer_test.go:75:   1 github.com/stripe/stripe-go/v81, and there is github.com/stripe/stripe-go/v83 v83.2.1
+    newer_test.go:75:   1 github.com/traefik/yaegi, and there is github.com/traefik/yaegi/v2 v2.0.2
+    newer_test.go:75:   1 github.com/waffo-com/waffo-go, and there is github.com/waffo-com/waffo-go/v2 v2.4.0
+    newer_test.go:75:   1 github.com/wailsapp/wails/v2, and there is github.com/wailsapp/wails/v3 v3.2.0
+    newer_test.go:75:   1 github.com/weaviate/weaviate-go-client/v5, and there is github.com/weaviate/weaviate-go-client/v6 v6.1.0
+    newer_test.go:75:   1 github.com/yuin/goldmark-emoji, and there is github.com/yuin/goldmark-emoji/v2 v2.0.3
+    newer_test.go:75:   1 github.com/yunify/qingstor-sdk-go/v3, and there is github.com/yunify/qingstor-sdk-go/v4 v4.4.1
+    newer_test.go:75:   1 gitlab.com/gitlab-org/api/client-go/v2, and there is gitlab.com/gitlab-org/api/client-go/v3 v3.78.0
+    newer_test.go:75:   1 go.etcd.io/etcd/client/v2, and there is go.etcd.io/etcd/client/v3 v3.7.5
+    newer_test.go:75:   1 gomodules.xyz/jsonpatch/v2, and there is gomodules.xyz/jsonpatch/v3 v3.0.1
+    newer_test.go:75:   1 google.golang.org/appengine, and there is google.golang.org/appengine/v2 v2.1.0
+    newer_test.go:75:   1 gopkg.in/evanphx/json-patch.v4, and there is gopkg.in/evanphx/json-patch.v5 v5.9.11
+    newer_test.go:75:   1 gopkg.in/ory-am/dockertest.v3, and there is gopkg.in/ory-am/dockertest.v4 v4.0.1
+    newer_test.go:75:   1 helm.sh/helm/v3, and there is helm.sh/helm/v4 v4.3.3
+    newer_test.go:75:   1 k8s.io/klog, and there is k8s.io/klog/v2 v2.140.0
+    newer_test.go:75:   1 modernc.org/libc, and there is modernc.org/libc/v2 v2.1.30
+    newer_test.go:75:   1 sigs.k8s.io/structured-merge-diff/v6, and there is sigs.k8s.io/structured-merge-diff/v7 v7.0.1
+    newer_test.go:77: 115 of 1579 modules have a newer main version, in 182 of 3236 places
+    newer_test.go:87: 38 of 50 projects name at least one of them
+--- PASS: TestNewerMajorVersion (12.65s)
+=== RUN   TestAfter
+--- PASS: TestAfter (0.00s)
+=== RUN   TestRefusedPrograms
+    newer_test.go:135: k8s.io/kubernetes@v1.38.0: 35 replace, 0 exclude
+    newer_test.go:135: github.com/infiniflow/ragflow@v1.1.0: 2 replace, 0 exclude
+    newer_test.go:135: github.com/traefik/traefik/v3@v3.8.3: 3 replace, 1 exclude
+    newer_test.go:135: gitea.dev@v1.27.3: 4 replace, 0 exclude
+    newer_test.go:135: github.com/BaaRai/ARTEX@v0.7.2: 1 replace, 0 exclude
+    newer_test.go:135: github.com/yetone/magpie@v0.1.8024: 5 replace, 0 exclude
+    newer_test.go:135: go.etcd.io/etcd/server/v3@v3.7.5: 4 replace, 0 exclude
+    newer_test.go:135: github.com/hashicorp/terraform@v1.17.3: 10 replace, 0 exclude
+    newer_test.go:135: github.com/alist-org/alist/v3@v3.70.0: 3 replace, 0 exclude
+    newer_test.go:135: github.com/Tencent/WeKnora@v0.9.3: 2 replace, 0 exclude
+    newer_test.go:135: github.com/docker/compose/v5@v5.8.1: 0 replace, 2 exclude
+    newer_test.go:135: github.com/seaweedfs/seaweedfs@v0.0.0-20261229162136-c35e314f3525: 1 replace, 0 exclude
+    newer_test.go:135: github.com/hashicorp/vault@v1.21.4: 7 replace, 0 exclude
+    newer_test.go:138: go install refuses the programs of 13 of 50 projects
+--- PASS: TestRefusedPrograms (0.30s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/modules/checks	13.249s

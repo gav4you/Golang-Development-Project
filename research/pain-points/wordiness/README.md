@@ -22,6 +22,8 @@ The [Go team's survey](https://go.dev/blog/survey2025) lists "general expressivi
 
 In [50 popular projects](../popular-code), 23 of 100 function literals do nothing but return something: 18,916 places for the first form. The last one would touch 98,981 places. Their cost is in [error handling](../error-handling).
 
+**Tests** have no short form for "this has to be that" either, and Go's list of questions [says why](https://go.dev/doc/faq#testing_framework). 39 of the 50 projects use a package for it, most of them testify.
+
 ## 2. What do they use today, and how good is that?
 
 - **The standard library.** `slices`, `maps`, `cmp.Or`, `min` and `max` replace many loops and conditions. `go fix` rewrites old code to use them.

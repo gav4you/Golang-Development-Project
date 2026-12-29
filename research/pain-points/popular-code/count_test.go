@@ -73,6 +73,8 @@ import (
 	"net/http"
 	"os"
 	"regexp"
+	"runtime"
+	"runtime/debug"
 	"time"
 
 	"example.com/one"
@@ -180,6 +182,10 @@ func use(x any, file *os.File, c color.Color, n int, format string, list []int) 
 	list = append(list, 2) // not
 	_, _ = more, seen
 	_ = regexp.MustCompile("a+")
+	runtime.GC()
+	debug.FreeOSMemory()
+	debug.SetGCPercent(400)
+	_ = runtime.NumCPU() // not
 	_, _ = regexp.Compile("^" + format)
 	return nil
 }
@@ -229,7 +235,7 @@ func TestCount(t *testing.T) {
 		"struct tags": 3, "struct tags with a mistake": 2, "money in a float": 1,
 		"time layouts": 2, "time layouts that look wrong": 1, "waits of less than a microsecond": 1,
 		"HTTP clients made": 2, "HTTP clients made without a time limit": 1, "web requests without a time limit": 1,
-		"patterns": 2, "patterns made at run time": 1,
+		"patterns": 2, "patterns made at run time": 1, "garbage collector set by hand": 1, "garbage collector started by hand": 2,
 		"calls of fmt": 5, "formats": 4, "formats made at run time": 1, "formats without a verb": 1, "formats with only plain %s %d %v %q %w": 1,
 		"verbs": 4, "verbs with a flag, width or index": 2, "%d": 1, "%f": 1, "%+v": 1, "%w": 1,
 		"exported names": 6, "exported names without a comment": 4,

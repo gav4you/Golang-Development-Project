@@ -49,7 +49,7 @@ var tables = []struct {
 		{"generic functions", "functions"}, {"function literals", "1000"}, {"function literals that only return", "function literals"},
 		{"goroutines started", "1000"}, {"conversions that can change a number", "1000"},
 		{"exported variables", ""}, {"exported variables that hold an error", "exported variables"}, {"variables of other packages changed", ""},
-		{"sets made of maps", "1000"}, {"appends that go to another variable", "1000"}, {"memory pools", ""},
+		{"sets made of maps", "1000"}, {"appends that go to another variable", "1000"}, {"memory pools", ""}, {"garbage collector set by hand", ""}, {"garbage collector started by hand", ""},
 	}},
 	{"Library", []row{
 		{"files with encoding/json", "files"}, {"files with encoding/json/v2", "files"}, {"files with encoding/xml", "files"}, {"files with regexp", "files"}, {"files with reflect", "files"},

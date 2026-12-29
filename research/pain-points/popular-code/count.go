@@ -496,6 +496,17 @@ func (c *count) call(n *ast.CallExpr) {
 			c.n["rows read by hand"]++
 			c.n["columns read by hand"] += len(n.Args)
 		}
+	case "runtime":
+		if f.Name() == "GC" {
+			c.n["garbage collector started by hand"]++
+		}
+	case "runtime/debug":
+		switch f.Name() {
+		case "SetGCPercent", "SetMemoryLimit":
+			c.n["garbage collector set by hand"]++
+		case "FreeOSMemory":
+			c.n["garbage collector started by hand"]++
+		}
 	case "net", "net/netip":
 		if f.Name() == "IsPrivate" {
 			c.n["checks for a private address"]++

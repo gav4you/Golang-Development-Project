@@ -121,6 +121,8 @@ variables of other packages changed                             731             
 sets made of maps                                             12959 1.63/1000      1.11        49
 appends that go to another variable                             221 0.03/1000      0.02        36
 memory pools                                                    218                   1        29
+garbage collector set by hand                                    33                   0        11
+garbage collector started by hand                                83                   0        20
 
 LIBRARY                                                       total     share    middle  projects
 files with encoding/json                                       5706     13.8%     10.0%        46
