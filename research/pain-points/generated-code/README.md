@@ -1,6 +1,6 @@
 # Generated code: nothing says when it's old
 
-Go has no macros. Whoever needs the same code for many types lets another program write it into a file. After each change, somebody has to run that program again. If nobody does, the old file still compiles, and `go build`, `go vet` and `go test` say nothing.
+Go has no macros. Whoever needs code that follows from other code, such as a name for each value of a list, lets another program write it into a file. After each change, somebody has to run that program again. If nobody does, the old file still compiles, and `go build`, `go vet` and `go test` say nothing.
 
 | Who can end it | How sure we are | Project |
 |---|---|---|

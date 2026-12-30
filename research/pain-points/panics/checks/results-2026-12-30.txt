@@ -1,0 +1,24 @@
+2026-12-30, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -count=1 -v .
+=== RUN   TestServer
+    panics_test.go:55: /itself: the visitor who opened it gets "Get \"/itself\": EOF"
+    panics_test.go:57: /itself: 100 of the 100 others get their answer
+    panics_test.go:62: /itself: after that, the server runs: true
+    panics_test.go:69: /itself: the server's log begins with "2026/12/30 00:17:14 http: panic serving VISITOR: assignment to entry in nil map"
+    panics_test.go:55: /goroutine: the visitor who opened it gets "Get \"/goroutine\": EOF"
+    panics_test.go:57: /goroutine: 0 of the 100 others get their answer
+    panics_test.go:62: /goroutine: after that, the server runs: false
+    panics_test.go:69: /goroutine: the server's log begins with "panic: assignment to entry in nil map"
+--- PASS: TestServer (2.83s)
+=== RUN   TestFive
+    panics_test.go:92: 1: panic: assignment to entry in nil map
+    panics_test.go:92: 2: panic: runtime error: invalid memory address or nil pointer dereference
+    panics_test.go:92: 3: panic: runtime error: index out of range [3] with length 3
+    panics_test.go:92: 4: panic: close of closed channel
+    panics_test.go:92: 5: panic: interface conversion: interface {} is string, not int
+--- PASS: TestFive (0.34s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/panics/checks	3.179s

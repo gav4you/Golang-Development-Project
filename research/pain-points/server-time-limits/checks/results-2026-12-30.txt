@@ -1,0 +1,55 @@
+2026-12-30, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -count=1 -v .
+=== RUN   TestSlowVisitors
+=== RUN   TestSlowVisitors/all
+=== RUN   TestSlowVisitors/all/half_a_head,_no_time_limit
+=== PAUSE TestSlowVisitors/all/half_a_head,_no_time_limit
+=== RUN   TestSlowVisitors/all/half_a_head,_time_limit_for_the_head
+=== PAUSE TestSlowVisitors/all/half_a_head,_time_limit_for_the_head
+=== RUN   TestSlowVisitors/all/half_a_head,_time_limit_for_the_whole_request
+=== PAUSE TestSlowVisitors/all/half_a_head,_time_limit_for_the_whole_request
+=== RUN   TestSlowVisitors/all/half_a_body,_no_time_limit
+=== PAUSE TestSlowVisitors/all/half_a_body,_no_time_limit
+=== RUN   TestSlowVisitors/all/half_a_body,_time_limit_for_the_head
+=== PAUSE TestSlowVisitors/all/half_a_body,_time_limit_for_the_head
+=== RUN   TestSlowVisitors/all/half_a_body,_time_limit_for_the_whole_request
+=== PAUSE TestSlowVisitors/all/half_a_body,_time_limit_for_the_whole_request
+=== CONT  TestSlowVisitors/all/half_a_head,_no_time_limit
+=== CONT  TestSlowVisitors/all/half_a_body,_no_time_limit
+=== CONT  TestSlowVisitors/all/half_a_head,_time_limit_for_the_whole_request
+=== CONT  TestSlowVisitors/all/half_a_body,_time_limit_for_the_whole_request
+=== NAME  TestSlowVisitors/all/half_a_body,_no_time_limit
+    slow_test.go:52: after five seconds, the server holds 1000 of 1000
+    slow_test.go:54: 26.3 KB of memory for each
+=== NAME  TestSlowVisitors/all/half_a_head,_time_limit_for_the_whole_request
+    slow_test.go:52: after five seconds, the server holds 0 of 1000
+=== CONT  TestSlowVisitors/all/half_a_head,_time_limit_for_the_head
+=== NAME  TestSlowVisitors/all/half_a_body,_time_limit_for_the_whole_request
+    slow_test.go:52: after five seconds, the server holds 0 of 1000
+=== CONT  TestSlowVisitors/all/half_a_body,_time_limit_for_the_head
+=== NAME  TestSlowVisitors/all/half_a_head,_no_time_limit
+    slow_test.go:52: after five seconds, the server holds 1000 of 1000
+    slow_test.go:54: 14.5 KB of memory for each
+=== NAME  TestSlowVisitors/all/half_a_head,_time_limit_for_the_head
+    slow_test.go:52: after five seconds, the server holds 0 of 1000
+=== NAME  TestSlowVisitors/all/half_a_body,_time_limit_for_the_head
+    slow_test.go:52: after five seconds, the server holds 1000 of 1000
+    slow_test.go:54: 26.2 KB of memory for each
+--- PASS: TestSlowVisitors (10.74s)
+    --- PASS: TestSlowVisitors/all (0.00s)
+        --- PASS: TestSlowVisitors/all/half_a_body,_no_time_limit (5.18s)
+        --- PASS: TestSlowVisitors/all/half_a_body,_time_limit_for_the_whole_request (5.20s)
+        --- PASS: TestSlowVisitors/all/half_a_head,_time_limit_for_the_whole_request (5.20s)
+        --- PASS: TestSlowVisitors/all/half_a_head,_no_time_limit (5.23s)
+        --- PASS: TestSlowVisitors/all/half_a_head,_time_limit_for_the_head (5.04s)
+        --- PASS: TestSlowVisitors/all/half_a_body,_time_limit_for_the_head (5.05s)
+=== RUN   TestNode
+    slow_test.go:71: Node's own time limits: head: 60 s, whole request: 300 s
+--- PASS: TestNode (0.03s)
+=== RUN   TestVet
+--- PASS: TestVet (0.24s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/server-time-limits/checks	11.009s

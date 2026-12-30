@@ -114,7 +114,7 @@ func read(name string, code fs.FS, std *standard) (*count, error) {
 		}
 		c.count(g, p)
 	}
-	c.fset, c.info, c.own, c.lines = nil, nil, nil, nil // lets the code go
+	c.fset, c.info, c.own, c.lines, c.bodies = nil, nil, nil, nil, nil // lets the code go
 	return c, nil
 }
 

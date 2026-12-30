@@ -37,7 +37,7 @@ A new context isn't always wrong. We read [30 of the 665 places](places.txt), ch
 ## 2. What do they use today, and how good is that?
 
 - **By hand.** `exec.CommandContext` in place of `exec.Command`, and a `select` with a timer in place of a sleep. A lock and a file have nothing of the kind.
-- **A linter.** [contextcheck](https://github.com/kkHAIKE/contextcheck) looks for new contexts. 3 of the 50 projects use it. Traefik has switched it off and notes "too many false-positive". We haven't tested it.
+- **Linters.** [contextcheck](https://github.com/kkHAIKE/contextcheck) looks for new contexts. 3 of the 50 projects use it. Traefik has switched it off and notes "too many false-positive". [gosec](https://github.com/securego/gosec/blob/master/RULES.md) looks for some of them. We haven't tested either.
 - **C#** has the same idea, and [its own tools](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca2016) name each call that could take the caller's signal and doesn't get it.
 - **In the language.** Go's developers don't agree on a cure. That reading and writing should take a context, too, was [asked for in 2017](https://github.com/golang/go/issues/20280). 62 votes are for it and 161 against. The same for locks was [closed in 2020](https://github.com/golang/go/issues/40026).
 

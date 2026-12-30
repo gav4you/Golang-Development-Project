@@ -1,13 +1,13 @@
 # Go's biggest pain points
 
-29 December 2026, for Go 1.27.5
+30 December 2026, for Go 1.27.5
 
 The loudest complaints about Go are about the language, and only the Go team can settle those. Among the problems that a separate project can solve, the biggest is building interactive web pages: a team needs a second language, or its visitors download a whole Go program before one button works.
 
-Each pain point has a folder of its own with the research. 38 of the 45 also have small programs that anybody can run again:
+Each pain point has a folder of its own with the research. 42 of the 49 also have small programs that anybody can run again:
 
 - [23 that a project can solve](#a-project-can-solve-these)
-- [15 that only the Go team can end](#only-the-go-team-can-end-these), where a project can still help
+- [19 that only the Go team can end](#only-the-go-team-can-end-these), where a project can still help
 - [7 that the Go team is already working on](#the-go-team-is-already-on-it)
 
 ## A project can solve these
@@ -54,11 +54,15 @@ Each pain point has a folder of its own with the research. 38 of the 45 also hav
 | [Mistakes that compile](mistakes-that-compile) | 12 well-known mistakes all compile, and `go vet` finds 2 | A list of which tool finds which |
 | [Read-only values](read-only-values) | A list can't be constant, and any package can replace `io.EOF` | A checker for lists that others can change |
 | [Data races](data-races) | Four goroutines counted to 400,000 together, and half of it got lost without a word | A guide for finding them in real traffic |
+| [Panics](panics) | One mistake in a goroutine ends a web server for everybody. In popular code, 6 of 100 goroutines catch theirs | List the goroutines that can end a server |
+| [Cancelling work](cancelling-work) | The visitor has left, and the work goes on wherever one function doesn't listen. `go vet` finds none of our examples | A check that asks at each place: stop, or go on? |
+| [Servers without time limits](server-time-limits) | 1,000 visitors sent half a request, and Go's server kept them all. By default, nothing ends that | Nothing. A linter finds it already |
 | [Garbage collector](garbage-collector) | With a lot in memory, it took a third of the work, and 1 request in 1,000 was at least 155 times as slow | Say what it costs, and what another setting would cost |
 | [Memory](memory) | A map that was once large keeps its 101 MB, and Go doesn't know the limit of its container | Set that limit, and warn before it's reached |
 | [Program size](program-size) | One page template adds 3.1 MB to a web server | Turn templates into Go code |
 | [Modules](modules) | No Go command says that a library has a version 2. 38 of 50 projects use one that has | List them, with what would have to change |
 | [Wordiness](wordiness) | Go has only the long form for small functions, conditions and errors | Nothing that we know of |
+| [Generated code](generated-code) | A file that a program wrote gets old and still compiles, and `go vet` and the tests say nothing | Write into the file what it was made from |
 | [Plugins](plugins) | They work on 14 of 47 systems, and Windows isn't one of them | Compare the four other ways |
 | [Editor](editor) | In large projects, Go's help in the editor is slow and takes much memory | Measure it, so that everybody can compare |
 
@@ -89,7 +93,7 @@ A check passes while Go behaves as its page says. If one fails, Go has changed, 
 
 - **Misspelled struct tags.** 4 mistakes in 110,631 tags, all of them in one project.
 - **WebSockets, compression, logs and command lines.** Packages for them are common: for each, 21 to 26 of the 50 projects use one.
-- **Not looked at yet:** generated code, `context` and debuggers.
+- **Unused variables, and packages that need each other.** Go compiles neither, and the Go team has said why: [for variables](https://go.dev/doc/faq#unused_variables_and_imports) and [for packages](https://github.com/golang/go/issues/30247). Some find that annoying, but nothing is broken.
 
 ## What rebuilding Postiz in Go ran into
 
@@ -120,7 +124,7 @@ This part is from 24 December 2026. Dates and time zones are in the ranking sinc
 | 4 Nil and missing data | [nil](nil), [interfaces](interfaces) and [JSON](json) |
 | 5 Reusable libraries | [Generics](generics) |
 | 6 Tool use and onboarding | [The go command](go-command) |
-| 7 APIs and background jobs | [Goroutine leaks](goroutine-leaks) |
+| 7 APIs and background jobs | [Goroutine leaks](goroutine-leaks) and [cancelling work](cancelling-work) |
 | 8 Shared caches and state | [Data races](data-races) |
 | 9 Databases and transactions | [Databases](databases) |
 | 10 Remote calls and messages | [Failed requests](failed-requests) |
@@ -146,6 +150,6 @@ Numbers 22 and 23, a browser engine and 3D, are about browsers and graphics card
 - The percentages, here and in the folders, are from the [Go team's 2025 survey](https://go.dev/blog/survey2025) (5,379 people) and, for TypeScript and full-stack work, [JetBrains' 2026 survey](https://blog.jetbrains.com/go/2026/11/10/state-of-golang-2026/) (about 1,500 Go developers). Both reached people who already use Go, so they miss anyone a problem kept away.
 - Votes are thumbs-up on the Go issue tracker, on 23 or 29 December 2026.
 - The measurements are from one Linux computer and a simulated phone.
-- Where a page says what we expected, that was written down before the first run. For [popular code](popular-code) and for 6, 18, 19, 22, 23, the garbage collector, modules and the go command, the history of this repository shows it. For the others, [our notes](predictions-2026-12-29.txt) were added afterwards, so there you have only our word.
+- Where a page says what we expected, that was written down before the first run. For [popular code](popular-code) and for 6, 18, 19, 22, 23, panics, cancelling work, servers without time limits, the garbage collector, modules, generated code and the go command, the history of this repository shows it. For the others, [our notes](predictions-2026-12-29.txt) were added afterwards, so there you have only our word.
 - Most of the tools that the pages name we only read about. Each page says which ones we tested.
 - The tests under "First test" are proposals. Those for 3, 4, 5, 7, 9 and 10 are on the [lab's board](../../lab/QUESTIONS.md#the-next-projects).

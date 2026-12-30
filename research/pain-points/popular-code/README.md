@@ -14,7 +14,7 @@ go run . -show "pointers returned as an error" ~/my-project
 go test .                       checks the program with code that we wrote for it
 ```
 
-[What it found on 29 December 2026](results-2026-12-29.txt) is the whole output.
+[What it found on 30 December 2026](results-2026-12-30.txt) is the whole output.
 
 ## What we expected, and what it was
 
@@ -58,7 +58,7 @@ And one more, before its first run:
 |---|---|---|
 | How many comments above a function or a type begin with the name of another one in the same package, as after copying it? | 300 in 35 projects, and of 30 that we read, 25 are mistakes | 359 in 29 projects, and 24 of the 30 that we read were mistakes |
 
-Eleven more questions were predicted in the folders that they belong to: the [garbage collector](../garbage-collector) and [empty containers](../empty-containers), two in each, [generated code](../generated-code), three, and [cancelling work](../cancelling-work), four. For what isn't in these tables, such as single functions of `fmt` or which packages the projects use, we wrote down nothing before.
+More questions were predicted in the folders that they belong to: [garbage collector](../garbage-collector), [empty containers](../empty-containers), [generated code](../generated-code), [cancelling work](../cancelling-work), [panics](../panics) and [servers without time limits](../server-time-limits). For what isn't in these tables, such as single functions of `fmt` or which packages the projects use, we wrote down nothing before.
 
 ## Which projects
 
@@ -74,5 +74,5 @@ Tests don't count, nor do files that a program wrote and files that aren't for L
 
 - **Counted twice.** [A second program](second.py) searches the text for patterns, where the first one reads it with Go's own parser. For nine things, such as files, error checks and goroutines, the two are [within 6 of 100 of each other](results-2026-12-30-second.txt). For files that a program wrote, they aren't: the second one finds 1,719 in place of 1,264. 352 of them are only for Windows, and say so inside the file, where the second program doesn't look.
 - **Many numbers are too low.** The program knows the types of the project and of the standard library, and none from other modules. Whatever needs one of those isn't counted.
-- **It counts places, not mistakes.** A type assertion that can panic may be safe where it stands. We read only 60 of the places by hand: 30 comments with another name, and [30 new contexts](../cancelling-work).
+- **It counts places, not mistakes.** A type assertion that can panic may be safe where it stands. We read only 80 of the places by hand: 30 comments with another name, [30 new contexts](../cancelling-work) and [20 servers without a time limit](../server-time-limits).
 - **Popular isn't usual.** These are large programs that many people work on. Small ones, and what companies keep to themselves, may look different.

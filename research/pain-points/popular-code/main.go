@@ -22,7 +22,7 @@ import (
 	"unicode"
 )
 
-var show = flag.String("show", "", "also list where these are: \"pointers returned as an error\", \"comments that begin with another name\", \"new contexts in a function that has a context\" or \"sleeps in a function that has a context\"")
+var show = flag.String("show", "", "also list where these are: \"pointers returned as an error\", \"comments that begin with another name\", \"new contexts in a function that has a context\", \"sleeps in a function that has a context\", \"HTTP servers made without a time limit\" or \"HTTP servers started in the short way\"")
 
 func main() {
 	log.SetFlags(0)

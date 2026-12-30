@@ -45,7 +45,7 @@ They start when Go Web [is ready](https://github.com/gav4you/go-web/blob/main/la
 | Q-40 | **fmt:** can a program find wrong formats before the build, without false alarms? | Go itself, which shows what a format really prints | `go vet`, which finds 5 of our 12 mistakes | It reads 50 popular projects, and we look at everything that it finds. At most 1 of 10 may be a false alarm |
 | Q-41 | **Interfaces:** can a program find the types that stopped fitting? | A small program for each find, which shows the mistake when it runs | `go vet`, which finds 1 of our 6 mistakes | It reads the same 50 projects, beginning with 24 wrappers around a web answer that can't send at once |
 
-The numbers are from the page on [pain points](../research/pain-points). It has 45 of them, each with a
+The numbers are from the page on [pain points](../research/pain-points). It has 49 of them, each with a
 folder of its own, and the folders say what the first test of the others would be. The question numbers
 after Q-23 are on Go Web's board.
 

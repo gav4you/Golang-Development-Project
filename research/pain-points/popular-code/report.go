@@ -47,7 +47,8 @@ var tables = []struct {
 	}},
 	{"Language", []row{
 		{"generic functions", "functions"}, {"function literals", "1000"}, {"function literals that only return", "function literals"},
-		{"goroutines started", "1000"}, {"conversions that can change a number", "1000"},
+		{"goroutines started", "1000"}, {"goroutines started that catch a panic", "goroutines started"}, {"goroutines started with a function from elsewhere", "goroutines started"}, {"calls of panic", ""}, {"calls of recover", ""},
+		{"conversions that can change a number", "1000"},
 		{"exported variables", ""}, {"exported variables that hold an error", "exported variables"}, {"variables of other packages changed", ""},
 		{"sets made of maps", "1000"}, {"appends that go to another variable", "1000"}, {"memory pools", ""}, {"garbage collector set by hand", ""}, {"garbage collector started by hand", ""},
 		{"functions with a context", "functions"}, {"new contexts", ""}, {"new contexts in a function that has a context", "new contexts"}, {"sleeps", ""}, {"sleeps in a function that has a context", "sleeps"},
@@ -58,7 +59,7 @@ var tables = []struct {
 		{"patterns", ""}, {"patterns made at run time", "patterns"}, {"struct tags", "1000"}, {"struct tags with a mistake", ""}, {"money in a float", ""},
 		{"time layouts", ""}, {"time layouts that look wrong", ""}, {"waits of less than a microsecond", ""}, {"days added as 24 hours", ""}, {"time zones loaded by name", ""},
 		{"rows read by hand", ""}, {"columns read by hand", ""}, {"checks for a private address", ""},
-		{"web requests without a time limit", ""}, {"HTTP clients made", ""}, {"HTTP clients made without a time limit", "HTTP clients made"},
+		{"web requests without a time limit", ""}, {"HTTP clients made", ""}, {"HTTP clients made without a time limit", "HTTP clients made"}, {"HTTP servers made", ""}, {"HTTP servers made without a time limit", "HTTP servers made"}, {"HTTP servers started in the short way", ""},
 	}},
 	{"Project", []row{
 		{"exported names", ""}, {"exported names without a comment", "exported names"},

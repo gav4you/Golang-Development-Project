@@ -31,6 +31,8 @@ type count struct {
 	info  *types.Info
 	own   func(*types.Package) bool
 	lines map[int]bool // of the current file: lines that check an error
+
+	bodies map[*types.Func]*ast.BlockStmt // of the current package
 }
 
 func newCount(name string) *count {
@@ -157,6 +159,16 @@ func (c *count) count(g *goPackage, p *project) {
 		return
 	}
 	c.n["packages"]++
+	c.bodies = map[*types.Func]*ast.BlockStmt{}
+	for _, f := range g.files {
+		for _, d := range f.Decls {
+			if d, ok := d.(*ast.FuncDecl); ok && d.Body != nil {
+				if f, ok := g.info.Defs[d.Name].(*types.Func); ok {
+					c.bodies[f] = d.Body
+				}
+			}
+		}
+	}
 	fmtHere := false
 	names := declared(g.files)
 	for i, f := range g.files {
@@ -209,6 +221,56 @@ func codeLines(text []byte) int {
 		lines += end - max(first, last+1) + 1
 		last = max(last, end)
 	}
+}
+
+// body is that of the function in a call, if it stands in the same package.
+func (c *count) body(call *ast.CallExpr) *ast.BlockStmt {
+	if lit, ok := ast.Unparen(call.Fun).(*ast.FuncLit); ok {
+		return lit.Body
+	}
+	if f := c.function(call); f != nil {
+		return c.bodies[f.Origin()]
+	}
+	return nil
+}
+
+var catching = regexp.MustCompile(`(?i)recover|crash|panic`)
+
+// catches says whether a function defers something that calls recover. Of a
+// function from elsewhere, only the name can say so.
+func (c *count) catches(body *ast.BlockStmt) bool {
+	return slices.ContainsFunc(body.List, func(s ast.Stmt) bool {
+		d, ok := s.(*ast.DeferStmt)
+		if !ok {
+			return false
+		}
+		if b := c.body(d.Call); b != nil {
+			found := false
+			ast.Inspect(b, func(n ast.Node) bool {
+				call, ok := n.(*ast.CallExpr)
+				found = found || ok && c.builtin(call) == "recover"
+				return !found
+			})
+			return found
+		}
+		switch f := ast.Unparen(d.Call.Fun).(type) {
+		case *ast.Ident:
+			return catching.MatchString(f.Name)
+		case *ast.SelectorExpr:
+			return catching.MatchString(f.Sel.Name)
+		}
+		return false
+	})
+}
+
+// builtin is the name of a function that is a part of the language.
+func (c *count) builtin(call *ast.CallExpr) string {
+	if id, ok := ast.Unparen(call.Fun).(*ast.Ident); ok {
+		if b, ok := c.info.Uses[id].(*types.Builtin); ok {
+			return b.Name()
+		}
+	}
+	return ""
 }
 
 var generates = regexp.MustCompile(`(?m)^//go:generate `)
@@ -306,6 +368,11 @@ func (c *count) node(n ast.Node, stack []ast.Node) {
 		}
 	case *ast.GoStmt:
 		c.n["goroutines started"]++
+		if body := c.body(n.Call); body == nil {
+			c.n["goroutines started with a function from elsewhere"]++
+		} else if c.catches(body) {
+			c.n["goroutines started that catch a panic"]++
+		}
 	case *ast.IfStmt:
 		c.ifError(n)
 	case *ast.BinaryExpr:
@@ -340,6 +407,12 @@ func (c *count) node(n ast.Node, stack []ast.Node) {
 	case *ast.CallExpr:
 		c.call(n)
 		c.contexts(n, stack)
+		switch c.builtin(n) {
+		case "panic":
+			c.n["calls of panic"]++
+		case "recover":
+			c.n["calls of recover"]++
+		}
 	case *ast.TypeAssertExpr:
 		if n.Type != nil {
 			c.n["type assertions"]++
@@ -394,6 +467,15 @@ func (c *count) node(n ast.Node, stack []ast.Node) {
 				return ok && kv.Key.(*ast.Ident).Name == "Timeout"
 			}) {
 				c.n["HTTP clients made without a time limit"]++
+			}
+		}
+		if t := c.info.TypeOf(n); t != nil && t.String() == "net/http.Server" {
+			c.n["HTTP servers made"]++
+			if !slices.ContainsFunc(n.Elts, func(e ast.Expr) bool {
+				kv, ok := e.(*ast.KeyValueExpr)
+				return ok && (kv.Key.(*ast.Ident).Name == "ReadHeaderTimeout" || kv.Key.(*ast.Ident).Name == "ReadTimeout")
+			}) {
+				c.place(n.Pos(), "HTTP servers made without a time limit")
 			}
 		}
 	}
@@ -548,6 +630,10 @@ func (c *count) call(n *ast.CallExpr) {
 		case "Get", "Head", "Post", "PostForm":
 			if f.Signature().Recv() == nil {
 				c.n["web requests without a time limit"]++
+			}
+		case "ListenAndServe", "ListenAndServeTLS", "Serve", "ServeTLS":
+			if f.Signature().Recv() == nil {
+				c.place(n.Pos(), "HTTP servers started in the short way")
 			}
 		}
 	case "time":

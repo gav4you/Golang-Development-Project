@@ -2,7 +2,7 @@
 where main.go reads the code with Go's own parser. If main.go left something
 out, or counted something twice, the two would be far apart.
 
-    python3 -I second.py FOLDER results-2026-12-29.txt
+    python3 -I second.py FOLDER results-2026-12-30.txt
 
 FOLDER is where main.go keeps its downloads (its option -cache), and the other
 file is what it found.
