@@ -1,10 +1,14 @@
-2026-12-29, Python 3.13.18
+2026-12-30, Python 3.13.18
 
 $ python3 -I second.py FOLDER results-2026-12-29.txt
                         main.go     here
 files                     41305    42825  +3.7%
+generated files            1264     1719  +36.0%
 files with fmt            17999    18385  +2.1%
 error checks             218108   207452  -4.9%
 goroutines started         6112     6266  +2.5%
 fmt.Errorf                89552    91799  +2.5%
 fmt.Sprintf               37158    37957  +2.2%
+new contexts               8721     8877  +1.8%
+sleeps                     1248     1321  +5.8%
+go:generate lines           427      437  +2.3%

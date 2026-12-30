@@ -18,7 +18,7 @@ var tables = []struct {
 	title string
 	rows  []row
 }{
-	{"Size", []row{{"lines", ""}, {"files", ""}, {"packages", ""}, {"functions", ""}}},
+	{"Size", []row{{"lines", ""}, {"files", ""}, {"packages", ""}, {"functions", ""}, {"generated files", ""}, {"generated lines", ""}, {"go:generate lines", ""}}},
 	{"Errors", []row{
 		{"error checks", "1000"}, {"lines that check an error", "lines"},
 		{"errors handed on as they are", "error checks"}, {"errors handed on with a note", "error checks"},
@@ -50,6 +50,7 @@ var tables = []struct {
 		{"goroutines started", "1000"}, {"conversions that can change a number", "1000"},
 		{"exported variables", ""}, {"exported variables that hold an error", "exported variables"}, {"variables of other packages changed", ""},
 		{"sets made of maps", "1000"}, {"appends that go to another variable", "1000"}, {"memory pools", ""}, {"garbage collector set by hand", ""}, {"garbage collector started by hand", ""},
+		{"functions with a context", "functions"}, {"new contexts", ""}, {"new contexts in a function that has a context", "new contexts"}, {"sleeps", ""}, {"sleeps in a function that has a context", "sleeps"},
 	}},
 	{"Library", []row{
 		{"files with encoding/json", "files"}, {"files with encoding/json/v2", "files"}, {"files with encoding/xml", "files"}, {"files with regexp", "files"}, {"files with reflect", "files"},

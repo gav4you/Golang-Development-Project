@@ -58,7 +58,7 @@ And one more, before its first run:
 |---|---|---|
 | How many comments above a function or a type begin with the name of another one in the same package, as after copying it? | 300 in 35 projects, and of 30 that we read, 25 are mistakes | 359 in 29 projects, and 24 of the 30 that we read were mistakes |
 
-Four more questions were predicted in the folders about the [garbage collector](../garbage-collector) and about [empty containers](../empty-containers), two in each. For what isn't in these tables, such as single functions of `fmt` or which packages the projects use, we wrote down nothing before.
+Eleven more questions were predicted in the folders that they belong to: the [garbage collector](../garbage-collector) and [empty containers](../empty-containers), two in each, [generated code](../generated-code), three, and [cancelling work](../cancelling-work), four. For what isn't in these tables, such as single functions of `fmt` or which packages the projects use, we wrote down nothing before.
 
 ## Which projects
 
@@ -72,7 +72,7 @@ Tests don't count, nor do files that a program wrote and files that aren't for L
 
 ## How sure this is
 
-- **Counted twice.** [A second program](second.py) searches the text for patterns, where the first one reads it with Go's own parser. For files, files with `fmt`, error checks, goroutines and two functions of `fmt`, the two are [within 5 of 100 of each other](results-2026-12-29-second.txt).
+- **Counted twice.** [A second program](second.py) searches the text for patterns, where the first one reads it with Go's own parser. For nine things, such as files, error checks and goroutines, the two are [within 6 of 100 of each other](results-2026-12-30-second.txt). For files that a program wrote, they aren't: the second one finds 1,719 in place of 1,264. 352 of them are only for Windows, and say so inside the file, where the second program doesn't look.
 - **Many numbers are too low.** The program knows the types of the project and of the standard library, and none from other modules. Whatever needs one of those isn't counted.
-- **It counts places, not mistakes.** A type assertion that can panic may be safe where it stands. We read only 30 of the places by hand, the comments with another name.
+- **It counts places, not mistakes.** A type assertion that can panic may be safe where it stands. We read only 60 of the places by hand: 30 comments with another name, and [30 new contexts](../cancelling-work).
 - **Popular isn't usual.** These are large programs that many people work on. Small ones, and what companies keep to themselves, may look different.

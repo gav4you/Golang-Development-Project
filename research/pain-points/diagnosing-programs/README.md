@@ -27,7 +27,9 @@ In [our test](checks/waiting_test.go), a request takes 100 ms. 95 of them it wai
 - **Numbers and traces for a separate system.** 23 of the 50 use Prometheus or OpenTelemetry. Each place in the code needs lines of its own.
 - **[OpenTelemetry's build tool](https://opentelemetry.io/blog/2026/go-compile-time-instrumentation-v1/)** adds these lines during the build. Version 1 is from July 2026. Go itself has [no such door](https://github.com/golang/go/issues/69887) for tools yet.
 
-We haven't tested the last one.
+- **A debugger.** Go's own pages recommend [Delve](https://go.dev/doc/gdb), which isn't from the Go team. They also say to build the program [without the compiler's optimizations](https://go.dev/doc/diagnostics) for it. In a [survey of 2020](https://go.dev/blog/survey2020-results), a quarter of the developers had never tried a debugger for Go. We found no newer number.
+
+We haven't tested the last two.
 
 ## 3. What is the smallest thing that would already help?
 

@@ -1,0 +1,21 @@
+2026-12-30, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -count=1 -v .
+=== RUN   TestGivingUp
+    cancel_test.go:57: hands the context on: back after 50 ms
+    cancel_test.go:57: begins a new context: back after 500 ms
+    cancel_test.go:57: waits for a lock: back after 500 ms
+    cancel_test.go:57: sleeps: back after 500 ms
+    cancel_test.go:57: reads from a pipe: back after 500 ms
+    cancel_test.go:57: runs another program: back after 502 ms
+--- PASS: TestGivingUp (0.50s)
+=== RUN   TestVisitorLeaves
+    cancel_test.go:88: the server hands the context on: true. Its work ended with: context canceled
+    cancel_test.go:88: the server hands the context on: false. Its work ended with: <nil>
+--- PASS: TestVisitorLeaves (0.55s)
+=== RUN   TestVet
+--- PASS: TestVet (0.09s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/cancelling-work/checks	1.153s

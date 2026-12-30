@@ -53,6 +53,7 @@ type goPackage struct {
 	info  *types.Info
 	files []*ast.File // without tests and generated files
 	texts [][]byte
+	made  [][]byte // the generated files
 	done  bool
 }
 
@@ -148,6 +149,8 @@ func (p *project) load(importPath string) (*goPackage, error) {
 		all = append(all, f)
 		if !generated.Match(text) {
 			g.files, g.texts = append(g.files, f), append(g.texts, text)
+		} else {
+			g.made = append(g.made, text)
 		}
 	}
 	if len(all) == 0 {

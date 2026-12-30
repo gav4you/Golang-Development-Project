@@ -1,0 +1,72 @@
+30 of the 665 places in popular-code where a function has a context and begins a
+new one anyway. Read by hand on 29 December 2026.
+
+Chosen at random: random.Random(1).sample(places, 30) in Python, from the list that
+popular-code gives with -show, sorted by name. What stands behind a place is our own
+judgement, from the code around it.
+
+RIGHT (14)
+
+    github.com/BaaRai/ARTEX@v0.7.2/mcphttp/client.go:225
+        stops with the caller in another way, and the comment says so
+    github.com/Tencent/WeKnora@v0.9.3/internal/agent/collaboration/runtime.go:648
+        saves the result
+    github.com/Tencent/WeKnora@v0.9.3/internal/logger/logger.go:558
+        its purpose, and its comment says so
+    github.com/aquasecurity/trivy@v0.77.0/pkg/rpc/server/listen.go:85
+        stops the server, and gives it 30 seconds for that
+    github.com/esengine/DeepSeek-Reasonix@v1.39.11/tools/sessioncapacity/main.go:205
+        gives something back on the way out
+    github.com/hashicorp/terraform@v1.17.3/internal/backend/remote/backend.go:812
+        a signal between two parts, not for work
+    github.com/hashicorp/vault@v1.21.4/builtin/credential/aws/path_tidy_identity_accesslist.go:67
+        the comment says that it goes on without the caller
+    github.com/infiniflow/ragflow@v1.1.0/internal/service/chat_session.go:1346
+        saves the answer after the visitor may have left
+    github.com/moby/moby/v2@v2.0.0-beta.31/daemon/exec.go:325
+        ends a process after the caller has left
+    github.com/rclone/rclone@v1.76.1/vfs/vfs.go:211
+        its purpose, and its comment says so
+    github.com/router-for-me/CLIProxyAPI/v8@v8.1.40/internal/pluginhost/session_binding_restore.go:128
+        only if the caller gave none
+    github.com/seaweedfs/seaweedfs@v0.0.0-20261229162136-c35e314f3525/weed/worker/tasks/iceberg/operations.go:854
+        removes a file that it has written, and the comment says so
+    github.com/wailsapp/wails/v3@v3.2.0/internal/commands/run_mobile.go:119
+        stops an app that it has started
+    github.com/yetone/magpie@v0.1.8024/internal/gui/pluginpage.go:355
+        the comment says that it goes on without the caller
+
+THE CALLER'S CONTEXT IS AT HAND AND ISN'T USED, AND NOTHING SAYS WHY (9)
+
+    gitea.dev@v1.27.3/cmd/migrate_storage.go:228
+        changes the database
+    github.com/rclone/rclone@v1.76.1/fstest/test_all/clean.go:50
+        connects to a storage
+    github.com/seaweedfs/seaweedfs@v0.0.0-20261229162136-c35e314f3525/weed/credential/filer_etc/filer_etc_service_account.go:79
+        saves a file on another server
+    github.com/seaweedfs/seaweedfs@v0.0.0-20261229162136-c35e314f3525/weed/mount/meta_cache/meta_cache_subscribe.go:161
+        reads from other servers
+    github.com/seaweedfs/seaweedfs@v0.0.0-20261229162136-c35e314f3525/weed/mount/weedfs_file_sync.go:598
+        looks up parts of a file
+    github.com/seaweedfs/seaweedfs@v0.0.0-20261229162136-c35e314f3525/weed/shell/command_fs_verify.go:696
+        looks up parts of a file
+    k8s.io/kubernetes@v1.38.0/cmd/kubeadm/app/util/apiclient/wait.go:335
+        the request can last longer than the time limit around it
+    k8s.io/kubernetes@v1.38.0/test/e2e/apimachinery/apiserver_identity.go:149
+        asks a server, in a test program
+    k8s.io/kubernetes@v1.38.0/test/e2e/network/loadbalancer.go:1330
+        asks a server, in a test program
+
+ONLY A LINE FOR THE LOG (6)
+
+    github.com/Tencent/WeKnora@v0.9.3/cmd/desktop/update.go:248
+    github.com/Tencent/WeKnora@v0.9.3/cmd/desktop/update.go:341
+    github.com/Tencent/WeKnora@v0.9.3/cmd/desktop/update.go:69
+    github.com/Tencent/WeKnora@v0.9.3/internal/im/service.go:1462
+    github.com/Tencent/WeKnora@v0.9.3/internal/infrastructure/docparser/paddleocr_vl_cloud_converter.go:256
+    github.com/Tencent/WeKnora@v0.9.3/internal/infrastructure/docparser/weknoracloud_http_reader.go:109
+
+WE CAN'T TELL (1)
+
+    github.com/mhsanaei/3x-ui/v3@v3.13.0/internal/web/service/inbound.go:2727
+        tells another program about a change that is already saved

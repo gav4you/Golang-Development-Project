@@ -18,6 +18,9 @@ WANTED = {
     "goroutines started": rb"(?m)^\s*go (?:func|[a-zA-Z_])",
     "fmt.Errorf": rb"\bfmt\.Errorf\(",
     "fmt.Sprintf": rb"\bfmt\.Sprintf\(",
+    "new contexts": rb"\bcontext\.(?:Background|TODO)\(\)",
+    "sleeps": rb"\btime\.Sleep\(",
+    "go:generate lines": rb"(?m)^//go:generate ",
 }
 GENERATED = re.compile(rb"(?m)^// Code generated .* DO NOT EDIT\.\r?$")
 FMT = re.compile(rb'(?m)^\s*(?:import )?"fmt"')
@@ -42,7 +45,7 @@ def counted(path):
 def main():
     here = pathlib.Path(__file__).parent
     projects = [l.split("#")[0].strip() for l in open(here / "projects.txt")]
-    found = dict.fromkeys(["files", "files with fmt", *WANTED], 0)
+    found = dict.fromkeys(["files", "generated files", "files with fmt", *WANTED], 0)
     for project in filter(None, projects):
         z = zipfile.ZipFile(pathlib.Path(sys.argv[1]) / (project.replace("/", "_") + ".zip"))
         for name in z.namelist():
@@ -50,8 +53,9 @@ def main():
                 continue
             text = z.read(name)
             if GENERATED.search(text):
+                found["generated files"] += 1
                 continue
-            text = COMMENT.sub(b"", text)
+            text = COMMENT.sub(lambda m: m[0] if b"//go:generate " in m[0] else b"", text)
             found["files"] += 1
             found["files with fmt"] += bool(FMT.search(text))
             for what, pattern in WANTED.items():

@@ -1,0 +1,29 @@
+2026-12-30, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -count=1 -v .
+=== RUN   TestOldFile
+    generated_test.go:168: go generate: "" <nil>
+    generated_test.go:168: go run .: "Red\nGreen" <nil>
+    generated_test.go:91: now Blue is added, before Green
+    generated_test.go:168: go build -o /dev/null .: "" <nil>
+    generated_test.go:168: go vet .: "" <nil>
+    generated_test.go:168: go test .: "ok  \texample.com/shop\t0.002s" <nil>
+    generated_test.go:168: go run .: "Red\n\nGreen" <nil>
+    generated_test.go:168: go generate: "" <nil>
+    generated_test.go:168: go run .: "Red\nBlue\nGreen" <nil>
+--- PASS: TestOldFile (0.85s)
+=== RUN   TestStringer
+    generated_test.go:145: no change
+    generated_test.go:168: go run .: "Red\nGreen" <nil>
+    generated_test.go:168: go vet .: "" <nil>
+    generated_test.go:145: a value before Green
+    generated_test.go:168: go run .: "# example.com/shop\n./color_string.go:12:8: invalid argument: index 1 out of bounds [0:1]" exit status 1
+    generated_test.go:168: go vet .: "# example.com/shop\n# [example.com/shop]\nvet: ./color_string.go:12:8: invalid argument: index 1 out of bounds [0:1]" exit status 1
+    generated_test.go:145: a value after Green
+    generated_test.go:168: go run .: "Red\nGreen\nColor(2)" <nil>
+    generated_test.go:168: go vet .: "" <nil>
+--- PASS: TestStringer (0.40s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/generated-code/checks	1.256s

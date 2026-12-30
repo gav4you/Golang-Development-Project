@@ -149,6 +149,10 @@ func (c *count) other(code fs.FS, file string, d fs.DirEntry) error {
 func (c *count) count(g *goPackage, p *project) {
 	c.fset, c.info = p.fset, g.info
 	c.own = func(pkg *types.Package) bool { return pkg != nil && p.own(pkg.Path()) }
+	for _, text := range g.made {
+		c.n["generated files"]++
+		c.n["generated lines"] += codeLines(text)
+	}
 	if len(g.files) == 0 {
 		return
 	}
@@ -158,6 +162,7 @@ func (c *count) count(g *goPackage, p *project) {
 	for i, f := range g.files {
 		c.n["files"]++
 		c.n["lines"] += codeLines(g.texts[i])
+		c.n["go:generate lines"] += len(generates.FindAll(g.texts[i], -1))
 		for _, spec := range f.Imports {
 			switch path, _ := strconv.Unquote(spec.Path.Value); path {
 			case "fmt":
@@ -206,6 +211,51 @@ func codeLines(text []byte) int {
 	}
 }
 
+var generates = regexp.MustCompile(`(?m)^//go:generate `)
+
+// takesContext says whether one of the arguments is a context.Context.
+func (c *count) takesContext(f *ast.FuncType) bool {
+	return slices.ContainsFunc(f.Params.List, func(p *ast.Field) bool { return isContext(c.info.TypeOf(p.Type)) })
+}
+
+// contexts looks for work that goes on when the caller has given up: a function
+// that has a context, and begins a new one or sleeps anyway.
+func (c *count) contexts(call *ast.CallExpr, stack []ast.Node) {
+	f := c.function(call)
+	if f == nil || f.Pkg() == nil {
+		return
+	}
+	what := ""
+	switch f.Pkg().Path() + "." + f.Name() {
+	case "context.Background", "context.TODO":
+		what = "new contexts"
+	case "time.Sleep":
+		what = "sleeps"
+	default:
+		return
+	}
+	c.n[what]++
+	has := false
+	for _, s := range stack {
+		switch s := s.(type) {
+		case *ast.FuncDecl:
+			has = has || c.takesContext(s.Type)
+		case *ast.FuncLit:
+			has = has || c.takesContext(s.Type)
+		case *ast.IfStmt:
+			cond, ok := s.Cond.(*ast.BinaryExpr)
+			if ok && cond.Op == token.EQL && c.isNil(cond.Y) && isContext(c.info.TypeOf(cond.X)) {
+				return // for callers who gave none
+			}
+		}
+	}
+	if has {
+		c.place(call.Pos(), what+" in a function that has a context")
+	}
+}
+
+func isContext(t types.Type) bool { return t != nil && t.String() == "context.Context" }
+
 var errorType = types.Universe.Lookup("error").Type()
 
 func (c *count) isError(e ast.Expr) bool {
@@ -238,6 +288,9 @@ func (c *count) node(n ast.Node, stack []ast.Node) {
 		c.n["functions"]++
 		if n.Type.TypeParams != nil {
 			c.n["generic functions"]++
+		}
+		if c.takesContext(n.Type) {
+			c.n["functions with a context"]++
 		}
 		if r := n.Type.Results; r != nil {
 			if t := c.info.TypeOf(r.List[len(r.List)-1].Type); t != nil && types.Identical(t, errorType) {
@@ -286,6 +339,7 @@ func (c *count) node(n ast.Node, stack []ast.Node) {
 		}
 	case *ast.CallExpr:
 		c.call(n)
+		c.contexts(n, stack)
 	case *ast.TypeAssertExpr:
 		if n.Type != nil {
 			c.n["type assertions"]++
