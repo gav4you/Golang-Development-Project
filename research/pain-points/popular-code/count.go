@@ -373,6 +373,8 @@ func (c *count) node(n ast.Node, stack []ast.Node) {
 		} else if c.catches(body) {
 			c.n["goroutines started that catch a panic"]++
 		}
+	case *ast.SendStmt:
+		c.send(n, stack)
 	case *ast.IfStmt:
 		c.ifError(n)
 	case *ast.BinaryExpr:

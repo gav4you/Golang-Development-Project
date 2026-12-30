@@ -1,6 +1,11 @@
 package main
 
 import (
+	"go/ast"
+	"go/parser"
+	"go/token"
+	"os"
+	"strings"
 	"testing"
 	"testing/fstest"
 )
@@ -300,6 +305,42 @@ func TestCount(t *testing.T) {
 	}
 	if len(c.notes) != 4 {
 		t.Errorf("notes: %q", c.notes)
+	}
+}
+
+// The program sends has a function for each way to send a value, and its name
+// says whether Go's list of leaks misses it. The check beside it asks Go.
+func TestSends(t *testing.T) {
+	text, err := os.ReadFile("../goroutine-leaks/checks/sends/main.go")
+	if err != nil {
+		t.Skip(err)
+	}
+	f, err := parser.ParseFile(token.NewFileSet(), "", text, 0)
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := map[string]int{"sends": 1, "sends in a select": 1, missed: 0} // one is in the function waiting
+	for _, d := range f.Decls {
+		if d, ok := d.(*ast.FuncDecl); ok {
+			if strings.HasPrefix(d.Name.Name, "missed") {
+				want["sends"]++
+				want[missed]++
+			} else if strings.HasPrefix(d.Name.Name, "found") {
+				want["sends"]++
+			}
+		}
+	}
+	c, err := read("sends", fstest.MapFS{"go.mod": {Data: []byte("module sends")}, "main.go": {Data: text}}, newStandard())
+	if err != nil {
+		t.Fatal(err)
+	}
+	for name, n := range want {
+		if c.n[name] != n {
+			t.Errorf("%s: %d, want %d", name, c.n[name], n)
+		}
+	}
+	if want[missed] != 10 {
+		t.Errorf("%d functions that Go misses, want 10", want[missed])
 	}
 }
 

@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"context"
 	"os/exec"
+	"regexp"
 	"runtime"
 	"runtime/pprof"
 	"strings"
@@ -56,7 +57,7 @@ func TestLeak(t *testing.T) {
 // Go 1.27 can find goroutines that wait for something out of everybody's reach.
 // It misses those that wait for something in reach, and also those that send a
 // variable of the function around them: while they wait, the address of that
-// variable leads to the channel.
+// variable leads to the channel. With go test -race it misses none of these.
 func TestProfile(t *testing.T) {
 	go func() { kept <- 1 }()
 	ctx, cancel := context.WithCancel(context.Background())
@@ -84,4 +85,56 @@ func TestProfile(t *testing.T) {
 	}
 	cancel()
 	<-kept
+}
+
+// list runs one of the programs in this folder, with or without the race
+// detector, and returns what it prints.
+func list(t *testing.T, program string, detector bool) string {
+	args := []string{"run", program}
+	if detector {
+		args = []string{"run", "-race", program}
+	}
+	out, err := exec.Command("go", args...).CombinedOutput()
+	if err != nil && detector {
+		t.Skipf("the race detector doesn't work here: %s", out)
+	}
+	if err != nil {
+		t.Fatalf("%v: %s", err, out)
+	}
+	return string(out)
+}
+
+// Of 23 ways to wait for ever until somebody receives, the list misses 10. The
+// race detector makes Go copy each value first, and then it misses none.
+func TestSends(t *testing.T) {
+	name := regexp.MustCompile(`main\.(?:\(\*thing\)\.)?(missed|found|waiting)(\w*)(?:\.func\d)?\+`)
+	for _, detector := range []bool{false, true} {
+		n, want := map[string]int{}, 0
+		if detector {
+			want = 10
+		}
+		for _, m := range name.FindAllStringSubmatch(list(t, "./sends", detector), -1) {
+			n[m[1]]++
+		}
+		t.Logf("race detector %-5v  %d of 13 are found, and %d of the 10 that are missed", detector, n["found"], n["missed"])
+		if n["found"] != 13 || n["missed"] != want || n["waiting"] != 0 {
+			t.Errorf("race detector %v: it was 13, %d and 0 on 30 December 2026: %v", detector, want, n)
+		}
+	}
+}
+
+// A goroutine that is missed also hides those that wait for it.
+func TestWatcher(t *testing.T) {
+	for _, detector := range []bool{false, true} {
+		out, want := list(t, "./watcher", detector), "total 0\n"
+		if detector {
+			want = "total 300\n"
+		}
+		left, profile, _ := strings.Cut(out, "\n")
+		total, _, _ := strings.Cut(profile, "\n")
+		t.Logf("race detector %-5v  %s, %s", detector, left, total)
+		if !strings.HasPrefix(out, "300 ") || !strings.Contains(out, want) {
+			t.Errorf("race detector %v: it was 300 and %q on 30 December 2026: %.1000s", detector, want, out)
+		}
+	}
 }

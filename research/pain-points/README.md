@@ -71,7 +71,7 @@ Each pain point has a folder of its own with the research. 42 of the 49 also hav
 | Pain point | What hurts | What the Go team does |
 |---|---|---|
 | [JSON](json) | `{"isadmin":true}` fills the field `IsAdmin` | A second version of the package came with Go 1.27 |
-| [Goroutine leaks](goroutine-leaks) | Work that waits for ever, and no test fails | Go 1.27 can list it, and misses one kind |
+| [Goroutine leaks](goroutine-leaks) | Work that waits for ever, and no test fails | Go 1.27 can list it, and misses some |
 | [Collections](collections) | No set, and no map that keeps its order | Accepted in November 2026, and planned for Go 1.29 |
 | [C libraries](c-libraries) | With one of them, every computer that builds the program needs a C compiler | An experiment in Go 1.28 |
 | [The go command](go-command) | `go test` has 65 flags, on three pages | Go 1.28 prints them with `-help` |

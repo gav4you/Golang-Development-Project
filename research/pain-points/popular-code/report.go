@@ -48,6 +48,7 @@ var tables = []struct {
 	{"Language", []row{
 		{"generic functions", "functions"}, {"function literals", "1000"}, {"function literals that only return", "function literals"},
 		{"goroutines started", "1000"}, {"goroutines started that catch a panic", "goroutines started"}, {"goroutines started with a function from elsewhere", "goroutines started"}, {"calls of panic", ""}, {"calls of recover", ""},
+		{"sends", "1000"}, {"sends in a select", "sends"}, {"sends that the list of leaks would miss", "sends"},
 		{"conversions that can change a number", "1000"},
 		{"exported variables", ""}, {"exported variables that hold an error", "exported variables"}, {"variables of other packages changed", ""},
 		{"sets made of maps", "1000"}, {"appends that go to another variable", "1000"}, {"memory pools", ""}, {"garbage collector set by hand", ""}, {"garbage collector started by hand", ""},

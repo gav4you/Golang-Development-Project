@@ -157,9 +157,10 @@ func (p *project) load(importPath string) (*goPackage, error) {
 		return nil, errors.New("no Go files")
 	}
 	g.info = &types.Info{
-		Types: map[ast.Expr]types.TypeAndValue{},
-		Defs:  map[*ast.Ident]types.Object{},
-		Uses:  map[*ast.Ident]types.Object{},
+		Types:      map[ast.Expr]types.TypeAndValue{},
+		Defs:       map[*ast.Ident]types.Object{},
+		Uses:       map[*ast.Ident]types.Object{},
+		Selections: map[*ast.SelectorExpr]*types.Selection{},
 	}
 	conf := types.Config{Importer: p, Error: func(error) {}, FakeImportC: true}
 	g.types, _ = conf.Check(importPath, p.fset, all, g.info)
