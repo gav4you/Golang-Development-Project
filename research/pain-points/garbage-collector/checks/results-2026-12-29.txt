@@ -1,0 +1,47 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -count=5 -v .
+=== RUN   TestRequests
+    collector_test.go:147: nothing                 no break | collector 13% of the work | pauses 0.08 ms, longest 8.39 | requests  32 µs, slowest of 1,000  1464 µs,  45 times | memory   0 MB, up to  16
+    collector_test.go:147: nothing                 breaks   | collector  6% of the work | pauses 0.10 ms, longest 0.46 | requests  34 µs, slowest of 1,000   800 µs,  23 times | memory   0 MB, up to   5
+    collector_test.go:147: things without pointers no break | collector  0% of the work | pauses 0.08 ms, longest 0.33 | requests  31 µs, slowest of 1,000   299 µs,  10 times | memory 240 MB, up to 492
+    collector_test.go:147: things without pointers breaks   | collector  0% of the work | pauses 0.01 ms, longest 0.16 | requests  48 µs, slowest of 1,000  2304 µs,  47 times | memory 240 MB, up to 461
+    collector_test.go:147: things with pointers    no break | collector 32% of the work | pauses 0.11 ms, longest 0.33 | requests  38 µs, slowest of 1,000  6207 µs, 161 times | memory 287 MB, up to 770
+    collector_test.go:147: things with pointers    breaks   | collector 32% of the work | pauses 0.10 ms, longest 3.15 | requests  49 µs, slowest of 1,000   923 µs,  19 times | memory 287 MB, up to 504
+--- PASS: TestRequests (6.97s)
+=== RUN   TestRequests
+    collector_test.go:147: nothing                 no break | collector 13% of the work | pauses 0.08 ms, longest 2.10 | requests  35 µs, slowest of 1,000  1496 µs,  42 times | memory   1 MB, up to  13
+    collector_test.go:147: nothing                 breaks   | collector  8% of the work | pauses 0.08 ms, longest 3.15 | requests  35 µs, slowest of 1,000  2231 µs,  63 times | memory   0 MB, up to   6
+    collector_test.go:147: things without pointers no break | collector  0% of the work | pauses 0.08 ms, longest 0.23 | requests  26 µs, slowest of 1,000   361 µs,  14 times | memory 241 MB, up to 516
+    collector_test.go:147: things without pointers breaks   | collector  0% of the work | pauses 0.01 ms, longest 0.16 | requests  47 µs, slowest of 1,000   504 µs,  11 times | memory 241 MB, up to 463
+    collector_test.go:147: things with pointers    no break | collector 34% of the work | pauses 0.08 ms, longest 0.13 | requests  40 µs, slowest of 1,000  6332 µs, 155 times | memory 286 MB, up to 760
+    collector_test.go:147: things with pointers    breaks   | collector 32% of the work | pauses 0.01 ms, longest 0.13 | requests  50 µs, slowest of 1,000  1388 µs,  28 times | memory 286 MB, up to 505
+--- PASS: TestRequests (6.86s)
+=== RUN   TestRequests
+    collector_test.go:147: nothing                 no break | collector 14% of the work | pauses 0.08 ms, longest 3.67 | requests  35 µs, slowest of 1,000  1450 µs,  41 times | memory   0 MB, up to  13
+    collector_test.go:147: nothing                 breaks   | collector  8% of the work | pauses 0.08 ms, longest 3.15 | requests  35 µs, slowest of 1,000  1359 µs,  38 times | memory   0 MB, up to   6
+    collector_test.go:147: things without pointers no break | collector  1% of the work | pauses 0.08 ms, longest 1.57 | requests  26 µs, slowest of 1,000   275 µs,  10 times | memory 240 MB, up to 496
+    collector_test.go:147: things without pointers breaks   | collector  0% of the work | pauses 0.01 ms, longest 0.20 | requests  48 µs, slowest of 1,000  1723 µs,  36 times | memory 241 MB, up to 467
+    collector_test.go:147: things with pointers    no break | collector 32% of the work | pauses 0.08 ms, longest 0.20 | requests  38 µs, slowest of 1,000  6319 µs, 163 times | memory 287 MB, up to 777
+    collector_test.go:147: things with pointers    breaks   | collector 44% of the work | pauses 0.01 ms, longest 0.66 | requests  48 µs, slowest of 1,000   873 µs,  18 times | memory 286 MB, up to 493
+--- PASS: TestRequests (6.98s)
+=== RUN   TestRequests
+    collector_test.go:147: nothing                 no break | collector 15% of the work | pauses 0.08 ms, longest 7.34 | requests  35 µs, slowest of 1,000  1775 µs,  51 times | memory   1 MB, up to  10
+    collector_test.go:147: nothing                 breaks   | collector  8% of the work | pauses 0.08 ms, longest 3.15 | requests  35 µs, slowest of 1,000  2148 µs,  60 times | memory   1 MB, up to   6
+    collector_test.go:147: things without pointers no break | collector  0% of the work | pauses 0.08 ms, longest 0.39 | requests  26 µs, slowest of 1,000   317 µs,  12 times | memory 241 MB, up to 504
+    collector_test.go:147: things without pointers breaks   | collector  0% of the work | pauses 0.23 ms, longest 0.46 | requests  48 µs, slowest of 1,000   490 µs,  10 times | memory 240 MB, up to 458
+    collector_test.go:147: things with pointers    no break | collector 34% of the work | pauses 0.08 ms, longest 0.26 | requests  38 µs, slowest of 1,000  6325 µs, 163 times | memory 286 MB, up to 744
+    collector_test.go:147: things with pointers    breaks   | collector 33% of the work | pauses 0.07 ms, longest 0.20 | requests  48 µs, slowest of 1,000   913 µs,  19 times | memory 286 MB, up to 486
+--- PASS: TestRequests (6.88s)
+=== RUN   TestRequests
+    collector_test.go:147: nothing                 no break | collector 15% of the work | pauses 0.10 ms, longest 12.58 | requests  36 µs, slowest of 1,000  2174 µs,  59 times | memory   1 MB, up to   9
+    collector_test.go:147: nothing                 breaks   | collector  8% of the work | pauses 0.10 ms, longest 3.15 | requests  36 µs, slowest of 1,000  1674 µs,  46 times | memory   1 MB, up to   5
+    collector_test.go:147: things without pointers no break | collector  0% of the work | pauses 0.08 ms, longest 0.33 | requests  31 µs, slowest of 1,000   343 µs,  11 times | memory 241 MB, up to 501
+    collector_test.go:147: things without pointers breaks   | collector  0% of the work | pauses 0.01 ms, longest 0.33 | requests  48 µs, slowest of 1,000   565 µs,  12 times | memory 241 MB, up to 456
+    collector_test.go:147: things with pointers    no break | collector 33% of the work | pauses 0.08 ms, longest 0.26 | requests  37 µs, slowest of 1,000  6373 µs, 170 times | memory 286 MB, up to 780
+    collector_test.go:147: things with pointers    breaks   | collector 31% of the work | pauses 0.05 ms, longest 0.16 | requests  49 µs, slowest of 1,000  1213 µs,  25 times | memory 287 MB, up to 496
+--- PASS: TestRequests (6.86s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/garbage-collector/checks	34.567s

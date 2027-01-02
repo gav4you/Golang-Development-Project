@@ -1,0 +1,5 @@
+a colour that doesn't exist: 99
+arithmetic with colours: 3
+the name of blue: ""
+nobody chose a colour, and it's: red
+from outside: 42 <nil>

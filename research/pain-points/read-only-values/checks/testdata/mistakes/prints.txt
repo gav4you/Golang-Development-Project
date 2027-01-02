@@ -1,0 +1,4 @@
+the first weekday: Sunday
+the limit: 500
+every web request of the program: true
+reading a text of five letters: still no end after 1000 reads

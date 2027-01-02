@@ -1,0 +1,152 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -count=5 -v .
+=== RUN   TestParserReordersAttributes
+    html_test.go:19: read <a href="/" class="b">x</a>, wrote <html><head></head><body><a class="b" href="/">x</a></body></html>
+--- PASS: TestParserReordersAttributes (0.00s)
+=== RUN   TestReadAndWrite
+    xml_test.go:48: nothing special
+          in   <note><to>Ana</to></note>
+          out  <note><to>Ana</to></note> 
+    xml_test.go:48: an empty element
+          in   <p>one<br/>two</p>
+          out  <p>one<br></br>two</p> 
+    xml_test.go:48: a prefix, as in SOAP and in Word files
+          in   <s:Body xmlns:s="urn:x"><s:Fault>no</s:Fault></s:Body>
+          out  <Body xmlns="urn:x" xmlns:_xmlns="xmlns" _xmlns:s="urn:x"><Fault xmlns="urn:x">no</Fault></Body> 
+    xml_test.go:48: a prefix on an attribute
+          in   <a xmlns:l="urn:l" l:href="b"></a>
+          out  <a xmlns:_xmlns="xmlns" _xmlns:l="urn:l" xmlns:_="urn:l" _:href="b"></a> 
+    xml_test.go:48: text that isn't to be read as XML
+          in   <p><![CDATA[1 < 2]]></p>
+          out  <p>1 &lt; 2</p> 
+    xml_test.go:48: single quotes
+          in   <p class='x'></p>
+          out  <p class="x"></p> 
+--- PASS: TestReadAndWrite (0.00s)
+=== RUN   TestOldEncoding
+    xml_test.go:69: xml: encoding "ISO-8859-1" declared but Decoder.CharsetReader is nil
+--- PASS: TestOldEncoding (0.00s)
+=== RUN   TestSpeed
+    xml_test.go:138: 8.0 MB with 100,000 books. Go, into structs: 271 ms. Go, only the pieces: 168 ms. Python, into a tree: 113 ms
+--- PASS: TestSpeed (3.35s)
+=== RUN   TestParserReordersAttributes
+    html_test.go:19: read <a href="/" class="b">x</a>, wrote <html><head></head><body><a class="b" href="/">x</a></body></html>
+--- PASS: TestParserReordersAttributes (0.00s)
+=== RUN   TestReadAndWrite
+    xml_test.go:48: nothing special
+          in   <note><to>Ana</to></note>
+          out  <note><to>Ana</to></note> 
+    xml_test.go:48: an empty element
+          in   <p>one<br/>two</p>
+          out  <p>one<br></br>two</p> 
+    xml_test.go:48: a prefix, as in SOAP and in Word files
+          in   <s:Body xmlns:s="urn:x"><s:Fault>no</s:Fault></s:Body>
+          out  <Body xmlns="urn:x" xmlns:_xmlns="xmlns" _xmlns:s="urn:x"><Fault xmlns="urn:x">no</Fault></Body> 
+    xml_test.go:48: a prefix on an attribute
+          in   <a xmlns:l="urn:l" l:href="b"></a>
+          out  <a xmlns:_xmlns="xmlns" _xmlns:l="urn:l" xmlns:_="urn:l" _:href="b"></a> 
+    xml_test.go:48: text that isn't to be read as XML
+          in   <p><![CDATA[1 < 2]]></p>
+          out  <p>1 &lt; 2</p> 
+    xml_test.go:48: single quotes
+          in   <p class='x'></p>
+          out  <p class="x"></p> 
+--- PASS: TestReadAndWrite (0.00s)
+=== RUN   TestOldEncoding
+    xml_test.go:69: xml: encoding "ISO-8859-1" declared but Decoder.CharsetReader is nil
+--- PASS: TestOldEncoding (0.00s)
+=== RUN   TestSpeed
+    xml_test.go:138: 8.0 MB with 100,000 books. Go, into structs: 270 ms. Go, only the pieces: 146 ms. Python, into a tree: 107 ms
+--- PASS: TestSpeed (3.25s)
+=== RUN   TestParserReordersAttributes
+    html_test.go:19: read <a href="/" class="b">x</a>, wrote <html><head></head><body><a class="b" href="/">x</a></body></html>
+--- PASS: TestParserReordersAttributes (0.00s)
+=== RUN   TestReadAndWrite
+    xml_test.go:48: nothing special
+          in   <note><to>Ana</to></note>
+          out  <note><to>Ana</to></note> 
+    xml_test.go:48: an empty element
+          in   <p>one<br/>two</p>
+          out  <p>one<br></br>two</p> 
+    xml_test.go:48: a prefix, as in SOAP and in Word files
+          in   <s:Body xmlns:s="urn:x"><s:Fault>no</s:Fault></s:Body>
+          out  <Body xmlns="urn:x" xmlns:_xmlns="xmlns" _xmlns:s="urn:x"><Fault xmlns="urn:x">no</Fault></Body> 
+    xml_test.go:48: a prefix on an attribute
+          in   <a xmlns:l="urn:l" l:href="b"></a>
+          out  <a xmlns:_xmlns="xmlns" _xmlns:l="urn:l" xmlns:_="urn:l" _:href="b"></a> 
+    xml_test.go:48: text that isn't to be read as XML
+          in   <p><![CDATA[1 < 2]]></p>
+          out  <p>1 &lt; 2</p> 
+    xml_test.go:48: single quotes
+          in   <p class='x'></p>
+          out  <p class="x"></p> 
+--- PASS: TestReadAndWrite (0.00s)
+=== RUN   TestOldEncoding
+    xml_test.go:69: xml: encoding "ISO-8859-1" declared but Decoder.CharsetReader is nil
+--- PASS: TestOldEncoding (0.00s)
+=== RUN   TestSpeed
+    xml_test.go:138: 8.0 MB with 100,000 books. Go, into structs: 254 ms. Go, only the pieces: 150 ms. Python, into a tree: 128 ms
+--- PASS: TestSpeed (3.27s)
+=== RUN   TestParserReordersAttributes
+    html_test.go:19: read <a href="/" class="b">x</a>, wrote <html><head></head><body><a class="b" href="/">x</a></body></html>
+--- PASS: TestParserReordersAttributes (0.00s)
+=== RUN   TestReadAndWrite
+    xml_test.go:48: nothing special
+          in   <note><to>Ana</to></note>
+          out  <note><to>Ana</to></note> 
+    xml_test.go:48: an empty element
+          in   <p>one<br/>two</p>
+          out  <p>one<br></br>two</p> 
+    xml_test.go:48: a prefix, as in SOAP and in Word files
+          in   <s:Body xmlns:s="urn:x"><s:Fault>no</s:Fault></s:Body>
+          out  <Body xmlns="urn:x" xmlns:_xmlns="xmlns" _xmlns:s="urn:x"><Fault xmlns="urn:x">no</Fault></Body> 
+    xml_test.go:48: a prefix on an attribute
+          in   <a xmlns:l="urn:l" l:href="b"></a>
+          out  <a xmlns:_xmlns="xmlns" _xmlns:l="urn:l" xmlns:_="urn:l" _:href="b"></a> 
+    xml_test.go:48: text that isn't to be read as XML
+          in   <p><![CDATA[1 < 2]]></p>
+          out  <p>1 &lt; 2</p> 
+    xml_test.go:48: single quotes
+          in   <p class='x'></p>
+          out  <p class="x"></p> 
+--- PASS: TestReadAndWrite (0.00s)
+=== RUN   TestOldEncoding
+    xml_test.go:69: xml: encoding "ISO-8859-1" declared but Decoder.CharsetReader is nil
+--- PASS: TestOldEncoding (0.00s)
+=== RUN   TestSpeed
+    xml_test.go:138: 8.0 MB with 100,000 books. Go, into structs: 259 ms. Go, only the pieces: 155 ms. Python, into a tree: 104 ms
+--- PASS: TestSpeed (3.20s)
+=== RUN   TestParserReordersAttributes
+    html_test.go:19: read <a href="/" class="b">x</a>, wrote <html><head></head><body><a class="b" href="/">x</a></body></html>
+--- PASS: TestParserReordersAttributes (0.00s)
+=== RUN   TestReadAndWrite
+    xml_test.go:48: nothing special
+          in   <note><to>Ana</to></note>
+          out  <note><to>Ana</to></note> 
+    xml_test.go:48: an empty element
+          in   <p>one<br/>two</p>
+          out  <p>one<br></br>two</p> 
+    xml_test.go:48: a prefix, as in SOAP and in Word files
+          in   <s:Body xmlns:s="urn:x"><s:Fault>no</s:Fault></s:Body>
+          out  <Body xmlns="urn:x" xmlns:_xmlns="xmlns" _xmlns:s="urn:x"><Fault xmlns="urn:x">no</Fault></Body> 
+    xml_test.go:48: a prefix on an attribute
+          in   <a xmlns:l="urn:l" l:href="b"></a>
+          out  <a xmlns:_xmlns="xmlns" _xmlns:l="urn:l" xmlns:_="urn:l" _:href="b"></a> 
+    xml_test.go:48: text that isn't to be read as XML
+          in   <p><![CDATA[1 < 2]]></p>
+          out  <p>1 &lt; 2</p> 
+    xml_test.go:48: single quotes
+          in   <p class='x'></p>
+          out  <p class="x"></p> 
+--- PASS: TestReadAndWrite (0.00s)
+=== RUN   TestOldEncoding
+    xml_test.go:69: xml: encoding "ISO-8859-1" declared but Decoder.CharsetReader is nil
+--- PASS: TestOldEncoding (0.00s)
+=== RUN   TestSpeed
+    xml_test.go:138: 8.0 MB with 100,000 books. Go, into structs: 271 ms. Go, only the pieces: 149 ms. Python, into a tree: 125 ms
+--- PASS: TestSpeed (3.31s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/xml/checks	16.399s

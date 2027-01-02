@@ -1,0 +1,6 @@
+find failed: true
+can send at once: true and in a wrapper: false
+as JSON: [2.5,21]
+a triangle is ""
+same number: true
+same list: panic: runtime error: comparing uncomparable type []int

@@ -42,8 +42,12 @@ They start when Go Web [is ready](https://github.com/gav4you/go-web/blob/main/la
 | Q-21 | **Requests that fail:** can a program always tell "not sent", "may have arrived" and "answered" apart? | The server's own list of what arrived | A client that sends every failed request again: one payment became five | A server that breaks the connection at every stage. No payment is taken twice |
 | Q-22 | **JavaScript and Go:** can a rule get the same answer in both? | JavaScript, as the browser runs it | Ordinary Go, which counts 4 letters in 👍 where JavaScript counts 2 | One list of inputs for text length, rounding, dates, sorting, addresses and JSON |
 | Q-23 | **Slow tests:** can tests share one database server and still find the same mistakes? | The same tests with a server each | A test that leaves its data behind | The tests of a real project both ways: the same results, and the time saved |
+| Q-40 | **fmt:** can a program find wrong formats before the build, without false alarms? | Go itself, which shows what a format really prints | `go vet`, which finds 5 of our 12 mistakes | It reads 50 popular projects, and we look at everything that it finds. At most 1 of 10 may be a false alarm |
+| Q-41 | **Interfaces:** can a program find the types that stopped fitting? | A small program for each find, which shows the mistake when it runs | `go vet`, which finds 1 of our 6 mistakes | It reads the same 50 projects, beginning with 24 wrappers around a web answer that can't send at once |
 
-The numbers are from the page on [pain points](https://github.com/gav4you/Golang-Development-Project/pull/3).
+The numbers are from the page on [pain points](../research/pain-points). It has 49 of them, each with a
+folder of its own, and the folders say what the first test of the others would be. The question numbers
+after Q-23 are on Go Web's board.
 
 ## Answered
 

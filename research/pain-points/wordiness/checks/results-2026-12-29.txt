@@ -1,0 +1,14 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestShortForms
+    wordiness_test.go:33: a function for one line: p.go:4:46: expected ')', found ','
+    wordiness_test.go:33: the same, without its types: p.go:4:49: undefined: a
+    wordiness_test.go:33: one of two values: p.go:4:31: expected operand, found 'if'
+    wordiness_test.go:33: a value for whoever gives none: p.go:4:34: missing ',' in parameter list
+    wordiness_test.go:33: an error handed on: p.go:4:50: illegal character U+003F '?'
+--- PASS: TestShortForms (0.31s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/wordiness/checks	0.319s

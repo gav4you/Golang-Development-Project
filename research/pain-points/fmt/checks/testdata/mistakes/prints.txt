@@ -1,0 +1,12 @@
+%!d(string=three) items
+one and %!s(MISSING)
+one
+%!(EXTRA string=two)%d items 3
+%!d(string=three) items
+%!s(int=3) Teile
+%!d(string=three) items
+%!d(string=three) items
+<address> items
+signing in as {ana hunter2}
+it is 21
+missing: false

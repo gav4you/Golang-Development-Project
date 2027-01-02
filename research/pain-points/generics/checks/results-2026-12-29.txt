@@ -1,0 +1,33 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestWhatDoesNotCompile
+    generics_test.go:50: a function for lists of anything: compiles
+    generics_test.go:50: a method with a type parameter: compiles
+    generics_test.go:50: the same method in an interface: p.go:5:30: interface method must have no type parameters
+    generics_test.go:50: one way for texts and another for the rest: p.go:6:17: cannot use type switch on type parameter value v (variable of type T constrained by any)
+    generics_test.go:50: a field that all allowed types have: p.go:6:43: p.X undefined (type T has no field or method X)
+    generics_test.go:50: a text or anything that can print itself: p.go:5:34: cannot use fmt.Stringer in union (fmt.Stringer contains methods)
+    generics_test.go:50: nothing found: p.go:5:43: cannot use nil as T value in return statement
+    generics_test.go:50: are these two the same: p.go:5:43: invalid operation: a == b (incomparable types in type set)
+    generics_test.go:50: the type that is clear from the left side: p.go:6:25: in call to Empty, cannot infer T (declared at p.go:5:15)
+    generics_test.go:50: a grid whose size the caller chooses: p.go:5:22: invalid array length N
+--- PASS: TestWhatDoesNotCompile (0.39s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/generics/checks	0.393s
+
+$ go test -run '^$' -bench . -benchmem -count 3 .
+goos: linux
+goarch: amd64
+pkg: github.com/gav4you/Golang-Development-Project/research/pain-points/generics/checks
+cpu: Intel(R) Xeon(R) Processor @ 2.10GHz
+BenchmarkOwnType-4         	 2726602	       444.0 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOwnType-4         	 2684472	       458.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOwnType-4         	 2538756	       450.3 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTypeParameter-4   	  516454	      2934 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTypeParameter-4   	  422760	      2649 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTypeParameter-4   	  520869	      2593 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/generics/checks	7.583s

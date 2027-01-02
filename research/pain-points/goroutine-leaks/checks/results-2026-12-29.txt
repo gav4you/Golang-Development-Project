@@ -1,0 +1,16 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestLeak
+    leaks_test.go:47: 1,000 calls leave 2000 goroutines behind, with 4416 KiB of stacks
+--- PASS: TestLeak (0.15s)
+=== RUN   TestProfile
+    leaks_test.go:77: goroutineleak profile: total 2001
+    leaks_test.go:80: fastest      found: true
+    leaks_test.go:80: first        found: false
+    leaks_test.go:80: TestProfile  found: false
+--- PASS: TestProfile (0.03s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/goroutine-leaks/checks	0.179s

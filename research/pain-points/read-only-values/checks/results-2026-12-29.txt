@@ -1,0 +1,15 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestMistakes
+    mistakes_test.go:31: go vet finds 0
+    mistakes_test.go:42: the program prints
+        the first weekday: Sunday
+        the limit: 500
+        every web request of the program: true
+        reading a text of five letters: still no end after 1000 reads
+--- PASS: TestMistakes (0.26s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/read-only-values/checks	0.265s

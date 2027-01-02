@@ -1,0 +1,18 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestMistakes
+    mistakes_test.go:31: go vet finds 0
+    mistakes_test.go:42: the program prints
+        the name of somebody who wasn't found: panic: runtime error: invalid memory address or nil pointer dereference
+        the boss of somebody without one: panic: runtime error: invalid memory address or nil pointer dereference
+        reading a score: fine
+        writing a score: panic: assignment to entry in nil map
+        adding a tag: fine
+        calling a function that nobody gave: panic: runtime error: invalid memory address or nil pointer dereference
+        two empty lists as JSON: {"empty":[],"none":null}
+--- PASS: TestMistakes (0.14s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/nil/checks	0.143s

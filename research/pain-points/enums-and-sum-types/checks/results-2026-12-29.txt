@@ -1,0 +1,16 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestMistakes
+    mistakes_test.go:31: go vet finds 0
+    mistakes_test.go:42: the program prints
+        a colour that doesn't exist: 99
+        arithmetic with colours: 3
+        the name of blue: ""
+        nobody chose a colour, and it's: red
+        from outside: 42 <nil>
+--- PASS: TestMistakes (0.15s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/enums-and-sum-types/checks	0.154s

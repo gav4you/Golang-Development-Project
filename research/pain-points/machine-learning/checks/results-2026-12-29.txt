@@ -1,0 +1,27 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -count=5 -v .
+=== RUN   TestMultiply
+    multiply_test.go:62: 1 cores: Go 492 ms, NumPy 17.4 ms, 28 times as long
+    multiply_test.go:62: 4 cores: Go 182 ms, NumPy 8.8 ms, 21 times as long
+--- PASS: TestMultiply (4.17s)
+=== RUN   TestMultiply
+    multiply_test.go:62: 1 cores: Go 389 ms, NumPy 17.7 ms, 22 times as long
+    multiply_test.go:62: 4 cores: Go 179 ms, NumPy 8.8 ms, 20 times as long
+--- PASS: TestMultiply (3.75s)
+=== RUN   TestMultiply
+    multiply_test.go:62: 1 cores: Go 421 ms, NumPy 17.4 ms, 24 times as long
+    multiply_test.go:62: 4 cores: Go 164 ms, NumPy 8.8 ms, 19 times as long
+--- PASS: TestMultiply (3.80s)
+=== RUN   TestMultiply
+    multiply_test.go:62: 1 cores: Go 406 ms, NumPy 12.0 ms, 34 times as long
+    multiply_test.go:62: 4 cores: Go 123 ms, NumPy 8.8 ms, 14 times as long
+--- PASS: TestMultiply (3.46s)
+=== RUN   TestMultiply
+    multiply_test.go:62: 1 cores: Go 493 ms, NumPy 17.5 ms, 28 times as long
+    multiply_test.go:62: 4 cores: Go 126 ms, NumPy 4.5 ms, 28 times as long
+--- PASS: TestMultiply (3.85s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/machine-learning/checks	19.040s

@@ -1,0 +1,43 @@
+Written 2026-12-29 before the first run (Go 1.27.5, linux/amd64)
+fmt:
+ 1. a program that prints with println vs fmt.Println, -s -w: 1.0 MB vs 1.6 MB (+50%)
+ 2. program using net/http that doesn't call fmt itself: fmt is in it anyway, so leaving fmt out saves nothing. Of the std packages, more than half pull in fmt
+ 3. Sprintf("%d items", n) 4 times as slow as strconv.Itoa(n)+" items", 1-2 allocations vs 1
+ 4. wrong verb / missing argument: compile; go vet reports 5 of 8 mistakes, misses those where format or type is known only at run time
+ 5. %v prints a password in a struct; %+v too; nested pointers print as address
+ 6. String method with lock: deadlock, vet says nothing
+interfaces:
+ 1. typed nil: err != nil is true; go vet silent
+ 2. wrapper loses http.Flusher: compile ok; handler silently not flushing
+ 3. comparing two interface values with a slice inside panics; map key too; vet silent
+ 4. []*os.File isn't []io.Reader: compile error
+ 5. new method on interface: compile error for each implementer; for optional interface: silent
+ 6. switch without a case for a new type: silent
+ 7. call through interface: 1.5-2 ns vs 0.3 ns inlined; storing an int in an any: 1 allocation 8 bytes for >255
+
+Other folders, written before their first run (2026-12-29 ~22:50 UTC):
+errors: vet finds 2 of 9 mistakes (unused result, errors.As); error text has no place
+enums: vet finds 0 of 4; compiler finds the duplicate case
+nil: vet finds 0 of 5
+mistakes that compile: vet finds 3 of 12 (copied lock, WaitGroup.Add, printf)
+generics: 5 things refused; generic call through a constraint method 2x as slow as concrete
+read-only: io.EOF can be replaced by any package, vet silent; io.ReadAll then fails
+numbers: wrap silently; vet 0
+dates: Jan 31 + 1 month = Mar 3; +24h on DST day = 13:00; layout YYYY printed as is; vet finds only 2006-02-01
+tz: Go's copy and Node's differ in at least one zone 2024-2030
+json: v1 accepts wrong case, duplicates; v2 refuses duplicates and is case-sensitive
+xml: prefix lost; Go 5x slower than Python's expat-based parser
+regexp: Go 3-10x slower than Node on simple patterns; Node > 1 s on (a+)+$ with 30 a's, Go < 1 ms
+leaks: go test passes; profile finds the unreachable one, misses the one that a global holds
+races: counter loses updates; vet silent; race detector finds; -race without C fails; map write can't be recovered
+memory: map of 1M keeps > 90% after all deleted; 1 byte keeps 100 MB; no memory limit read from container
+size: hello 1.2 MB, http server 5.7 MB; template adds > 1 MB to an http server through methods kept
+cgo: call 30 ns against 1.3 ns; without compiler: error
+plugin: supported on 3 of 7 first-class ports; different flags -> refused
+
+Written 2026-12-29 ~22:20 UTC, before their first run:
+databases: swapped columns are read without an error; a lost connection ends the loop without a word; NULL into a string is an error; vet finds none
+templates: vet finds 0 of 3; the error comes after part of the page has gone out; a wrong type prints
+collections: 20 runs over a map give > 1 order; a heap takes a value of the wrong type and stops when it runs; vet silent
+slow-tests: one hanging test takes the others with it; -race 5 times as slow on map code
+wordiness: 5 of 5 short forms are refused

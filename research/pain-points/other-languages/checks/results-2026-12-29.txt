@@ -1,0 +1,14 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestPluralsAreFrom2017
+    plurals_test.go:13: x/text has the tables of CLDR 32
+    plurals_test.go:16: es: many=false other=true
+    plurals_test.go:16: fr: many=false other=true
+    plurals_test.go:16: it: many=false other=true
+    plurals_test.go:16: pt: many=false other=true
+--- PASS: TestPluralsAreFrom2017 (0.00s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/other-languages/checks	0.002s

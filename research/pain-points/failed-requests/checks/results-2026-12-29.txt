@@ -1,0 +1,18 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestTimeoutDoesNotSayWhetherItWasSent
+    requests_test.go:46: never sent: Post "http://127.0.0.1:36653": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+    requests_test.go:47: received:   Post "http://127.0.0.1:36653": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+    requests_test.go:55: net/http/httptrace, connected: never sent false, received true
+--- PASS: TestTimeoutDoesNotSayWhetherItWasSent (0.60s)
+=== RUN   TestRetryLibraryPaysAgain
+    requests_test.go:76: one call to Post, 5 payments taken; POST http://127.0.0.1:37085 giving up after 5 attempt(s): Post "http://127.0.0.1:37085": EOF
+--- PASS: TestRetryLibraryPaysAgain (0.01s)
+=== RUN   TestBodyIsUsedAfterDoReturns
+    requests_test.go:101: status 403; reads and closes of the body after Do returned: 1
+--- PASS: TestBodyIsUsedAfterDoReturns (0.50s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/failed-requests/checks	1.114s

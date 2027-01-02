@@ -1,0 +1,12 @@
+1 limit: 10
+18 one more than 127: -128
+24 copied: 0
+25 the whole list: [1 9 3] after a change to [1 9]
+30 balances: [{100} {200}]
+34 rounds: 5
+35 still open after the loop: 3
+47 status: started
+71 waited for nobody
+74 counted: 0
+75 slept for less than 5 ms: true
+80 status 403, and still "not allowed\nthe secret"

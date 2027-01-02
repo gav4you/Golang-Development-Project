@@ -1,0 +1,19 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestPages
+    help_test.go:46: 52 pages of help with 22680 words
+--- PASS: TestPages (0.39s)
+=== RUN   TestFlags
+    help_test.go:61: go help test      5 flags: -args -c -exec -json -o
+    help_test.go:61: go help testflag 33 flags: -artifacts -bench -benchtime -count -cover -covermode -coverpkg -cpu -failfast -fullpath -fuzz -fuzztime -fuzzminimizetime -list -outputdir -parallel -run -short -shuffle -skip -timeout -v -vet -benchmem -blockprofile -blockprofilerate -coverprofile -cpuprofile -memprofile -memprofilerate -mutexprofile -mutexprofilefraction -trace
+    help_test.go:61: go help build    27 flags: -C -a -n -p -race -msan -asan -work -x -asmflags -buildmode -buildvcs -compiler -gccgoflags -gcflags -installsuffix -ldflags -linkshared -mod -modcacherw -modfile -overlay -pgo -pkgdir -tags -trimpath -toolexec
+    help_test.go:63: go test has 65 flags, on three pages
+    help_test.go:67: go test -help says
+        usage: go test [build/test flags] [packages] [build/test flags & test binary flags]
+        Run 'go help test' and 'go help testflag' for details.
+--- PASS: TestFlags (0.01s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/go-command/checks	0.404s

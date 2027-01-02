@@ -1,0 +1,20 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestMapStaysLarge
+    memory_test.go:34: with a million entries 101 MB, after deleting all of them 101 MB, after clear 101 MB, 1 left
+    memory_test.go:37: in a new map 0 MB
+--- PASS: TestMapStaysLarge (0.45s)
+=== RUN   TestPartKeepsAll
+    memory_test.go:58: 100 parts of one byte keep 101 MB, 100 copies 0 MB
+--- PASS: TestPartKeepsAll (0.02s)
+=== RUN   TestOrderOfFields
+    memory_test.go:78: the same three fields: 24 bytes, and in another order 16
+--- PASS: TestOrderOfFields (0.00s)
+=== RUN   TestLimit
+    memory_test.go:88: the limit is 9223372036854775807 bytes
+--- PASS: TestLimit (0.00s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/memory/checks	0.472s

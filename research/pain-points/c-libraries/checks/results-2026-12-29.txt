@@ -1,0 +1,24 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestBuild
+    c_test.go:23: with a C compiler: the long side of a triangle with 3 and 4 is 5
+    c_test.go:31: without one: # runtime/cgo
+        cgo: C compiler "/there/is/none" not found: exec: "/there/is/none": stat /there/is/none: no such file or directory
+    c_test.go:31: for Windows, from Linux: package github.com/gav4you/Golang-Development-Project/research/pain-points/c-libraries/checks/testdata/root: build constraints exclude all Go files in c-libraries/checks/testdata/root
+    c_test.go:31: for a small container: package github.com/gav4you/Golang-Development-Project/research/pain-points/c-libraries/checks/testdata/root: build constraints exclude all Go files in c-libraries/checks/testdata/root
+--- PASS: TestBuild (0.27s)
+=== RUN   TestPointers
+    c_test.go:44: panic: runtime error: argument of cgo function has Go pointer to unpinned Go pointer
+        
+        goroutine 1 [running]:
+        main.main.func1(...)
+        	c-librarie
+--- PASS: TestPointers (0.12s)
+=== RUN   TestCall
+    c_test.go:53: a call of C takes 30.4 ns, of Go 2.3 ns (0)
+--- PASS: TestCall (1.71s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/c-libraries/checks	2.096s

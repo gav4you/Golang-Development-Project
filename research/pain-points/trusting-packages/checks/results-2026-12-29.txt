@@ -1,0 +1,275 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestArchived
+    archived_test.go:74: the 50 projects name 3236 modules; 85 times the module is archived, 654 times deps.dev doesn't know
+    archived_test.go:75: 36 projects name at least one archived module
+    archived_test.go:89:  23 gopkg.in/yaml.v3
+    archived_test.go:89:   4 github.com/json-iterator/go
+    archived_test.go:89:   4 github.com/mitchellh/copystructure
+    archived_test.go:89:   4 github.com/mitchellh/go-homedir
+    archived_test.go:89:   4 github.com/mitchellh/mapstructure
+    archived_test.go:89:   4 gopkg.in/yaml.v2
+    archived_test.go:89:   3 github.com/aws/aws-sdk-go, marked as given up
+    archived_test.go:89:   3 github.com/google/shlex
+    archived_test.go:89:   3 github.com/mitchellh/go-ps
+    archived_test.go:89:   2 github.com/AlecAivazis/survey/v2
+    archived_test.go:89:   2 github.com/fatih/structs
+    archived_test.go:89:   2 github.com/google/gofuzz
+    archived_test.go:89:   1 github.com/Azure/go-autorest/autorest, marked as given up
+    archived_test.go:89:   1 github.com/Azure/go-autorest/autorest/adal, marked as given up
+    archived_test.go:89:   1 github.com/RackSec/srslog
+    archived_test.go:89:   1 github.com/aliyun/alibaba-cloud-sdk-go
+    archived_test.go:89:   1 github.com/envoyproxy/protoc-gen-validate
+    archived_test.go:89:   1 github.com/go-audio/aiff
+    archived_test.go:89:   1 github.com/go-audio/wav
+    archived_test.go:89:   1 github.com/go-shiori/go-readability, marked as given up
+    archived_test.go:89:   1 github.com/golang/mock
+    archived_test.go:89:   1 github.com/google/btree
+    archived_test.go:89:   1 github.com/google/go-metrics-stackdriver
+    archived_test.go:89:   1 github.com/grpc-ecosystem/go-grpc-prometheus
+    archived_test.go:89:   1 github.com/henrybear327/Proton-API-Bridge
+    archived_test.go:89:   1 github.com/henrybear327/go-proton-api
+    archived_test.go:89:   1 github.com/ipfs/go-ipfs-api
+    archived_test.go:89:   1 github.com/mdlayher/raw, marked as given up
+    archived_test.go:89:   1 github.com/mitchellh/colorstring
+    archived_test.go:89:   1 github.com/mitchellh/gox
+    archived_test.go:89:   1 github.com/mitchellh/hashstructure
+    archived_test.go:89:   1 github.com/mitchellh/hashstructure/v2
+    archived_test.go:89:   1 github.com/mitchellh/reflectwalk
+    archived_test.go:89:   1 github.com/nats-io/stan.go
+    archived_test.go:89:   1 github.com/nfnt/resize
+    archived_test.go:89:   1 github.com/opentracing/opentracing-go
+    archived_test.go:89:   1 github.com/rcrowley/go-metrics
+    archived_test.go:89:   1 github.com/tstranex/u2f
+    archived_test.go:89:   1 zombiezen.com/go/postgrestest
+    archived_test.go:91: 5 of the 39 archived modules are marked as given up on pkg.go.dev
+--- PASS: TestArchived (11.15s)
+=== RUN   TestSearch
+    search_test.go:104: uuid
+         113457 github.com/google/uuid, 2 years old
+          10559 github.com/pborman/uuid, 7 years old
+          22658 github.com/gofrs/uuid, 3 years old
+           3191 github.com/hashicorp/go-uuid
+          32804 github.com/satori/go.uuid, 8 years old
+           1355 github.com/gofrs/uuid/v5
+          12007 github.com/nu7hatch/gouuid, 13 years old
+            692 uuid
+           2148 github.com/twinj/uuid, 9 years old
+           1509 github.com/docker/distribution/uuid, 3 years old
+    search_test.go:104: jwt
+          18004 github.com/golang-jwt/jwt/v5
+           9469 github.com/golang-jwt/jwt/v4
+          29217 github.com/dgrijalva/jwt-go, 8 years old, hole without a repair: GO-2020-0017
+           2521 golang.org/x/oauth2/jwt
+            874 github.com/auth0/go-jwt-middleware, 5 years old
+           7824 github.com/golang-jwt/jwt, 5 years old, hole without a repair: GO-2025-3553
+            782 github.com/lestrrat-go/jwx/v2/jwt, marked as given up
+            697 github.com/go-chi/jwtauth, 5 years old
+            274 github.com/gofiber/contrib/jwt
+            386 github.com/labstack/echo-jwt/v4
+    search_test.go:104: markdown
+            961 github.com/gomarkdown/markdown
+           9752 github.com/olekukonko/tablewriter
+           3695 github.com/russross/blackfriday, 6 years old
+           2738 github.com/yuin/goldmark
+            687 github.com/gomarkdown/markdown/parser
+            514 github.com/gomarkdown/markdown/html
+            238 github.com/shurcooL/github_flavored_markdown, 5 years old
+            354 github.com/JohannesKaufmann/html-to-markdown, 2 years old
+           1581 github.com/yuin/goldmark/parser
+            309 github.com/gomarkdown/markdown/ast
+    search_test.go:104: retry
+            841 github.com/aws/aws-sdk-go-v2/aws/retry
+            619 github.com/grpc-ecosystem/go-grpc-middleware/retry, 3 years old
+           5518 k8s.io/client-go/util/retry
+            727 github.com/avast/retry-go/v4
+           3530 github.com/cenkalti/backoff/v4, 2 years old
+           2571 github.com/hashicorp/go-retryablehttp
+            335 github.com/sethvargo/go-retry
+            377 e.coding.net/g-nnjn4981/aito/aws-sdk-go-v2/aws/retry, 2 years old
+            394 github.com/hyperledger/fabric-sdk-go/pkg/common/errors/retry, 5 years old
+            231 github.com/gruntwork-io/terratest/modules/retry
+    search_test.go:104: decimal
+          40713 github.com/shopspring/decimal
+            612 github.com/ericlagergren/decimal
+             94 github.com/govalues/decimal
+           1168 github.com/cockroachdb/apd, 8 years old
+            259 github.com/cockroachdb/apd/v3
+            577 gopkg.in/inf.v0, 8 years old
+             55 github.com/TangSengDaoDao/TangSengDaoDaoServerLib/pkg/util, 2 years old
+             93 github.com/jackc/pgx-shopspring-decimal, 4 years old
+             71 google.golang.org/genproto/googleapis/type/decimal
+             50 github.com/cockroachdb/apd/v2, 7 years old
+    search_test.go:104: yaml
+          60161 gopkg.in/yaml.v2, 6 years old
+          44731 gopkg.in/yaml.v3, 4 years old
+          12078 sigs.k8s.io/yaml
+           2983 github.com/goccy/go-yaml
+          19254 github.com/ghodss/yaml, 9 years old
+            669 sigs.k8s.io/kustomize/kyaml/yaml
+            825 github.com/knadh/koanf/parsers/yaml
+            555 go.yaml.in/yaml/v3
+           4348 k8s.io/apimachinery/pkg/util/yaml
+            376 go.yaml.in/yaml/v4
+    search_test.go:104: csv
+          45249 encoding/csv
+           1390 github.com/gocarina/gocsv
+            336 github.com/jszwec/csvutil
+            111 github.com/google/battery-historian/csv, 9 years old
+             21 github.com/influxdata/flux/csv
+             16 github.com/JensRantil/go-csv
+             20 github.com/tsak/concurrent-csv-writer, 6 years old
+             16 github.com/whosonfirst/go-whosonfirst-csv, 7 years old
+             40 github.com/tonistiigi/go-csvvalue, 2 years old
+             15 github.com/artonge/go-csv-tag/v2
+    search_test.go:104: excel
+           2860 github.com/xuri/excelize/v2
+           1143 github.com/360EntSecGroup-Skylar/excelize, 7 years old
+           1440 github.com/tealeg/xlsx, 7 years old
+            680 github.com/OneOfOne/xxhash, 6 years old
+             93 github.com/xuri/efp
+            232 github.com/tealeg/xlsx/v3
+             68 github.com/aarzilli/golua/lua
+             64 github.com/xuri/nfp
+            119 github.com/bdlm/log, 6 years old
+             52 github.com/aspose-cells/aspose-cells-go-cpp/v26
+    search_test.go:104: pdf
+            358 github.com/ledongthuc/pdf
+           1130 github.com/jung-kurt/gofpdf, 7 years old
+            216 github.com/go-pdf/fpdf, 3 years old
+            123 github.com/phpdave11/gofpdi
+            431 github.com/llgcode/draw2d
+            558 encoding/ascii85
+            336 github.com/signintech/gopdf
+             66 github.com/trimmer-io/go-xmp/models/pdf, 5 years old
+            282 github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model
+            245 github.com/tdewolff/canvas
+    search_test.go:104: email
+           1066 github.com/jordan-wright/email, 5 years old
+           1776 google.golang.org/appengine/mail, 3 years old
+           4991 gopkg.in/gomail.v2, 10 years old
+            140 github.com/ubgo/auth/plugin/email
+            815 github.com/aws/aws-sdk-go/service/ses, marked as given up, hole without a repair: GO-2022-0635
+            732 github.com/badoux/checkmail, 2 years old
+            671 github.com/xhit/go-simple-mail/v2
+             76 github.com/AfterShip/email-verifier
+            442 github.com/qor/qor, 4 years old
+             39 github.com/mailersend/mailersend-go
+    search_test.go:104: cron
+           5585 github.com/robfig/cron/v3, 6 years old
+           5955 github.com/robfig/cron, 8 years old
+            302 gopkg.in/robfig/cron.v2, 11 years old
+            141 github.com/gogits/cron, 9 years old
+             67 github.com/pocketbase/pocketbase/tools/cron
+            166 github.com/toolkits/cron, 11 years old
+            126 github.com/adhocore/gronx
+             24 github.com/lnquy/cron, 6 years old
+            188 github.com/carlescere/scheduler, 9 years old
+             44 github.com/jdcloud-bds/bds/common/cron, 7 years old
+    search_test.go:104: cache
+          58441 k8s.io/client-go/tools/cache
+           3509 sigs.k8s.io/controller-runtime/pkg/cache
+           1801 github.com/astaxie/beego/cache, 6 years old, hole without a repair: GO-2022-0463
+           7336 github.com/patrickmn/go-cache, 9 years old
+          11920 sigs.k8s.io/controller-runtime/pkg/manager
+          10669 github.com/hashicorp/golang-lru, 3 years old
+            524 github.com/go-macaron/cache, 6 years old
+           5891 github.com/ethereum/go-ethereum/core/state
+            482 github.com/syndtr/goleveldb/leveldb/cache, 7 years old
+           3203 github.com/bradfitz/gomemcache/memcache
+    search_test.go:104: rate limit
+          16473 golang.org/x/time/rate
+            984 go.uber.org/ratelimit, 2 years old
+           2415 github.com/juju/ratelimit, 7 years old
+            341 github.com/ulule/limiter/v3, 3 years old
+            293 github.com/go-chi/httprate
+            171 github.com/go-redis/redis_rate/v10, 3 years old
+            176 github.com/projectdiscovery/ratelimit
+            449 github.com/ulule/limiter, 8 years old
+            401 github.com/didip/tollbooth, 7 years old
+             88 github.com/go-redis/redis_rate/v9, 5 years old
+    search_test.go:104: websocket
+          48574 github.com/gorilla/websocket, 2 years old
+           9683 golang.org/x/net/websocket
+           1844 github.com/coder/websocket
+           1420 nhooyr.io/websocket, 2 years old
+           1541 github.com/binance/binance-connector-go, 2 years old
+            524 github.com/gofiber/websocket/v2, 3 years old
+            410 github.com/fasthttp/websocket
+            328 github.com/gofiber/contrib/websocket
+            312 v2ray.com/core/transport/internet/websocket, 7 years old
+           2813 github.com/nlopes/slack, 7 years old
+    search_test.go:104: mysql
+          55215 github.com/go-sql-driver/mysql
+          15235 gorm.io/driver/mysql
+           1490 gorm.io/datatypes
+           1190 github.com/pingcap/tidb/parser, 3 years old
+           7184 github.com/jinzhu/gorm/dialects/mysql, 6 years old
+           4630 github.com/astaxie/beego/orm, 6 years old, hole without a repair: GO-2022-0463
+           2433 github.com/uptrace/bun
+            457 github.com/alexedwards/scs/mysqlstore
+          11680 github.com/pingcap/tidb/mysql, 7 years old, hole without a repair: GO-2024-3284
+            163 vitess.io/vitess/go/mysql
+    search_test.go:104: sqlite
+           7019 gorm.io/driver/sqlite
+           6070 modernc.org/sqlite
+           1433 github.com/glebarez/sqlite, 2 years old
+           1490 gorm.io/datatypes
+            363 github.com/glebarez/go-sqlite
+           2433 github.com/uptrace/bun
+           2936 github.com/jinzhu/gorm/dialects/sqlite, 6 years old
+            173 crawshaw.io/sqlite, 6 years old
+            128 zombiezen.com/go/sqlite
+            146 zombiezen.com/go/sqlite/sqlitex
+    search_test.go:104: redis
+          17374 github.com/redis/go-redis/v9
+          14987 github.com/go-redis/redis/v8, 4 years old
+          10767 github.com/garyburd/redigo/redis, 4 years old, marked as given up
+           8858 github.com/gomodule/redigo/redis
+           1987 github.com/go-redis/redis/v7, 5 years old
+          10224 github.com/go-redis/redis, 6 years old
+            660 github.com/go-redsync/redsync/v4
+            327 github.com/redis/go-redis/extra/redisotel/v9
+           1424 gopkg.in/redis.v5, 9 years old
+           2309 github.com/hibiken/asynq
+    search_test.go:104: s3
+          10879 github.com/aws/aws-sdk-go/service/s3, marked as given up, hole without a repair: GO-2022-0635
+           6724 github.com/aws/aws-sdk-go-v2/service/s3
+           4321 github.com/aws/aws-sdk-go/service/s3/s3manager, marked as given up, hole without a repair: GO-2022-0635
+           3161 github.com/minio/minio-go/v7
+           1085 github.com/aws/aws-sdk-go-v2/feature/s3/manager, marked as given up
+           2575 github.com/minio/minio-go/v7/pkg/credentials
+           1703 github.com/aws/aws-sdk-go-v2/service/s3/types
+           1363 github.com/aws/aws-sdk-go/service/s3/s3iface, marked as given up, hole without a repair: GO-2022-0635
+           1242 github.com/minio/minio-go, 7 years old
+            180 github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager
+    search_test.go:104: logging
+        1410717 log
+         239958 github.com/sirupsen/logrus
+          77158 log/slog
+          36054 github.com/rs/zerolog/log
+          30545 github.com/rs/zerolog
+          15453 github.com/go-kit/kit/log, 3 years old
+          15217 google.golang.org/appengine/log, 3 years old
+           7930 github.com/containerd/log
+          10433 sigs.k8s.io/controller-runtime/pkg/log
+         110619 github.com/golang/glog
+    search_test.go:104: cli
+          23605 github.com/urfave/cli/v2
+         195884 github.com/spf13/cobra
+          21121 github.com/urfave/cli
+          19742 github.com/micro/cli, 7 years old
+           6716 github.com/mitchellh/cli, 4 years old
+           4439 github.com/urfave/cli/v3
+           8968 gopkg.in/urfave/cli.v1, 9 years old
+           1518 github.com/cloudflare/cfssl/cli
+           8473 k8s.io/cli-runtime/pkg/genericclioptions
+            701 helm.sh/helm/v3/pkg/cli
+    search_test.go:106: of the first 200 results, 0 are used by fewer than ten packages, 86 had no new version for two years, 7 are marked as given up, and 9 have a known hole without a repair
+    search_test.go:107: in 13 of 20 searches, the first result is also the most used of the ten
+--- PASS: TestSearch (9.01s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/trusting-packages/checks	20.166s

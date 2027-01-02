@@ -1,0 +1,42 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -count=1 -v .
+=== RUN   TestContainers
+    containers_test.go:60: an ordinary system:
+        a page over HTTPS: 200 OK
+        the time in Berlin: 12:00
+        a temporary file: made
+        who runs it: root
+        the type of a .csv file: text/csv; charset=utf-8
+        the type of an .epub file: application/epub+zip
+2026/12/29 22:49:24 http: TLS handshake error from 127.0.0.1:45684: remote error: tls: bad certificate
+    containers_test.go:60: nothing else:
+        a page over HTTPS: error: Get "https://the-server": tls: failed to verify certificate: x509: certificate signed by unknown authority
+        the time in Berlin: error: unknown time zone Europe/Berlin
+        a temporary file: error: open FOLDER: no such file or directory
+        who runs it: error: user: Current requires cgo or $USER, $HOME set in environment
+        the type of a .csv file: text/csv; charset=utf-8
+        the type of an .epub file: unknown
+2026/12/29 22:49:25 http: TLS handshake error from 127.0.0.1:45694: remote error: tls: bad certificate
+    containers_test.go:60: this computer, and Go's usual options:
+        a page over HTTPS: error: Get "https://the-server": tls: failed to verify certificate: x509: certificate signed by unknown authority
+        the time in Berlin: 12:00
+        a temporary file: made
+        who runs it: root
+        the type of a .csv file: text/csv; charset=utf-8
+        the type of an .epub file: application/epub+zip
+    containers_test.go:60: nothing else, and Go's usual options:
+        fork/exec /server: no such file or directory
+2026/12/29 22:49:26 http: TLS handshake error from 127.0.0.1:45700: remote error: tls: bad certificate
+    containers_test.go:60: nothing else, and -tags timetzdata:
+        a page over HTTPS: error: Get "https://the-server": tls: failed to verify certificate: x509: certificate signed by unknown authority
+        the time in Berlin: 12:00
+        a temporary file: error: open FOLDER: no such file or directory
+        who runs it: error: user: Current requires cgo or $USER, $HOME set in environment
+        the type of a .csv file: text/csv; charset=utf-8
+        the type of an .epub file: unknown
+--- PASS: TestContainers (2.88s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/empty-containers/checks	2.897s

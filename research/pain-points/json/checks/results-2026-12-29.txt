@@ -1,0 +1,40 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestBothPackages
+    json_test.go:79: {"IsAdmin":true}, the control            true                                   true
+    json_test.go:79: {"ISADMIN":true}, is it an admin?        true                                   false
+    json_test.go:79: {"IsAdmin":false,"isadmin":true}         true                                   false
+    json_test.go:79: {"IsAdmin":false,"IsAdmin":true}         true                                   error: jsontext: duplicate object member name "IsAdmin"
+    json_test.go:79: {"IsAdmn":true}, a misspelled name       false                                  false
+    json_test.go:79: {"IsAdmin":null}                         false                                  false
+    json_test.go:79: 9007199254740993, into any               9007199254740992                       9007199254740992
+    json_test.go:79: a list that is nil                       null                                   []
+    json_test.go:79: a time that isn't set, with omitempty    {"closed":"0001-01-01T00:00:00Z"}      {"closed":"0001-01-01T00:00:00Z"}
+    json_test.go:79: <b>                                      "\u003cb\u003e"                        "<b>"
+--- PASS: TestBothPackages (0.00s)
+=== RUN   TestMissing
+    json_test.go:92: no limit given: 0, a limit of nothing: 0
+--- PASS: TestMissing (0.00s)
+=== RUN   TestErrors
+    json_test.go:103: encoding/json:    json: cannot unmarshal string into Go struct field account.Limit of type int
+    json_test.go:104: encoding/json/v2: json: unable to unmarshal JSON string into Go int within "/Limit"
+--- PASS: TestErrors (0.00s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/json/checks	0.006s
+
+$ go test -run '^$' -bench . -benchmem -count 3 .
+goos: linux
+goarch: amd64
+pkg: github.com/gav4you/Golang-Development-Project/research/pain-points/json/checks
+cpu: Intel(R) Xeon(R) Processor @ 2.10GHz
+BenchmarkReadOld-4   	     531	   2324903 ns/op	 107.05 MB/s	  698919 B/op	    6014 allocs/op
+BenchmarkReadOld-4   	     525	   2337270 ns/op	 106.49 MB/s	  698889 B/op	    6014 allocs/op
+BenchmarkReadOld-4   	     486	   2369199 ns/op	 105.05 MB/s	  698887 B/op	    6014 allocs/op
+BenchmarkReadNew-4   	     756	   1869334 ns/op	 133.14 MB/s	  698891 B/op	    6014 allocs/op
+BenchmarkReadNew-4   	     618	   2002406 ns/op	 124.30 MB/s	  698887 B/op	    6014 allocs/op
+BenchmarkReadNew-4   	     464	   2198226 ns/op	 113.22 MB/s	  698878 B/op	    6014 allocs/op
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/json/checks	7.305s

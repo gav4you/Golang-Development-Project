@@ -1,0 +1,7 @@
+the name of somebody who wasn't found: panic: runtime error: invalid memory address or nil pointer dereference
+the boss of somebody without one: panic: runtime error: invalid memory address or nil pointer dereference
+reading a score: fine
+writing a score: panic: assignment to entry in nil map
+adding a tag: fine
+calling a function that nobody gave: panic: runtime error: invalid memory address or nil pointer dereference
+two empty lists as JSON: {"empty":[],"none":null}

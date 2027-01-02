@@ -1,0 +1,44 @@
+2026-12-29, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ go test -v .
+=== RUN   TestWhatDoesNotCompile
+    interfaces_test.go:42: a type with all methods: compiles
+    interfaces_test.go:42: a new method breaks every type that has the others: p.go:8:18: cannot use memory{} (value of struct type memory) as store value in variable declaration: memory does not implement store (missing method Delete)
+    interfaces_test.go:42: a list of files isn't a list of readers: p.go:6:30: cannot use files (variable of type []*os.File) as []io.Reader value in variable declaration
+    interfaces_test.go:42: a method that returns something more precise: p.go:8:19: cannot use disk{} (value of struct type disk) as opener value in variable declaration: disk does not implement opener (wrong type for method Open)
+        		have Open() *os.File
+        		want Open() io.Reader
+    interfaces_test.go:42: a method with a type parameter, in a type: compiles
+    interfaces_test.go:42: a method with a type parameter, in an interface: p.go:5:30: interface method must have no type parameters
+--- PASS: TestWhatDoesNotCompile (0.33s)
+=== RUN   TestMistakes
+    mistakes_test.go:31: go vet finds 1
+    mistakes_test.go:42: the program prints
+        find failed: true
+        can send at once: true and in a wrapper: false
+        as JSON: [2.5,21]
+        a triangle is ""
+        same number: true
+        same list: panic: runtime error: comparing uncomparable type []int
+--- PASS: TestMistakes (0.22s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/interfaces/checks	0.556s
+
+$ go test -run '^$' -bench . -benchmem -count 3 .
+goos: linux
+goarch: amd64
+pkg: github.com/gav4you/Golang-Development-Project/research/pain-points/interfaces/checks
+cpu: Intel(R) Xeon(R) Processor @ 2.10GHz
+BenchmarkCallDirectly-4             	1000000000	         1.221 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCallDirectly-4             	896831902	         1.301 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCallDirectly-4             	961172838	         1.337 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCallThroughInterface-4     	903884104	         1.428 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCallThroughInterface-4     	846788812	         1.451 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCallThroughInterface-4     	834928689	         1.384 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPutNumberIntoInterface-4   	100000000	        13.01 ns/op	       8 B/op	       1 allocs/op
+BenchmarkPutNumberIntoInterface-4   	100000000	        12.45 ns/op	       8 B/op	       1 allocs/op
+BenchmarkPutNumberIntoInterface-4   	98119557	        12.87 ns/op	       8 B/op	       1 allocs/op
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/interfaces/checks	11.171s

@@ -1,0 +1,12 @@
+2026-12-30, go1.27.5 linux/amd64
+Node 22.24.0
+Python 3.13.18
+
+$ NODE=1 go test -count=1 -v -run Node .
+=== RUN   TestNode
+    slow_test.go:70: Node's own time limits: head: 60 s, whole request: 300 s
+    slow_test.go:83: at first, Node's server holds 1000 of 1000
+    slow_test.go:88: after 90 seconds, it holds 0
+--- PASS: TestNode (90.46s)
+PASS
+ok  	github.com/gav4you/Golang-Development-Project/research/pain-points/server-time-limits/checks	90.469s
