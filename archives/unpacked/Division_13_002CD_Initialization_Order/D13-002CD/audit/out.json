@@ -1,0 +1,957 @@
+{
+  "python": "3.12.16",
+  "node": "v24.24.0",
+  "runs": [
+    {
+      "trial": "traces",
+      "label": "order-bundle-root",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4434,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8159,
+      "cdpEncoded": 4817,
+      "minIdle": 30.1004,
+      "clickMs": [
+        2.400000000372529,
+        0.09999999962747097
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "traces",
+      "label": "order-bundle-repo",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4434,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8159,
+      "cdpEncoded": 4817,
+      "minIdle": 30.1012,
+      "clickMs": [
+        0.2999999998137355,
+        0.10000000055879354
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "replay",
+      "label": "order-bundle-root",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4434,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8159,
+      "cdpEncoded": 4817,
+      "minIdle": 30.1292,
+      "clickMs": [
+        0.6000000005587935,
+        0.09999999962747097
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "replay",
+      "label": "order-bundle-repo",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4434,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8159,
+      "cdpEncoded": 4817,
+      "minIdle": 30.1252,
+      "clickMs": [
+        0.30000000074505806,
+        0.2999999998137355
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "traces",
+      "label": "order-auto-root",
+      "match": true,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      },
+      "decoded": 8319,
+      "cdpEncoded": 5088,
+      "minIdle": 30.1004,
+      "clickMs": [
+        16.59999999962747,
+        19.90000000037253
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "traces",
+      "label": "order-auto-repo",
+      "match": true,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      },
+      "decoded": 8319,
+      "cdpEncoded": 5088,
+      "minIdle": 30.1064,
+      "clickMs": [
+        18.300000000745058,
+        9.099999999627471
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "replay",
+      "label": "order-auto-root",
+      "match": true,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      },
+      "decoded": 8319,
+      "cdpEncoded": 5088,
+      "minIdle": 30.129099999999998,
+      "clickMs": [
+        12.200000000186265,
+        21.200000000186265
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "replay",
+      "label": "order-auto-repo",
+      "match": true,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      },
+      "decoded": 8319,
+      "cdpEncoded": 5088,
+      "minIdle": 30.1296,
+      "clickMs": [
+        8.099999999627471,
+        2.099999999627471
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "traces",
+      "label": "order-packages-root",
+      "match": true,
+      "requests": 7,
+      "body": {
+        "open": 5293,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9581,
+      "cdpEncoded": 6646,
+      "minIdle": 30.1009,
+      "clickMs": [
+        0.40000000037252903,
+        0.10000000055879354
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "traces",
+      "label": "order-packages-repo",
+      "match": true,
+      "requests": 7,
+      "body": {
+        "open": 5293,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9581,
+      "cdpEncoded": 6646,
+      "minIdle": 30.1011,
+      "clickMs": [
+        1.7000000001862645,
+        0.10000000055879354
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "replay",
+      "label": "order-packages-root",
+      "match": true,
+      "requests": 7,
+      "body": {
+        "open": 5293,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9581,
+      "cdpEncoded": 6646,
+      "minIdle": 30.1202,
+      "clickMs": [
+        1.199999999254942,
+        0.20000000018626451
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "replay",
+      "label": "order-packages-repo",
+      "match": true,
+      "requests": 7,
+      "body": {
+        "open": 5293,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9581,
+      "cdpEncoded": 6646,
+      "minIdle": 30.1118,
+      "clickMs": [
+        0.2999999998137355,
+        0.20000000018626451
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "traces",
+      "label": "order-unsafe-root",
+      "match": true,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      },
+      "decoded": 8319,
+      "cdpEncoded": 5088,
+      "minIdle": 30.1006,
+      "clickMs": [
+        22.700000000186265,
+        4.7999999998137355
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "traces",
+      "label": "order-unsafe-repo",
+      "match": true,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      },
+      "decoded": 8319,
+      "cdpEncoded": 5088,
+      "minIdle": 30.101100000000002,
+      "clickMs": [
+        10.299999999813735,
+        0.7999999998137355
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "replay",
+      "label": "order-unsafe-root",
+      "match": true,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      },
+      "decoded": 8319,
+      "cdpEncoded": 5088,
+      "minIdle": 30.1174,
+      "clickMs": [
+        11.299999999813735,
+        21.199999999254942
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "replay",
+      "label": "order-unsafe-repo",
+      "match": true,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3929,
+        "tap2": 0
+      },
+      "decoded": 8319,
+      "cdpEncoded": 5088,
+      "minIdle": 30.125100000000003,
+      "clickMs": [
+        18.399999999441206,
+        20.200000000186265
+      ],
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09"
+    },
+    {
+      "trial": "traces",
+      "label": "order-dfs-root",
+      "match": false,
+      "requests": 7,
+      "body": {
+        "open": 5235,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9161,
+      "cdpEncoded": 6588,
+      "minIdle": 30.1006,
+      "clickMs": [
+        0.2999999998137355,
+        0.20000000018626451
+      ],
+      "output": "33ab1a51cfa314869aa05fbd3ed988fd672532aaddfb9432b17089038063c451"
+    },
+    {
+      "trial": "traces",
+      "label": "order-dfs-repo",
+      "match": false,
+      "requests": 7,
+      "body": {
+        "open": 5235,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9161,
+      "cdpEncoded": 6588,
+      "minIdle": 30.1007,
+      "clickMs": [
+        7,
+        0.10000000055879354
+      ],
+      "output": "33ab1a51cfa314869aa05fbd3ed988fd672532aaddfb9432b17089038063c451"
+    },
+    {
+      "trial": "replay",
+      "label": "order-dfs-root",
+      "match": false,
+      "requests": 7,
+      "body": {
+        "open": 5235,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9161,
+      "cdpEncoded": 6588,
+      "minIdle": 30.1202,
+      "clickMs": [
+        0.599999999627471,
+        0.20000000018626451
+      ],
+      "output": "33ab1a51cfa314869aa05fbd3ed988fd672532aaddfb9432b17089038063c451"
+    },
+    {
+      "trial": "replay",
+      "label": "order-dfs-repo",
+      "match": false,
+      "requests": 7,
+      "body": {
+        "open": 5235,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9161,
+      "cdpEncoded": 6588,
+      "minIdle": 30.1202,
+      "clickMs": [
+        0.39999999944120646,
+        0.40000000037252903
+      ],
+      "output": "33ab1a51cfa314869aa05fbd3ed988fd672532aaddfb9432b17089038063c451"
+    },
+    {
+      "trial": "traces",
+      "label": "override-bundle-root",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8176,
+      "cdpEncoded": 4822,
+      "minIdle": 30.1009,
+      "clickMs": [
+        0.5,
+        0.599999999627471
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "traces",
+      "label": "override-bundle-repo",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8176,
+      "cdpEncoded": 4822,
+      "minIdle": 30.1068,
+      "clickMs": [
+        0.5,
+        0.09999999962747097
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "replay",
+      "label": "override-bundle-root",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8176,
+      "cdpEncoded": 4822,
+      "minIdle": 30.1291,
+      "clickMs": [
+        0.2999999998137355,
+        0.20000000018626451
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "replay",
+      "label": "override-bundle-repo",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8176,
+      "cdpEncoded": 4822,
+      "minIdle": 30.1183,
+      "clickMs": [
+        0.30000000074505806,
+        0.09999999962747097
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "traces",
+      "label": "override-auto-root",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8176,
+      "cdpEncoded": 4822,
+      "minIdle": 30.103299999999997,
+      "clickMs": [
+        0.39999999944120646,
+        0.20000000018626451
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "traces",
+      "label": "override-auto-repo",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8176,
+      "cdpEncoded": 4822,
+      "minIdle": 30.1036,
+      "clickMs": [
+        0.40000000037252903,
+        0.39999999944120646
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "replay",
+      "label": "override-auto-root",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8176,
+      "cdpEncoded": 4822,
+      "minIdle": 30.1238,
+      "clickMs": [
+        0.20000000018626451,
+        0.20000000018626451
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "replay",
+      "label": "override-auto-repo",
+      "match": true,
+      "requests": 2,
+      "body": {
+        "open": 4439,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 8176,
+      "cdpEncoded": 4822,
+      "minIdle": 30.125700000000002,
+      "clickMs": [
+        0.39999999944120646,
+        0.09999999962747097
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "traces",
+      "label": "override-packages-root",
+      "match": true,
+      "requests": 7,
+      "body": {
+        "open": 5317,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9598,
+      "cdpEncoded": 6670,
+      "minIdle": 30.1008,
+      "clickMs": [
+        0.2999999998137355,
+        0.20000000018626451
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "traces",
+      "label": "override-packages-repo",
+      "match": true,
+      "requests": 7,
+      "body": {
+        "open": 5317,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9598,
+      "cdpEncoded": 6670,
+      "minIdle": 30.1019,
+      "clickMs": [
+        0.7999999998137355,
+        0.09999999962747097
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "replay",
+      "label": "override-packages-root",
+      "match": true,
+      "requests": 7,
+      "body": {
+        "open": 5317,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9598,
+      "cdpEncoded": 6670,
+      "minIdle": 30.1174,
+      "clickMs": [
+        0.40000000037252903,
+        0.19999999925494194
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "replay",
+      "label": "override-packages-repo",
+      "match": true,
+      "requests": 7,
+      "body": {
+        "open": 5317,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9598,
+      "cdpEncoded": 6670,
+      "minIdle": 30.1161,
+      "clickMs": [
+        0.39999999944120646,
+        0.20000000018626451
+      ],
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad"
+    },
+    {
+      "trial": "traces",
+      "label": "override-unsafe-root",
+      "match": false,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3951,
+        "tap2": 0
+      },
+      "decoded": 8336,
+      "cdpEncoded": 5110,
+      "minIdle": 30.101100000000002,
+      "clickMs": [
+        15.200000000186265,
+        3.2999999998137355
+      ],
+      "output": "78c52dcbb6fdd9b5bb20dff87bf99891985ca0d8462864befc292d749987148d"
+    },
+    {
+      "trial": "traces",
+      "label": "override-unsafe-repo",
+      "match": false,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3951,
+        "tap2": 0
+      },
+      "decoded": 8336,
+      "cdpEncoded": 5110,
+      "minIdle": 30.1017,
+      "clickMs": [
+        39.10000000055879,
+        41.299999999813735
+      ],
+      "output": "78c52dcbb6fdd9b5bb20dff87bf99891985ca0d8462864befc292d749987148d"
+    },
+    {
+      "trial": "replay",
+      "label": "override-unsafe-root",
+      "match": false,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3951,
+        "tap2": 0
+      },
+      "decoded": 8336,
+      "cdpEncoded": 5110,
+      "minIdle": 30.1289,
+      "clickMs": [
+        18.5,
+        38.200000000186265
+      ],
+      "output": "78c52dcbb6fdd9b5bb20dff87bf99891985ca0d8462864befc292d749987148d"
+    },
+    {
+      "trial": "replay",
+      "label": "override-unsafe-repo",
+      "match": false,
+      "requests": 3,
+      "body": {
+        "open": 582,
+        "idle": 0,
+        "tap1": 3951,
+        "tap2": 0
+      },
+      "decoded": 8336,
+      "cdpEncoded": 5110,
+      "minIdle": 30.12,
+      "clickMs": [
+        22.200000000186265,
+        21.199999999254942
+      ],
+      "output": "78c52dcbb6fdd9b5bb20dff87bf99891985ca0d8462864befc292d749987148d"
+    },
+    {
+      "trial": "traces",
+      "label": "override-dfs-root",
+      "match": false,
+      "requests": 7,
+      "body": {
+        "open": 5259,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9178,
+      "cdpEncoded": 6612,
+      "minIdle": 30.1022,
+      "clickMs": [
+        0.20000000018626451,
+        0.09999999962747097
+      ],
+      "output": "363725be36b230d41974cb8c80243b8a7620ca90d0dbcfad97fc0ec6020c0988"
+    },
+    {
+      "trial": "traces",
+      "label": "override-dfs-repo",
+      "match": false,
+      "requests": 7,
+      "body": {
+        "open": 5259,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9178,
+      "cdpEncoded": 6612,
+      "minIdle": 30.101399999999998,
+      "clickMs": [
+        0.5,
+        0.20000000018626451
+      ],
+      "output": "363725be36b230d41974cb8c80243b8a7620ca90d0dbcfad97fc0ec6020c0988"
+    },
+    {
+      "trial": "replay",
+      "label": "override-dfs-root",
+      "match": false,
+      "requests": 7,
+      "body": {
+        "open": 5259,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9178,
+      "cdpEncoded": 6612,
+      "minIdle": 30.116200000000003,
+      "clickMs": [
+        5.400000000372529,
+        0.09999999962747097
+      ],
+      "output": "363725be36b230d41974cb8c80243b8a7620ca90d0dbcfad97fc0ec6020c0988"
+    },
+    {
+      "trial": "replay",
+      "label": "override-dfs-repo",
+      "match": false,
+      "requests": 7,
+      "body": {
+        "open": 5259,
+        "idle": 0,
+        "tap1": 0,
+        "tap2": 0
+      },
+      "decoded": 9178,
+      "cdpEncoded": 6612,
+      "minIdle": 30.1156,
+      "clickMs": [
+        0.599999999627471,
+        0.20000000018626451
+      ],
+      "output": "363725be36b230d41974cb8c80243b8a7620ca90d0dbcfad97fc0ec6020c0988"
+    }
+  ],
+  "compilers": [
+    {
+      "case": "order",
+      "compiler": "goesm",
+      "variant": "unmodified",
+      "sha": "361185cab84730071727b61e93dda0f7a8c16347b2e12657480a9e653d10871b",
+      "match": false,
+      "output": "33ab1a51cfa314869aa05fbd3ed988fd672532aaddfb9432b17089038063c451",
+      "opening": "Course 1 base|shared|setZ|setM",
+      "first": "Ready base|shared|setZ|setM|play|M",
+      "second": "Ready base|shared|setZ|setM|play|M|play|M"
+    },
+    {
+      "case": "order",
+      "compiler": "gopherjs",
+      "variant": "unmodified",
+      "sha": "b08459bf1617aaca37f561a7a235417def6991d617775ed34da18cbb87b0357a",
+      "match": false,
+      "output": "33ab1a51cfa314869aa05fbd3ed988fd672532aaddfb9432b17089038063c451",
+      "opening": "Course 1 base|shared|setZ|setM",
+      "first": "Ready base|shared|setZ|setM|play|M",
+      "second": "Ready base|shared|setZ|setM|play|M|play|M"
+    },
+    {
+      "case": "order",
+      "compiler": "goesm",
+      "variant": "ordered",
+      "sha": "1526e0fa6cd01b6bdff5cec98d8f17a1fd84bde5c3d79d03da4ff4b39b6089c9",
+      "match": true,
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+      "opening": "Course 1 base|shared|setM|setZ",
+      "first": "Ready base|shared|setM|setZ|play|Z",
+      "second": "Ready base|shared|setM|setZ|play|Z|play|Z"
+    },
+    {
+      "case": "order",
+      "compiler": "gopherjs",
+      "variant": "ordered",
+      "sha": "6f863491b58da54d530d3dcafe8ff1db1740415bcc9bdd046c5c4a34877840b1",
+      "match": true,
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+      "opening": "Course 1 base|shared|setM|setZ",
+      "first": "Ready base|shared|setM|setZ|play|Z",
+      "second": "Ready base|shared|setM|setZ|play|Z|play|Z"
+    },
+    {
+      "case": "order",
+      "compiler": "goesm",
+      "variant": "effects",
+      "sha": "f4e9eb2b7771ed955bd12daf47d0ec2cd6d62b145e4d0ba7777b4a1decd66a6b",
+      "match": true,
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+      "opening": "Course 1 base|shared|setM|setZ",
+      "first": "Ready base|shared|setM|setZ|play|Z",
+      "second": "Ready base|shared|setM|setZ|play|Z|play|Z"
+    },
+    {
+      "case": "order",
+      "compiler": "gopherjs",
+      "variant": "effects",
+      "sha": "6f988bb651800482e3c38fc1bce80fb8f019698197493dde6c413a254ffd4223",
+      "match": true,
+      "output": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+      "opening": "Course 1 base|shared|setM|setZ",
+      "first": "Ready base|shared|setM|setZ|play|Z",
+      "second": "Ready base|shared|setM|setZ|play|Z|play|Z"
+    },
+    {
+      "case": "override",
+      "compiler": "goesm",
+      "variant": "unmodified",
+      "sha": "9e429ae8b9fc5a2a62630bcae0d9a22c5dac0f2592e7e61598011c4404b15214",
+      "match": false,
+      "output": "363725be36b230d41974cb8c80243b8a7620ca90d0dbcfad97fc0ec6020c0988",
+      "opening": "Course 1 base|shared|setZ|setM|setP",
+      "first": "Ready base|shared|setZ|setM|setP|play|P",
+      "second": "Ready base|shared|setZ|setM|setP|play|P|play|P"
+    },
+    {
+      "case": "override",
+      "compiler": "gopherjs",
+      "variant": "unmodified",
+      "sha": "97b4ff3cee177ab4f9a88210d92abdef8b3e66235045490dfb83c90c2b0bf8b4",
+      "match": false,
+      "output": "363725be36b230d41974cb8c80243b8a7620ca90d0dbcfad97fc0ec6020c0988",
+      "opening": "Course 1 base|shared|setZ|setM|setP",
+      "first": "Ready base|shared|setZ|setM|setP|play|P",
+      "second": "Ready base|shared|setZ|setM|setP|play|P|play|P"
+    },
+    {
+      "case": "override",
+      "compiler": "goesm",
+      "variant": "ordered",
+      "sha": "0e05a2d4122ce56abfa36fcef1d6d43447989f293691aaaf9dc38063d2b33761",
+      "match": true,
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad",
+      "opening": "Course 1 base|shared|setM|setP|setZ",
+      "first": "Ready base|shared|setM|setP|setZ|play|Z",
+      "second": "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+    },
+    {
+      "case": "override",
+      "compiler": "gopherjs",
+      "variant": "ordered",
+      "sha": "4dd11172840b9eecacf115c3d90c9d0920f8ac8a3799406f5267abd14658e978",
+      "match": true,
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad",
+      "opening": "Course 1 base|shared|setM|setP|setZ",
+      "first": "Ready base|shared|setM|setP|setZ|play|Z",
+      "second": "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+    },
+    {
+      "case": "override",
+      "compiler": "goesm",
+      "variant": "effects",
+      "sha": "0e05a2d4122ce56abfa36fcef1d6d43447989f293691aaaf9dc38063d2b33761",
+      "match": true,
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad",
+      "opening": "Course 1 base|shared|setM|setP|setZ",
+      "first": "Ready base|shared|setM|setP|setZ|play|Z",
+      "second": "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+    },
+    {
+      "case": "override",
+      "compiler": "gopherjs",
+      "variant": "effects",
+      "sha": "4dd11172840b9eecacf115c3d90c9d0920f8ac8a3799406f5267abd14658e978",
+      "match": true,
+      "output": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad",
+      "opening": "Course 1 base|shared|setM|setP|setZ",
+      "first": "Ready base|shared|setM|setP|setZ|play|Z",
+      "second": "Ready base|shared|setM|setP|setZ|play|Z|play|Z"
+    }
+  ],
+  "witness": {
+    "expectedNotNative": [
+      "Course 1 base|shared|setZ|setM",
+      "Ready base|shared|setZ|setM|play|M",
+      "Ready base|shared|setZ|setM|play|M|play|M"
+    ],
+    "removedBeforeScheduling": [
+      "Course 1 base|shared|setM|setZ",
+      "Ready base|shared|setM|setZ|play|Z",
+      "Ready base|shared|setM|setZ|play|Z|play|Z"
+    ],
+    "openingGzip": [
+      582,
+      582
+    ],
+    "sameAction": "8a93987784948e4219fcdb3de5a5bf6f569efe5604b49c59d25c6f7650817a65"
+  }
+}

@@ -1,0 +1,129 @@
+{
+ "name": "limit999",
+ "policy": "scan",
+ "length": 4012,
+ "sha": "97522c8d0f96705ad2b59a2815a5bf8e9b3b7dccb76eec4d053511fd9cf38d5d",
+ "records": [
+  {
+   "index": true,
+   "initial": 1000,
+   "pages": [
+    [
+     [
+      0,
+      0
+     ],
+     1000
+    ],
+    [
+     [
+      0,
+      4001
+     ],
+     0
+    ]
+   ],
+   "enumerated": 1000,
+   "windows": 9,
+   "independent": 1000,
+   "sha": "cc68595713aeabbc2f4f3cba1fe1a1c489c0ff765b9efeb8360d2058a94d0133",
+   "check": "cc68595713aeabbc2f4f3cba1fe1a1c489c0ff765b9efeb8360d2058a94d0133",
+   "lostOnFirstLineJump": 0,
+   "nextLineResults": 0,
+   "matchingTargets": 2
+  },
+  {
+   "id": "multiple",
+   "lo": [
+    0,
+    8
+   ],
+   "hi": [
+    0,
+    16
+   ],
+   "broad": 2,
+   "all": 1000,
+   "last": [
+    0,
+    4000
+   ],
+   "points": [
+    [
+     0,
+     8,
+     "statement"
+    ],
+    [
+     0,
+     12,
+     "statement"
+    ]
+   ],
+   "requested": null
+  },
+  {
+   "id": "empty",
+   "lo": [
+    0,
+    4004
+   ],
+   "hi": [
+    0,
+    4012
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    4000
+   ],
+   "points": [],
+   "requested": null
+  },
+  {
+   "id": "one",
+   "lo": [
+    0,
+    4000
+   ],
+   "hi": [
+    0,
+    4004
+   ],
+   "broad": 1,
+   "all": 1000,
+   "last": [
+    0,
+    4000
+   ],
+   "points": [
+    [
+     0,
+     4000,
+     "statement"
+    ]
+   ],
+   "requested": [
+    0,
+    4000
+   ],
+   "actual": [
+    0,
+    4000
+   ]
+  }
+ ],
+ "pauses": [
+  {
+   "at": [
+    0,
+    4000
+   ],
+   "fn": "",
+   "ids": [
+    "one"
+   ]
+  }
+ ]
+}

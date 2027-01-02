@@ -1,0 +1,25 @@
+{
+  "case": "override",
+  "mode": "late",
+  "source": "0e05a2d4122ce56abfa36fcef1d6d43447989f293691aaaf9dc38063d2b33761",
+  "files": {
+    "action-731eb8e2b48fc578fe8ddf2ad9830dfed725a30aae723e68d635ad6fa939f951.js": {
+      "sha256": "731eb8e2b48fc578fe8ddf2ad9830dfed725a30aae723e68d635ad6fa939f951",
+      "decoded": 7332,
+      "gzip9": 4299,
+      "reason": "Play calls Start with owner functions and 100 cue IDs"
+    },
+    "course-fb2d77e478715e23f012d5938d416d3f87d940b4719fb5c00ab9286f303abf31.js": {
+      "sha256": "fb2d77e478715e23f012d5938d416d3f87d940b4719fb5c00ab9286f303abf31",
+      "decoded": 71843,
+      "gzip9": 17810,
+      "reason": "GoESM runtime, package startup, registry, Open, guarded controls"
+    },
+    "course/1/index.html": {
+      "sha256": "f28a62fb220ebc1a5aae9dc5ab9f41e2fe99ead7da8f42b6da5d1cdc894a4cb1",
+      "decoded": 3314,
+      "gzip9": 495,
+      "reason": "Navigation with 100 selected lesson titles"
+    }
+  }
+}

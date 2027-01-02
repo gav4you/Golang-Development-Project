@@ -1,0 +1,117 @@
+{
+ "name": "order-shared",
+ "path": "preview/shared/public/course-ea0831c17c29883e80072b7be018c8b8fcdb17b735ec4962ab83f0b34744e093.js",
+ "source": "ea0831c17c29883e80072b7be018c8b8fcdb17b735ec4962ab83f0b34744e093",
+ "plain": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+ "native": "a7c9e8db677ad1f55c5d11bd0269622f7e57d8fd52433a4955c26b85175abb09",
+ "trace": {
+  "event": "ended",
+  "hits": [
+   {
+    "at": [
+     1087,
+     1
+    ],
+    "kind": "set",
+    "state": "base|shared"
+   },
+   {
+    "at": [
+     1087,
+     1
+    ],
+    "kind": "set",
+    "state": "base|shared|setM"
+   },
+   {
+    "at": [
+     1077,
+     2
+    ],
+    "kind": "play",
+    "state": "base|shared|setM|setZ"
+   },
+   {
+    "at": [
+     1077,
+     2
+    ],
+    "kind": "play",
+    "state": "base|shared|setM|setZ|play|Z"
+   }
+  ],
+  "points": [
+   {
+    "point": [
+     1077,
+     2
+    ],
+    "kind": "play",
+    "lo": [
+     1077,
+     2
+    ],
+    "hi": [
+     1077,
+     26
+    ]
+   },
+   {
+    "point": [
+     1087,
+     1
+    ],
+    "kind": "set",
+    "lo": [
+     1087,
+     1
+    ],
+    "hi": [
+     1087,
+     26
+    ]
+   }
+  ],
+  "count": 2
+ },
+ "oracle": [
+  "base|shared|setM|setZ|play|Z|play|Z|M",
+  "base|shared|setM|setZ|play|Z|play|Z|M|Z"
+ ],
+ "local": {
+  "initial": [
+   "base|shared|setM|setZ|play|Z|play|Z",
+   "base|shared|setM|setZ|play|Z|play|Z"
+  ],
+  "observations": [
+   {
+    "returned": "base|shared|setM|setZ|play|Z|play|Z|M",
+    "intended": "base|shared|setM|setZ|play|Z|play|Z|M",
+    "peer": "base|shared|setM|setZ|play|Z|play|Z"
+   },
+   {
+    "returned": "base|shared|setM|setZ|play|Z|play|Z|M|Z",
+    "intended": "base|shared|setM|setZ|play|Z|play|Z|M|Z",
+    "peer": "base|shared|setM|setZ|play|Z|play|Z"
+   }
+  ]
+ },
+ "crossed": {
+  "initial": [
+   "base|shared|setM|setZ|play|Z|play|Z",
+   "base|shared|setM|setZ|play|Z|play|Z"
+  ],
+  "observations": [
+   {
+    "returned": "base|shared|setM|setZ|play|Z|play|Z|M",
+    "intended": "base|shared|setM|setZ|play|Z|play|Z",
+    "peer": "base|shared|setM|setZ|play|Z|play|Z|M"
+   },
+   {
+    "returned": "base|shared|setM|setZ|play|Z|play|Z|M|Z",
+    "intended": "base|shared|setM|setZ|play|Z|play|Z",
+    "peer": "base|shared|setM|setZ|play|Z|play|Z|M|Z"
+   }
+  ]
+ }
+}

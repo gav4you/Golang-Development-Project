@@ -1,0 +1,2443 @@
+{
+  "runtime": "v24.24.0",
+  "zlib": "1.4-02826db",
+  "platform": "linux",
+  "arch": "x64",
+  "sourceHashes": {
+    "catalog.mjs": "f67f42fc83e824d14f4c09fa24f745f59c49b0dc8675efc627bffe67360c0246",
+    "experiment.mjs": "1494f7603240e01fa66d08e6825ef892ca14ed912278d981ea90f3354bf8c796"
+  },
+  "unit": "gzip HTTP body bytes",
+  "results": [
+    {
+      "mode": "whole",
+      "courseIndex": 0,
+      "open": 274130,
+      "idle": 0,
+      "beforePlay": 274130,
+      "play": 54,
+      "unwanted": 1,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 174,
+          "raw": 194,
+          "sha256": "34169a9e3693e3b74a1792eada45c13adc4a1c99f262097f16e9c6955e03e294"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/all.js",
+          "gzip": 273853,
+          "raw": 1127177,
+          "sha256": "9f164849e5eff82cd3a7862f53de055def67159f2f70ec5fb8f0441184ecc7cc"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "precache",
+      "courseIndex": 0,
+      "open": 3125,
+      "idle": 280530,
+      "beforePlay": 283655,
+      "play": 54,
+      "unwanted": 99,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 167,
+          "raw": 181,
+          "sha256": "0533397cc5fdc0f948f49a9b924a275455a70f178ce5de739974d8663b4feb4e"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-0.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-1.js",
+          "gzip": 2828,
+          "raw": 11193,
+          "sha256": "125d3bda137c966c4cc9e89a1167e4e46b5e0b7711217dd868cb579c7c8552de"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-2.js",
+          "gzip": 2843,
+          "raw": 11190,
+          "sha256": "b711ed2a01a709c7334e8f1f6c1118d74a43667fa41b678ae52271f6eac715b6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-3.js",
+          "gzip": 2851,
+          "raw": 11195,
+          "sha256": "d8a61948a02cfbf226752b38d08a44f01c806a13971c20defb7bd78b2b56d667"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-4.js",
+          "gzip": 2840,
+          "raw": 11199,
+          "sha256": "7fe40b8c5aad82e8e90fc79fa186231ef3e9bdc4609cc3da3d2205f2bac8228c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-5.js",
+          "gzip": 2838,
+          "raw": 11199,
+          "sha256": "e8fe8a1368a8863684a35c95ce310e51d745e5948518d262b0bfaea4002fcbd9"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-6.js",
+          "gzip": 2838,
+          "raw": 11193,
+          "sha256": "789886f3e3ac7fbe50cf8835f1cf20531008a0393b728858f80ba375d6871671"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-7.js",
+          "gzip": 2840,
+          "raw": 11197,
+          "sha256": "861fac1e9cd32d594a57de196e8684a33593bcf134ca3dcc9d5476f31e7865d8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-8.js",
+          "gzip": 2837,
+          "raw": 11198,
+          "sha256": "42a7f1384c8727875b8dfeaac46b0045ecc393f7cb4448c4107959b9e467e484"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-9.js",
+          "gzip": 2834,
+          "raw": 11291,
+          "sha256": "6a76358cdc9a40121ba6561c8f353f5d778e1a52e68014b3bc41f54b4a0409de"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-10.js",
+          "gzip": 2848,
+          "raw": 11297,
+          "sha256": "587370c7c03456d7a950fc5504e028cdc14381378a39f7f80152391fb09d3778"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-11.js",
+          "gzip": 2822,
+          "raw": 11296,
+          "sha256": "5fee139f5c9fc4fa7256aa7f36976a618f3265be6ec652393207599d7c0d737c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-12.js",
+          "gzip": 2851,
+          "raw": 11294,
+          "sha256": "6212b45e5be81036902edf4ffd7c8952efd8e7447517391cb9c28d6790d77a5e"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-13.js",
+          "gzip": 2823,
+          "raw": 11299,
+          "sha256": "0e968bbd13257781d58057b170d6205d637ea5b171645e0f1a783c0d09fe50e0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-14.js",
+          "gzip": 2833,
+          "raw": 11295,
+          "sha256": "283839813c03aa52af97643d92782dacb5418bb23b92a6f585c38d89bfadc9e0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-15.js",
+          "gzip": 2834,
+          "raw": 11298,
+          "sha256": "a71600ad67bed502cdf5bb48a1352b934c66cb04104ac42f7a2110d2199ee12f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-16.js",
+          "gzip": 2832,
+          "raw": 11292,
+          "sha256": "0655c2fe61ac19f3ea7cb086a053b4e6c8d3098d6cc76e00a29dd8ddca5c96a0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-17.js",
+          "gzip": 2845,
+          "raw": 11296,
+          "sha256": "d056d6082802e061271233d55f2821e5f066ee76cc09811965853b31cca20297"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-18.js",
+          "gzip": 2843,
+          "raw": 11297,
+          "sha256": "e0f55d731fe418d15ba5a7c235d866230ce4aa1e6839581681754ed742fd9d34"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-19.js",
+          "gzip": 2834,
+          "raw": 11296,
+          "sha256": "71f0d3b6b4003c4ffe6b8142bfdbe37e010b99a3c424115fd10dbdc4e63ddd40"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-20.js",
+          "gzip": 2835,
+          "raw": 11288,
+          "sha256": "6db95b6349ba95a73db8ee31863813dc7a1f0c719f70eacd5187fdd22773474a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-21.js",
+          "gzip": 2827,
+          "raw": 11295,
+          "sha256": "8b7d2107121d61d6b8c090549feabb3c4373811b5f2c1ee8931207b600da54cb"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-22.js",
+          "gzip": 2837,
+          "raw": 11295,
+          "sha256": "f9faa486ecde22fb82b164cb10175449af367c86b3dc5a3d7b1bd912a637598b"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-23.js",
+          "gzip": 2825,
+          "raw": 11290,
+          "sha256": "875b52568474452fa777148c6f46a65ae3538ecab066248a34539f9ac1a4d183"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-24.js",
+          "gzip": 2842,
+          "raw": 11294,
+          "sha256": "f9b4282acb4c7f76be2166136436b1977054b8f8a4a0a7d9b616c742075bf50a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-25.js",
+          "gzip": 2824,
+          "raw": 11296,
+          "sha256": "f35edbe568af6b2cc15df7cfad3b7bddee72c0d2392a01c785523e76196cba05"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-26.js",
+          "gzip": 2823,
+          "raw": 11294,
+          "sha256": "a11e34c128869870925c802ee4c39be30d25773a6bbf1bcd555c3c71deb3e634"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-27.js",
+          "gzip": 2836,
+          "raw": 11293,
+          "sha256": "8c24e9b5e0ae1974961cf0808049773580e9d6cc3415a127f3d97a30675682b9"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-28.js",
+          "gzip": 2832,
+          "raw": 11293,
+          "sha256": "aec927b4e17e22eb032253ae8e1a70e5bfdeb5734620638ada7644b97a978969"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-29.js",
+          "gzip": 2828,
+          "raw": 11292,
+          "sha256": "efce9981588fb720be66da8d67c5515767eed448508fff50a8be36e41ed92450"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-30.js",
+          "gzip": 2836,
+          "raw": 11298,
+          "sha256": "c5b4db276a82abebababbf14fc20ffea8372796bf66e6d1978b3b5511056b7d7"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-31.js",
+          "gzip": 2840,
+          "raw": 11298,
+          "sha256": "a55da9f5b79696371efc903859703c3424023d9ca4e275b27ddf2e229fd3678d"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-32.js",
+          "gzip": 2832,
+          "raw": 11287,
+          "sha256": "55a8a8b0f18d6f54031c205b07bcc098f862484ab4a26eb84701fbf4f79e8af9"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-33.js",
+          "gzip": 2828,
+          "raw": 11290,
+          "sha256": "50890520ff400747046a2c2163c9dc74c80e195d07be4ad802d68081d636afc0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-34.js",
+          "gzip": 2823,
+          "raw": 11296,
+          "sha256": "2b3f997aa5258d70b478556d5c114b7b269d13b5bba3accf23aff0761e0cae84"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-35.js",
+          "gzip": 2832,
+          "raw": 11294,
+          "sha256": "587dc962a3227a76783e0402b77e63378f9a54d5c43061e003981ec011b6d72c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-36.js",
+          "gzip": 2829,
+          "raw": 11295,
+          "sha256": "b82a9843445e3419d4c9837d1b09a6107ac9d5f27d9330b7efe47317913456d2"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-37.js",
+          "gzip": 2831,
+          "raw": 11300,
+          "sha256": "baaf7f49983bc438b680f288e70a75507ffa93c5da5291779b805b481e3c72db"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-38.js",
+          "gzip": 2829,
+          "raw": 11289,
+          "sha256": "67719f1eb3128fd3a3601864b0c86043fc66ae060a5e70b6eac05bdae6209bea"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-39.js",
+          "gzip": 2832,
+          "raw": 11289,
+          "sha256": "4edb0744540db406367b807ce1c500ec1fa84578785d810bc52c5a6aa26698d0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-40.js",
+          "gzip": 2834,
+          "raw": 11301,
+          "sha256": "89e69b5c04340cfb63f0b1b6a1283206a78a782864391fd3d4dca16281374f1c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-41.js",
+          "gzip": 2840,
+          "raw": 11293,
+          "sha256": "7e2fb18ad358834c3669a0e0c00359ae5de3686d65e12edfa66c1cb43265e1f6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-42.js",
+          "gzip": 2846,
+          "raw": 11298,
+          "sha256": "41b79a6bdb9131052ad320562414c9dea9c5832ba1cc606ac008da50dffc781e"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-43.js",
+          "gzip": 2822,
+          "raw": 11293,
+          "sha256": "e64360d0213a6b7a94679bb16825ca370ee505db0d94035d027c8564bf365e55"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-44.js",
+          "gzip": 2840,
+          "raw": 11292,
+          "sha256": "cb906c80cb3e0f3d6537f6f8c6569f0d421d8e1a97b0bda28d3c38ee519e91a0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-45.js",
+          "gzip": 2830,
+          "raw": 11296,
+          "sha256": "b70047cc7826703b3c100d9976439145cbd4c21db8474714a2da0c352c772161"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-46.js",
+          "gzip": 2830,
+          "raw": 11294,
+          "sha256": "41750d7bc148d0af88ac5128ebf6fe80d77faf589b293bb5b4b2ef5689436767"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-47.js",
+          "gzip": 2832,
+          "raw": 11294,
+          "sha256": "8d7606abe9b7fab2e22188c640da1d52723f5f9a63bde7a7ffbe0df6a9881fca"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-48.js",
+          "gzip": 2817,
+          "raw": 11291,
+          "sha256": "b9937401607af8e346132cc0e20f9e718acf73184e4e43d0e9fd8f4ee0c61aa8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-49.js",
+          "gzip": 2833,
+          "raw": 11296,
+          "sha256": "e3da217e3e0b44711a34b674ee2f1ffd07a7bc394a04281d035d5f2f766cc61f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-50.js",
+          "gzip": 2843,
+          "raw": 11293,
+          "sha256": "903409b58d314904052c68994013040cce22204b69036ef02b6fc340b2c434de"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-51.js",
+          "gzip": 2834,
+          "raw": 11300,
+          "sha256": "ff50091ae6ab7b6b1bd129461bf8fc5807bae1ce1ab9f6825cc087b49879fb17"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-52.js",
+          "gzip": 2834,
+          "raw": 11299,
+          "sha256": "657200611bacc1f3a880596fd6c6083520ef6bad7a572d332e16596df47e05f6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-53.js",
+          "gzip": 2834,
+          "raw": 11296,
+          "sha256": "d3be04ed2478a0ff09f1de7071167053ff38f1478a5ab146c086043af24f0a3d"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-54.js",
+          "gzip": 2839,
+          "raw": 11298,
+          "sha256": "fdb972c631b2480c2eb61434530843d48a70149693ebb7ac74d91e314ff43d4f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-55.js",
+          "gzip": 2839,
+          "raw": 11296,
+          "sha256": "f25ab6a524ba19f151e570c7c1d33a21e2c450f06ba74ba74aab506b2179f676"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-56.js",
+          "gzip": 2836,
+          "raw": 11292,
+          "sha256": "da36274a0892f96b9fe818a2470f008bc72e658c0d86246e8607b95d94ddcb1b"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-57.js",
+          "gzip": 2831,
+          "raw": 11291,
+          "sha256": "21f8bf02d1cec7a34de35509efc9b3aa94c1080d2c5e9073537c1c83a9a5752f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-58.js",
+          "gzip": 2824,
+          "raw": 11298,
+          "sha256": "0b2b936ef60ade7d7286368f3da735699bfab804aaf77d63a7fb28ec55b285c0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-59.js",
+          "gzip": 2838,
+          "raw": 11294,
+          "sha256": "33d63e0c68f4ef753a3bb4019906863b8bb60430a23e3efe15f7706d7425cc56"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-60.js",
+          "gzip": 2829,
+          "raw": 11298,
+          "sha256": "8876db90009b1d6940c435d8930ea310107119ce439da50449cfdaf1ee4daf3c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-61.js",
+          "gzip": 2837,
+          "raw": 11298,
+          "sha256": "6b1b9a3e72fecb1c65b82135572f9232f91c0a1b789fdedb444798e14c7793b2"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-62.js",
+          "gzip": 2830,
+          "raw": 11298,
+          "sha256": "d09abe418e5a96a2c372d93de7e9571c98dc19b6b843f4aef7c46d1891db1102"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-63.js",
+          "gzip": 2833,
+          "raw": 11295,
+          "sha256": "dba63a83e966ea6cac76aecffb1902da0eb96214bcd0a8f1a0dfd72139e30aba"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-64.js",
+          "gzip": 2836,
+          "raw": 11292,
+          "sha256": "a2768efe9f6cd8a8f1bbc769bc65deae73d3b7b55dbcb49bb39293918bc6fcc6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-65.js",
+          "gzip": 2832,
+          "raw": 11295,
+          "sha256": "a33e1cd09893d4d987ccfe97c8f97ab8c42e085280fb2b3a1b9155e16c843b46"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-66.js",
+          "gzip": 2841,
+          "raw": 11292,
+          "sha256": "6edf5b947cc18f16e5e0018c58862d52a2285c303d6e9431c6f4b7652ee8f046"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-67.js",
+          "gzip": 2829,
+          "raw": 11301,
+          "sha256": "2917f56d78884f6c71c2dc2a840dc648c88be1e07c43abe584ffc8d78a6c9ee8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-68.js",
+          "gzip": 2835,
+          "raw": 11293,
+          "sha256": "8955498574c0f405af0733a45519bdd02adbdf04b0f5d93a1d0246ca4c8591e7"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-69.js",
+          "gzip": 2839,
+          "raw": 11295,
+          "sha256": "70eb90b9285bafaffa1307b3d81c50d9e8af09cf176cfc00261fc77e83591e69"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-70.js",
+          "gzip": 2844,
+          "raw": 11296,
+          "sha256": "3b98cf7374f1ccdacfbce68c67c4fcc9e4e510e861df74b4aa46c44db810c5a6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-71.js",
+          "gzip": 2836,
+          "raw": 11293,
+          "sha256": "e8493f543e37ac39264f63420dd12835c86ee4623e2c98d1bcf097982b6240f6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-72.js",
+          "gzip": 2832,
+          "raw": 11294,
+          "sha256": "db8db97e23818d54453d1d0ed8bc98c6669efca5cfdd93f130879dfd8c83b113"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-73.js",
+          "gzip": 2833,
+          "raw": 11294,
+          "sha256": "765bf4d7da85cd5f4dbf3a5a29335cb68cfb6b2af21e732980d4df604cbc3b21"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-74.js",
+          "gzip": 2833,
+          "raw": 11301,
+          "sha256": "db272be6650d416c4ec6e8366609988d1c492a77e3bc42fb0c9abd3d7468be8d"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-75.js",
+          "gzip": 2827,
+          "raw": 11296,
+          "sha256": "976b63b2ca4d3cc7bb1462189744f9192e62529d8041cac34e585d9724c2d234"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-76.js",
+          "gzip": 2822,
+          "raw": 11290,
+          "sha256": "ddecd6c9272abf407b113905674a3bf228abf7faaf3e62d039c9d1dc423548fc"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-77.js",
+          "gzip": 2841,
+          "raw": 11297,
+          "sha256": "786db24ae842388839b74032ef16a8aa9fa695d9698a3486e600c862102d2d45"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-78.js",
+          "gzip": 2829,
+          "raw": 11289,
+          "sha256": "56e462f3584aec5ac369cfb8de6212f05e9373ca05ec380e115f478b2c0a96fc"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-79.js",
+          "gzip": 2820,
+          "raw": 11295,
+          "sha256": "c79650a4e4aaa0316c70aa088040017df0ee01b102dc2538b4c3093c9065c335"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-80.js",
+          "gzip": 2831,
+          "raw": 11294,
+          "sha256": "2b25455f061ecdf6c2119f3fbe71680cfcda851fe1f2ce060e670bb6299dc7ff"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-81.js",
+          "gzip": 2829,
+          "raw": 11296,
+          "sha256": "e871723be6860d0e3217243fccabaa8d22fcee124f8c27cde0d79d256a7a56fe"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-82.js",
+          "gzip": 2831,
+          "raw": 11293,
+          "sha256": "905f4d53e3e8213005989f3a66fa25fa2f2414924f0ff0c56cb6ca93f3aa397f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-83.js",
+          "gzip": 2846,
+          "raw": 11295,
+          "sha256": "8112cea6d7ce62c6aa10a98970d8032cc2d5f4a5cfb4c52c5a527af7847469bc"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-84.js",
+          "gzip": 2844,
+          "raw": 11290,
+          "sha256": "84fb301fa4d4e3fd5b35deaf6dcc757cc7734c308af6ba21660003a99c9693cb"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-85.js",
+          "gzip": 2837,
+          "raw": 11288,
+          "sha256": "7cf00a88275e8ab5a0325a6b207dce6b3889f95567d5b018c399dbdd4226a791"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-86.js",
+          "gzip": 2823,
+          "raw": 11297,
+          "sha256": "1d0a62254252b41fb2a62c6b519cf45aeb0a5052a6c1756064a9587273f1732c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-87.js",
+          "gzip": 2819,
+          "raw": 11294,
+          "sha256": "d775db366f06d7c5f0b777acd1f7459ffb3d3efe97985f5aeae273748eccaeee"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-88.js",
+          "gzip": 2837,
+          "raw": 11295,
+          "sha256": "fc839adbf48d7cd8d13bfbe8ee064f01af5e58f45f939a09c81fe5489f120d88"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-89.js",
+          "gzip": 2829,
+          "raw": 11301,
+          "sha256": "358c14dfdba08b00a51ccb383e500e0187fa10113552a64dd9888673285e4ec3"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-90.js",
+          "gzip": 2836,
+          "raw": 11293,
+          "sha256": "c61fa0f2fca5b868adb3a4ae768eb7999cdf0d5efaeaf72e9ddc138cd55c1aa3"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-91.js",
+          "gzip": 2835,
+          "raw": 11291,
+          "sha256": "1f1a162115a18fa3b2245bd9d4905e44f94ce3fe151d60d6ec56f49bc9f64e61"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-92.js",
+          "gzip": 2828,
+          "raw": 11286,
+          "sha256": "177762cfb920b81b7a5c524e70ecddc715ba64f3e14703239e2b0cf42b596e1a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-93.js",
+          "gzip": 2833,
+          "raw": 11293,
+          "sha256": "cb904f6895188d7a64479d311903f3a03157b5afcb0be810892210890b6d5108"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-94.js",
+          "gzip": 2832,
+          "raw": 11289,
+          "sha256": "2e5ba956deef1c96c1c9e7243f19408a0e661167ef19d69a2158421dfbfd3ff8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-95.js",
+          "gzip": 2837,
+          "raw": 11298,
+          "sha256": "f5aa51f2a81b727893e6c1b8ea97f2375767c467940cff8983492f85a8fb9080"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-96.js",
+          "gzip": 2827,
+          "raw": 11294,
+          "sha256": "fb94252ccddf977ed55341ab4c479d2027c120cd2b3be99fcf08d17a7e161c3a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-97.js",
+          "gzip": 2838,
+          "raw": 11298,
+          "sha256": "9f22a80fbb40a7d41b32acf206b0fb9982143a7addb2f9350cbff469e4568549"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-98.js",
+          "gzip": 2835,
+          "raw": 11297,
+          "sha256": "d7a4e9bdf84d8965411f87a26f3f3eeb7e9a588951dbc7ab3ce1ffb7eb2aa627"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-99.js",
+          "gzip": 2834,
+          "raw": 11393,
+          "sha256": "0e467560c8428b19af0f9de1c0ad5c04d8e16cb1b2882dfac3f1690b8fe7aa25"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "demand",
+      "courseIndex": 0,
+      "open": 3125,
+      "idle": 0,
+      "beforePlay": 3125,
+      "play": 54,
+      "unwanted": 0,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 167,
+          "raw": 181,
+          "sha256": "0533397cc5fdc0f948f49a9b924a275455a70f178ce5de739974d8663b4feb4e"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-0.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "whole",
+      "courseIndex": 49,
+      "open": 274133,
+      "idle": 0,
+      "beforePlay": 274133,
+      "play": 54,
+      "unwanted": 1,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 177,
+          "raw": 195,
+          "sha256": "6ab2b926a1a7544762decb65f6bf8178252e0e741bbb6a1c720ac3ccb0aa6e69"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/all.js",
+          "gzip": 273853,
+          "raw": 1127177,
+          "sha256": "9f164849e5eff82cd3a7862f53de055def67159f2f70ec5fb8f0441184ecc7cc"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "precache",
+      "courseIndex": 49,
+      "open": 3105,
+      "idle": 280552,
+      "beforePlay": 283657,
+      "play": 54,
+      "unwanted": 99,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 169,
+          "raw": 182,
+          "sha256": "27eba9e0f8deef8352ce858585a9611eb6678ba89029717921de7b04e2cf909a"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-49.js",
+          "gzip": 2833,
+          "raw": 11296,
+          "sha256": "e3da217e3e0b44711a34b674ee2f1ffd07a7bc394a04281d035d5f2f766cc61f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-0.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-1.js",
+          "gzip": 2828,
+          "raw": 11193,
+          "sha256": "125d3bda137c966c4cc9e89a1167e4e46b5e0b7711217dd868cb579c7c8552de"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-2.js",
+          "gzip": 2843,
+          "raw": 11190,
+          "sha256": "b711ed2a01a709c7334e8f1f6c1118d74a43667fa41b678ae52271f6eac715b6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-3.js",
+          "gzip": 2851,
+          "raw": 11195,
+          "sha256": "d8a61948a02cfbf226752b38d08a44f01c806a13971c20defb7bd78b2b56d667"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-4.js",
+          "gzip": 2840,
+          "raw": 11199,
+          "sha256": "7fe40b8c5aad82e8e90fc79fa186231ef3e9bdc4609cc3da3d2205f2bac8228c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-5.js",
+          "gzip": 2838,
+          "raw": 11199,
+          "sha256": "e8fe8a1368a8863684a35c95ce310e51d745e5948518d262b0bfaea4002fcbd9"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-6.js",
+          "gzip": 2838,
+          "raw": 11193,
+          "sha256": "789886f3e3ac7fbe50cf8835f1cf20531008a0393b728858f80ba375d6871671"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-7.js",
+          "gzip": 2840,
+          "raw": 11197,
+          "sha256": "861fac1e9cd32d594a57de196e8684a33593bcf134ca3dcc9d5476f31e7865d8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-8.js",
+          "gzip": 2837,
+          "raw": 11198,
+          "sha256": "42a7f1384c8727875b8dfeaac46b0045ecc393f7cb4448c4107959b9e467e484"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-9.js",
+          "gzip": 2834,
+          "raw": 11291,
+          "sha256": "6a76358cdc9a40121ba6561c8f353f5d778e1a52e68014b3bc41f54b4a0409de"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-10.js",
+          "gzip": 2848,
+          "raw": 11297,
+          "sha256": "587370c7c03456d7a950fc5504e028cdc14381378a39f7f80152391fb09d3778"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-11.js",
+          "gzip": 2822,
+          "raw": 11296,
+          "sha256": "5fee139f5c9fc4fa7256aa7f36976a618f3265be6ec652393207599d7c0d737c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-12.js",
+          "gzip": 2851,
+          "raw": 11294,
+          "sha256": "6212b45e5be81036902edf4ffd7c8952efd8e7447517391cb9c28d6790d77a5e"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-13.js",
+          "gzip": 2823,
+          "raw": 11299,
+          "sha256": "0e968bbd13257781d58057b170d6205d637ea5b171645e0f1a783c0d09fe50e0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-14.js",
+          "gzip": 2833,
+          "raw": 11295,
+          "sha256": "283839813c03aa52af97643d92782dacb5418bb23b92a6f585c38d89bfadc9e0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-15.js",
+          "gzip": 2834,
+          "raw": 11298,
+          "sha256": "a71600ad67bed502cdf5bb48a1352b934c66cb04104ac42f7a2110d2199ee12f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-16.js",
+          "gzip": 2832,
+          "raw": 11292,
+          "sha256": "0655c2fe61ac19f3ea7cb086a053b4e6c8d3098d6cc76e00a29dd8ddca5c96a0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-17.js",
+          "gzip": 2845,
+          "raw": 11296,
+          "sha256": "d056d6082802e061271233d55f2821e5f066ee76cc09811965853b31cca20297"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-18.js",
+          "gzip": 2843,
+          "raw": 11297,
+          "sha256": "e0f55d731fe418d15ba5a7c235d866230ce4aa1e6839581681754ed742fd9d34"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-19.js",
+          "gzip": 2834,
+          "raw": 11296,
+          "sha256": "71f0d3b6b4003c4ffe6b8142bfdbe37e010b99a3c424115fd10dbdc4e63ddd40"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-20.js",
+          "gzip": 2835,
+          "raw": 11288,
+          "sha256": "6db95b6349ba95a73db8ee31863813dc7a1f0c719f70eacd5187fdd22773474a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-21.js",
+          "gzip": 2827,
+          "raw": 11295,
+          "sha256": "8b7d2107121d61d6b8c090549feabb3c4373811b5f2c1ee8931207b600da54cb"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-22.js",
+          "gzip": 2837,
+          "raw": 11295,
+          "sha256": "f9faa486ecde22fb82b164cb10175449af367c86b3dc5a3d7b1bd912a637598b"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-23.js",
+          "gzip": 2825,
+          "raw": 11290,
+          "sha256": "875b52568474452fa777148c6f46a65ae3538ecab066248a34539f9ac1a4d183"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-24.js",
+          "gzip": 2842,
+          "raw": 11294,
+          "sha256": "f9b4282acb4c7f76be2166136436b1977054b8f8a4a0a7d9b616c742075bf50a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-25.js",
+          "gzip": 2824,
+          "raw": 11296,
+          "sha256": "f35edbe568af6b2cc15df7cfad3b7bddee72c0d2392a01c785523e76196cba05"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-26.js",
+          "gzip": 2823,
+          "raw": 11294,
+          "sha256": "a11e34c128869870925c802ee4c39be30d25773a6bbf1bcd555c3c71deb3e634"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-27.js",
+          "gzip": 2836,
+          "raw": 11293,
+          "sha256": "8c24e9b5e0ae1974961cf0808049773580e9d6cc3415a127f3d97a30675682b9"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-28.js",
+          "gzip": 2832,
+          "raw": 11293,
+          "sha256": "aec927b4e17e22eb032253ae8e1a70e5bfdeb5734620638ada7644b97a978969"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-29.js",
+          "gzip": 2828,
+          "raw": 11292,
+          "sha256": "efce9981588fb720be66da8d67c5515767eed448508fff50a8be36e41ed92450"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-30.js",
+          "gzip": 2836,
+          "raw": 11298,
+          "sha256": "c5b4db276a82abebababbf14fc20ffea8372796bf66e6d1978b3b5511056b7d7"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-31.js",
+          "gzip": 2840,
+          "raw": 11298,
+          "sha256": "a55da9f5b79696371efc903859703c3424023d9ca4e275b27ddf2e229fd3678d"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-32.js",
+          "gzip": 2832,
+          "raw": 11287,
+          "sha256": "55a8a8b0f18d6f54031c205b07bcc098f862484ab4a26eb84701fbf4f79e8af9"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-33.js",
+          "gzip": 2828,
+          "raw": 11290,
+          "sha256": "50890520ff400747046a2c2163c9dc74c80e195d07be4ad802d68081d636afc0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-34.js",
+          "gzip": 2823,
+          "raw": 11296,
+          "sha256": "2b3f997aa5258d70b478556d5c114b7b269d13b5bba3accf23aff0761e0cae84"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-35.js",
+          "gzip": 2832,
+          "raw": 11294,
+          "sha256": "587dc962a3227a76783e0402b77e63378f9a54d5c43061e003981ec011b6d72c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-36.js",
+          "gzip": 2829,
+          "raw": 11295,
+          "sha256": "b82a9843445e3419d4c9837d1b09a6107ac9d5f27d9330b7efe47317913456d2"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-37.js",
+          "gzip": 2831,
+          "raw": 11300,
+          "sha256": "baaf7f49983bc438b680f288e70a75507ffa93c5da5291779b805b481e3c72db"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-38.js",
+          "gzip": 2829,
+          "raw": 11289,
+          "sha256": "67719f1eb3128fd3a3601864b0c86043fc66ae060a5e70b6eac05bdae6209bea"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-39.js",
+          "gzip": 2832,
+          "raw": 11289,
+          "sha256": "4edb0744540db406367b807ce1c500ec1fa84578785d810bc52c5a6aa26698d0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-40.js",
+          "gzip": 2834,
+          "raw": 11301,
+          "sha256": "89e69b5c04340cfb63f0b1b6a1283206a78a782864391fd3d4dca16281374f1c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-41.js",
+          "gzip": 2840,
+          "raw": 11293,
+          "sha256": "7e2fb18ad358834c3669a0e0c00359ae5de3686d65e12edfa66c1cb43265e1f6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-42.js",
+          "gzip": 2846,
+          "raw": 11298,
+          "sha256": "41b79a6bdb9131052ad320562414c9dea9c5832ba1cc606ac008da50dffc781e"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-43.js",
+          "gzip": 2822,
+          "raw": 11293,
+          "sha256": "e64360d0213a6b7a94679bb16825ca370ee505db0d94035d027c8564bf365e55"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-44.js",
+          "gzip": 2840,
+          "raw": 11292,
+          "sha256": "cb906c80cb3e0f3d6537f6f8c6569f0d421d8e1a97b0bda28d3c38ee519e91a0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-45.js",
+          "gzip": 2830,
+          "raw": 11296,
+          "sha256": "b70047cc7826703b3c100d9976439145cbd4c21db8474714a2da0c352c772161"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-46.js",
+          "gzip": 2830,
+          "raw": 11294,
+          "sha256": "41750d7bc148d0af88ac5128ebf6fe80d77faf589b293bb5b4b2ef5689436767"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-47.js",
+          "gzip": 2832,
+          "raw": 11294,
+          "sha256": "8d7606abe9b7fab2e22188c640da1d52723f5f9a63bde7a7ffbe0df6a9881fca"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-48.js",
+          "gzip": 2817,
+          "raw": 11291,
+          "sha256": "b9937401607af8e346132cc0e20f9e718acf73184e4e43d0e9fd8f4ee0c61aa8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-50.js",
+          "gzip": 2843,
+          "raw": 11293,
+          "sha256": "903409b58d314904052c68994013040cce22204b69036ef02b6fc340b2c434de"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-51.js",
+          "gzip": 2834,
+          "raw": 11300,
+          "sha256": "ff50091ae6ab7b6b1bd129461bf8fc5807bae1ce1ab9f6825cc087b49879fb17"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-52.js",
+          "gzip": 2834,
+          "raw": 11299,
+          "sha256": "657200611bacc1f3a880596fd6c6083520ef6bad7a572d332e16596df47e05f6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-53.js",
+          "gzip": 2834,
+          "raw": 11296,
+          "sha256": "d3be04ed2478a0ff09f1de7071167053ff38f1478a5ab146c086043af24f0a3d"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-54.js",
+          "gzip": 2839,
+          "raw": 11298,
+          "sha256": "fdb972c631b2480c2eb61434530843d48a70149693ebb7ac74d91e314ff43d4f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-55.js",
+          "gzip": 2839,
+          "raw": 11296,
+          "sha256": "f25ab6a524ba19f151e570c7c1d33a21e2c450f06ba74ba74aab506b2179f676"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-56.js",
+          "gzip": 2836,
+          "raw": 11292,
+          "sha256": "da36274a0892f96b9fe818a2470f008bc72e658c0d86246e8607b95d94ddcb1b"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-57.js",
+          "gzip": 2831,
+          "raw": 11291,
+          "sha256": "21f8bf02d1cec7a34de35509efc9b3aa94c1080d2c5e9073537c1c83a9a5752f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-58.js",
+          "gzip": 2824,
+          "raw": 11298,
+          "sha256": "0b2b936ef60ade7d7286368f3da735699bfab804aaf77d63a7fb28ec55b285c0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-59.js",
+          "gzip": 2838,
+          "raw": 11294,
+          "sha256": "33d63e0c68f4ef753a3bb4019906863b8bb60430a23e3efe15f7706d7425cc56"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-60.js",
+          "gzip": 2829,
+          "raw": 11298,
+          "sha256": "8876db90009b1d6940c435d8930ea310107119ce439da50449cfdaf1ee4daf3c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-61.js",
+          "gzip": 2837,
+          "raw": 11298,
+          "sha256": "6b1b9a3e72fecb1c65b82135572f9232f91c0a1b789fdedb444798e14c7793b2"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-62.js",
+          "gzip": 2830,
+          "raw": 11298,
+          "sha256": "d09abe418e5a96a2c372d93de7e9571c98dc19b6b843f4aef7c46d1891db1102"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-63.js",
+          "gzip": 2833,
+          "raw": 11295,
+          "sha256": "dba63a83e966ea6cac76aecffb1902da0eb96214bcd0a8f1a0dfd72139e30aba"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-64.js",
+          "gzip": 2836,
+          "raw": 11292,
+          "sha256": "a2768efe9f6cd8a8f1bbc769bc65deae73d3b7b55dbcb49bb39293918bc6fcc6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-65.js",
+          "gzip": 2832,
+          "raw": 11295,
+          "sha256": "a33e1cd09893d4d987ccfe97c8f97ab8c42e085280fb2b3a1b9155e16c843b46"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-66.js",
+          "gzip": 2841,
+          "raw": 11292,
+          "sha256": "6edf5b947cc18f16e5e0018c58862d52a2285c303d6e9431c6f4b7652ee8f046"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-67.js",
+          "gzip": 2829,
+          "raw": 11301,
+          "sha256": "2917f56d78884f6c71c2dc2a840dc648c88be1e07c43abe584ffc8d78a6c9ee8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-68.js",
+          "gzip": 2835,
+          "raw": 11293,
+          "sha256": "8955498574c0f405af0733a45519bdd02adbdf04b0f5d93a1d0246ca4c8591e7"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-69.js",
+          "gzip": 2839,
+          "raw": 11295,
+          "sha256": "70eb90b9285bafaffa1307b3d81c50d9e8af09cf176cfc00261fc77e83591e69"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-70.js",
+          "gzip": 2844,
+          "raw": 11296,
+          "sha256": "3b98cf7374f1ccdacfbce68c67c4fcc9e4e510e861df74b4aa46c44db810c5a6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-71.js",
+          "gzip": 2836,
+          "raw": 11293,
+          "sha256": "e8493f543e37ac39264f63420dd12835c86ee4623e2c98d1bcf097982b6240f6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-72.js",
+          "gzip": 2832,
+          "raw": 11294,
+          "sha256": "db8db97e23818d54453d1d0ed8bc98c6669efca5cfdd93f130879dfd8c83b113"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-73.js",
+          "gzip": 2833,
+          "raw": 11294,
+          "sha256": "765bf4d7da85cd5f4dbf3a5a29335cb68cfb6b2af21e732980d4df604cbc3b21"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-74.js",
+          "gzip": 2833,
+          "raw": 11301,
+          "sha256": "db272be6650d416c4ec6e8366609988d1c492a77e3bc42fb0c9abd3d7468be8d"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-75.js",
+          "gzip": 2827,
+          "raw": 11296,
+          "sha256": "976b63b2ca4d3cc7bb1462189744f9192e62529d8041cac34e585d9724c2d234"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-76.js",
+          "gzip": 2822,
+          "raw": 11290,
+          "sha256": "ddecd6c9272abf407b113905674a3bf228abf7faaf3e62d039c9d1dc423548fc"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-77.js",
+          "gzip": 2841,
+          "raw": 11297,
+          "sha256": "786db24ae842388839b74032ef16a8aa9fa695d9698a3486e600c862102d2d45"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-78.js",
+          "gzip": 2829,
+          "raw": 11289,
+          "sha256": "56e462f3584aec5ac369cfb8de6212f05e9373ca05ec380e115f478b2c0a96fc"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-79.js",
+          "gzip": 2820,
+          "raw": 11295,
+          "sha256": "c79650a4e4aaa0316c70aa088040017df0ee01b102dc2538b4c3093c9065c335"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-80.js",
+          "gzip": 2831,
+          "raw": 11294,
+          "sha256": "2b25455f061ecdf6c2119f3fbe71680cfcda851fe1f2ce060e670bb6299dc7ff"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-81.js",
+          "gzip": 2829,
+          "raw": 11296,
+          "sha256": "e871723be6860d0e3217243fccabaa8d22fcee124f8c27cde0d79d256a7a56fe"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-82.js",
+          "gzip": 2831,
+          "raw": 11293,
+          "sha256": "905f4d53e3e8213005989f3a66fa25fa2f2414924f0ff0c56cb6ca93f3aa397f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-83.js",
+          "gzip": 2846,
+          "raw": 11295,
+          "sha256": "8112cea6d7ce62c6aa10a98970d8032cc2d5f4a5cfb4c52c5a527af7847469bc"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-84.js",
+          "gzip": 2844,
+          "raw": 11290,
+          "sha256": "84fb301fa4d4e3fd5b35deaf6dcc757cc7734c308af6ba21660003a99c9693cb"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-85.js",
+          "gzip": 2837,
+          "raw": 11288,
+          "sha256": "7cf00a88275e8ab5a0325a6b207dce6b3889f95567d5b018c399dbdd4226a791"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-86.js",
+          "gzip": 2823,
+          "raw": 11297,
+          "sha256": "1d0a62254252b41fb2a62c6b519cf45aeb0a5052a6c1756064a9587273f1732c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-87.js",
+          "gzip": 2819,
+          "raw": 11294,
+          "sha256": "d775db366f06d7c5f0b777acd1f7459ffb3d3efe97985f5aeae273748eccaeee"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-88.js",
+          "gzip": 2837,
+          "raw": 11295,
+          "sha256": "fc839adbf48d7cd8d13bfbe8ee064f01af5e58f45f939a09c81fe5489f120d88"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-89.js",
+          "gzip": 2829,
+          "raw": 11301,
+          "sha256": "358c14dfdba08b00a51ccb383e500e0187fa10113552a64dd9888673285e4ec3"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-90.js",
+          "gzip": 2836,
+          "raw": 11293,
+          "sha256": "c61fa0f2fca5b868adb3a4ae768eb7999cdf0d5efaeaf72e9ddc138cd55c1aa3"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-91.js",
+          "gzip": 2835,
+          "raw": 11291,
+          "sha256": "1f1a162115a18fa3b2245bd9d4905e44f94ce3fe151d60d6ec56f49bc9f64e61"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-92.js",
+          "gzip": 2828,
+          "raw": 11286,
+          "sha256": "177762cfb920b81b7a5c524e70ecddc715ba64f3e14703239e2b0cf42b596e1a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-93.js",
+          "gzip": 2833,
+          "raw": 11293,
+          "sha256": "cb904f6895188d7a64479d311903f3a03157b5afcb0be810892210890b6d5108"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-94.js",
+          "gzip": 2832,
+          "raw": 11289,
+          "sha256": "2e5ba956deef1c96c1c9e7243f19408a0e661167ef19d69a2158421dfbfd3ff8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-95.js",
+          "gzip": 2837,
+          "raw": 11298,
+          "sha256": "f5aa51f2a81b727893e6c1b8ea97f2375767c467940cff8983492f85a8fb9080"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-96.js",
+          "gzip": 2827,
+          "raw": 11294,
+          "sha256": "fb94252ccddf977ed55341ab4c479d2027c120cd2b3be99fcf08d17a7e161c3a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-97.js",
+          "gzip": 2838,
+          "raw": 11298,
+          "sha256": "9f22a80fbb40a7d41b32acf206b0fb9982143a7addb2f9350cbff469e4568549"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-98.js",
+          "gzip": 2835,
+          "raw": 11297,
+          "sha256": "d7a4e9bdf84d8965411f87a26f3f3eeb7e9a588951dbc7ab3ce1ffb7eb2aa627"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-99.js",
+          "gzip": 2834,
+          "raw": 11393,
+          "sha256": "0e467560c8428b19af0f9de1c0ad5c04d8e16cb1b2882dfac3f1690b8fe7aa25"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "demand",
+      "courseIndex": 49,
+      "open": 3105,
+      "idle": 0,
+      "beforePlay": 3105,
+      "play": 54,
+      "unwanted": 0,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 169,
+          "raw": 182,
+          "sha256": "27eba9e0f8deef8352ce858585a9611eb6678ba89029717921de7b04e2cf909a"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-49.js",
+          "gzip": 2833,
+          "raw": 11296,
+          "sha256": "e3da217e3e0b44711a34b674ee2f1ffd07a7bc394a04281d035d5f2f766cc61f"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "whole",
+      "courseIndex": 99,
+      "open": 274132,
+      "idle": 0,
+      "beforePlay": 274132,
+      "play": 54,
+      "unwanted": 1,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 176,
+          "raw": 195,
+          "sha256": "61acd21fef27cb22a3752e6583fe859e997ace1a362761be5bb4e10d72d0465e"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/all.js",
+          "gzip": 273853,
+          "raw": 1127177,
+          "sha256": "9f164849e5eff82cd3a7862f53de055def67159f2f70ec5fb8f0441184ecc7cc"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "precache",
+      "courseIndex": 99,
+      "open": 3105,
+      "idle": 280551,
+      "beforePlay": 283656,
+      "play": 54,
+      "unwanted": 99,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 168,
+          "raw": 182,
+          "sha256": "d01a1512c6e3922e126ef134610ffb4aca62f0aa3b8c606b8069480087af965f"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-99.js",
+          "gzip": 2834,
+          "raw": 11393,
+          "sha256": "0e467560c8428b19af0f9de1c0ad5c04d8e16cb1b2882dfac3f1690b8fe7aa25"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-0.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-1.js",
+          "gzip": 2828,
+          "raw": 11193,
+          "sha256": "125d3bda137c966c4cc9e89a1167e4e46b5e0b7711217dd868cb579c7c8552de"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-2.js",
+          "gzip": 2843,
+          "raw": 11190,
+          "sha256": "b711ed2a01a709c7334e8f1f6c1118d74a43667fa41b678ae52271f6eac715b6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-3.js",
+          "gzip": 2851,
+          "raw": 11195,
+          "sha256": "d8a61948a02cfbf226752b38d08a44f01c806a13971c20defb7bd78b2b56d667"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-4.js",
+          "gzip": 2840,
+          "raw": 11199,
+          "sha256": "7fe40b8c5aad82e8e90fc79fa186231ef3e9bdc4609cc3da3d2205f2bac8228c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-5.js",
+          "gzip": 2838,
+          "raw": 11199,
+          "sha256": "e8fe8a1368a8863684a35c95ce310e51d745e5948518d262b0bfaea4002fcbd9"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-6.js",
+          "gzip": 2838,
+          "raw": 11193,
+          "sha256": "789886f3e3ac7fbe50cf8835f1cf20531008a0393b728858f80ba375d6871671"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-7.js",
+          "gzip": 2840,
+          "raw": 11197,
+          "sha256": "861fac1e9cd32d594a57de196e8684a33593bcf134ca3dcc9d5476f31e7865d8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-8.js",
+          "gzip": 2837,
+          "raw": 11198,
+          "sha256": "42a7f1384c8727875b8dfeaac46b0045ecc393f7cb4448c4107959b9e467e484"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-9.js",
+          "gzip": 2834,
+          "raw": 11291,
+          "sha256": "6a76358cdc9a40121ba6561c8f353f5d778e1a52e68014b3bc41f54b4a0409de"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-10.js",
+          "gzip": 2848,
+          "raw": 11297,
+          "sha256": "587370c7c03456d7a950fc5504e028cdc14381378a39f7f80152391fb09d3778"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-11.js",
+          "gzip": 2822,
+          "raw": 11296,
+          "sha256": "5fee139f5c9fc4fa7256aa7f36976a618f3265be6ec652393207599d7c0d737c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-12.js",
+          "gzip": 2851,
+          "raw": 11294,
+          "sha256": "6212b45e5be81036902edf4ffd7c8952efd8e7447517391cb9c28d6790d77a5e"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-13.js",
+          "gzip": 2823,
+          "raw": 11299,
+          "sha256": "0e968bbd13257781d58057b170d6205d637ea5b171645e0f1a783c0d09fe50e0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-14.js",
+          "gzip": 2833,
+          "raw": 11295,
+          "sha256": "283839813c03aa52af97643d92782dacb5418bb23b92a6f585c38d89bfadc9e0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-15.js",
+          "gzip": 2834,
+          "raw": 11298,
+          "sha256": "a71600ad67bed502cdf5bb48a1352b934c66cb04104ac42f7a2110d2199ee12f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-16.js",
+          "gzip": 2832,
+          "raw": 11292,
+          "sha256": "0655c2fe61ac19f3ea7cb086a053b4e6c8d3098d6cc76e00a29dd8ddca5c96a0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-17.js",
+          "gzip": 2845,
+          "raw": 11296,
+          "sha256": "d056d6082802e061271233d55f2821e5f066ee76cc09811965853b31cca20297"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-18.js",
+          "gzip": 2843,
+          "raw": 11297,
+          "sha256": "e0f55d731fe418d15ba5a7c235d866230ce4aa1e6839581681754ed742fd9d34"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-19.js",
+          "gzip": 2834,
+          "raw": 11296,
+          "sha256": "71f0d3b6b4003c4ffe6b8142bfdbe37e010b99a3c424115fd10dbdc4e63ddd40"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-20.js",
+          "gzip": 2835,
+          "raw": 11288,
+          "sha256": "6db95b6349ba95a73db8ee31863813dc7a1f0c719f70eacd5187fdd22773474a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-21.js",
+          "gzip": 2827,
+          "raw": 11295,
+          "sha256": "8b7d2107121d61d6b8c090549feabb3c4373811b5f2c1ee8931207b600da54cb"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-22.js",
+          "gzip": 2837,
+          "raw": 11295,
+          "sha256": "f9faa486ecde22fb82b164cb10175449af367c86b3dc5a3d7b1bd912a637598b"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-23.js",
+          "gzip": 2825,
+          "raw": 11290,
+          "sha256": "875b52568474452fa777148c6f46a65ae3538ecab066248a34539f9ac1a4d183"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-24.js",
+          "gzip": 2842,
+          "raw": 11294,
+          "sha256": "f9b4282acb4c7f76be2166136436b1977054b8f8a4a0a7d9b616c742075bf50a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-25.js",
+          "gzip": 2824,
+          "raw": 11296,
+          "sha256": "f35edbe568af6b2cc15df7cfad3b7bddee72c0d2392a01c785523e76196cba05"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-26.js",
+          "gzip": 2823,
+          "raw": 11294,
+          "sha256": "a11e34c128869870925c802ee4c39be30d25773a6bbf1bcd555c3c71deb3e634"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-27.js",
+          "gzip": 2836,
+          "raw": 11293,
+          "sha256": "8c24e9b5e0ae1974961cf0808049773580e9d6cc3415a127f3d97a30675682b9"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-28.js",
+          "gzip": 2832,
+          "raw": 11293,
+          "sha256": "aec927b4e17e22eb032253ae8e1a70e5bfdeb5734620638ada7644b97a978969"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-29.js",
+          "gzip": 2828,
+          "raw": 11292,
+          "sha256": "efce9981588fb720be66da8d67c5515767eed448508fff50a8be36e41ed92450"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-30.js",
+          "gzip": 2836,
+          "raw": 11298,
+          "sha256": "c5b4db276a82abebababbf14fc20ffea8372796bf66e6d1978b3b5511056b7d7"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-31.js",
+          "gzip": 2840,
+          "raw": 11298,
+          "sha256": "a55da9f5b79696371efc903859703c3424023d9ca4e275b27ddf2e229fd3678d"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-32.js",
+          "gzip": 2832,
+          "raw": 11287,
+          "sha256": "55a8a8b0f18d6f54031c205b07bcc098f862484ab4a26eb84701fbf4f79e8af9"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-33.js",
+          "gzip": 2828,
+          "raw": 11290,
+          "sha256": "50890520ff400747046a2c2163c9dc74c80e195d07be4ad802d68081d636afc0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-34.js",
+          "gzip": 2823,
+          "raw": 11296,
+          "sha256": "2b3f997aa5258d70b478556d5c114b7b269d13b5bba3accf23aff0761e0cae84"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-35.js",
+          "gzip": 2832,
+          "raw": 11294,
+          "sha256": "587dc962a3227a76783e0402b77e63378f9a54d5c43061e003981ec011b6d72c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-36.js",
+          "gzip": 2829,
+          "raw": 11295,
+          "sha256": "b82a9843445e3419d4c9837d1b09a6107ac9d5f27d9330b7efe47317913456d2"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-37.js",
+          "gzip": 2831,
+          "raw": 11300,
+          "sha256": "baaf7f49983bc438b680f288e70a75507ffa93c5da5291779b805b481e3c72db"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-38.js",
+          "gzip": 2829,
+          "raw": 11289,
+          "sha256": "67719f1eb3128fd3a3601864b0c86043fc66ae060a5e70b6eac05bdae6209bea"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-39.js",
+          "gzip": 2832,
+          "raw": 11289,
+          "sha256": "4edb0744540db406367b807ce1c500ec1fa84578785d810bc52c5a6aa26698d0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-40.js",
+          "gzip": 2834,
+          "raw": 11301,
+          "sha256": "89e69b5c04340cfb63f0b1b6a1283206a78a782864391fd3d4dca16281374f1c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-41.js",
+          "gzip": 2840,
+          "raw": 11293,
+          "sha256": "7e2fb18ad358834c3669a0e0c00359ae5de3686d65e12edfa66c1cb43265e1f6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-42.js",
+          "gzip": 2846,
+          "raw": 11298,
+          "sha256": "41b79a6bdb9131052ad320562414c9dea9c5832ba1cc606ac008da50dffc781e"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-43.js",
+          "gzip": 2822,
+          "raw": 11293,
+          "sha256": "e64360d0213a6b7a94679bb16825ca370ee505db0d94035d027c8564bf365e55"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-44.js",
+          "gzip": 2840,
+          "raw": 11292,
+          "sha256": "cb906c80cb3e0f3d6537f6f8c6569f0d421d8e1a97b0bda28d3c38ee519e91a0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-45.js",
+          "gzip": 2830,
+          "raw": 11296,
+          "sha256": "b70047cc7826703b3c100d9976439145cbd4c21db8474714a2da0c352c772161"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-46.js",
+          "gzip": 2830,
+          "raw": 11294,
+          "sha256": "41750d7bc148d0af88ac5128ebf6fe80d77faf589b293bb5b4b2ef5689436767"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-47.js",
+          "gzip": 2832,
+          "raw": 11294,
+          "sha256": "8d7606abe9b7fab2e22188c640da1d52723f5f9a63bde7a7ffbe0df6a9881fca"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-48.js",
+          "gzip": 2817,
+          "raw": 11291,
+          "sha256": "b9937401607af8e346132cc0e20f9e718acf73184e4e43d0e9fd8f4ee0c61aa8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-49.js",
+          "gzip": 2833,
+          "raw": 11296,
+          "sha256": "e3da217e3e0b44711a34b674ee2f1ffd07a7bc394a04281d035d5f2f766cc61f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-50.js",
+          "gzip": 2843,
+          "raw": 11293,
+          "sha256": "903409b58d314904052c68994013040cce22204b69036ef02b6fc340b2c434de"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-51.js",
+          "gzip": 2834,
+          "raw": 11300,
+          "sha256": "ff50091ae6ab7b6b1bd129461bf8fc5807bae1ce1ab9f6825cc087b49879fb17"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-52.js",
+          "gzip": 2834,
+          "raw": 11299,
+          "sha256": "657200611bacc1f3a880596fd6c6083520ef6bad7a572d332e16596df47e05f6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-53.js",
+          "gzip": 2834,
+          "raw": 11296,
+          "sha256": "d3be04ed2478a0ff09f1de7071167053ff38f1478a5ab146c086043af24f0a3d"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-54.js",
+          "gzip": 2839,
+          "raw": 11298,
+          "sha256": "fdb972c631b2480c2eb61434530843d48a70149693ebb7ac74d91e314ff43d4f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-55.js",
+          "gzip": 2839,
+          "raw": 11296,
+          "sha256": "f25ab6a524ba19f151e570c7c1d33a21e2c450f06ba74ba74aab506b2179f676"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-56.js",
+          "gzip": 2836,
+          "raw": 11292,
+          "sha256": "da36274a0892f96b9fe818a2470f008bc72e658c0d86246e8607b95d94ddcb1b"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-57.js",
+          "gzip": 2831,
+          "raw": 11291,
+          "sha256": "21f8bf02d1cec7a34de35509efc9b3aa94c1080d2c5e9073537c1c83a9a5752f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-58.js",
+          "gzip": 2824,
+          "raw": 11298,
+          "sha256": "0b2b936ef60ade7d7286368f3da735699bfab804aaf77d63a7fb28ec55b285c0"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-59.js",
+          "gzip": 2838,
+          "raw": 11294,
+          "sha256": "33d63e0c68f4ef753a3bb4019906863b8bb60430a23e3efe15f7706d7425cc56"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-60.js",
+          "gzip": 2829,
+          "raw": 11298,
+          "sha256": "8876db90009b1d6940c435d8930ea310107119ce439da50449cfdaf1ee4daf3c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-61.js",
+          "gzip": 2837,
+          "raw": 11298,
+          "sha256": "6b1b9a3e72fecb1c65b82135572f9232f91c0a1b789fdedb444798e14c7793b2"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-62.js",
+          "gzip": 2830,
+          "raw": 11298,
+          "sha256": "d09abe418e5a96a2c372d93de7e9571c98dc19b6b843f4aef7c46d1891db1102"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-63.js",
+          "gzip": 2833,
+          "raw": 11295,
+          "sha256": "dba63a83e966ea6cac76aecffb1902da0eb96214bcd0a8f1a0dfd72139e30aba"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-64.js",
+          "gzip": 2836,
+          "raw": 11292,
+          "sha256": "a2768efe9f6cd8a8f1bbc769bc65deae73d3b7b55dbcb49bb39293918bc6fcc6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-65.js",
+          "gzip": 2832,
+          "raw": 11295,
+          "sha256": "a33e1cd09893d4d987ccfe97c8f97ab8c42e085280fb2b3a1b9155e16c843b46"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-66.js",
+          "gzip": 2841,
+          "raw": 11292,
+          "sha256": "6edf5b947cc18f16e5e0018c58862d52a2285c303d6e9431c6f4b7652ee8f046"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-67.js",
+          "gzip": 2829,
+          "raw": 11301,
+          "sha256": "2917f56d78884f6c71c2dc2a840dc648c88be1e07c43abe584ffc8d78a6c9ee8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-68.js",
+          "gzip": 2835,
+          "raw": 11293,
+          "sha256": "8955498574c0f405af0733a45519bdd02adbdf04b0f5d93a1d0246ca4c8591e7"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-69.js",
+          "gzip": 2839,
+          "raw": 11295,
+          "sha256": "70eb90b9285bafaffa1307b3d81c50d9e8af09cf176cfc00261fc77e83591e69"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-70.js",
+          "gzip": 2844,
+          "raw": 11296,
+          "sha256": "3b98cf7374f1ccdacfbce68c67c4fcc9e4e510e861df74b4aa46c44db810c5a6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-71.js",
+          "gzip": 2836,
+          "raw": 11293,
+          "sha256": "e8493f543e37ac39264f63420dd12835c86ee4623e2c98d1bcf097982b6240f6"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-72.js",
+          "gzip": 2832,
+          "raw": 11294,
+          "sha256": "db8db97e23818d54453d1d0ed8bc98c6669efca5cfdd93f130879dfd8c83b113"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-73.js",
+          "gzip": 2833,
+          "raw": 11294,
+          "sha256": "765bf4d7da85cd5f4dbf3a5a29335cb68cfb6b2af21e732980d4df604cbc3b21"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-74.js",
+          "gzip": 2833,
+          "raw": 11301,
+          "sha256": "db272be6650d416c4ec6e8366609988d1c492a77e3bc42fb0c9abd3d7468be8d"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-75.js",
+          "gzip": 2827,
+          "raw": 11296,
+          "sha256": "976b63b2ca4d3cc7bb1462189744f9192e62529d8041cac34e585d9724c2d234"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-76.js",
+          "gzip": 2822,
+          "raw": 11290,
+          "sha256": "ddecd6c9272abf407b113905674a3bf228abf7faaf3e62d039c9d1dc423548fc"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-77.js",
+          "gzip": 2841,
+          "raw": 11297,
+          "sha256": "786db24ae842388839b74032ef16a8aa9fa695d9698a3486e600c862102d2d45"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-78.js",
+          "gzip": 2829,
+          "raw": 11289,
+          "sha256": "56e462f3584aec5ac369cfb8de6212f05e9373ca05ec380e115f478b2c0a96fc"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-79.js",
+          "gzip": 2820,
+          "raw": 11295,
+          "sha256": "c79650a4e4aaa0316c70aa088040017df0ee01b102dc2538b4c3093c9065c335"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-80.js",
+          "gzip": 2831,
+          "raw": 11294,
+          "sha256": "2b25455f061ecdf6c2119f3fbe71680cfcda851fe1f2ce060e670bb6299dc7ff"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-81.js",
+          "gzip": 2829,
+          "raw": 11296,
+          "sha256": "e871723be6860d0e3217243fccabaa8d22fcee124f8c27cde0d79d256a7a56fe"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-82.js",
+          "gzip": 2831,
+          "raw": 11293,
+          "sha256": "905f4d53e3e8213005989f3a66fa25fa2f2414924f0ff0c56cb6ca93f3aa397f"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-83.js",
+          "gzip": 2846,
+          "raw": 11295,
+          "sha256": "8112cea6d7ce62c6aa10a98970d8032cc2d5f4a5cfb4c52c5a527af7847469bc"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-84.js",
+          "gzip": 2844,
+          "raw": 11290,
+          "sha256": "84fb301fa4d4e3fd5b35deaf6dcc757cc7734c308af6ba21660003a99c9693cb"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-85.js",
+          "gzip": 2837,
+          "raw": 11288,
+          "sha256": "7cf00a88275e8ab5a0325a6b207dce6b3889f95567d5b018c399dbdd4226a791"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-86.js",
+          "gzip": 2823,
+          "raw": 11297,
+          "sha256": "1d0a62254252b41fb2a62c6b519cf45aeb0a5052a6c1756064a9587273f1732c"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-87.js",
+          "gzip": 2819,
+          "raw": 11294,
+          "sha256": "d775db366f06d7c5f0b777acd1f7459ffb3d3efe97985f5aeae273748eccaeee"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-88.js",
+          "gzip": 2837,
+          "raw": 11295,
+          "sha256": "fc839adbf48d7cd8d13bfbe8ee064f01af5e58f45f939a09c81fe5489f120d88"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-89.js",
+          "gzip": 2829,
+          "raw": 11301,
+          "sha256": "358c14dfdba08b00a51ccb383e500e0187fa10113552a64dd9888673285e4ec3"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-90.js",
+          "gzip": 2836,
+          "raw": 11293,
+          "sha256": "c61fa0f2fca5b868adb3a4ae768eb7999cdf0d5efaeaf72e9ddc138cd55c1aa3"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-91.js",
+          "gzip": 2835,
+          "raw": 11291,
+          "sha256": "1f1a162115a18fa3b2245bd9d4905e44f94ce3fe151d60d6ec56f49bc9f64e61"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-92.js",
+          "gzip": 2828,
+          "raw": 11286,
+          "sha256": "177762cfb920b81b7a5c524e70ecddc715ba64f3e14703239e2b0cf42b596e1a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-93.js",
+          "gzip": 2833,
+          "raw": 11293,
+          "sha256": "cb904f6895188d7a64479d311903f3a03157b5afcb0be810892210890b6d5108"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-94.js",
+          "gzip": 2832,
+          "raw": 11289,
+          "sha256": "2e5ba956deef1c96c1c9e7243f19408a0e661167ef19d69a2158421dfbfd3ff8"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-95.js",
+          "gzip": 2837,
+          "raw": 11298,
+          "sha256": "f5aa51f2a81b727893e6c1b8ea97f2375767c467940cff8983492f85a8fb9080"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-96.js",
+          "gzip": 2827,
+          "raw": 11294,
+          "sha256": "fb94252ccddf977ed55341ab4c479d2027c120cd2b3be99fcf08d17a7e161c3a"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-97.js",
+          "gzip": 2838,
+          "raw": 11298,
+          "sha256": "9f22a80fbb40a7d41b32acf206b0fb9982143a7addb2f9350cbff469e4568549"
+        },
+        {
+          "phase": "idle",
+          "path": "/repo/course-98.js",
+          "gzip": 2835,
+          "raw": 11297,
+          "sha256": "d7a4e9bdf84d8965411f87a26f3f3eeb7e9a588951dbc7ab3ce1ffb7eb2aa627"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "demand",
+      "courseIndex": 99,
+      "open": 3105,
+      "idle": 0,
+      "beforePlay": 3105,
+      "play": 54,
+      "unwanted": 0,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 168,
+          "raw": 182,
+          "sha256": "d01a1512c6e3922e126ef134610ffb4aca62f0aa3b8c606b8069480087af965f"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-99.js",
+          "gzip": 2834,
+          "raw": 11393,
+          "sha256": "0e467560c8428b19af0f9de1c0ad5c04d8e16cb1b2882dfac3f1690b8fe7aa25"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    }
+  ]
+}

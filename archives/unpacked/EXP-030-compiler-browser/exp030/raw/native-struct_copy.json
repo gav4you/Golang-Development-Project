@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "struct_copy",
+  "want": "QUAL:struct_copy:1,9",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:struct_copy:1,9\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:struct_copy:1,9",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

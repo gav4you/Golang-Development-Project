@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "generics",
+  "want": "QUAL:generics:9,hello",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:generics:9,hello\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:generics:9,hello",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

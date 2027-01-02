@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "interface_dispatch",
+  "want": "QUAL:interface_dispatch:12,ok",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/interface_dispatch/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2525374,
+  "sha256": "07f1da86c10f71bb1536bccb30ea8c57e4f41824f3af26ebf37d42dac08a75ab",
+  "observed": "QUAL:interface_dispatch:12,ok",
+  "messages": [
+    [
+      "log",
+      "QUAL:interface_dispatch:12,ok"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

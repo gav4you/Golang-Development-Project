@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "legacy",
+  "want": "QUAL:modern_loop_binding:333",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/legacy/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2505899,
+  "sha256": "b568621de03af963308bd356015c310804565416cd6ba396afc61d07f02a89ce",
+  "observed": "QUAL:modern_loop_binding:333",
+  "messages": [
+    [
+      "log",
+      "QUAL:modern_loop_binding:333"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

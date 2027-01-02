@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "timer",
+  "want": "QUAL:timer:fired",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/timer/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:09+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/timer/ts/@goscript/example.com/qualification/timer/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/timer/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/timer/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/timer/out.js  505.8kb\n\n\u26a1 Done in 80ms\n"
+    }
+  ],
+  "bytes": 517892,
+  "sha256": "9775f74ef22288e0eced158cc2acce3bb0fc26e45ff164d5e26212b0ca25bac1",
+  "observed": "QUAL:timer:fired",
+  "messages": [
+    [
+      "log",
+      "QUAL:timer:"
+    ],
+    [
+      "log",
+      "fired"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

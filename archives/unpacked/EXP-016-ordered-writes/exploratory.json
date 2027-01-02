@@ -1,0 +1,424 @@
+{
+  "env": {
+    "node": "v24.24.0",
+    "sqlite": "3.55.0",
+    "python": "3.12.16"
+  },
+  "crashes": [
+    {
+      "mode": "split",
+      "cut": "before",
+      "disconnect": true,
+      "before": {
+        "total": 0,
+        "effects": 0,
+        "receipts": 0
+      },
+      "response": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "split",
+      "cut": "mutated",
+      "disconnect": true,
+      "before": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 0
+      },
+      "response": {
+        "total": 14,
+        "revision": 2,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 14,
+        "effects": 2,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "split",
+      "cut": "recorded",
+      "disconnect": true,
+      "before": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 0
+      },
+      "response": {
+        "total": 14,
+        "revision": 2,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 14,
+        "effects": 2,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "split",
+      "cut": "committed",
+      "disconnect": true,
+      "before": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      },
+      "response": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "atomic",
+      "cut": "before",
+      "disconnect": true,
+      "before": {
+        "total": 0,
+        "effects": 0,
+        "receipts": 0
+      },
+      "response": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "atomic",
+      "cut": "mutated",
+      "disconnect": true,
+      "before": {
+        "total": 0,
+        "effects": 0,
+        "receipts": 0
+      },
+      "response": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "atomic",
+      "cut": "recorded",
+      "disconnect": true,
+      "before": {
+        "total": 0,
+        "effects": 0,
+        "receipts": 0
+      },
+      "response": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "atomic",
+      "cut": "committed",
+      "disconnect": true,
+      "before": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      },
+      "response": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "head",
+      "cut": "before",
+      "disconnect": true,
+      "before": {
+        "total": 0,
+        "effects": 0,
+        "receipts": 0
+      },
+      "response": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "head",
+      "cut": "mutated",
+      "disconnect": true,
+      "before": {
+        "total": 0,
+        "effects": 0,
+        "receipts": 0
+      },
+      "response": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "head",
+      "cut": "recorded",
+      "disconnect": true,
+      "before": {
+        "total": 0,
+        "effects": 0,
+        "receipts": 0
+      },
+      "response": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "head",
+      "cut": "committed",
+      "disconnect": true,
+      "before": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      },
+      "response": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    }
+  ],
+  "eviction": [
+    {
+      "mode": "split",
+      "before": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 0
+      },
+      "response": {
+        "total": 14,
+        "revision": 2,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 14,
+        "effects": 2,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "atomic",
+      "before": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 0
+      },
+      "response": {
+        "total": 14,
+        "revision": 2,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 14,
+        "effects": 2,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "head",
+      "before": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      },
+      "response": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    }
+  ],
+  "intent": [
+    {
+      "mode": "bodyOnly",
+      "second": {
+        "total": 7,
+        "revision": 1,
+        "stream": "A",
+        "seq": "1",
+        "intent": "red"
+      },
+      "s": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "mode": "head",
+      "second": 409,
+      "s": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    }
+  ],
+  "ordered": {
+    "gap": 409,
+    "unknown": 403,
+    "simultaneous": 16,
+    "same": {
+      "total": 7,
+      "effects": 1,
+      "receipts": 2
+    },
+    "changed": 409,
+    "other": {
+      "total": 10,
+      "revision": 2,
+      "stream": "B",
+      "seq": "1",
+      "intent": "green"
+    },
+    "replayed": {
+      "total": 7,
+      "revision": 1,
+      "stream": "A",
+      "seq": "1",
+      "intent": "red"
+    },
+    "race": [
+      200,
+      409
+    ],
+    "stale": 410,
+    "numeric": 400,
+    "big": [
+      "9007199254740992",
+      "9007199254740993"
+    ],
+    "final": {
+      "total": 14,
+      "effects": 5,
+      "receipts": 3
+    },
+    "retired": [
+      403,
+      403
+    ]
+  },
+  "limit": {
+    "before": {
+      "total": 7,
+      "effects": 1,
+      "receipts": 1
+    },
+    "newSequence": {
+      "total": 14,
+      "revision": 2,
+      "stream": "A",
+      "seq": "2",
+      "intent": "red"
+    },
+    "after": {
+      "total": 14,
+      "effects": 2,
+      "receipts": 1
+    }
+  }
+}

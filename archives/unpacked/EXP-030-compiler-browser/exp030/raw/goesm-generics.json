@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "generics",
+  "want": "QUAL:generics:9,hello",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/generics/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/generics/dist/generics.js.map\n../../../../../gen030/goesm/generics/dist/generics.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 245552,
+  "sha256": "8fc0a1f20ed6cd641fbef7992ad5a9c63f960e5236de8a653562718f8f8083b7",
+  "observed": "QUAL:generics:9,hello",
+  "messages": [
+    [
+      "log",
+      "QUAL:generics:9,hello"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

@@ -1,0 +1,11 @@
+panic: /workspace/scratch/efa85694ebc4/final002/unsupported/src/player/extra.go:3:15: unsupported *ast.GoStmt
+
+goroutine 1 [running]:
+main.fail({0x661b10, 0x2b1ea31a250})
+	./build.go:60 +0x125
+main.(*pkg).body(0x2b1ea32c2c0, 0x2b1ea328840)
+	./build.go:188 +0x4e5
+main.(*pkg).emit(0x2b1ea32c2c0)
+	./build.go:222 +0xe7
+main.main()
+	./build.go:264 +0x127

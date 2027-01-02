@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "sweep",
+  "want": "QUAL:sweep:22340,456,0,0,0",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/wide030/wasm/sweep/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 3283774,
+  "sha256": "ed37f902afe9d401f6c47eec7d24edb47e636b4f974cfd7f9de255559e62450d",
+  "observed": "QUAL:sweep:22340,456,0,0,0",
+  "messages": [
+    [
+      "log",
+      "QUAL:sweep:22340,456,0,0,0"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

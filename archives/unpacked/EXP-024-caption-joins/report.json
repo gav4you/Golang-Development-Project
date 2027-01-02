@@ -1,0 +1,694 @@
+{
+  "default": {
+    "segments": [
+      {
+        "segment": 0,
+        "startMs": 0,
+        "endMs": 1000,
+        "firstPTS": 127920,
+        "frames": 30,
+        "expected": [
+          "bridge",
+          "long",
+          "tone1"
+        ],
+        "main": {
+          "mapPresent": false,
+          "clock": 0,
+          "localMs": 0,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              -125940,
+              -125940
+            ],
+            "tone1": [
+              -125940,
+              -125940
+            ],
+            "bridge": [
+              -125940,
+              -125940
+            ]
+          }
+        },
+        "fixed": {
+          "mapPresent": true,
+          "clock": 127920,
+          "localMs": 0,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              0,
+              0
+            ],
+            "tone1": [
+              0,
+              0
+            ],
+            "bridge": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "segment": 1,
+        "startMs": 1000,
+        "endMs": 2000,
+        "firstPTS": 217920,
+        "frames": 30,
+        "expected": [
+          "bridge",
+          "long",
+          "start",
+          "tone2"
+        ],
+        "main": {
+          "mapPresent": false,
+          "clock": 0,
+          "localMs": 0,
+          "missing": [
+            "bridge",
+            "long"
+          ],
+          "extra": [],
+          "offsetTicks": {
+            "start": [
+              -125940,
+              -125940
+            ],
+            "tone2": [
+              -125940,
+              -125940
+            ]
+          }
+        },
+        "fixed": {
+          "mapPresent": true,
+          "clock": 217920,
+          "localMs": 1000,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              0,
+              0
+            ],
+            "bridge": [
+              0,
+              0
+            ],
+            "start": [
+              0,
+              0
+            ],
+            "tone2": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "segment": 2,
+        "startMs": 2000,
+        "endMs": 3000,
+        "firstPTS": 307920,
+        "frames": 30,
+        "expected": [
+          "final",
+          "long",
+          "tone2",
+          "tone3"
+        ],
+        "main": {
+          "mapPresent": false,
+          "clock": 0,
+          "localMs": 0,
+          "missing": [
+            "long",
+            "tone2"
+          ],
+          "extra": [],
+          "offsetTicks": {
+            "final": [
+              -125940,
+              -125940
+            ],
+            "tone3": [
+              -125940,
+              -125940
+            ]
+          }
+        },
+        "fixed": {
+          "mapPresent": true,
+          "clock": 307920,
+          "localMs": 2000,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              0,
+              0
+            ],
+            "tone2": [
+              0,
+              0
+            ],
+            "final": [
+              0,
+              0
+            ],
+            "tone3": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ],
+    "counts": {
+      "rawCopies": 7,
+      "missing": 4,
+      "rawMismatchMs": 2750,
+      "clockOnlyMismatchMs": 1750,
+      "continuousWithClockMismatchMs": 0,
+      "fixedCopies": 11,
+      "fixedMismatchMs": 0
+    }
+  },
+  "zero": {
+    "segments": [
+      {
+        "segment": 0,
+        "startMs": 0,
+        "endMs": 1000,
+        "firstPTS": 1920,
+        "frames": 30,
+        "expected": [
+          "bridge",
+          "long",
+          "tone1"
+        ],
+        "main": {
+          "mapPresent": false,
+          "clock": 0,
+          "localMs": 0,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              60,
+              60
+            ],
+            "tone1": [
+              60,
+              60
+            ],
+            "bridge": [
+              60,
+              60
+            ]
+          }
+        },
+        "fixed": {
+          "mapPresent": true,
+          "clock": 1920,
+          "localMs": 0,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              0,
+              0
+            ],
+            "tone1": [
+              0,
+              0
+            ],
+            "bridge": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "segment": 1,
+        "startMs": 1000,
+        "endMs": 2000,
+        "firstPTS": 91920,
+        "frames": 30,
+        "expected": [
+          "bridge",
+          "long",
+          "start",
+          "tone2"
+        ],
+        "main": {
+          "mapPresent": false,
+          "clock": 0,
+          "localMs": 0,
+          "missing": [
+            "bridge",
+            "long"
+          ],
+          "extra": [],
+          "offsetTicks": {
+            "start": [
+              60,
+              60
+            ],
+            "tone2": [
+              60,
+              60
+            ]
+          }
+        },
+        "fixed": {
+          "mapPresent": true,
+          "clock": 91920,
+          "localMs": 1000,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              0,
+              0
+            ],
+            "bridge": [
+              0,
+              0
+            ],
+            "start": [
+              0,
+              0
+            ],
+            "tone2": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "segment": 2,
+        "startMs": 2000,
+        "endMs": 3000,
+        "firstPTS": 181920,
+        "frames": 30,
+        "expected": [
+          "final",
+          "long",
+          "tone2",
+          "tone3"
+        ],
+        "main": {
+          "mapPresent": false,
+          "clock": 0,
+          "localMs": 0,
+          "missing": [
+            "long",
+            "tone2"
+          ],
+          "extra": [],
+          "offsetTicks": {
+            "final": [
+              60,
+              60
+            ],
+            "tone3": [
+              60,
+              60
+            ]
+          }
+        },
+        "fixed": {
+          "mapPresent": true,
+          "clock": 181920,
+          "localMs": 2000,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              0,
+              0
+            ],
+            "tone2": [
+              0,
+              0
+            ],
+            "final": [
+              0,
+              0
+            ],
+            "tone3": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ],
+    "counts": {
+      "rawCopies": 7,
+      "missing": 4,
+      "rawMismatchMs": 1753,
+      "clockOnlyMismatchMs": 1750,
+      "continuousWithClockMismatchMs": 0,
+      "fixedCopies": 11,
+      "fixedMismatchMs": 0
+    }
+  },
+  "wrap": {
+    "segments": [
+      {
+        "segment": 0,
+        "startMs": 0,
+        "endMs": 1000,
+        "firstPTS": 8589844592,
+        "frames": 30,
+        "expected": [
+          "bridge",
+          "long",
+          "tone1"
+        ],
+        "main": {
+          "mapPresent": false,
+          "clock": 0,
+          "localMs": 0,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              28,
+              28
+            ],
+            "tone1": [
+              28,
+              28
+            ],
+            "bridge": [
+              28,
+              28
+            ]
+          }
+        },
+        "fixed": {
+          "mapPresent": true,
+          "clock": 8589844592,
+          "localMs": 0,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              0,
+              0
+            ],
+            "tone1": [
+              0,
+              0
+            ],
+            "bridge": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "segment": 1,
+        "startMs": 1000,
+        "endMs": 2000,
+        "firstPTS": 0,
+        "frames": 30,
+        "expected": [
+          "bridge",
+          "long",
+          "start",
+          "tone2"
+        ],
+        "main": {
+          "mapPresent": false,
+          "clock": 0,
+          "localMs": 0,
+          "missing": [
+            "bridge",
+            "long"
+          ],
+          "extra": [],
+          "offsetTicks": {
+            "start": [
+              28,
+              28
+            ],
+            "tone2": [
+              28,
+              28
+            ]
+          }
+        },
+        "fixed": {
+          "mapPresent": true,
+          "clock": 0,
+          "localMs": 1000,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              0,
+              0
+            ],
+            "bridge": [
+              0,
+              0
+            ],
+            "start": [
+              0,
+              0
+            ],
+            "tone2": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "segment": 2,
+        "startMs": 2000,
+        "endMs": 3000,
+        "firstPTS": 90000,
+        "frames": 30,
+        "expected": [
+          "final",
+          "long",
+          "tone2",
+          "tone3"
+        ],
+        "main": {
+          "mapPresent": false,
+          "clock": 0,
+          "localMs": 0,
+          "missing": [
+            "long",
+            "tone2"
+          ],
+          "extra": [],
+          "offsetTicks": {
+            "final": [
+              28,
+              28
+            ],
+            "tone3": [
+              28,
+              28
+            ]
+          }
+        },
+        "fixed": {
+          "mapPresent": true,
+          "clock": 90000,
+          "localMs": 2000,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              0,
+              0
+            ],
+            "tone2": [
+              0,
+              0
+            ],
+            "final": [
+              0,
+              0
+            ],
+            "tone3": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ],
+    "counts": {
+      "rawCopies": 7,
+      "missing": 4,
+      "rawMismatchMs": 1753,
+      "clockOnlyMismatchMs": 1750,
+      "continuousWithClockMismatchMs": 0,
+      "fixedCopies": 11,
+      "fixedMismatchMs": 0
+    }
+  },
+  "two": {
+    "segments": [
+      {
+        "segment": 0,
+        "startMs": 0,
+        "endMs": 2000,
+        "firstPTS": 127920,
+        "frames": 60,
+        "expected": [
+          "bridge",
+          "long",
+          "start",
+          "tone1",
+          "tone2"
+        ],
+        "main": {
+          "mapPresent": false,
+          "clock": 0,
+          "localMs": 0,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              -125940,
+              -125940
+            ],
+            "tone1": [
+              -125940,
+              -125940
+            ],
+            "bridge": [
+              -125940,
+              -125940
+            ],
+            "start": [
+              -125940,
+              -125940
+            ],
+            "tone2": [
+              -125940,
+              -125940
+            ]
+          }
+        },
+        "fixed": {
+          "mapPresent": true,
+          "clock": 127920,
+          "localMs": 0,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              0,
+              0
+            ],
+            "tone1": [
+              0,
+              0
+            ],
+            "bridge": [
+              0,
+              0
+            ],
+            "start": [
+              0,
+              0
+            ],
+            "tone2": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "segment": 1,
+        "startMs": 2000,
+        "endMs": 3000,
+        "firstPTS": 307920,
+        "frames": 30,
+        "expected": [
+          "final",
+          "long",
+          "tone2",
+          "tone3"
+        ],
+        "main": {
+          "mapPresent": false,
+          "clock": 0,
+          "localMs": 0,
+          "missing": [
+            "long",
+            "tone2"
+          ],
+          "extra": [],
+          "offsetTicks": {
+            "final": [
+              -125940,
+              -125940
+            ],
+            "tone3": [
+              -125940,
+              -125940
+            ]
+          }
+        },
+        "fixed": {
+          "mapPresent": true,
+          "clock": 307920,
+          "localMs": 2000,
+          "missing": [],
+          "extra": [],
+          "offsetTicks": {
+            "long": [
+              0,
+              0
+            ],
+            "tone2": [
+              0,
+              0
+            ],
+            "final": [
+              0,
+              0
+            ],
+            "tone3": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ],
+    "counts": {
+      "rawCopies": 7,
+      "missing": 2,
+      "rawMismatchMs": 3000,
+      "clockOnlyMismatchMs": 750,
+      "continuousWithClockMismatchMs": 0,
+      "fixedCopies": 9,
+      "fixedMismatchMs": 0
+    }
+  }
+}

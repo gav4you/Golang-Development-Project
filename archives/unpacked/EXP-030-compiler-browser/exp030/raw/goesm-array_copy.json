@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "array_copy",
+  "want": "QUAL:array_copy:1,7",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/array_copy/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/array_copy/dist/array_copy.js.map\n../../../../../gen030/goesm/array_copy/dist/array_copy.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 245452,
+  "sha256": "5ad5732ea3e86e3940b74af84a670736a6c5b4861f3ae9ce32c244e45c7ff61e",
+  "observed": "QUAL:array_copy:1,7",
+  "messages": [
+    [
+      "log",
+      "QUAL:array_copy:1,7"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

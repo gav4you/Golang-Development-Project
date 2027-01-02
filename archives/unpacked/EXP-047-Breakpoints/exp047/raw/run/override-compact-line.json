@@ -1,0 +1,320 @@
+{
+ "name": "override-compact",
+ "policy": "line",
+ "length": 68709,
+ "sha": "fb4dec9135bafc6fc0cf0ddc9947dadfe60024d6bb4633ac43b535f021b9717d",
+ "records": [
+  {
+   "id": "InstallM.state",
+   "go": [
+    "registry/callback.go",
+    6,
+    25
+   ],
+   "fn": "InstallM",
+   "lo": [
+    0,
+    28412
+   ],
+   "hi": [
+    0,
+    28436
+   ],
+   "rhs": [
+    0,
+    28420
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    0
+   ],
+   "actual": [
+    0,
+    15
+   ]
+  },
+  {
+   "id": "InstallM.handler",
+   "go": [
+    "registry/callback.go",
+    6,
+    43
+   ],
+   "fn": "InstallM",
+   "lo": [
+    0,
+    28437
+   ],
+   "hi": [
+    0,
+    28454
+   ],
+   "rhs": [
+    0,
+    28447
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    0
+   ],
+   "duplicate": "InstallM.state"
+  },
+  {
+   "id": "InstallZ.state",
+   "go": [
+    "registry/callback.go",
+    7,
+    25
+   ],
+   "fn": "InstallZ",
+   "lo": [
+    0,
+    28479
+   ],
+   "hi": [
+    0,
+    28503
+   ],
+   "rhs": [
+    0,
+    28487
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    0
+   ],
+   "duplicate": "InstallM.state"
+  },
+  {
+   "id": "InstallZ.handler",
+   "go": [
+    "registry/callback.go",
+    7,
+    43
+   ],
+   "fn": "InstallZ",
+   "lo": [
+    0,
+    28504
+   ],
+   "hi": [
+    0,
+    28519
+   ],
+   "rhs": [
+    0,
+    28514
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    0
+   ],
+   "duplicate": "InstallM.state"
+  },
+  {
+   "id": "InstallP.state",
+   "go": [
+    "registry/callback.go",
+    8,
+    25
+   ],
+   "fn": "InstallP",
+   "lo": [
+    0,
+    28544
+   ],
+   "hi": [
+    0,
+    28568
+   ],
+   "rhs": [
+    0,
+    28552
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    0
+   ],
+   "duplicate": "InstallM.state"
+  },
+  {
+   "id": "InstallP.handler",
+   "go": [
+    "registry/callback.go",
+    8,
+    43
+   ],
+   "fn": "InstallP",
+   "lo": [
+    0,
+    28569
+   ],
+   "hi": [
+    0,
+    28586
+   ],
+   "rhs": [
+    0,
+    28579
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    0
+   ],
+   "duplicate": "InstallM.state"
+  },
+  {
+   "id": "zeta.state",
+   "go": [
+    "registry/callback.go",
+    10,
+    25
+   ],
+   "fn": "zeta",
+   "lo": [
+    0,
+    28665
+   ],
+   "hi": [
+    0,
+    28686
+   ],
+   "rhs": [
+    0,
+    28673
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    0
+   ],
+   "duplicate": "InstallM.state"
+  },
+  {
+   "id": "$init1.state",
+   "go": [
+    "registry/r.go",
+    4,
+    25
+   ],
+   "fn": "$init1",
+   "lo": [
+    0,
+    28781
+   ],
+   "hi": [
+    0,
+    28807
+   ],
+   "rhs": [
+    0,
+    28789
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    0
+   ],
+   "duplicate": "InstallM.state"
+  },
+  {
+   "id": "CountPlay.state",
+   "go": [
+    "registry/r.go",
+    7,
+    25
+   ],
+   "fn": "CountPlay",
+   "lo": [
+    0,
+    28868
+   ],
+   "hi": [
+    0,
+    28892
+   ],
+   "rhs": [
+    0,
+    28876
+   ],
+   "broad": 0,
+   "all": 1000,
+   "last": [
+    0,
+    20017
+   ],
+   "points": [],
+   "requested": [
+    0,
+    0
+   ],
+   "duplicate": "InstallM.state"
+  }
+ ],
+ "pauses": [
+  {
+   "at": [
+    0,
+    15
+   ],
+   "fn": "",
+   "ids": [
+    "InstallM.state"
+   ]
+  }
+ ]
+}

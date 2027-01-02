@@ -1,0 +1,54 @@
+{
+  "source": "b1178dbf7b860df833da6955efdbe0a042a6f068b84bd25630ed8d58f16723a3",
+  "decision": {
+    "policy": "bundle",
+    "reason": "expected exactly one use of prepared7",
+    "chain": [
+      "prepared0",
+      "prepared1",
+      "prepared2",
+      "prepared3",
+      "prepared4",
+      "prepared5",
+      "prepared6",
+      "prepared7"
+    ],
+    "path": [
+      "Start",
+      "prepared0",
+      "prepared1",
+      "prepared2",
+      "prepared3",
+      "prepared4",
+      "prepared5",
+      "prepared6",
+      "prepared7"
+    ],
+    "uses": [
+      {
+        "line": 1248,
+        "context": "VariableDeclarator",
+        "source": "var Saved = prepared7;"
+      },
+      {
+        "line": 1253,
+        "context": "CallExpression",
+        "source": "  return prepared7();"
+      }
+    ]
+  },
+  "files": {
+    "course/1/index.html": {
+      "sha256": "336ad68741b174f3afead4322da7b6ddbc89629ae55bf858fb8c738453b81d9a",
+      "decoded": 3314,
+      "gzip9": 493,
+      "why": "Selected lesson titles"
+    },
+    "course-5d528190311c565a9da4249ce5527ac947af458066afffecf1329eedec3d8f74.js": {
+      "sha256": "5d528190311c565a9da4249ce5527ac947af458066afffecf1329eedec3d8f74",
+      "decoded": 79206,
+      "gzip9": 22876,
+      "why": "Open, startup and controls. expected exactly one use of prepared7"
+    }
+  }
+}

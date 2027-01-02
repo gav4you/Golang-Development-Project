@@ -1,0 +1,63 @@
+{
+  "numpy": "2.3.5",
+  "meshSHA256": "c2f06ad84718a69ac4d1c909e47c3a56604ec95c28d1538ec4585324dd1ec437",
+  "triangles": 2097152,
+  "arms": {
+    "list": {
+      "hash": "671f7a4d2ddf240461b50609e8904e74f8b33c11ce2a2159ceed0f069a90cbfe",
+      "trianglesSampled": 2097152,
+      "missing": 0,
+      "wrongIDIncludingMissing": 0,
+      "wrongHeightByte": 0,
+      "differentPixels": 0
+    },
+    "local": {
+      "hash": "13a20e3f462c2c4ba0de3522693ce1abc6bca5b2365791c7a163eb6293181363",
+      "trianglesSampled": 2097152,
+      "missing": 0,
+      "wrongIDIncludingMissing": 1970176,
+      "wrongHeightByte": 0,
+      "differentPixels": 3940352
+    },
+    "rebased": {
+      "hash": "671f7a4d2ddf240461b50609e8904e74f8b33c11ce2a2159ceed0f069a90cbfe",
+      "trianglesSampled": 2097152,
+      "missing": 0,
+      "wrongIDIncludingMissing": 0,
+      "wrongHeightByte": 0,
+      "differentPixels": 0
+    },
+    "row": {
+      "hash": "671f7a4d2ddf240461b50609e8904e74f8b33c11ce2a2159ceed0f069a90cbfe",
+      "trianglesSampled": 2097152,
+      "missing": 0,
+      "wrongIDIncludingMissing": 0,
+      "wrongHeightByte": 0,
+      "differentPixels": 0
+    },
+    "procedural": {
+      "hash": "671f7a4d2ddf240461b50609e8904e74f8b33c11ce2a2159ceed0f069a90cbfe",
+      "trianglesSampled": 2097152,
+      "missing": 0,
+      "wrongIDIncludingMissing": 0,
+      "wrongHeightByte": 0,
+      "differentPixels": 0
+    },
+    "sentinel": {
+      "hash": "6db3288c5dea5e5f72efbe7377f7d65c2538dc6f54bb7765aa72ee00781403c9",
+      "trianglesSampled": 130050,
+      "missing": 1,
+      "wrongIDIncludingMissing": 1,
+      "wrongHeightByte": 1,
+      "differentPixels": 3
+    },
+    "split": {
+      "hash": "88280dce28e6210b6e0551e685792de541b5799d9c6c9f57eeffbf0a74be651b",
+      "trianglesSampled": 130050,
+      "missing": 0,
+      "wrongIDIncludingMissing": 0,
+      "wrongHeightByte": 0,
+      "differentPixels": 0
+    }
+  }
+}

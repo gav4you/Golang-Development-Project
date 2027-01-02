@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "channel",
+  "want": "QUAL:channel:42,false",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:channel:42,false\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:channel:42,false",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

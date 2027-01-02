@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "f32_narrow",
+  "want": "QUAL:f32_narrow:5a000001/5a000000,da000001/da000000,5a000001/5a000002,df000000/df000000,5a000000/5a000000,5a000001/5a000000,5f7fffff/5f800000,5f800000/5f800000",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/f32_narrow/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1287410,
+  "sha256": "f492ac2eb30223b2a71ac653a7f09f359409e6a925f5c7d7e27f39544f4790ef",
+  "observed": "QUAL:f32_narrow:5a000000/5a000000,da000000/da000000,5a000002/5a000002,df000000/df000000,5a000000/5a000000,5a000000/5a000000,5f800000/5f800000,5f800000/5f800000",
+  "messages": [
+    [
+      "log",
+      "QUAL:f32_narrow:5a000000/5a000000,da000000/da000000,5a000002/5a000002,df000000/df000000,5a000000/5a000000,5a000000/5a000000,5f800000/5f800000,5f800000/5f800000"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "different"
+}

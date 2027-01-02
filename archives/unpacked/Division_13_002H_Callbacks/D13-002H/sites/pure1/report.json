@@ -1,0 +1,35 @@
+{
+  "source": "bdcec184aa0afe9c1d66fd0c1455e739284493fc3ec68d88eb38f25d8f7f8a7b",
+  "decision": {
+    "policy": "split",
+    "reason": "only Play consumes this private chain",
+    "path": [
+      "Start",
+      "prepared0",
+      "Play"
+    ],
+    "chain": [
+      "prepared0"
+    ]
+  },
+  "files": {
+    "course/1/index.html": {
+      "sha256": "1472d60bd9799d07e46a058243dc3cf8ee724478b45ef61a36d9b6f7b7b61803",
+      "decoded": 3314,
+      "gzip9": 494,
+      "why": "Selected lesson titles"
+    },
+    "course-e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4.js": {
+      "sha256": "e3144d0d53fa623c6cdfa45e2164c85582f4aa19012011df75b8dd4bb4e19be4",
+      "decoded": 71882,
+      "gzip9": 17913,
+      "why": "Open, startup and controls. only Play consumes this private chain"
+    },
+    "action-b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8.js": {
+      "sha256": "b13be43ab01b35cf415e92145bb9a6fd1e9d8fd0fe2bae9471d59cf5923cbca8",
+      "decoded": 7269,
+      "gzip9": 3922,
+      "why": "Play calls Start with owner functions and 100 cues. Audited chain: Start -> prepared0 -> Play"
+    }
+  }
+}

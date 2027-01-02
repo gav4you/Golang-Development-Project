@@ -1,0 +1,27 @@
+{
+  "initial": {
+    "total": 0,
+    "effects": 0,
+    "receipts": 0
+  },
+  "uncertain": {
+    "total": 7,
+    "effects": 1,
+    "receipts": 1
+  },
+  "recovered": {
+    "seq": "1",
+    "revision": 1,
+    "total": 7
+  },
+  "next": {
+    "seq": "2",
+    "revision": 2,
+    "total": 14
+  },
+  "final": {
+    "total": 14,
+    "effects": 2,
+    "receipts": 1
+  }
+}

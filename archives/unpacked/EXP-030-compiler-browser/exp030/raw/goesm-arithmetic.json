@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "arithmetic",
+  "want": "QUAL:arithmetic:-2,-1,6",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/arithmetic/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/arithmetic/dist/arithmetic.js.map\n../../../../../gen030/goesm/arithmetic/dist/arithmetic.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 245583,
+  "sha256": "5a0c57a854cb55dd8aca763668d4031b5048e5da35f4282f144cd95458bfb063",
+  "observed": "QUAL:arithmetic:-2,-1,6",
+  "messages": [
+    [
+      "log",
+      "QUAL:arithmetic:-2,-1,6"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

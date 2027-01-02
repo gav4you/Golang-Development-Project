@@ -1,0 +1,1179 @@
+{
+  "summary": {
+    "node": "v24.24.0",
+    "npm": "11.21.3",
+    "packageDirectories": 143,
+    "eligible": 33,
+    "uniqueManifestHashes": 33,
+    "controls": {
+      "browser": {
+        "missingOriginal": 0,
+        "selected": 8,
+        "unavailable": 2,
+        "changed": 5,
+        "changed_after_pair_roundtrip": 0
+      },
+      "explicitBrowser": {
+        "missingOriginal": 0,
+        "selected": 8,
+        "unavailable": 2,
+        "changed": 4,
+        "changed_after_pair_roundtrip": 0
+      },
+      "declaration": {
+        "missingOriginal": 0,
+        "selected": 8,
+        "unavailable": 2,
+        "changed": 5,
+        "changed_after_pair_roundtrip": 0
+      },
+      "host": {
+        "missingOriginal": 0,
+        "selected": 8,
+        "unavailable": 2,
+        "changed": 4,
+        "changed_after_pair_roundtrip": 0
+      },
+      "hostPlusBrowser": {
+        "missingOriginal": 0,
+        "selected": 8,
+        "unavailable": 2,
+        "changed": 5,
+        "changed_after_pair_roundtrip": 0
+      }
+    },
+    "installed": {
+      "browser": {
+        "missingOriginal": 0,
+        "selected": 33,
+        "unavailable": 0,
+        "changed": 0,
+        "changed_after_pair_roundtrip": 0
+      },
+      "explicitBrowser": {
+        "missingOriginal": 0,
+        "selected": 33,
+        "unavailable": 0,
+        "changed": 0,
+        "changed_after_pair_roundtrip": 0
+      },
+      "declaration": {
+        "missingOriginal": 25,
+        "selected": 33,
+        "unavailable": 0,
+        "changed": 25,
+        "changed_after_pair_roundtrip": 0
+      },
+      "host": {
+        "missingOriginal": 0,
+        "selected": 33,
+        "unavailable": 0,
+        "changed": 2,
+        "changed_after_pair_roundtrip": 0
+      },
+      "hostPlusBrowser": {
+        "missingOriginal": 0,
+        "selected": 33,
+        "unavailable": 0,
+        "changed": 1,
+        "changed_after_pair_roundtrip": 0
+      }
+    },
+    "hostPlusBrowserDisagrees": [
+      "supports-color"
+    ],
+    "implicitModuleEffect": []
+  },
+  "profiles": {
+    "browser": [
+      "browser",
+      "import",
+      "module"
+    ],
+    "explicitBrowser": [
+      "browser",
+      "import"
+    ],
+    "declaration": [
+      "browser",
+      "import",
+      "types"
+    ],
+    "host": [
+      "node",
+      "import",
+      "module-sync",
+      "node-addons"
+    ],
+    "hostPlusBrowser": [
+      "node",
+      "import",
+      "module-sync",
+      "node-addons",
+      "browser"
+    ]
+  },
+  "controls": [
+    {
+      "name": "importFirst",
+      "original": {
+        "browser": "./client.js",
+        "explicitBrowser": "./client.js",
+        "declaration": "./client.js",
+        "host": "./client.js",
+        "hostPlusBrowser": "./client.js"
+      },
+      "reordered": {
+        "browser": "./fallback.js",
+        "explicitBrowser": "./fallback.js",
+        "declaration": "./fallback.js",
+        "host": "./fallback.js",
+        "hostPlusBrowser": "./fallback.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": [
+        "browser",
+        "explicitBrowser",
+        "declaration",
+        "host",
+        "hostPlusBrowser"
+      ]
+    },
+    {
+      "name": "defaultFirst",
+      "original": {
+        "browser": "./fallback.js",
+        "explicitBrowser": "./fallback.js",
+        "declaration": "./fallback.js",
+        "host": "./fallback.js",
+        "hostPlusBrowser": "./fallback.js"
+      },
+      "reordered": {
+        "browser": "./fallback.js",
+        "explicitBrowser": "./fallback.js",
+        "declaration": "./fallback.js",
+        "host": "./fallback.js",
+        "hostPlusBrowser": "./fallback.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": []
+    },
+    {
+      "name": "nodeFirst",
+      "original": {
+        "browser": "./client.js",
+        "explicitBrowser": "./client.js",
+        "declaration": "./client.js",
+        "host": "./host.js",
+        "hostPlusBrowser": "./host.js"
+      },
+      "reordered": {
+        "browser": "./client.js",
+        "explicitBrowser": "./client.js",
+        "declaration": "./client.js",
+        "host": "./other.js",
+        "hostPlusBrowser": "./client.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": [
+        "host",
+        "hostPlusBrowser"
+      ]
+    },
+    {
+      "name": "nested",
+      "original": {
+        "browser": "./browser.js",
+        "explicitBrowser": "./browser.js",
+        "declaration": "./browser.js",
+        "host": "./fallback.js",
+        "hostPlusBrowser": "./browser.js"
+      },
+      "reordered": {
+        "browser": "./legacy.js",
+        "explicitBrowser": "./legacy.js",
+        "declaration": "./legacy.js",
+        "host": "./fallback.js",
+        "hostPlusBrowser": "./legacy.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": [
+        "browser",
+        "explicitBrowser",
+        "declaration",
+        "hostPlusBrowser"
+      ]
+    },
+    {
+      "name": "moduleFirst",
+      "original": {
+        "browser": "./shared.js",
+        "explicitBrowser": "./web.js",
+        "declaration": "./web.js",
+        "host": "./other.js",
+        "hostPlusBrowser": "./web.js"
+      },
+      "reordered": {
+        "browser": "./web.js",
+        "explicitBrowser": "./web.js",
+        "declaration": "./web.js",
+        "host": "./other.js",
+        "hostPlusBrowser": "./web.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": [
+        "browser"
+      ]
+    },
+    {
+      "name": "blocked",
+      "original": {
+        "browser": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "explicitBrowser": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "declaration": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "host": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "hostPlusBrowser": "ERR_PACKAGE_PATH_NOT_EXPORTED"
+      },
+      "reordered": {
+        "browser": "./general.js",
+        "explicitBrowser": "./general.js",
+        "declaration": "./general.js",
+        "host": "./general.js",
+        "hostPlusBrowser": "./general.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": [
+        "browser",
+        "explicitBrowser",
+        "declaration",
+        "host",
+        "hostPlusBrowser"
+      ]
+    },
+    {
+      "name": "array",
+      "original": {
+        "browser": "./via-array.js",
+        "explicitBrowser": "./via-array.js",
+        "declaration": "./via-array.js",
+        "host": "./via-array.js",
+        "hostPlusBrowser": "./via-array.js"
+      },
+      "reordered": {
+        "browser": "./array-fallback.js",
+        "explicitBrowser": "./array-fallback.js",
+        "declaration": "./array-fallback.js",
+        "host": "./array-fallback.js",
+        "hostPlusBrowser": "./array-fallback.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": [
+        "browser",
+        "explicitBrowser",
+        "declaration",
+        "host",
+        "hostPlusBrowser"
+      ]
+    },
+    {
+      "name": "scalar",
+      "original": {
+        "browser": "./same.js",
+        "explicitBrowser": "./same.js",
+        "declaration": "./same.js",
+        "host": "./same.js",
+        "hostPlusBrowser": "./same.js"
+      },
+      "reordered": {
+        "browser": "./same.js",
+        "explicitBrowser": "./same.js",
+        "declaration": "./same.js",
+        "host": "./same.js",
+        "hostPlusBrowser": "./same.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": []
+    },
+    {
+      "name": "subpathOnly",
+      "original": {
+        "browser": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "explicitBrowser": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "declaration": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "host": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "hostPlusBrowser": "ERR_PACKAGE_PATH_NOT_EXPORTED"
+      },
+      "reordered": {
+        "browser": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "explicitBrowser": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "declaration": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "host": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+        "hostPlusBrowser": "ERR_PACKAGE_PATH_NOT_EXPORTED"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": []
+    },
+    {
+      "name": "typesFirst",
+      "original": {
+        "browser": "./entry.js",
+        "explicitBrowser": "./entry.js",
+        "declaration": "./entry.d.ts",
+        "host": "./entry.js",
+        "hostPlusBrowser": "./entry.js"
+      },
+      "reordered": {
+        "browser": "./entry.js",
+        "explicitBrowser": "./entry.js",
+        "declaration": "./entry.js",
+        "host": "./entry.js",
+        "hostPlusBrowser": "./entry.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    }
+  ],
+  "installed": [
+    {
+      "name": "@gar/promise-retry",
+      "version": "1.0.3",
+      "fingerprint": "eb1b40048ddbbd28e4bb0f663b10054ce27733ff0d65cfa4e6698ad2633d2ade",
+      "original": {
+        "browser": "./lib/index.js",
+        "explicitBrowser": "./lib/index.js",
+        "declaration": "./lib/index.js",
+        "host": "./lib/index.js",
+        "hostPlusBrowser": "./lib/index.js"
+      },
+      "reordered": {
+        "browser": "./lib/index.js",
+        "explicitBrowser": "./lib/index.js",
+        "declaration": "./lib/index.js",
+        "host": "./lib/index.js",
+        "hostPlusBrowser": "./lib/index.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": []
+    },
+    {
+      "name": "@isaacs/fs-minipass",
+      "version": "4.0.1",
+      "fingerprint": "ab8c1c2bce664e4c76b1937fa1a28f00ca5231a70cf0c1f78dd473101a9d2a88",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "@npmcli/redact",
+      "version": "4.0.0",
+      "fingerprint": "4a303270d5810fdd1c02902d98c7d56f89a710e084cc402c79b48ea15936bd6d",
+      "original": {
+        "browser": "./lib/index.js",
+        "explicitBrowser": "./lib/index.js",
+        "declaration": "./lib/index.js",
+        "host": "./lib/index.js",
+        "hostPlusBrowser": "./lib/index.js"
+      },
+      "reordered": {
+        "browser": "./lib/index.js",
+        "explicitBrowser": "./lib/index.js",
+        "declaration": "./lib/index.js",
+        "host": "./lib/index.js",
+        "hostPlusBrowser": "./lib/index.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": []
+    },
+    {
+      "name": "@sigstore/protobuf-specs",
+      "version": "0.5.1",
+      "fingerprint": "a4650a93b61175e9a063745f9449c6f3d1a28a3bdec0528937e16ec7d3f68353",
+      "original": {
+        "browser": "./dist/index.js",
+        "explicitBrowser": "./dist/index.js",
+        "declaration": "./dist/index.js",
+        "host": "./dist/index.js",
+        "hostPlusBrowser": "./dist/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/index.js",
+        "explicitBrowser": "./dist/index.js",
+        "declaration": "./dist/index.js",
+        "host": "./dist/index.js",
+        "hostPlusBrowser": "./dist/index.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": []
+    },
+    {
+      "name": "balanced-match",
+      "version": "4.0.4",
+      "fingerprint": "c984e6ae5c41fac085a07a732b665b22e0a26f28b61c692ba18ff458a8ecc95a",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "binary-extensions",
+      "version": "3.1.0",
+      "fingerprint": "c95ce9b04471a79747ec6168c4da875fd00bd10b6175aa186ec31addd6cbcacc",
+      "original": {
+        "browser": "./index.js",
+        "explicitBrowser": "./index.js",
+        "declaration": "./index.d.ts",
+        "host": "./index.js",
+        "hostPlusBrowser": "./index.js"
+      },
+      "reordered": {
+        "browser": "./index.js",
+        "explicitBrowser": "./index.js",
+        "declaration": "./index.js",
+        "host": "./index.js",
+        "hostPlusBrowser": "./index.js"
+      },
+      "missing": [
+        "./index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "brace-expansion",
+      "version": "5.0.12",
+      "fingerprint": "8af7dc0916002266f3b01459ef691d9f834d8ecdb0e021263280a50b913d85fa",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "chalk",
+      "version": "5.6.2",
+      "fingerprint": "ef029c254479723c952a24c0d8d758378bd8ddf031f5bd6f027f65e1a3d030f3",
+      "original": {
+        "browser": "./source/index.js",
+        "explicitBrowser": "./source/index.js",
+        "declaration": "./source/index.js",
+        "host": "./source/index.js",
+        "hostPlusBrowser": "./source/index.js"
+      },
+      "reordered": {
+        "browser": "./source/index.js",
+        "explicitBrowser": "./source/index.js",
+        "declaration": "./source/index.js",
+        "host": "./source/index.js",
+        "hostPlusBrowser": "./source/index.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": []
+    },
+    {
+      "name": "chownr",
+      "version": "3.0.0",
+      "fingerprint": "4300e90fdd91ec7035047473c60f880251a9801bd786302729d4277751d3b948",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "cidr-regex",
+      "version": "5.0.5",
+      "fingerprint": "050f2a6f58a67b1a527df0aee7279fa5a3b69ffb47e249d970a97abfea49dc1a",
+      "original": {
+        "browser": "./dist/index.js",
+        "explicitBrowser": "./dist/index.js",
+        "declaration": "./dist/index.js",
+        "host": "./dist/index.js",
+        "hostPlusBrowser": "./dist/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/index.js",
+        "explicitBrowser": "./dist/index.js",
+        "declaration": "./dist/index.js",
+        "host": "./dist/index.js",
+        "hostPlusBrowser": "./dist/index.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": []
+    },
+    {
+      "name": "common-ancestor-path",
+      "version": "2.0.0",
+      "fingerprint": "dab80c41d237fbbf76fda3cf19245c36325d8e6ec565d8088b8c79432aa7ebd8",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "diff",
+      "version": "8.0.4",
+      "fingerprint": "372a1ad33bcaded0234d5d327d1164c18968ee3f2e9f362ddd22e4489e91e369",
+      "original": {
+        "browser": "./libesm/index.js",
+        "explicitBrowser": "./libesm/index.js",
+        "declaration": "./libesm/index.d.ts",
+        "host": "./libesm/index.js",
+        "hostPlusBrowser": "./libesm/index.js"
+      },
+      "reordered": {
+        "browser": "./libesm/index.js",
+        "explicitBrowser": "./libesm/index.js",
+        "declaration": "./libesm/index.js",
+        "host": "./libesm/index.js",
+        "hostPlusBrowser": "./libesm/index.js"
+      },
+      "missing": [
+        "./libesm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "glob",
+      "version": "13.0.6",
+      "fingerprint": "5a28ef9a1f5252feb47ffe288a6350fe99b18311462e6a9cdacbdd0bb4be6be9",
+      "original": {
+        "browser": "./dist/esm/index.min.js",
+        "explicitBrowser": "./dist/esm/index.min.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.min.js",
+        "hostPlusBrowser": "./dist/esm/index.min.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.min.js",
+        "explicitBrowser": "./dist/esm/index.min.js",
+        "declaration": "./dist/esm/index.min.js",
+        "host": "./dist/esm/index.min.js",
+        "hostPlusBrowser": "./dist/esm/index.min.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "is-cidr",
+      "version": "6.0.4",
+      "fingerprint": "67fcb9b408d508bcdceb63e30afcbfdb994f2d513ec509ad23e608d669003d7d",
+      "original": {
+        "browser": "./dist/index.js",
+        "explicitBrowser": "./dist/index.js",
+        "declaration": "./dist/index.js",
+        "host": "./dist/index.js",
+        "hostPlusBrowser": "./dist/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/index.js",
+        "explicitBrowser": "./dist/index.js",
+        "declaration": "./dist/index.js",
+        "host": "./dist/index.js",
+        "hostPlusBrowser": "./dist/index.js"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": []
+    },
+    {
+      "name": "isexe",
+      "version": "4.0.0",
+      "fingerprint": "1889746f84d1e2a524353a2e31464995b808f24457f0dd55d6fd9da638f978ed",
+      "original": {
+        "browser": "./dist/esm/index.min.js",
+        "explicitBrowser": "./dist/esm/index.min.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.min.js",
+        "hostPlusBrowser": "./dist/esm/index.min.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.min.js",
+        "explicitBrowser": "./dist/esm/index.min.js",
+        "declaration": "./dist/esm/index.min.js",
+        "host": "./dist/esm/index.min.js",
+        "hostPlusBrowser": "./dist/esm/index.min.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "just-diff",
+      "version": "6.0.2",
+      "fingerprint": "1df75d52a92778b327ec79137008038e49fcbb35f1b6518f6ffbeba86d797a3b",
+      "original": {
+        "browser": "./index.mjs",
+        "explicitBrowser": "./index.mjs",
+        "declaration": "./index.d.ts",
+        "host": "./index.mjs",
+        "hostPlusBrowser": "./index.mjs"
+      },
+      "reordered": {
+        "browser": "./index.mjs",
+        "explicitBrowser": "./index.mjs",
+        "declaration": "./index.mjs",
+        "host": "./index.mjs",
+        "hostPlusBrowser": "./index.mjs"
+      },
+      "missing": [
+        "./index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "just-diff-apply",
+      "version": "5.5.0",
+      "fingerprint": "1b721a43b3cff361a573c58e9769ccdc4350351d07d91ce69b72a2363406e61a",
+      "original": {
+        "browser": "./index.mjs",
+        "explicitBrowser": "./index.mjs",
+        "declaration": "./index.d.ts",
+        "host": "./index.mjs",
+        "hostPlusBrowser": "./index.mjs"
+      },
+      "reordered": {
+        "browser": "./index.mjs",
+        "explicitBrowser": "./index.mjs",
+        "declaration": "./index.mjs",
+        "host": "./index.mjs",
+        "hostPlusBrowser": "./index.mjs"
+      },
+      "missing": [
+        "./index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "lru-cache",
+      "version": "11.5.1",
+      "fingerprint": "c9c966e6aefc50793d2164a5ac6788b03598cd358c46c36d178a2a6bdda7e8c9",
+      "original": {
+        "browser": "./dist/esm/browser/index.min.js",
+        "explicitBrowser": "./dist/esm/browser/index.min.js",
+        "declaration": "./dist/esm/browser/index.d.ts",
+        "host": "./dist/esm/node/index.min.js",
+        "hostPlusBrowser": "./dist/esm/browser/index.min.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/browser/index.min.js",
+        "explicitBrowser": "./dist/esm/browser/index.min.js",
+        "declaration": "./dist/esm/browser/index.min.js",
+        "host": "./dist/esm/index.min.js",
+        "hostPlusBrowser": "./dist/esm/browser/index.min.js"
+      },
+      "missing": [
+        "./dist/esm/browser/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration",
+        "host"
+      ]
+    },
+    {
+      "name": "minimatch",
+      "version": "10.2.5",
+      "fingerprint": "4b3a08a7ad20dead8bbe4b4fe97a2746bded7c51d218ef3034eb4e330ad31f08",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "minipass",
+      "version": "7.1.3",
+      "fingerprint": "b8ab116187d5e9375d494f17437eb862cbee4b329c21f15412c6a5170ec2f55c",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "minipass-sized",
+      "version": "2.0.0",
+      "fingerprint": "7d80091eb5694c3e3509c46b3297bb5e9567cc2e6bed79c18d5e4881015ea360",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "minizlib",
+      "version": "3.1.0",
+      "fingerprint": "3e3b206f94f3bd444f18fed847d8caeacb84925c628ae3d87805bc1dd6c4c470",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "p-map",
+      "version": "7.0.4",
+      "fingerprint": "3869a3eed147c70e77d2faece50ee97e7e55b851e8f46428fe71e218a349237f",
+      "original": {
+        "browser": "./index.js",
+        "explicitBrowser": "./index.js",
+        "declaration": "./index.d.ts",
+        "host": "./index.js",
+        "hostPlusBrowser": "./index.js"
+      },
+      "reordered": {
+        "browser": "./index.js",
+        "explicitBrowser": "./index.js",
+        "declaration": "./index.js",
+        "host": "./index.js",
+        "hostPlusBrowser": "./index.js"
+      },
+      "missing": [
+        "./index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "path-scurry",
+      "version": "2.0.2",
+      "fingerprint": "fb54fe908dbe5f288bd1c5d7429f033c4f527f435c3d3a583ee0ce9e78992087",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "promise-call-limit",
+      "version": "3.0.2",
+      "fingerprint": "ff202bc02a6d7369f69c8abaf4b12b9af44f2f0c03bc07802cd629f7cb369be2",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "read",
+      "version": "5.0.1",
+      "fingerprint": "033ae993914b36ef5f9dda603e7bc2c4a93364238415f0d9375ed0ce2f0ca415",
+      "original": {
+        "browser": "./dist/esm/read.js",
+        "explicitBrowser": "./dist/esm/read.js",
+        "declaration": "./dist/esm/read.d.ts",
+        "host": "./dist/esm/read.js",
+        "hostPlusBrowser": "./dist/esm/read.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/read.js",
+        "explicitBrowser": "./dist/esm/read.js",
+        "declaration": "./dist/esm/read.js",
+        "host": "./dist/esm/read.js",
+        "hostPlusBrowser": "./dist/esm/read.js"
+      },
+      "missing": [
+        "./dist/esm/read.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "signal-exit",
+      "version": "4.1.0",
+      "fingerprint": "cd1c6cfa95782e432dd2affaa88c3a6dda7f46c8088d91f3acc0fba79dce5075",
+      "original": {
+        "browser": "./dist/mjs/index.js",
+        "explicitBrowser": "./dist/mjs/index.js",
+        "declaration": "./dist/mjs/index.d.ts",
+        "host": "./dist/mjs/index.js",
+        "hostPlusBrowser": "./dist/mjs/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/mjs/index.js",
+        "explicitBrowser": "./dist/mjs/index.js",
+        "declaration": "./dist/mjs/index.js",
+        "host": "./dist/mjs/index.js",
+        "hostPlusBrowser": "./dist/mjs/index.js"
+      },
+      "missing": [
+        "./dist/mjs/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "supports-color",
+      "version": "10.2.2",
+      "fingerprint": "f208d0897ad657613dbd6199357f1b2c082d975fffa316933cad58851eff00ed",
+      "original": {
+        "browser": "./browser.js",
+        "explicitBrowser": "./browser.js",
+        "declaration": "./index.d.ts",
+        "host": "./index.js",
+        "hostPlusBrowser": "./index.js"
+      },
+      "reordered": {
+        "browser": "./browser.js",
+        "explicitBrowser": "./browser.js",
+        "declaration": "./browser.js",
+        "host": "./browser.js",
+        "hostPlusBrowser": "./browser.js"
+      },
+      "missing": [
+        "./index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration",
+        "host",
+        "hostPlusBrowser"
+      ]
+    },
+    {
+      "name": "tar",
+      "version": "7.5.22",
+      "fingerprint": "31b18f4fb83ba7183f54fa9e2cdca610897108c37ba80570c2c6fa7ccf112d97",
+      "original": {
+        "browser": "./dist/esm/index.min.js",
+        "explicitBrowser": "./dist/esm/index.min.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.min.js",
+        "hostPlusBrowser": "./dist/esm/index.min.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.min.js",
+        "explicitBrowser": "./dist/esm/index.min.js",
+        "declaration": "./dist/esm/index.min.js",
+        "host": "./dist/esm/index.min.js",
+        "hostPlusBrowser": "./dist/esm/index.min.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "fingerprint": "bd2b2af3c9ba0580f1acfb22c55d0b6d29abf683af5cac8a2efe82fa7c943f23",
+      "original": {
+        "browser": "./dist/index.mjs",
+        "explicitBrowser": "./dist/index.mjs",
+        "declaration": "./dist/index.mjs",
+        "host": "./dist/index.mjs",
+        "hostPlusBrowser": "./dist/index.mjs"
+      },
+      "reordered": {
+        "browser": "./dist/index.mjs",
+        "explicitBrowser": "./dist/index.mjs",
+        "declaration": "./dist/index.mjs",
+        "host": "./dist/index.mjs",
+        "hostPlusBrowser": "./dist/index.mjs"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": []
+    },
+    {
+      "name": "fdir",
+      "version": "6.5.0",
+      "fingerprint": "aca49395d61ef383a09f74555c66ed45817ca2b5724e710a4dc9e0471b83d8f5",
+      "original": {
+        "browser": "./dist/index.mjs",
+        "explicitBrowser": "./dist/index.mjs",
+        "declaration": "./dist/index.mjs",
+        "host": "./dist/index.mjs",
+        "hostPlusBrowser": "./dist/index.mjs"
+      },
+      "reordered": {
+        "browser": "./dist/index.mjs",
+        "explicitBrowser": "./dist/index.mjs",
+        "declaration": "./dist/index.mjs",
+        "host": "./dist/index.mjs",
+        "hostPlusBrowser": "./dist/index.mjs"
+      },
+      "missing": [],
+      "roundtripEqual": true,
+      "changed": []
+    },
+    {
+      "name": "walk-up-path",
+      "version": "4.0.0",
+      "fingerprint": "6a64187fa9c6078376375304a297f003a694164087f0b4bdf534c547fca41837",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    },
+    {
+      "name": "yallist",
+      "version": "5.0.0",
+      "fingerprint": "1b9d47057ce39814531ff93f668823b4fa03e7d23945449c274a1ff6d4cc297f",
+      "original": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.d.ts",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "reordered": {
+        "browser": "./dist/esm/index.js",
+        "explicitBrowser": "./dist/esm/index.js",
+        "declaration": "./dist/esm/index.js",
+        "host": "./dist/esm/index.js",
+        "hostPlusBrowser": "./dist/esm/index.js"
+      },
+      "missing": [
+        "./dist/esm/index.d.ts"
+      ],
+      "roundtripEqual": true,
+      "changed": [
+        "declaration"
+      ]
+    }
+  ]
+}

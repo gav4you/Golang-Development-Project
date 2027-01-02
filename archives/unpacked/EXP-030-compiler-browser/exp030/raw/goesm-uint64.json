@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "uint64",
+  "want": "QUAL:uint64:0,18446744073709551615",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/uint64/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/uint64/dist/uint64.js.map\n../../../../../gen030/goesm/uint64/dist/uint64.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 70184,
+  "sha256": "0dc4e5993d915036beac3008b8627e272647a1f74c1415b7657269dd0dcf4de6",
+  "observed": "QUAL:uint64:0,18446744073709551615",
+  "messages": [
+    [
+      "log",
+      "QUAL:uint64:0,18446744073709551615"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

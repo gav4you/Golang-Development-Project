@@ -1,0 +1,10 @@
+11 cases per configuration verified, including HTTP module request sequences.
+results 1 v24.24.0 13.6.233.17-node.66 byte identical
+results 2 v24.24.0 13.6.233.17-node.66 byte identical
+results 3 v24.24.0 13.6.233.17-node.66 byte identical
+http 1 v24.24.0 13.6.233.17-node.66 byte identical
+http 2 v24.24.0 13.6.233.17-node.66 byte identical
+http 3 v24.24.0 13.6.233.17-node.66 byte identical
+checked 1 v24.24.0 13.6.233.17-node.66 byte identical
+checked 2 v24.24.0 13.6.233.17-node.66 byte identical
+checked 3 v24.24.0 13.6.233.17-node.66 byte identical

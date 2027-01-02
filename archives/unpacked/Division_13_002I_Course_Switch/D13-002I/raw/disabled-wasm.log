@@ -1,0 +1,16 @@
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+[TypeError [Error]: fetch failed] {
+  [cause]: TypeError [Error]: Cannot read properties of undefined (reading 'Module')
+      at lazyllhttp (node:internal/deps/undici/undici:7258:31)
+      at connectH1 (node:internal/deps/undici/undici:7838:26)
+      at node:internal/deps/undici/undici:9707:95
+      at Socket.<anonymous> (node:internal/deps/undici/undici:3422:13)
+      at Socket.wrapper (node:events:639:12)
+      at Socket.emit (node:events:514:28)
+      at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2068:10)
+}
+
+Node.js v24.24.0

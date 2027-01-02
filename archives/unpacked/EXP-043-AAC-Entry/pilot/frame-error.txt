@@ -1,0 +1,6 @@
+    ref=decode(full,rate)
+        ^^^^^^^^^^^^^^^^^
+  File "probe.py", line 24, in decode
+    assert frames and sum(n for _,n in frames)*4==len(body),(tag,frames[:3],frames[-2:],len(body))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('gst', [(0, 0), (0, 1024), (1024, 1024)], [(394240, 1024), (395264, 1024)], 1585156)

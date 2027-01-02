@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "modern_loop_binding",
+  "want": "QUAL:modern_loop_binding:012",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/modern_loop_binding/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/modern_loop_binding/dist/modern_loop_binding.js.map\n../../../../../gen030/goesm/modern_loop_binding/dist/modern_loop_binding.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 210507,
+  "sha256": "c607cfbdff3d043a94e5f0ebc226367e9e0e9071463da1c834cd76ca619696c8",
+  "observed": "QUAL:modern_loop_binding:012",
+  "messages": [
+    [
+      "log",
+      "QUAL:modern_loop_binding:012"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

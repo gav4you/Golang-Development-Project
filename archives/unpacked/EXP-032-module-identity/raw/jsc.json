@@ -1,0 +1,1609 @@
+{
+  "version": "2.54.3",
+  "errors": {
+    "duplicate": 0,
+    "digest": 10,
+    "inode": 5,
+    "alwaysReal": 3,
+    "perCaller": 7,
+    "split": 0
+  },
+  "runs": [
+    [
+      "default",
+      "shared",
+      "duplicate",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "shared",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "shared",
+      "inode",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "shared",
+      "alwaysReal",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "shared",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "shared",
+      "split",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "copies",
+      "duplicate",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "copies",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "copies",
+      "inode",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "copies",
+      "alwaysReal",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "copies",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "copies",
+      "split",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "hard",
+      "duplicate",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "hard",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "hard",
+      "inode",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "hard",
+      "alwaysReal",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "hard",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "hard",
+      "split",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "alias",
+      "duplicate",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "alias",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "alias",
+      "inode",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "alias",
+      "alwaysReal",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "alias",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "alias",
+      "split",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "sharedChild",
+      "duplicate",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "sharedChild",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "sharedChild",
+      "inode",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "sharedChild",
+      "alwaysReal",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "sharedChild",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "sharedChild",
+      "split",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "aliasWithLocalChild",
+      "duplicate",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "aliasWithLocalChild",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "aliasWithLocalChild",
+      "inode",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "aliasWithLocalChild",
+      "alwaysReal",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "aliasWithLocalChild",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "aliasWithLocalChild",
+      "split",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "linkedChild",
+      "duplicate",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "linkedChild",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "linkedChild",
+      "inode",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "linkedChild",
+      "alwaysReal",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "linkedChild",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "default",
+      "linkedChild",
+      "split",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "shared",
+      "duplicate",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "shared",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "shared",
+      "inode",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "shared",
+      "alwaysReal",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "shared",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "shared",
+      "split",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "copies",
+      "duplicate",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "copies",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "copies",
+      "inode",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "copies",
+      "alwaysReal",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "copies",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "copies",
+      "split",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "hard",
+      "duplicate",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "hard",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "hard",
+      "inode",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "hard",
+      "alwaysReal",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "hard",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "hard",
+      "split",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "alias",
+      "duplicate",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "alias",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "alias",
+      "inode",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "alias",
+      "alwaysReal",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "alias",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "alias",
+      "split",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "sharedChild",
+      "duplicate",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "sharedChild",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "sharedChild",
+      "inode",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "sharedChild",
+      "alwaysReal",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "sharedChild",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "sharedChild",
+      "split",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "aliasWithLocalChild",
+      "duplicate",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "aliasWithLocalChild",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "aliasWithLocalChild",
+      "inode",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "aliasWithLocalChild",
+      "alwaysReal",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "aliasWithLocalChild",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "aliasWithLocalChild",
+      "split",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "linkedChild",
+      "duplicate",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "linkedChild",
+      "digest",
+      {
+        "same": true,
+        "child": true,
+        "afterA": [
+          true,
+          true
+        ],
+        "afterB": [
+          false,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "linkedChild",
+      "inode",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "linkedChild",
+      "alwaysReal",
+      {
+        "same": false,
+        "child": true,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "linkedChild",
+      "perCaller",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ],
+    [
+      "preserve",
+      "linkedChild",
+      "split",
+      {
+        "same": false,
+        "child": false,
+        "afterA": [
+          true,
+          false
+        ],
+        "afterB": [
+          true,
+          true
+        ],
+        "repeated": true,
+        "duration": "2s"
+      }
+    ]
+  ]
+}

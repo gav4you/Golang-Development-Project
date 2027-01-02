@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "generics",
+  "want": "QUAL:generics:9,hello",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/generics/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2525493,
+  "sha256": "3100b07a10084a61da891935bf0ae36c21d9af720f785d3636ae86282a0aa95a",
+  "observed": "QUAL:generics:9,hello",
+  "messages": [
+    [
+      "log",
+      "QUAL:generics:9,hello"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

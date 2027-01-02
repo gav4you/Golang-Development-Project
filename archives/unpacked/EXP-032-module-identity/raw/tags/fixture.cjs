@@ -1,0 +1,1 @@
+"use strict";module.exports=[(tag,v)=>tag`cue:\n${v}!`,(tag,v)=>tag`cue:\n${v}!`];

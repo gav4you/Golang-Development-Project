@@ -1,0 +1,77 @@
+{
+ "1": {
+  "files": 4,
+  "bytes": 79759,
+  "selected": [
+   {
+    "path": "course/1/index.html",
+    "sha256": "f7c2a45049cdbbd583b1a2d8957d20bca27efc5a9f6ce040616087f2e7e40fc6",
+    "bytes": 3431,
+    "why": "Open selected titles"
+   },
+   {
+    "path": "course-3e90d12b2f0348d413cf814e3879e46821b93fcbfeff5bdeb99faa23ecd33852.js",
+    "sha256": "3e90d12b2f0348d413cf814e3879e46821b93fcbfeff5bdeb99faa23ecd33852",
+    "bytes": 69912,
+    "why": "Open shared registry and controls"
+   },
+   {
+    "path": "cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+    "sha256": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae",
+    "bytes": 3208,
+    "why": "Play course 1 revision 1"
+   }
+  ],
+  "report": "b2ec3e53bd525255161b7f8fd06671953f39161ae0da3ede325315aee929aee9"
+ },
+ "100": {
+  "files": 301,
+  "bytes": 1064088,
+  "selected": [
+   {
+    "path": "course/1/index.html",
+    "sha256": "f7c2a45049cdbbd583b1a2d8957d20bca27efc5a9f6ce040616087f2e7e40fc6",
+    "bytes": 3431,
+    "why": "Open selected titles"
+   },
+   {
+    "path": "course-3e90d12b2f0348d413cf814e3879e46821b93fcbfeff5bdeb99faa23ecd33852.js",
+    "sha256": "3e90d12b2f0348d413cf814e3879e46821b93fcbfeff5bdeb99faa23ecd33852",
+    "bytes": 69912,
+    "why": "Open shared registry and controls"
+   },
+   {
+    "path": "cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+    "sha256": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae",
+    "bytes": 3208,
+    "why": "Play course 1 revision 1"
+   }
+  ],
+  "report": "4552ee993ad805f660c731383c98f3ba8e64296ac2f037d4a160c71966520d64"
+ },
+ "10000": {
+  "files": 30001,
+  "bytes": 101515994,
+  "selected": [
+   {
+    "path": "course/1/index.html",
+    "sha256": "f7c2a45049cdbbd583b1a2d8957d20bca27efc5a9f6ce040616087f2e7e40fc6",
+    "bytes": 3431,
+    "why": "Open selected titles"
+   },
+   {
+    "path": "course-3e90d12b2f0348d413cf814e3879e46821b93fcbfeff5bdeb99faa23ecd33852.js",
+    "sha256": "3e90d12b2f0348d413cf814e3879e46821b93fcbfeff5bdeb99faa23ecd33852",
+    "bytes": 69912,
+    "why": "Open shared registry and controls"
+   },
+   {
+    "path": "cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+    "sha256": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae",
+    "bytes": 3208,
+    "why": "Play course 1 revision 1"
+   }
+  ],
+  "report": "6cc62ecffeb1568a40b05c5ae266cef74e243c2870bb2dd8a6bc7caadb5f786f"
+ }
+}

@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EXP-012 | Playback trace</title>
+<style>body{font:16px/1.5 system-ui;margin:2rem auto;padding:0 1rem;max-width:58rem}video{display:block;width:100%;background:black;margin:1rem 0}select,button{font:inherit;padding:.4rem}pre{white-space:pre-wrap}</style>
+<h1>8K playback trace</h1>
+<p>Each three-second clip has small light pulses and short tones. Start with low volume. This records browser timing signals only. Physical audio and display sync require external measurement.</p>
+<label>Clip <select id="clip"></select></label> <button id="start">Play and record</button> <button id="save" disabled>Save trace</button>
+<div id="screen"></div><pre id="status" aria-live="polite">Select a clip to begin.</pre>
+<script src="trace.js"></script></html>

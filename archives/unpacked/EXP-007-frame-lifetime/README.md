@@ -1,0 +1,9 @@
+# EXP-007 | 17 December 2026
+Run node probe.mjs (Node 24.24.0, no dependencies). Compare results.json. Both variants stage draws and discard a returned promise. Only the guarded variant revokes access in finally. Each has an ordinary helper and a new valid frame. Six out-of-scope attempts use a saved method, microtask, timer, async helper, callback exception and an old method during a fresh frame. An accepted call here means the mock allowed a stale draw into a private buffer. No expired WebGPU command actually went to a GPU. The application rule is intentionally stricter than WebGPU expiry. A microtask can run before the browser expires a texture.
+
+The model assumes a trusted renderer owns all GPU handles. It cannot revoke an exposed raw texture or cancel arbitrary asynchronous side effects. Use a narrow facade that accepts validated primitive arguments and returns no resource handles. Measure allocation and dispatch overhead before use.
+
+The four Go source fixtures are uncompiled. For a pinned GoScript revision, run the documented compiler with -report-async=json separately per module and record toolchain, commit, target, diagnostics and emitted JS. A legal synchronous helper should compile. A helper containing a channel receive should be investigated for rejection even when the channel happens to be ready. The saved method case tests escape without await. The function value case tests conservative analysis. Never infer detected escape just from rejection for some other reason. Inspect generated code for directives, build transformations and lifetime guards. Compare against native Go which ignores the directive. Never use these synthetic fixtures as browser benchmark evidence.
+Sources
+https://github.com/s4wave/goscript/blob/master/docs/explainer.md
+https://www.w3.org/TR/webgpu/#importing-external-textures

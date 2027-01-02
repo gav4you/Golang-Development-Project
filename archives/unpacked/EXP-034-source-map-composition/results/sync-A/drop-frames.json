@@ -1,0 +1,6270 @@
+[
+  {
+    "probe": "arithmetic.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      7,
+      49
+    ],
+    "want": [
+      "app.mjs",
+      7,
+      49
+    ],
+    "got": [
+      "app.mjs",
+      7,
+      49
+    ],
+    "entry": [
+      "app.mjs",
+      7,
+      49
+    ],
+    "errorToken": null
+  },
+  {
+    "probe": "arithmetic.go/inline/before",
+    "raw": [
+      "app.mjs",
+      8,
+      37
+    ],
+    "want": [
+      "arithmetic.go",
+      10,
+      2
+    ],
+    "got": [
+      "arithmetic.go",
+      10,
+      2
+    ],
+    "entry": [
+      "arithmetic.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "arithmetic.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "arithmetic.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      9,
+      37
+    ],
+    "want": [
+      "app.mjs",
+      9,
+      37
+    ],
+    "got": [
+      "arithmetic.go",
+      10,
+      2
+    ],
+    "entry": [
+      "arithmetic.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "arithmetic.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "arithmetic.go/inline/after",
+    "raw": [
+      "app.mjs",
+      10,
+      36
+    ],
+    "want": [
+      "arithmetic.go",
+      11,
+      14
+    ],
+    "got": [
+      "arithmetic.go",
+      11,
+      14
+    ],
+    "entry": [
+      "arithmetic.go",
+      11,
+      14
+    ],
+    "errorToken": [
+      "arithmetic.go",
+      11,
+      14
+    ]
+  },
+  {
+    "probe": "arithmetic.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      11,
+      50
+    ],
+    "want": [
+      "app.mjs",
+      11,
+      50
+    ],
+    "got": [
+      "arithmetic.go",
+      11,
+      14
+    ],
+    "entry": [
+      "arithmetic.go",
+      11,
+      14
+    ],
+    "errorToken": [
+      "arithmetic.go",
+      12,
+      28
+    ]
+  },
+  {
+    "probe": "arithmetic.go/newline/before",
+    "raw": [
+      "app.mjs",
+      12,
+      38
+    ],
+    "want": [
+      "arithmetic.go",
+      10,
+      2
+    ],
+    "got": [
+      "arithmetic.go",
+      10,
+      2
+    ],
+    "entry": [
+      "arithmetic.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "arithmetic.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "arithmetic.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      13,
+      38
+    ],
+    "want": [
+      "app.mjs",
+      13,
+      38
+    ],
+    "got": [
+      "arithmetic.go",
+      10,
+      2
+    ],
+    "entry": [
+      "arithmetic.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "arithmetic.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "arithmetic.go/newline/after",
+    "raw": [
+      "app.mjs",
+      14,
+      37
+    ],
+    "want": [
+      "arithmetic.go",
+      11,
+      14
+    ],
+    "got": [
+      "arithmetic.go",
+      11,
+      14
+    ],
+    "entry": [
+      "arithmetic.go",
+      11,
+      14
+    ],
+    "errorToken": [
+      "arithmetic.go",
+      11,
+      14
+    ]
+  },
+  {
+    "probe": "array_copy.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      15,
+      49
+    ],
+    "want": [
+      "app.mjs",
+      15,
+      49
+    ],
+    "got": [
+      "arithmetic.go",
+      11,
+      14
+    ],
+    "entry": [
+      "arithmetic.go",
+      11,
+      14
+    ],
+    "errorToken": [
+      "arithmetic.go",
+      12,
+      26
+    ]
+  },
+  {
+    "probe": "array_copy.go/inline/before",
+    "raw": [
+      "app.mjs",
+      16,
+      37
+    ],
+    "want": [
+      "array_copy.go",
+      10,
+      2
+    ],
+    "got": [
+      "array_copy.go",
+      10,
+      2
+    ],
+    "entry": [
+      "array_copy.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "array_copy.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "array_copy.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      17,
+      37
+    ],
+    "want": [
+      "app.mjs",
+      17,
+      37
+    ],
+    "got": [
+      "array_copy.go",
+      10,
+      2
+    ],
+    "entry": [
+      "array_copy.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "array_copy.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "array_copy.go/inline/after",
+    "raw": [
+      "app.mjs",
+      18,
+      36
+    ],
+    "want": [
+      "array_copy.go",
+      11,
+      32
+    ],
+    "got": [
+      "array_copy.go",
+      11,
+      32
+    ],
+    "entry": [
+      "array_copy.go",
+      11,
+      32
+    ],
+    "errorToken": [
+      "array_copy.go",
+      11,
+      32
+    ]
+  },
+  {
+    "probe": "array_copy.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      19,
+      50
+    ],
+    "want": [
+      "app.mjs",
+      19,
+      50
+    ],
+    "got": [
+      "array_copy.go",
+      11,
+      32
+    ],
+    "entry": [
+      "array_copy.go",
+      11,
+      32
+    ],
+    "errorToken": [
+      "array_copy.go",
+      12,
+      46
+    ]
+  },
+  {
+    "probe": "array_copy.go/newline/before",
+    "raw": [
+      "app.mjs",
+      20,
+      38
+    ],
+    "want": [
+      "array_copy.go",
+      10,
+      2
+    ],
+    "got": [
+      "array_copy.go",
+      10,
+      2
+    ],
+    "entry": [
+      "array_copy.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "array_copy.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "array_copy.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      21,
+      38
+    ],
+    "want": [
+      "app.mjs",
+      21,
+      38
+    ],
+    "got": [
+      "array_copy.go",
+      10,
+      2
+    ],
+    "entry": [
+      "array_copy.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "array_copy.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "array_copy.go/newline/after",
+    "raw": [
+      "app.mjs",
+      22,
+      37
+    ],
+    "want": [
+      "array_copy.go",
+      11,
+      32
+    ],
+    "got": [
+      "array_copy.go",
+      11,
+      32
+    ],
+    "entry": [
+      "array_copy.go",
+      11,
+      32
+    ],
+    "errorToken": [
+      "array_copy.go",
+      11,
+      32
+    ]
+  },
+  {
+    "probe": "channel.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      23,
+      46
+    ],
+    "want": [
+      "app.mjs",
+      23,
+      46
+    ],
+    "got": [
+      "array_copy.go",
+      11,
+      32
+    ],
+    "entry": [
+      "array_copy.go",
+      11,
+      32
+    ],
+    "errorToken": [
+      "array_copy.go",
+      12,
+      41
+    ]
+  },
+  {
+    "probe": "channel.go/inline/before",
+    "raw": [
+      "app.mjs",
+      24,
+      34
+    ],
+    "want": [
+      "channel.go",
+      10,
+      2
+    ],
+    "got": [
+      "channel.go",
+      10,
+      2
+    ],
+    "entry": [
+      "channel.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "channel.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "channel.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      25,
+      34
+    ],
+    "want": [
+      "app.mjs",
+      25,
+      34
+    ],
+    "got": [
+      "channel.go",
+      10,
+      2
+    ],
+    "entry": [
+      "channel.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "channel.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "channel.go/inline/after",
+    "raw": [
+      "app.mjs",
+      26,
+      33
+    ],
+    "want": [
+      "channel.go",
+      11,
+      69
+    ],
+    "got": [
+      "channel.go",
+      11,
+      69
+    ],
+    "entry": [
+      "channel.go",
+      11,
+      69
+    ],
+    "errorToken": [
+      "channel.go",
+      11,
+      69
+    ]
+  },
+  {
+    "probe": "channel.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      27,
+      47
+    ],
+    "want": [
+      "app.mjs",
+      27,
+      47
+    ],
+    "got": [
+      "channel.go",
+      11,
+      69
+    ],
+    "entry": [
+      "channel.go",
+      11,
+      69
+    ],
+    "errorToken": [
+      "channel.go",
+      12,
+      83
+    ]
+  },
+  {
+    "probe": "channel.go/newline/before",
+    "raw": [
+      "app.mjs",
+      28,
+      35
+    ],
+    "want": [
+      "channel.go",
+      10,
+      2
+    ],
+    "got": [
+      "channel.go",
+      10,
+      2
+    ],
+    "entry": [
+      "channel.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "channel.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "channel.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      29,
+      35
+    ],
+    "want": [
+      "app.mjs",
+      29,
+      35
+    ],
+    "got": [
+      "channel.go",
+      10,
+      2
+    ],
+    "entry": [
+      "channel.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "channel.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "channel.go/newline/after",
+    "raw": [
+      "app.mjs",
+      30,
+      34
+    ],
+    "want": [
+      "channel.go",
+      11,
+      69
+    ],
+    "got": [
+      "channel.go",
+      11,
+      69
+    ],
+    "entry": [
+      "channel.go",
+      11,
+      69
+    ],
+    "errorToken": [
+      "channel.go",
+      11,
+      69
+    ]
+  },
+  {
+    "probe": "closure.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      31,
+      46
+    ],
+    "want": [
+      "app.mjs",
+      31,
+      46
+    ],
+    "got": [
+      "channel.go",
+      11,
+      69
+    ],
+    "entry": [
+      "channel.go",
+      11,
+      69
+    ],
+    "errorToken": [
+      "channel.go",
+      12,
+      81
+    ]
+  },
+  {
+    "probe": "closure.go/inline/before",
+    "raw": [
+      "app.mjs",
+      32,
+      34
+    ],
+    "want": [
+      "closure.go",
+      10,
+      2
+    ],
+    "got": [
+      "closure.go",
+      10,
+      2
+    ],
+    "entry": [
+      "closure.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "closure.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "closure.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      33,
+      34
+    ],
+    "want": [
+      "app.mjs",
+      33,
+      34
+    ],
+    "got": [
+      "closure.go",
+      10,
+      2
+    ],
+    "entry": [
+      "closure.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "closure.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "closure.go/inline/after",
+    "raw": [
+      "app.mjs",
+      34,
+      33
+    ],
+    "want": [
+      "closure.go",
+      11,
+      12
+    ],
+    "got": [
+      "closure.go",
+      11,
+      12
+    ],
+    "entry": [
+      "closure.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "closure.go",
+      11,
+      12
+    ]
+  },
+  {
+    "probe": "closure.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      35,
+      47
+    ],
+    "want": [
+      "app.mjs",
+      35,
+      47
+    ],
+    "got": [
+      "closure.go",
+      11,
+      12
+    ],
+    "entry": [
+      "closure.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "closure.go",
+      12,
+      26
+    ]
+  },
+  {
+    "probe": "closure.go/newline/before",
+    "raw": [
+      "app.mjs",
+      36,
+      35
+    ],
+    "want": [
+      "closure.go",
+      10,
+      2
+    ],
+    "got": [
+      "closure.go",
+      10,
+      2
+    ],
+    "entry": [
+      "closure.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "closure.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "closure.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      37,
+      35
+    ],
+    "want": [
+      "app.mjs",
+      37,
+      35
+    ],
+    "got": [
+      "closure.go",
+      10,
+      2
+    ],
+    "entry": [
+      "closure.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "closure.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "closure.go/newline/after",
+    "raw": [
+      "app.mjs",
+      38,
+      34
+    ],
+    "want": [
+      "closure.go",
+      11,
+      12
+    ],
+    "got": [
+      "closure.go",
+      11,
+      12
+    ],
+    "entry": [
+      "closure.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "closure.go",
+      11,
+      12
+    ]
+  },
+  {
+    "probe": "defer_lifo.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      39,
+      49
+    ],
+    "want": [
+      "app.mjs",
+      39,
+      49
+    ],
+    "got": [
+      "closure.go",
+      11,
+      12
+    ],
+    "entry": [
+      "closure.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "closure.go",
+      12,
+      27
+    ]
+  },
+  {
+    "probe": "defer_lifo.go/inline/before",
+    "raw": [
+      "app.mjs",
+      40,
+      37
+    ],
+    "want": [
+      "defer_lifo.go",
+      10,
+      2
+    ],
+    "got": [
+      "defer_lifo.go",
+      10,
+      2
+    ],
+    "entry": [
+      "defer_lifo.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "defer_lifo.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "defer_lifo.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      41,
+      37
+    ],
+    "want": [
+      "app.mjs",
+      41,
+      37
+    ],
+    "got": [
+      "defer_lifo.go",
+      10,
+      2
+    ],
+    "entry": [
+      "defer_lifo.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "defer_lifo.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "defer_lifo.go/inline/after",
+    "raw": [
+      "app.mjs",
+      42,
+      36
+    ],
+    "want": [
+      "defer_lifo.go",
+      11,
+      15
+    ],
+    "got": [
+      "defer_lifo.go",
+      11,
+      15
+    ],
+    "entry": [
+      "defer_lifo.go",
+      11,
+      15
+    ],
+    "errorToken": [
+      "defer_lifo.go",
+      11,
+      15
+    ]
+  },
+  {
+    "probe": "defer_lifo.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      43,
+      50
+    ],
+    "want": [
+      "app.mjs",
+      43,
+      50
+    ],
+    "got": [
+      "defer_lifo.go",
+      11,
+      15
+    ],
+    "entry": [
+      "defer_lifo.go",
+      11,
+      15
+    ],
+    "errorToken": [
+      "defer_lifo.go",
+      12,
+      29
+    ]
+  },
+  {
+    "probe": "defer_lifo.go/newline/before",
+    "raw": [
+      "app.mjs",
+      44,
+      38
+    ],
+    "want": [
+      "defer_lifo.go",
+      10,
+      2
+    ],
+    "got": [
+      "defer_lifo.go",
+      10,
+      2
+    ],
+    "entry": [
+      "defer_lifo.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "defer_lifo.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "defer_lifo.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      45,
+      38
+    ],
+    "want": [
+      "app.mjs",
+      45,
+      38
+    ],
+    "got": [
+      "defer_lifo.go",
+      10,
+      2
+    ],
+    "entry": [
+      "defer_lifo.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "defer_lifo.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "defer_lifo.go/newline/after",
+    "raw": [
+      "app.mjs",
+      46,
+      37
+    ],
+    "want": [
+      "defer_lifo.go",
+      11,
+      15
+    ],
+    "got": [
+      "defer_lifo.go",
+      11,
+      15
+    ],
+    "entry": [
+      "defer_lifo.go",
+      11,
+      15
+    ],
+    "errorToken": [
+      "defer_lifo.go",
+      11,
+      15
+    ]
+  },
+  {
+    "probe": "defer_recover.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      47,
+      52
+    ],
+    "want": [
+      "app.mjs",
+      47,
+      52
+    ],
+    "got": [
+      "defer_lifo.go",
+      11,
+      15
+    ],
+    "entry": [
+      "defer_lifo.go",
+      11,
+      15
+    ],
+    "errorToken": [
+      "defer_lifo.go",
+      12,
+      30
+    ]
+  },
+  {
+    "probe": "defer_recover.go/inline/before",
+    "raw": [
+      "app.mjs",
+      48,
+      40
+    ],
+    "want": [
+      "defer_recover.go",
+      10,
+      2
+    ],
+    "got": [
+      "defer_recover.go",
+      10,
+      2
+    ],
+    "entry": [
+      "defer_recover.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "defer_recover.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "defer_recover.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      49,
+      40
+    ],
+    "want": [
+      "app.mjs",
+      49,
+      40
+    ],
+    "got": [
+      "defer_recover.go",
+      10,
+      2
+    ],
+    "entry": [
+      "defer_recover.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "defer_recover.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "defer_recover.go/inline/after",
+    "raw": [
+      "app.mjs",
+      50,
+      39
+    ],
+    "want": [
+      "defer_recover.go",
+      11,
+      40
+    ],
+    "got": [
+      "defer_recover.go",
+      11,
+      40
+    ],
+    "entry": [
+      "defer_recover.go",
+      11,
+      40
+    ],
+    "errorToken": [
+      "defer_recover.go",
+      11,
+      40
+    ]
+  },
+  {
+    "probe": "defer_recover.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      51,
+      53
+    ],
+    "want": [
+      "app.mjs",
+      51,
+      53
+    ],
+    "got": [
+      "defer_recover.go",
+      11,
+      40
+    ],
+    "entry": [
+      "defer_recover.go",
+      11,
+      40
+    ],
+    "errorToken": [
+      "defer_recover.go",
+      12,
+      54
+    ]
+  },
+  {
+    "probe": "defer_recover.go/newline/before",
+    "raw": [
+      "app.mjs",
+      52,
+      41
+    ],
+    "want": [
+      "defer_recover.go",
+      10,
+      2
+    ],
+    "got": [
+      "defer_recover.go",
+      10,
+      2
+    ],
+    "entry": [
+      "defer_recover.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "defer_recover.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "defer_recover.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      53,
+      41
+    ],
+    "want": [
+      "app.mjs",
+      53,
+      41
+    ],
+    "got": [
+      "defer_recover.go",
+      10,
+      2
+    ],
+    "entry": [
+      "defer_recover.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "defer_recover.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "defer_recover.go/newline/after",
+    "raw": [
+      "app.mjs",
+      54,
+      40
+    ],
+    "want": [
+      "defer_recover.go",
+      11,
+      40
+    ],
+    "got": [
+      "defer_recover.go",
+      11,
+      40
+    ],
+    "entry": [
+      "defer_recover.go",
+      11,
+      40
+    ],
+    "errorToken": [
+      "defer_recover.go",
+      11,
+      40
+    ]
+  },
+  {
+    "probe": "generics.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      55,
+      47
+    ],
+    "want": [
+      "app.mjs",
+      55,
+      47
+    ],
+    "got": [
+      "defer_recover.go",
+      11,
+      40
+    ],
+    "entry": [
+      "defer_recover.go",
+      11,
+      40
+    ],
+    "errorToken": [
+      "defer_recover.go",
+      12,
+      47
+    ]
+  },
+  {
+    "probe": "generics.go/inline/before",
+    "raw": [
+      "app.mjs",
+      56,
+      35
+    ],
+    "want": [
+      "generics.go",
+      10,
+      2
+    ],
+    "got": [
+      "generics.go",
+      10,
+      2
+    ],
+    "entry": [
+      "generics.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "generics.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "generics.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      57,
+      35
+    ],
+    "want": [
+      "app.mjs",
+      57,
+      35
+    ],
+    "got": [
+      "generics.go",
+      10,
+      2
+    ],
+    "entry": [
+      "generics.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "generics.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "generics.go/inline/after",
+    "raw": [
+      "app.mjs",
+      58,
+      34
+    ],
+    "want": [
+      "generics.go",
+      11,
+      2
+    ],
+    "got": [
+      "generics.go",
+      11,
+      2
+    ],
+    "entry": [
+      "generics.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "generics.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "generics.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      59,
+      48
+    ],
+    "want": [
+      "app.mjs",
+      59,
+      48
+    ],
+    "got": [
+      "generics.go",
+      11,
+      2
+    ],
+    "entry": [
+      "generics.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "generics.go",
+      12,
+      16
+    ]
+  },
+  {
+    "probe": "generics.go/newline/before",
+    "raw": [
+      "app.mjs",
+      60,
+      36
+    ],
+    "want": [
+      "generics.go",
+      10,
+      2
+    ],
+    "got": [
+      "generics.go",
+      10,
+      2
+    ],
+    "entry": [
+      "generics.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "generics.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "generics.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      61,
+      36
+    ],
+    "want": [
+      "app.mjs",
+      61,
+      36
+    ],
+    "got": [
+      "generics.go",
+      10,
+      2
+    ],
+    "entry": [
+      "generics.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "generics.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "generics.go/newline/after",
+    "raw": [
+      "app.mjs",
+      62,
+      35
+    ],
+    "want": [
+      "generics.go",
+      11,
+      2
+    ],
+    "got": [
+      "generics.go",
+      11,
+      2
+    ],
+    "entry": [
+      "generics.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "generics.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "int64.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      63,
+      44
+    ],
+    "want": [
+      "app.mjs",
+      63,
+      44
+    ],
+    "got": [
+      "generics.go",
+      11,
+      2
+    ],
+    "entry": [
+      "generics.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "generics.go",
+      12,
+      11
+    ]
+  },
+  {
+    "probe": "int64.go/inline/before",
+    "raw": [
+      "app.mjs",
+      64,
+      32
+    ],
+    "want": [
+      "int64.go",
+      10,
+      2
+    ],
+    "got": [
+      "int64.go",
+      10,
+      2
+    ],
+    "entry": [
+      "int64.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "int64.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "int64.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      65,
+      32
+    ],
+    "want": [
+      "app.mjs",
+      65,
+      32
+    ],
+    "got": [
+      "int64.go",
+      10,
+      2
+    ],
+    "entry": [
+      "int64.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "int64.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "int64.go/inline/after",
+    "raw": [
+      "app.mjs",
+      66,
+      31
+    ],
+    "want": [
+      "int64.go",
+      11,
+      70
+    ],
+    "got": [
+      "int64.go",
+      11,
+      70
+    ],
+    "entry": [
+      "int64.go",
+      11,
+      70
+    ],
+    "errorToken": [
+      "int64.go",
+      11,
+      70
+    ]
+  },
+  {
+    "probe": "int64.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      67,
+      45
+    ],
+    "want": [
+      "app.mjs",
+      67,
+      45
+    ],
+    "got": [
+      "int64.go",
+      11,
+      70
+    ],
+    "entry": [
+      "int64.go",
+      11,
+      70
+    ],
+    "errorToken": [
+      "int64.go",
+      12,
+      84
+    ]
+  },
+  {
+    "probe": "int64.go/newline/before",
+    "raw": [
+      "app.mjs",
+      68,
+      33
+    ],
+    "want": [
+      "int64.go",
+      10,
+      2
+    ],
+    "got": [
+      "int64.go",
+      10,
+      2
+    ],
+    "entry": [
+      "int64.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "int64.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "int64.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      69,
+      33
+    ],
+    "want": [
+      "app.mjs",
+      69,
+      33
+    ],
+    "got": [
+      "int64.go",
+      10,
+      2
+    ],
+    "entry": [
+      "int64.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "int64.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "int64.go/newline/after",
+    "raw": [
+      "app.mjs",
+      70,
+      32
+    ],
+    "want": [
+      "int64.go",
+      11,
+      70
+    ],
+    "got": [
+      "int64.go",
+      11,
+      70
+    ],
+    "entry": [
+      "int64.go",
+      11,
+      70
+    ],
+    "errorToken": [
+      "int64.go",
+      11,
+      70
+    ]
+  },
+  {
+    "probe": "interface_dispatch.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      71,
+      57
+    ],
+    "want": [
+      "app.mjs",
+      71,
+      57
+    ],
+    "got": [
+      "int64.go",
+      11,
+      70
+    ],
+    "entry": [
+      "int64.go",
+      11,
+      70
+    ],
+    "errorToken": [
+      "int64.go",
+      12,
+      95
+    ]
+  },
+  {
+    "probe": "interface_dispatch.go/inline/before",
+    "raw": [
+      "app.mjs",
+      72,
+      45
+    ],
+    "want": [
+      "interface_dispatch.go",
+      10,
+      2
+    ],
+    "got": [
+      "interface_dispatch.go",
+      10,
+      2
+    ],
+    "entry": [
+      "interface_dispatch.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "interface_dispatch.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "interface_dispatch.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      73,
+      45
+    ],
+    "want": [
+      "app.mjs",
+      73,
+      45
+    ],
+    "got": [
+      "interface_dispatch.go",
+      10,
+      2
+    ],
+    "entry": [
+      "interface_dispatch.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "interface_dispatch.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "interface_dispatch.go/inline/after",
+    "raw": [
+      "app.mjs",
+      74,
+      44
+    ],
+    "want": [
+      "interface_dispatch.go",
+      11,
+      63
+    ],
+    "got": [
+      "interface_dispatch.go",
+      11,
+      63
+    ],
+    "entry": [
+      "interface_dispatch.go",
+      11,
+      63
+    ],
+    "errorToken": [
+      "interface_dispatch.go",
+      11,
+      63
+    ]
+  },
+  {
+    "probe": "interface_dispatch.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      75,
+      58
+    ],
+    "want": [
+      "app.mjs",
+      75,
+      58
+    ],
+    "got": [
+      "interface_dispatch.go",
+      11,
+      63
+    ],
+    "entry": [
+      "interface_dispatch.go",
+      11,
+      63
+    ],
+    "errorToken": [
+      "interface_dispatch.go",
+      12,
+      77
+    ]
+  },
+  {
+    "probe": "interface_dispatch.go/newline/before",
+    "raw": [
+      "app.mjs",
+      76,
+      46
+    ],
+    "want": [
+      "interface_dispatch.go",
+      10,
+      2
+    ],
+    "got": [
+      "interface_dispatch.go",
+      10,
+      2
+    ],
+    "entry": [
+      "interface_dispatch.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "interface_dispatch.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "interface_dispatch.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      77,
+      46
+    ],
+    "want": [
+      "app.mjs",
+      77,
+      46
+    ],
+    "got": [
+      "interface_dispatch.go",
+      10,
+      2
+    ],
+    "entry": [
+      "interface_dispatch.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "interface_dispatch.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "interface_dispatch.go/newline/after",
+    "raw": [
+      "app.mjs",
+      78,
+      45
+    ],
+    "want": [
+      "interface_dispatch.go",
+      11,
+      63
+    ],
+    "got": [
+      "interface_dispatch.go",
+      11,
+      63
+    ],
+    "entry": [
+      "interface_dispatch.go",
+      11,
+      63
+    ],
+    "errorToken": [
+      "interface_dispatch.go",
+      11,
+      63
+    ]
+  },
+  {
+    "probe": "json.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      79,
+      43
+    ],
+    "want": [
+      "app.mjs",
+      79,
+      43
+    ],
+    "got": [
+      "interface_dispatch.go",
+      11,
+      63
+    ],
+    "entry": [
+      "interface_dispatch.go",
+      11,
+      63
+    ],
+    "errorToken": [
+      "interface_dispatch.go",
+      12,
+      61
+    ]
+  },
+  {
+    "probe": "json.go/inline/before",
+    "raw": [
+      "app.mjs",
+      80,
+      31
+    ],
+    "want": [
+      "json.go",
+      11,
+      2
+    ],
+    "got": [
+      "json.go",
+      11,
+      2
+    ],
+    "entry": [
+      "json.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "json.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "json.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      81,
+      31
+    ],
+    "want": [
+      "app.mjs",
+      81,
+      31
+    ],
+    "got": [
+      "json.go",
+      11,
+      2
+    ],
+    "entry": [
+      "json.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "json.go",
+      12,
+      2
+    ]
+  },
+  {
+    "probe": "json.go/inline/after",
+    "raw": [
+      "app.mjs",
+      82,
+      30
+    ],
+    "want": [
+      "json.go",
+      12,
+      69
+    ],
+    "got": [
+      "json.go",
+      12,
+      69
+    ],
+    "entry": [
+      "json.go",
+      12,
+      69
+    ],
+    "errorToken": [
+      "json.go",
+      12,
+      69
+    ]
+  },
+  {
+    "probe": "json.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      83,
+      44
+    ],
+    "want": [
+      "app.mjs",
+      83,
+      44
+    ],
+    "got": [
+      "json.go",
+      12,
+      69
+    ],
+    "entry": [
+      "json.go",
+      12,
+      69
+    ],
+    "errorToken": [
+      "json.go",
+      13,
+      83
+    ]
+  },
+  {
+    "probe": "json.go/newline/before",
+    "raw": [
+      "app.mjs",
+      84,
+      32
+    ],
+    "want": [
+      "json.go",
+      11,
+      2
+    ],
+    "got": [
+      "json.go",
+      11,
+      2
+    ],
+    "entry": [
+      "json.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "json.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "json.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      85,
+      32
+    ],
+    "want": [
+      "app.mjs",
+      85,
+      32
+    ],
+    "got": [
+      "json.go",
+      11,
+      2
+    ],
+    "entry": [
+      "json.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "json.go",
+      12,
+      2
+    ]
+  },
+  {
+    "probe": "json.go/newline/after",
+    "raw": [
+      "app.mjs",
+      86,
+      31
+    ],
+    "want": [
+      "json.go",
+      12,
+      69
+    ],
+    "got": [
+      "json.go",
+      12,
+      69
+    ],
+    "entry": [
+      "json.go",
+      12,
+      69
+    ],
+    "errorToken": [
+      "json.go",
+      12,
+      69
+    ]
+  },
+  {
+    "probe": "map_nil.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      87,
+      46
+    ],
+    "want": [
+      "app.mjs",
+      87,
+      46
+    ],
+    "got": [
+      "json.go",
+      12,
+      69
+    ],
+    "entry": [
+      "json.go",
+      12,
+      69
+    ],
+    "errorToken": [
+      "json.go",
+      13,
+      84
+    ]
+  },
+  {
+    "probe": "map_nil.go/inline/before",
+    "raw": [
+      "app.mjs",
+      88,
+      34
+    ],
+    "want": [
+      "map_nil.go",
+      10,
+      2
+    ],
+    "got": [
+      "map_nil.go",
+      10,
+      2
+    ],
+    "entry": [
+      "map_nil.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "map_nil.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "map_nil.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      89,
+      34
+    ],
+    "want": [
+      "app.mjs",
+      89,
+      34
+    ],
+    "got": [
+      "map_nil.go",
+      10,
+      2
+    ],
+    "entry": [
+      "map_nil.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "map_nil.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "map_nil.go/inline/after",
+    "raw": [
+      "app.mjs",
+      90,
+      33
+    ],
+    "want": [
+      "map_nil.go",
+      11,
+      79
+    ],
+    "got": [
+      "map_nil.go",
+      11,
+      79
+    ],
+    "entry": [
+      "map_nil.go",
+      11,
+      79
+    ],
+    "errorToken": [
+      "map_nil.go",
+      11,
+      79
+    ]
+  },
+  {
+    "probe": "map_nil.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      91,
+      47
+    ],
+    "want": [
+      "app.mjs",
+      91,
+      47
+    ],
+    "got": [
+      "map_nil.go",
+      11,
+      79
+    ],
+    "entry": [
+      "map_nil.go",
+      11,
+      79
+    ],
+    "errorToken": [
+      "map_nil.go",
+      12,
+      93
+    ]
+  },
+  {
+    "probe": "map_nil.go/newline/before",
+    "raw": [
+      "app.mjs",
+      92,
+      35
+    ],
+    "want": [
+      "map_nil.go",
+      10,
+      2
+    ],
+    "got": [
+      "map_nil.go",
+      10,
+      2
+    ],
+    "entry": [
+      "map_nil.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "map_nil.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "map_nil.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      93,
+      35
+    ],
+    "want": [
+      "app.mjs",
+      93,
+      35
+    ],
+    "got": [
+      "map_nil.go",
+      10,
+      2
+    ],
+    "entry": [
+      "map_nil.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "map_nil.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "map_nil.go/newline/after",
+    "raw": [
+      "app.mjs",
+      94,
+      34
+    ],
+    "want": [
+      "map_nil.go",
+      11,
+      79
+    ],
+    "got": [
+      "map_nil.go",
+      11,
+      79
+    ],
+    "entry": [
+      "map_nil.go",
+      11,
+      79
+    ],
+    "errorToken": [
+      "map_nil.go",
+      11,
+      79
+    ]
+  },
+  {
+    "probe": "modern_loop_binding.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      95,
+      58
+    ],
+    "want": [
+      "app.mjs",
+      95,
+      58
+    ],
+    "got": [
+      "map_nil.go",
+      11,
+      79
+    ],
+    "entry": [
+      "map_nil.go",
+      11,
+      79
+    ],
+    "errorToken": [
+      "map_nil.go",
+      12,
+      103
+    ]
+  },
+  {
+    "probe": "modern_loop_binding.go/inline/before",
+    "raw": [
+      "app.mjs",
+      96,
+      46
+    ],
+    "want": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ],
+    "entry": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "modern_loop_binding.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      97,
+      46
+    ],
+    "want": [
+      "app.mjs",
+      97,
+      46
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ],
+    "entry": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "modern_loop_binding.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "modern_loop_binding.go/inline/after",
+    "raw": [
+      "app.mjs",
+      98,
+      45
+    ],
+    "want": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ],
+    "entry": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ],
+    "errorToken": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ]
+  },
+  {
+    "probe": "modern_loop_binding.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      99,
+      59
+    ],
+    "want": [
+      "app.mjs",
+      99,
+      59
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ],
+    "entry": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ],
+    "errorToken": [
+      "modern_loop_binding.go",
+      12,
+      106
+    ]
+  },
+  {
+    "probe": "modern_loop_binding.go/newline/before",
+    "raw": [
+      "app.mjs",
+      100,
+      47
+    ],
+    "want": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ],
+    "entry": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "modern_loop_binding.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      101,
+      47
+    ],
+    "want": [
+      "app.mjs",
+      101,
+      47
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ],
+    "entry": [
+      "modern_loop_binding.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "modern_loop_binding.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "modern_loop_binding.go/newline/after",
+    "raw": [
+      "app.mjs",
+      102,
+      46
+    ],
+    "want": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ],
+    "entry": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ],
+    "errorToken": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ]
+  },
+  {
+    "probe": "modern_range_int.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      103,
+      55
+    ],
+    "want": [
+      "app.mjs",
+      103,
+      55
+    ],
+    "got": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ],
+    "entry": [
+      "modern_loop_binding.go",
+      11,
+      92
+    ],
+    "errorToken": [
+      "modern_loop_binding.go",
+      12,
+      101
+    ]
+  },
+  {
+    "probe": "modern_range_int.go/inline/before",
+    "raw": [
+      "app.mjs",
+      104,
+      43
+    ],
+    "want": [
+      "modern_range_int.go",
+      10,
+      2
+    ],
+    "got": [
+      "modern_range_int.go",
+      10,
+      2
+    ],
+    "entry": [
+      "modern_range_int.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "modern_range_int.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "modern_range_int.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      105,
+      43
+    ],
+    "want": [
+      "app.mjs",
+      105,
+      43
+    ],
+    "got": [
+      "modern_range_int.go",
+      10,
+      2
+    ],
+    "entry": [
+      "modern_range_int.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "modern_range_int.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "modern_range_int.go/inline/after",
+    "raw": [
+      "app.mjs",
+      106,
+      42
+    ],
+    "want": [
+      "modern_range_int.go",
+      11,
+      17
+    ],
+    "got": [
+      "modern_range_int.go",
+      11,
+      17
+    ],
+    "entry": [
+      "modern_range_int.go",
+      11,
+      17
+    ],
+    "errorToken": [
+      "modern_range_int.go",
+      11,
+      17
+    ]
+  },
+  {
+    "probe": "modern_range_int.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      107,
+      56
+    ],
+    "want": [
+      "app.mjs",
+      107,
+      56
+    ],
+    "got": [
+      "modern_range_int.go",
+      11,
+      17
+    ],
+    "entry": [
+      "modern_range_int.go",
+      11,
+      17
+    ],
+    "errorToken": [
+      "modern_range_int.go",
+      12,
+      31
+    ]
+  },
+  {
+    "probe": "modern_range_int.go/newline/before",
+    "raw": [
+      "app.mjs",
+      108,
+      44
+    ],
+    "want": [
+      "modern_range_int.go",
+      10,
+      2
+    ],
+    "got": [
+      "modern_range_int.go",
+      10,
+      2
+    ],
+    "entry": [
+      "modern_range_int.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "modern_range_int.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "modern_range_int.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      109,
+      44
+    ],
+    "want": [
+      "app.mjs",
+      109,
+      44
+    ],
+    "got": [
+      "modern_range_int.go",
+      10,
+      2
+    ],
+    "entry": [
+      "modern_range_int.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "modern_range_int.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "modern_range_int.go/newline/after",
+    "raw": [
+      "app.mjs",
+      110,
+      43
+    ],
+    "want": [
+      "modern_range_int.go",
+      11,
+      17
+    ],
+    "got": [
+      "modern_range_int.go",
+      11,
+      17
+    ],
+    "entry": [
+      "modern_range_int.go",
+      11,
+      17
+    ],
+    "errorToken": [
+      "modern_range_int.go",
+      11,
+      17
+    ]
+  },
+  {
+    "probe": "pointer.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      111,
+      46
+    ],
+    "want": [
+      "app.mjs",
+      111,
+      46
+    ],
+    "got": [
+      "modern_range_int.go",
+      11,
+      17
+    ],
+    "entry": [
+      "modern_range_int.go",
+      11,
+      17
+    ],
+    "errorToken": [
+      "modern_range_int.go",
+      12,
+      20
+    ]
+  },
+  {
+    "probe": "pointer.go/inline/before",
+    "raw": [
+      "app.mjs",
+      112,
+      34
+    ],
+    "want": [
+      "pointer.go",
+      10,
+      2
+    ],
+    "got": [
+      "pointer.go",
+      10,
+      2
+    ],
+    "entry": [
+      "pointer.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "pointer.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "pointer.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      113,
+      34
+    ],
+    "want": [
+      "app.mjs",
+      113,
+      34
+    ],
+    "got": [
+      "pointer.go",
+      10,
+      2
+    ],
+    "entry": [
+      "pointer.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "pointer.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "pointer.go/inline/after",
+    "raw": [
+      "app.mjs",
+      114,
+      33
+    ],
+    "want": [
+      "pointer.go",
+      11,
+      29
+    ],
+    "got": [
+      "pointer.go",
+      11,
+      29
+    ],
+    "entry": [
+      "pointer.go",
+      11,
+      29
+    ],
+    "errorToken": [
+      "pointer.go",
+      11,
+      29
+    ]
+  },
+  {
+    "probe": "pointer.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      115,
+      47
+    ],
+    "want": [
+      "app.mjs",
+      115,
+      47
+    ],
+    "got": [
+      "pointer.go",
+      11,
+      29
+    ],
+    "entry": [
+      "pointer.go",
+      11,
+      29
+    ],
+    "errorToken": [
+      "pointer.go",
+      12,
+      43
+    ]
+  },
+  {
+    "probe": "pointer.go/newline/before",
+    "raw": [
+      "app.mjs",
+      116,
+      35
+    ],
+    "want": [
+      "pointer.go",
+      10,
+      2
+    ],
+    "got": [
+      "pointer.go",
+      10,
+      2
+    ],
+    "entry": [
+      "pointer.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "pointer.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "pointer.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      117,
+      35
+    ],
+    "want": [
+      "app.mjs",
+      117,
+      35
+    ],
+    "got": [
+      "pointer.go",
+      10,
+      2
+    ],
+    "entry": [
+      "pointer.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "pointer.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "pointer.go/newline/after",
+    "raw": [
+      "app.mjs",
+      118,
+      34
+    ],
+    "want": [
+      "pointer.go",
+      11,
+      29
+    ],
+    "got": [
+      "pointer.go",
+      11,
+      29
+    ],
+    "entry": [
+      "pointer.go",
+      11,
+      29
+    ],
+    "errorToken": [
+      "pointer.go",
+      11,
+      29
+    ]
+  },
+  {
+    "probe": "reflect.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      119,
+      46
+    ],
+    "want": [
+      "app.mjs",
+      119,
+      46
+    ],
+    "got": [
+      "pointer.go",
+      11,
+      29
+    ],
+    "entry": [
+      "pointer.go",
+      11,
+      29
+    ],
+    "errorToken": [
+      "pointer.go",
+      12,
+      41
+    ]
+  },
+  {
+    "probe": "reflect.go/inline/before",
+    "raw": [
+      "app.mjs",
+      120,
+      34
+    ],
+    "want": [
+      "reflect.go",
+      11,
+      2
+    ],
+    "got": [
+      "reflect.go",
+      11,
+      2
+    ],
+    "entry": [
+      "reflect.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "reflect.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "reflect.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      121,
+      34
+    ],
+    "want": [
+      "app.mjs",
+      121,
+      34
+    ],
+    "got": [
+      "reflect.go",
+      11,
+      2
+    ],
+    "entry": [
+      "reflect.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "reflect.go",
+      12,
+      2
+    ]
+  },
+  {
+    "probe": "reflect.go/inline/after",
+    "raw": [
+      "app.mjs",
+      122,
+      33
+    ],
+    "want": [
+      "reflect.go",
+      12,
+      58
+    ],
+    "got": [
+      "reflect.go",
+      12,
+      58
+    ],
+    "entry": [
+      "reflect.go",
+      12,
+      58
+    ],
+    "errorToken": [
+      "reflect.go",
+      12,
+      58
+    ]
+  },
+  {
+    "probe": "reflect.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      123,
+      47
+    ],
+    "want": [
+      "app.mjs",
+      123,
+      47
+    ],
+    "got": [
+      "reflect.go",
+      12,
+      58
+    ],
+    "entry": [
+      "reflect.go",
+      12,
+      58
+    ],
+    "errorToken": [
+      "reflect.go",
+      13,
+      72
+    ]
+  },
+  {
+    "probe": "reflect.go/newline/before",
+    "raw": [
+      "app.mjs",
+      124,
+      35
+    ],
+    "want": [
+      "reflect.go",
+      11,
+      2
+    ],
+    "got": [
+      "reflect.go",
+      11,
+      2
+    ],
+    "entry": [
+      "reflect.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "reflect.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "reflect.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      125,
+      35
+    ],
+    "want": [
+      "app.mjs",
+      125,
+      35
+    ],
+    "got": [
+      "reflect.go",
+      11,
+      2
+    ],
+    "entry": [
+      "reflect.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "reflect.go",
+      12,
+      2
+    ]
+  },
+  {
+    "probe": "reflect.go/newline/after",
+    "raw": [
+      "app.mjs",
+      126,
+      34
+    ],
+    "want": [
+      "reflect.go",
+      12,
+      58
+    ],
+    "got": [
+      "reflect.go",
+      12,
+      58
+    ],
+    "entry": [
+      "reflect.go",
+      12,
+      58
+    ],
+    "errorToken": [
+      "reflect.go",
+      12,
+      58
+    ]
+  },
+  {
+    "probe": "select.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      127,
+      45
+    ],
+    "want": [
+      "app.mjs",
+      127,
+      45
+    ],
+    "got": [
+      "reflect.go",
+      12,
+      58
+    ],
+    "entry": [
+      "reflect.go",
+      12,
+      58
+    ],
+    "errorToken": [
+      "reflect.go",
+      13,
+      69
+    ]
+  },
+  {
+    "probe": "select.go/inline/before",
+    "raw": [
+      "app.mjs",
+      128,
+      33
+    ],
+    "want": [
+      "select.go",
+      10,
+      2
+    ],
+    "got": [
+      "select.go",
+      10,
+      2
+    ],
+    "entry": [
+      "select.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "select.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "select.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      129,
+      33
+    ],
+    "want": [
+      "app.mjs",
+      129,
+      33
+    ],
+    "got": [
+      "select.go",
+      10,
+      2
+    ],
+    "entry": [
+      "select.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "select.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "select.go/inline/after",
+    "raw": [
+      "app.mjs",
+      130,
+      32
+    ],
+    "want": [
+      "select.go",
+      11,
+      46
+    ],
+    "got": [
+      "select.go",
+      11,
+      46
+    ],
+    "entry": [
+      "select.go",
+      11,
+      46
+    ],
+    "errorToken": [
+      "select.go",
+      11,
+      46
+    ]
+  },
+  {
+    "probe": "select.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      131,
+      46
+    ],
+    "want": [
+      "app.mjs",
+      131,
+      46
+    ],
+    "got": [
+      "select.go",
+      11,
+      46
+    ],
+    "entry": [
+      "select.go",
+      11,
+      46
+    ],
+    "errorToken": [
+      "select.go",
+      12,
+      60
+    ]
+  },
+  {
+    "probe": "select.go/newline/before",
+    "raw": [
+      "app.mjs",
+      132,
+      34
+    ],
+    "want": [
+      "select.go",
+      10,
+      2
+    ],
+    "got": [
+      "select.go",
+      10,
+      2
+    ],
+    "entry": [
+      "select.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "select.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "select.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      133,
+      34
+    ],
+    "want": [
+      "app.mjs",
+      133,
+      34
+    ],
+    "got": [
+      "select.go",
+      10,
+      2
+    ],
+    "entry": [
+      "select.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "select.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "select.go/newline/after",
+    "raw": [
+      "app.mjs",
+      134,
+      33
+    ],
+    "want": [
+      "select.go",
+      11,
+      46
+    ],
+    "got": [
+      "select.go",
+      11,
+      46
+    ],
+    "entry": [
+      "select.go",
+      11,
+      46
+    ],
+    "errorToken": [
+      "select.go",
+      11,
+      46
+    ]
+  },
+  {
+    "probe": "slice_alias.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      135,
+      50
+    ],
+    "want": [
+      "app.mjs",
+      135,
+      50
+    ],
+    "got": [
+      "select.go",
+      11,
+      46
+    ],
+    "entry": [
+      "select.go",
+      11,
+      46
+    ],
+    "errorToken": [
+      "select.go",
+      12,
+      63
+    ]
+  },
+  {
+    "probe": "slice_alias.go/inline/before",
+    "raw": [
+      "app.mjs",
+      136,
+      38
+    ],
+    "want": [
+      "slice_alias.go",
+      10,
+      2
+    ],
+    "got": [
+      "slice_alias.go",
+      10,
+      2
+    ],
+    "entry": [
+      "slice_alias.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "slice_alias.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "slice_alias.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      137,
+      38
+    ],
+    "want": [
+      "app.mjs",
+      137,
+      38
+    ],
+    "got": [
+      "slice_alias.go",
+      10,
+      2
+    ],
+    "entry": [
+      "slice_alias.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "slice_alias.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "slice_alias.go/inline/after",
+    "raw": [
+      "app.mjs",
+      138,
+      37
+    ],
+    "want": [
+      "slice_alias.go",
+      11,
+      53
+    ],
+    "got": [
+      "slice_alias.go",
+      11,
+      53
+    ],
+    "entry": [
+      "slice_alias.go",
+      11,
+      53
+    ],
+    "errorToken": [
+      "slice_alias.go",
+      11,
+      53
+    ]
+  },
+  {
+    "probe": "slice_alias.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      139,
+      51
+    ],
+    "want": [
+      "app.mjs",
+      139,
+      51
+    ],
+    "got": [
+      "slice_alias.go",
+      11,
+      53
+    ],
+    "entry": [
+      "slice_alias.go",
+      11,
+      53
+    ],
+    "errorToken": [
+      "slice_alias.go",
+      12,
+      67
+    ]
+  },
+  {
+    "probe": "slice_alias.go/newline/before",
+    "raw": [
+      "app.mjs",
+      140,
+      39
+    ],
+    "want": [
+      "slice_alias.go",
+      10,
+      2
+    ],
+    "got": [
+      "slice_alias.go",
+      10,
+      2
+    ],
+    "entry": [
+      "slice_alias.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "slice_alias.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "slice_alias.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      141,
+      39
+    ],
+    "want": [
+      "app.mjs",
+      141,
+      39
+    ],
+    "got": [
+      "slice_alias.go",
+      10,
+      2
+    ],
+    "entry": [
+      "slice_alias.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "slice_alias.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "slice_alias.go/newline/after",
+    "raw": [
+      "app.mjs",
+      142,
+      38
+    ],
+    "want": [
+      "slice_alias.go",
+      11,
+      53
+    ],
+    "got": [
+      "slice_alias.go",
+      11,
+      53
+    ],
+    "entry": [
+      "slice_alias.go",
+      11,
+      53
+    ],
+    "errorToken": [
+      "slice_alias.go",
+      11,
+      53
+    ]
+  },
+  {
+    "probe": "struct_copy.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      143,
+      50
+    ],
+    "want": [
+      "app.mjs",
+      143,
+      50
+    ],
+    "got": [
+      "slice_alias.go",
+      11,
+      53
+    ],
+    "entry": [
+      "slice_alias.go",
+      11,
+      53
+    ],
+    "errorToken": [
+      "slice_alias.go",
+      12,
+      65
+    ]
+  },
+  {
+    "probe": "struct_copy.go/inline/before",
+    "raw": [
+      "app.mjs",
+      144,
+      38
+    ],
+    "want": [
+      "struct_copy.go",
+      10,
+      2
+    ],
+    "got": [
+      "struct_copy.go",
+      10,
+      2
+    ],
+    "entry": [
+      "struct_copy.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "struct_copy.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "struct_copy.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      145,
+      38
+    ],
+    "want": [
+      "app.mjs",
+      145,
+      38
+    ],
+    "got": [
+      "struct_copy.go",
+      10,
+      2
+    ],
+    "entry": [
+      "struct_copy.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "struct_copy.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "struct_copy.go/inline/after",
+    "raw": [
+      "app.mjs",
+      146,
+      37
+    ],
+    "want": [
+      "struct_copy.go",
+      11,
+      28
+    ],
+    "got": [
+      "struct_copy.go",
+      11,
+      28
+    ],
+    "entry": [
+      "struct_copy.go",
+      11,
+      28
+    ],
+    "errorToken": [
+      "struct_copy.go",
+      11,
+      28
+    ]
+  },
+  {
+    "probe": "struct_copy.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      147,
+      51
+    ],
+    "want": [
+      "app.mjs",
+      147,
+      51
+    ],
+    "got": [
+      "struct_copy.go",
+      11,
+      28
+    ],
+    "entry": [
+      "struct_copy.go",
+      11,
+      28
+    ],
+    "errorToken": [
+      "struct_copy.go",
+      12,
+      42
+    ]
+  },
+  {
+    "probe": "struct_copy.go/newline/before",
+    "raw": [
+      "app.mjs",
+      148,
+      39
+    ],
+    "want": [
+      "struct_copy.go",
+      10,
+      2
+    ],
+    "got": [
+      "struct_copy.go",
+      10,
+      2
+    ],
+    "entry": [
+      "struct_copy.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "struct_copy.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "struct_copy.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      149,
+      39
+    ],
+    "want": [
+      "app.mjs",
+      149,
+      39
+    ],
+    "got": [
+      "struct_copy.go",
+      10,
+      2
+    ],
+    "entry": [
+      "struct_copy.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "struct_copy.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "struct_copy.go/newline/after",
+    "raw": [
+      "app.mjs",
+      150,
+      38
+    ],
+    "want": [
+      "struct_copy.go",
+      11,
+      28
+    ],
+    "got": [
+      "struct_copy.go",
+      11,
+      28
+    ],
+    "entry": [
+      "struct_copy.go",
+      11,
+      28
+    ],
+    "errorToken": [
+      "struct_copy.go",
+      11,
+      28
+    ]
+  },
+  {
+    "probe": "timer.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      151,
+      44
+    ],
+    "want": [
+      "app.mjs",
+      151,
+      44
+    ],
+    "got": [
+      "struct_copy.go",
+      11,
+      28
+    ],
+    "entry": [
+      "struct_copy.go",
+      11,
+      28
+    ],
+    "errorToken": [
+      "struct_copy.go",
+      12,
+      34
+    ]
+  },
+  {
+    "probe": "timer.go/inline/before",
+    "raw": [
+      "app.mjs",
+      152,
+      32
+    ],
+    "want": [
+      "timer.go",
+      11,
+      2
+    ],
+    "got": [
+      "timer.go",
+      11,
+      2
+    ],
+    "entry": [
+      "timer.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "timer.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "timer.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      153,
+      32
+    ],
+    "want": [
+      "app.mjs",
+      153,
+      32
+    ],
+    "got": [
+      "timer.go",
+      11,
+      2
+    ],
+    "entry": [
+      "timer.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "timer.go",
+      12,
+      2
+    ]
+  },
+  {
+    "probe": "timer.go/inline/after",
+    "raw": [
+      "app.mjs",
+      154,
+      31
+    ],
+    "want": [
+      "timer.go",
+      12,
+      33
+    ],
+    "got": [
+      "timer.go",
+      12,
+      33
+    ],
+    "entry": [
+      "timer.go",
+      12,
+      33
+    ],
+    "errorToken": [
+      "timer.go",
+      12,
+      33
+    ]
+  },
+  {
+    "probe": "timer.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      155,
+      45
+    ],
+    "want": [
+      "app.mjs",
+      155,
+      45
+    ],
+    "got": [
+      "timer.go",
+      12,
+      33
+    ],
+    "entry": [
+      "timer.go",
+      12,
+      33
+    ],
+    "errorToken": [
+      "timer.go",
+      13,
+      47
+    ]
+  },
+  {
+    "probe": "timer.go/newline/before",
+    "raw": [
+      "app.mjs",
+      156,
+      33
+    ],
+    "want": [
+      "timer.go",
+      11,
+      2
+    ],
+    "got": [
+      "timer.go",
+      11,
+      2
+    ],
+    "entry": [
+      "timer.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "timer.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "timer.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      157,
+      33
+    ],
+    "want": [
+      "app.mjs",
+      157,
+      33
+    ],
+    "got": [
+      "timer.go",
+      11,
+      2
+    ],
+    "entry": [
+      "timer.go",
+      11,
+      2
+    ],
+    "errorToken": [
+      "timer.go",
+      12,
+      2
+    ]
+  },
+  {
+    "probe": "timer.go/newline/after",
+    "raw": [
+      "app.mjs",
+      158,
+      32
+    ],
+    "want": [
+      "timer.go",
+      12,
+      33
+    ],
+    "got": [
+      "timer.go",
+      12,
+      33
+    ],
+    "entry": [
+      "timer.go",
+      12,
+      33
+    ],
+    "errorToken": [
+      "timer.go",
+      12,
+      33
+    ]
+  },
+  {
+    "probe": "typed_nil.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      159,
+      48
+    ],
+    "want": [
+      "app.mjs",
+      159,
+      48
+    ],
+    "got": [
+      "timer.go",
+      12,
+      33
+    ],
+    "entry": [
+      "timer.go",
+      12,
+      33
+    ],
+    "errorToken": [
+      "timer.go",
+      13,
+      49
+    ]
+  },
+  {
+    "probe": "typed_nil.go/inline/before",
+    "raw": [
+      "app.mjs",
+      160,
+      36
+    ],
+    "want": [
+      "typed_nil.go",
+      10,
+      2
+    ],
+    "got": [
+      "typed_nil.go",
+      10,
+      2
+    ],
+    "entry": [
+      "typed_nil.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "typed_nil.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "typed_nil.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      161,
+      36
+    ],
+    "want": [
+      "app.mjs",
+      161,
+      36
+    ],
+    "got": [
+      "typed_nil.go",
+      10,
+      2
+    ],
+    "entry": [
+      "typed_nil.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "typed_nil.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "typed_nil.go/inline/after",
+    "raw": [
+      "app.mjs",
+      162,
+      35
+    ],
+    "want": [
+      "typed_nil.go",
+      11,
+      47
+    ],
+    "got": [
+      "typed_nil.go",
+      11,
+      47
+    ],
+    "entry": [
+      "typed_nil.go",
+      11,
+      47
+    ],
+    "errorToken": [
+      "typed_nil.go",
+      11,
+      47
+    ]
+  },
+  {
+    "probe": "typed_nil.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      163,
+      49
+    ],
+    "want": [
+      "app.mjs",
+      163,
+      49
+    ],
+    "got": [
+      "typed_nil.go",
+      11,
+      47
+    ],
+    "entry": [
+      "typed_nil.go",
+      11,
+      47
+    ],
+    "errorToken": [
+      "typed_nil.go",
+      12,
+      61
+    ]
+  },
+  {
+    "probe": "typed_nil.go/newline/before",
+    "raw": [
+      "app.mjs",
+      164,
+      37
+    ],
+    "want": [
+      "typed_nil.go",
+      10,
+      2
+    ],
+    "got": [
+      "typed_nil.go",
+      10,
+      2
+    ],
+    "entry": [
+      "typed_nil.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "typed_nil.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "typed_nil.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      165,
+      37
+    ],
+    "want": [
+      "app.mjs",
+      165,
+      37
+    ],
+    "got": [
+      "typed_nil.go",
+      10,
+      2
+    ],
+    "entry": [
+      "typed_nil.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "typed_nil.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "typed_nil.go/newline/after",
+    "raw": [
+      "app.mjs",
+      166,
+      36
+    ],
+    "want": [
+      "typed_nil.go",
+      11,
+      47
+    ],
+    "got": [
+      "typed_nil.go",
+      11,
+      47
+    ],
+    "entry": [
+      "typed_nil.go",
+      11,
+      47
+    ],
+    "errorToken": [
+      "typed_nil.go",
+      11,
+      47
+    ]
+  },
+  {
+    "probe": "uint64.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      167,
+      45
+    ],
+    "want": [
+      "app.mjs",
+      167,
+      45
+    ],
+    "got": [
+      "typed_nil.go",
+      11,
+      47
+    ],
+    "entry": [
+      "typed_nil.go",
+      11,
+      47
+    ],
+    "errorToken": [
+      "typed_nil.go",
+      12,
+      56
+    ]
+  },
+  {
+    "probe": "uint64.go/inline/before",
+    "raw": [
+      "app.mjs",
+      168,
+      33
+    ],
+    "want": [
+      "uint64.go",
+      10,
+      2
+    ],
+    "got": [
+      "uint64.go",
+      10,
+      2
+    ],
+    "entry": [
+      "uint64.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "uint64.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "uint64.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      169,
+      33
+    ],
+    "want": [
+      "app.mjs",
+      169,
+      33
+    ],
+    "got": [
+      "uint64.go",
+      10,
+      2
+    ],
+    "entry": [
+      "uint64.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "uint64.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "uint64.go/inline/after",
+    "raw": [
+      "app.mjs",
+      170,
+      32
+    ],
+    "want": [
+      "uint64.go",
+      11,
+      37
+    ],
+    "got": [
+      "uint64.go",
+      11,
+      37
+    ],
+    "entry": [
+      "uint64.go",
+      11,
+      37
+    ],
+    "errorToken": [
+      "uint64.go",
+      11,
+      37
+    ]
+  },
+  {
+    "probe": "uint64.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      171,
+      46
+    ],
+    "want": [
+      "app.mjs",
+      171,
+      46
+    ],
+    "got": [
+      "uint64.go",
+      11,
+      37
+    ],
+    "entry": [
+      "uint64.go",
+      11,
+      37
+    ],
+    "errorToken": [
+      "uint64.go",
+      12,
+      51
+    ]
+  },
+  {
+    "probe": "uint64.go/newline/before",
+    "raw": [
+      "app.mjs",
+      172,
+      34
+    ],
+    "want": [
+      "uint64.go",
+      10,
+      2
+    ],
+    "got": [
+      "uint64.go",
+      10,
+      2
+    ],
+    "entry": [
+      "uint64.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "uint64.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "uint64.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      173,
+      34
+    ],
+    "want": [
+      "app.mjs",
+      173,
+      34
+    ],
+    "got": [
+      "uint64.go",
+      10,
+      2
+    ],
+    "entry": [
+      "uint64.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "uint64.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "uint64.go/newline/after",
+    "raw": [
+      "app.mjs",
+      174,
+      33
+    ],
+    "want": [
+      "uint64.go",
+      11,
+      37
+    ],
+    "got": [
+      "uint64.go",
+      11,
+      37
+    ],
+    "entry": [
+      "uint64.go",
+      11,
+      37
+    ],
+    "errorToken": [
+      "uint64.go",
+      11,
+      37
+    ]
+  },
+  {
+    "probe": "utf8.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      175,
+      43
+    ],
+    "want": [
+      "app.mjs",
+      175,
+      43
+    ],
+    "got": [
+      "uint64.go",
+      11,
+      37
+    ],
+    "entry": [
+      "uint64.go",
+      11,
+      37
+    ],
+    "errorToken": [
+      "uint64.go",
+      12,
+      47
+    ]
+  },
+  {
+    "probe": "utf8.go/inline/before",
+    "raw": [
+      "app.mjs",
+      176,
+      31
+    ],
+    "want": [
+      "utf8.go",
+      10,
+      2
+    ],
+    "got": [
+      "utf8.go",
+      10,
+      2
+    ],
+    "entry": [
+      "utf8.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "utf8.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "utf8.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      177,
+      31
+    ],
+    "want": [
+      "app.mjs",
+      177,
+      31
+    ],
+    "got": [
+      "utf8.go",
+      10,
+      2
+    ],
+    "entry": [
+      "utf8.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "utf8.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "utf8.go/inline/after",
+    "raw": [
+      "app.mjs",
+      178,
+      30
+    ],
+    "want": [
+      "utf8.go",
+      11,
+      12
+    ],
+    "got": [
+      "utf8.go",
+      11,
+      12
+    ],
+    "entry": [
+      "utf8.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "utf8.go",
+      11,
+      12
+    ]
+  },
+  {
+    "probe": "utf8.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      179,
+      44
+    ],
+    "want": [
+      "app.mjs",
+      179,
+      44
+    ],
+    "got": [
+      "utf8.go",
+      11,
+      12
+    ],
+    "entry": [
+      "utf8.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "utf8.go",
+      12,
+      26
+    ]
+  },
+  {
+    "probe": "utf8.go/newline/before",
+    "raw": [
+      "app.mjs",
+      180,
+      32
+    ],
+    "want": [
+      "utf8.go",
+      10,
+      2
+    ],
+    "got": [
+      "utf8.go",
+      10,
+      2
+    ],
+    "entry": [
+      "utf8.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "utf8.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "utf8.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      181,
+      32
+    ],
+    "want": [
+      "app.mjs",
+      181,
+      32
+    ],
+    "got": [
+      "utf8.go",
+      10,
+      2
+    ],
+    "entry": [
+      "utf8.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "utf8.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "utf8.go/newline/after",
+    "raw": [
+      "app.mjs",
+      182,
+      31
+    ],
+    "want": [
+      "utf8.go",
+      11,
+      12
+    ],
+    "got": [
+      "utf8.go",
+      11,
+      12
+    ],
+    "entry": [
+      "utf8.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "utf8.go",
+      11,
+      12
+    ]
+  },
+  {
+    "probe": "extra-ascii.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      183,
+      50
+    ],
+    "want": [
+      "app.mjs",
+      183,
+      50
+    ],
+    "got": [
+      "utf8.go",
+      11,
+      12
+    ],
+    "entry": [
+      "utf8.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "utf8.go",
+      12,
+      31
+    ]
+  },
+  {
+    "probe": "extra-ascii.go/inline/before",
+    "raw": [
+      "app.mjs",
+      184,
+      38
+    ],
+    "want": [
+      "extra-ascii.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-ascii.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-ascii.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-ascii.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-ascii.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      185,
+      38
+    ],
+    "want": [
+      "app.mjs",
+      185,
+      38
+    ],
+    "got": [
+      "extra-ascii.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-ascii.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-ascii.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-ascii.go/inline/after",
+    "raw": [
+      "app.mjs",
+      186,
+      37
+    ],
+    "want": [
+      "extra-ascii.go",
+      11,
+      12
+    ],
+    "got": [
+      "extra-ascii.go",
+      11,
+      12
+    ],
+    "entry": [
+      "extra-ascii.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "extra-ascii.go",
+      11,
+      12
+    ]
+  },
+  {
+    "probe": "extra-ascii.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      187,
+      51
+    ],
+    "want": [
+      "app.mjs",
+      187,
+      51
+    ],
+    "got": [
+      "extra-ascii.go",
+      11,
+      12
+    ],
+    "entry": [
+      "extra-ascii.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "extra-ascii.go",
+      12,
+      26
+    ]
+  },
+  {
+    "probe": "extra-ascii.go/newline/before",
+    "raw": [
+      "app.mjs",
+      188,
+      39
+    ],
+    "want": [
+      "extra-ascii.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-ascii.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-ascii.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-ascii.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-ascii.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      189,
+      39
+    ],
+    "want": [
+      "app.mjs",
+      189,
+      39
+    ],
+    "got": [
+      "extra-ascii.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-ascii.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-ascii.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-ascii.go/newline/after",
+    "raw": [
+      "app.mjs",
+      190,
+      38
+    ],
+    "want": [
+      "extra-ascii.go",
+      11,
+      12
+    ],
+    "got": [
+      "extra-ascii.go",
+      11,
+      12
+    ],
+    "entry": [
+      "extra-ascii.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "extra-ascii.go",
+      11,
+      12
+    ]
+  },
+  {
+    "probe": "extra-hebrew.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      191,
+      51
+    ],
+    "want": [
+      "app.mjs",
+      191,
+      51
+    ],
+    "got": [
+      "extra-ascii.go",
+      11,
+      12
+    ],
+    "entry": [
+      "extra-ascii.go",
+      11,
+      12
+    ],
+    "errorToken": [
+      "extra-ascii.go",
+      12,
+      25
+    ]
+  },
+  {
+    "probe": "extra-hebrew.go/inline/before",
+    "raw": [
+      "app.mjs",
+      192,
+      39
+    ],
+    "want": [
+      "extra-hebrew.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-hebrew.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-hebrew.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-hebrew.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-hebrew.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      193,
+      39
+    ],
+    "want": [
+      "app.mjs",
+      193,
+      39
+    ],
+    "got": [
+      "extra-hebrew.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-hebrew.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-hebrew.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-hebrew.go/inline/after",
+    "raw": [
+      "app.mjs",
+      194,
+      38
+    ],
+    "want": [
+      "extra-hebrew.go",
+      11,
+      13
+    ],
+    "got": [
+      "extra-hebrew.go",
+      11,
+      13
+    ],
+    "entry": [
+      "extra-hebrew.go",
+      11,
+      13
+    ],
+    "errorToken": [
+      "extra-hebrew.go",
+      11,
+      13
+    ]
+  },
+  {
+    "probe": "extra-hebrew.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      195,
+      52
+    ],
+    "want": [
+      "app.mjs",
+      195,
+      52
+    ],
+    "got": [
+      "extra-hebrew.go",
+      11,
+      13
+    ],
+    "entry": [
+      "extra-hebrew.go",
+      11,
+      13
+    ],
+    "errorToken": [
+      "extra-hebrew.go",
+      12,
+      27
+    ]
+  },
+  {
+    "probe": "extra-hebrew.go/newline/before",
+    "raw": [
+      "app.mjs",
+      196,
+      40
+    ],
+    "want": [
+      "extra-hebrew.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-hebrew.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-hebrew.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-hebrew.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-hebrew.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      197,
+      40
+    ],
+    "want": [
+      "app.mjs",
+      197,
+      40
+    ],
+    "got": [
+      "extra-hebrew.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-hebrew.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-hebrew.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-hebrew.go/newline/after",
+    "raw": [
+      "app.mjs",
+      198,
+      39
+    ],
+    "want": [
+      "extra-hebrew.go",
+      11,
+      13
+    ],
+    "got": [
+      "extra-hebrew.go",
+      11,
+      13
+    ],
+    "entry": [
+      "extra-hebrew.go",
+      11,
+      13
+    ],
+    "errorToken": [
+      "extra-hebrew.go",
+      11,
+      13
+    ]
+  },
+  {
+    "probe": "extra-combining.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      199,
+      54
+    ],
+    "want": [
+      "app.mjs",
+      199,
+      54
+    ],
+    "got": [
+      "extra-hebrew.go",
+      11,
+      13
+    ],
+    "entry": [
+      "extra-hebrew.go",
+      11,
+      13
+    ],
+    "errorToken": [
+      "extra-hebrew.go",
+      12,
+      28
+    ]
+  },
+  {
+    "probe": "extra-combining.go/inline/before",
+    "raw": [
+      "app.mjs",
+      200,
+      42
+    ],
+    "want": [
+      "extra-combining.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-combining.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-combining.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-combining.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-combining.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      201,
+      42
+    ],
+    "want": [
+      "app.mjs",
+      201,
+      42
+    ],
+    "got": [
+      "extra-combining.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-combining.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-combining.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-combining.go/inline/after",
+    "raw": [
+      "app.mjs",
+      202,
+      41
+    ],
+    "want": [
+      "extra-combining.go",
+      11,
+      11
+    ],
+    "got": [
+      "extra-combining.go",
+      11,
+      11
+    ],
+    "entry": [
+      "extra-combining.go",
+      11,
+      11
+    ],
+    "errorToken": [
+      "extra-combining.go",
+      11,
+      11
+    ]
+  },
+  {
+    "probe": "extra-combining.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      203,
+      55
+    ],
+    "want": [
+      "app.mjs",
+      203,
+      55
+    ],
+    "got": [
+      "extra-combining.go",
+      11,
+      11
+    ],
+    "entry": [
+      "extra-combining.go",
+      11,
+      11
+    ],
+    "errorToken": [
+      "extra-combining.go",
+      12,
+      25
+    ]
+  },
+  {
+    "probe": "extra-combining.go/newline/before",
+    "raw": [
+      "app.mjs",
+      204,
+      43
+    ],
+    "want": [
+      "extra-combining.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-combining.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-combining.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-combining.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-combining.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      205,
+      43
+    ],
+    "want": [
+      "app.mjs",
+      205,
+      43
+    ],
+    "got": [
+      "extra-combining.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-combining.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-combining.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-combining.go/newline/after",
+    "raw": [
+      "app.mjs",
+      206,
+      42
+    ],
+    "want": [
+      "extra-combining.go",
+      11,
+      11
+    ],
+    "got": [
+      "extra-combining.go",
+      11,
+      11
+    ],
+    "entry": [
+      "extra-combining.go",
+      11,
+      11
+    ],
+    "errorToken": [
+      "extra-combining.go",
+      11,
+      11
+    ]
+  },
+  {
+    "probe": "extra-astral.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      207,
+      51
+    ],
+    "want": [
+      "app.mjs",
+      207,
+      51
+    ],
+    "got": [
+      "extra-combining.go",
+      11,
+      11
+    ],
+    "entry": [
+      "extra-combining.go",
+      11,
+      11
+    ],
+    "errorToken": [
+      "extra-combining.go",
+      12,
+      20
+    ]
+  },
+  {
+    "probe": "extra-astral.go/inline/before",
+    "raw": [
+      "app.mjs",
+      208,
+      39
+    ],
+    "want": [
+      "extra-astral.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-astral.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-astral.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-astral.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-astral.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      209,
+      39
+    ],
+    "want": [
+      "app.mjs",
+      209,
+      39
+    ],
+    "got": [
+      "extra-astral.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-astral.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-astral.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-astral.go/inline/after",
+    "raw": [
+      "app.mjs",
+      210,
+      38
+    ],
+    "want": [
+      "extra-astral.go",
+      11,
+      11
+    ],
+    "got": [
+      "extra-astral.go",
+      11,
+      11
+    ],
+    "entry": [
+      "extra-astral.go",
+      11,
+      11
+    ],
+    "errorToken": [
+      "extra-astral.go",
+      11,
+      11
+    ]
+  },
+  {
+    "probe": "extra-astral.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      211,
+      52
+    ],
+    "want": [
+      "app.mjs",
+      211,
+      52
+    ],
+    "got": [
+      "extra-astral.go",
+      11,
+      11
+    ],
+    "entry": [
+      "extra-astral.go",
+      11,
+      11
+    ],
+    "errorToken": [
+      "extra-astral.go",
+      12,
+      25
+    ]
+  },
+  {
+    "probe": "extra-astral.go/newline/before",
+    "raw": [
+      "app.mjs",
+      212,
+      40
+    ],
+    "want": [
+      "extra-astral.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-astral.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-astral.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-astral.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-astral.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      213,
+      40
+    ],
+    "want": [
+      "app.mjs",
+      213,
+      40
+    ],
+    "got": [
+      "extra-astral.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-astral.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-astral.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-astral.go/newline/after",
+    "raw": [
+      "app.mjs",
+      214,
+      39
+    ],
+    "want": [
+      "extra-astral.go",
+      11,
+      11
+    ],
+    "got": [
+      "extra-astral.go",
+      11,
+      11
+    ],
+    "entry": [
+      "extra-astral.go",
+      11,
+      11
+    ],
+    "errorToken": [
+      "extra-astral.go",
+      11,
+      11
+    ]
+  },
+  {
+    "probe": "extra-family.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      215,
+      51
+    ],
+    "want": [
+      "app.mjs",
+      215,
+      51
+    ],
+    "got": [
+      "extra-astral.go",
+      11,
+      11
+    ],
+    "entry": [
+      "extra-astral.go",
+      11,
+      11
+    ],
+    "errorToken": [
+      "extra-astral.go",
+      12,
+      23
+    ]
+  },
+  {
+    "probe": "extra-family.go/inline/before",
+    "raw": [
+      "app.mjs",
+      216,
+      39
+    ],
+    "want": [
+      "extra-family.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-family.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-family.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-family.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-family.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      217,
+      39
+    ],
+    "want": [
+      "app.mjs",
+      217,
+      39
+    ],
+    "got": [
+      "extra-family.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-family.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-family.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-family.go/inline/after",
+    "raw": [
+      "app.mjs",
+      218,
+      38
+    ],
+    "want": [
+      "extra-family.go",
+      11,
+      14
+    ],
+    "got": [
+      "extra-family.go",
+      11,
+      14
+    ],
+    "entry": [
+      "extra-family.go",
+      11,
+      14
+    ],
+    "errorToken": [
+      "extra-family.go",
+      11,
+      14
+    ]
+  },
+  {
+    "probe": "extra-family.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      219,
+      52
+    ],
+    "want": [
+      "app.mjs",
+      219,
+      52
+    ],
+    "got": [
+      "extra-family.go",
+      11,
+      14
+    ],
+    "entry": [
+      "extra-family.go",
+      11,
+      14
+    ],
+    "errorToken": [
+      "extra-family.go",
+      12,
+      28
+    ]
+  },
+  {
+    "probe": "extra-family.go/newline/before",
+    "raw": [
+      "app.mjs",
+      220,
+      40
+    ],
+    "want": [
+      "extra-family.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-family.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-family.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-family.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-family.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      221,
+      40
+    ],
+    "want": [
+      "app.mjs",
+      221,
+      40
+    ],
+    "got": [
+      "extra-family.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-family.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-family.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-family.go/newline/after",
+    "raw": [
+      "app.mjs",
+      222,
+      39
+    ],
+    "want": [
+      "extra-family.go",
+      11,
+      14
+    ],
+    "got": [
+      "extra-family.go",
+      11,
+      14
+    ],
+    "entry": [
+      "extra-family.go",
+      11,
+      14
+    ],
+    "errorToken": [
+      "extra-family.go",
+      11,
+      14
+    ]
+  },
+  {
+    "probe": "extra-mixed.go/inline/prefix",
+    "raw": [
+      "app.mjs",
+      223,
+      50
+    ],
+    "want": [
+      "app.mjs",
+      223,
+      50
+    ],
+    "got": [
+      "extra-family.go",
+      11,
+      14
+    ],
+    "entry": [
+      "extra-family.go",
+      11,
+      14
+    ],
+    "errorToken": [
+      "extra-family.go",
+      12,
+      25
+    ]
+  },
+  {
+    "probe": "extra-mixed.go/inline/before",
+    "raw": [
+      "app.mjs",
+      224,
+      38
+    ],
+    "want": [
+      "extra-mixed.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-mixed.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-mixed.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-mixed.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-mixed.go/inline/helper",
+    "raw": [
+      "app.mjs",
+      225,
+      38
+    ],
+    "want": [
+      "app.mjs",
+      225,
+      38
+    ],
+    "got": [
+      "extra-mixed.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-mixed.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-mixed.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-mixed.go/inline/after",
+    "raw": [
+      "app.mjs",
+      226,
+      37
+    ],
+    "want": [
+      "extra-mixed.go",
+      11,
+      13
+    ],
+    "got": [
+      "extra-mixed.go",
+      11,
+      13
+    ],
+    "entry": [
+      "extra-mixed.go",
+      11,
+      13
+    ],
+    "errorToken": [
+      "extra-mixed.go",
+      11,
+      13
+    ]
+  },
+  {
+    "probe": "extra-mixed.go/newline/prefix",
+    "raw": [
+      "app.mjs",
+      227,
+      51
+    ],
+    "want": [
+      "app.mjs",
+      227,
+      51
+    ],
+    "got": [
+      "extra-mixed.go",
+      11,
+      13
+    ],
+    "entry": [
+      "extra-mixed.go",
+      11,
+      13
+    ],
+    "errorToken": [
+      "extra-mixed.go",
+      12,
+      27
+    ]
+  },
+  {
+    "probe": "extra-mixed.go/newline/before",
+    "raw": [
+      "app.mjs",
+      228,
+      39
+    ],
+    "want": [
+      "extra-mixed.go",
+      10,
+      2
+    ],
+    "got": [
+      "extra-mixed.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-mixed.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-mixed.go",
+      10,
+      2
+    ]
+  },
+  {
+    "probe": "extra-mixed.go/newline/helper",
+    "raw": [
+      "app.mjs",
+      229,
+      39
+    ],
+    "want": [
+      "app.mjs",
+      229,
+      39
+    ],
+    "got": [
+      "extra-mixed.go",
+      10,
+      2
+    ],
+    "entry": [
+      "extra-mixed.go",
+      10,
+      2
+    ],
+    "errorToken": [
+      "extra-mixed.go",
+      11,
+      2
+    ]
+  },
+  {
+    "probe": "extra-mixed.go/newline/after",
+    "raw": [
+      "app.mjs",
+      230,
+      38
+    ],
+    "want": [
+      "extra-mixed.go",
+      11,
+      13
+    ],
+    "got": [
+      "extra-mixed.go",
+      11,
+      13
+    ],
+    "entry": [
+      "extra-mixed.go",
+      11,
+      13
+    ],
+    "errorToken": [
+      "extra-mixed.go",
+      11,
+      13
+    ]
+  }
+]

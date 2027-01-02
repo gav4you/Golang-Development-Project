@@ -1,0 +1,30 @@
+WEBVTT
+X-TIMESTAMP-MAP=LOCAL:00:00:01.000,MPEGTS:0
+
+center
+00:00:00.100 --> 00:00:02.500 line:45% position:50% size:40% align:center
+center
+
+right
+00:00:00.100 --> 00:00:02.500 line:80% position:75% size:40% align:center
+שלום
+
+left
+00:00:00.100 --> 00:00:02.500 line:10% position:25% size:40% align:center
+שלום
+
+long
+00:00:00.250 --> 00:00:02.750
+[Three test tones] שלושה צלילים
+
+bridge
+00:00:00.875 --> 00:00:01.125
+חצייה
+
+start
+00:00:01.000 --> 00:00:01.400
+Second
+
+tone2
+00:00:01.500 --> 00:00:02.125
+[Tone 2]

@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "modern_range_int",
+  "want": "QUAL:modern_range_int:012",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:modern_range_int:012\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:modern_range_int:012",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

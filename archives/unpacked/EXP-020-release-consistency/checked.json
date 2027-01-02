@@ -1,0 +1,405 @@
+{
+  "runtime": "v24.24.0",
+  "v8": "13.6.233.17-node.66",
+  "http": true,
+  "check": true,
+  "manifests": {
+    "entry-only": {
+      "legacy": {
+        "entry": "ea547f531cc8ca7b84322ca5457ec7990cf316840978bfede03191fdf97553d1",
+        "edge": "./api.mjs",
+        "api": "15f5fa96bb0117a3270323d84d2267d8c9e9f77058c5f3a03be538e824b9ada4",
+        "id": "1eae0027f34414a3410251318fa7c5d931f9d069829b2f1bf5c3b153f92580c3"
+      },
+      "bounded": {
+        "entry": "16ac912db35ebdcb010c9c18036f8ad785e72d5f1d5b62dad1ef2676e1488472",
+        "edge": "./api.mjs",
+        "api": "2756ecb61698acf98f94e5570ba2d9b2738da4c3d327f03f8b45b109dbcd05b2",
+        "id": "11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e"
+      }
+    },
+    "whole-graph": {
+      "legacy": {
+        "entry": "ea547f531cc8ca7b84322ca5457ec7990cf316840978bfede03191fdf97553d1",
+        "edge": "./api.mjs",
+        "api": "15f5fa96bb0117a3270323d84d2267d8c9e9f77058c5f3a03be538e824b9ada4",
+        "id": "1eae0027f34414a3410251318fa7c5d931f9d069829b2f1bf5c3b153f92580c3"
+      },
+      "bounded": {
+        "entry": "16ac912db35ebdcb010c9c18036f8ad785e72d5f1d5b62dad1ef2676e1488472",
+        "edge": "./api.mjs",
+        "api": "2756ecb61698acf98f94e5570ba2d9b2738da4c3d327f03f8b45b109dbcd05b2",
+        "id": "11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e"
+      }
+    },
+    "shared-edge": {
+      "legacy": {
+        "entry": "e72e03dcb197490563c6e1bdb3a63cd40fb028498f7c8c9888dbd3f2344d8648",
+        "edge": "../shared/api.mjs",
+        "api": "15f5fa96bb0117a3270323d84d2267d8c9e9f77058c5f3a03be538e824b9ada4",
+        "id": "0f655677fe6bdb9823c307e87f2adb93344e7c8da68d3e42159faae4faf4c01f"
+      },
+      "bounded": {
+        "entry": "b063c6e424dbe581700a6a8f567d97bfdd728d1f5941c923c7a91e07ce44deb8",
+        "edge": "../shared/api.mjs",
+        "api": "2756ecb61698acf98f94e5570ba2d9b2738da4c3d327f03f8b45b109dbcd05b2",
+        "id": "765eaee7485960a6c7023fb026ca9b2f48c6e4ea9dcf1ade6a09472b9e5581c8"
+      }
+    }
+  },
+  "rows": [
+    {
+      "mode": "entry-only",
+      "scenario": "cold",
+      "preflightMatches": true,
+      "sourceAtUse": "bounded",
+      "priorModuleReused": null,
+      "controls": [
+        [
+          63,
+          "accepted"
+        ],
+        [
+          64,
+          "accepted"
+        ],
+        [
+          65,
+          "rejected"
+        ],
+        [
+          1024,
+          "rejected"
+        ]
+      ]
+    },
+    {
+      "mode": "entry-only",
+      "scenario": "warm-upgrade",
+      "preflightMatches": true,
+      "sourceAtUse": "bounded",
+      "priorModuleReused": true,
+      "controls": [
+        [
+          63,
+          "accepted"
+        ],
+        [
+          64,
+          "accepted"
+        ],
+        [
+          65,
+          "accepted"
+        ],
+        [
+          1024,
+          "accepted"
+        ]
+      ]
+    },
+    {
+      "mode": "entry-only",
+      "scenario": "late-rollback",
+      "preflightMatches": true,
+      "sourceAtUse": "legacy",
+      "priorModuleReused": null,
+      "controls": [
+        [
+          63,
+          "accepted"
+        ],
+        [
+          64,
+          "accepted"
+        ],
+        [
+          65,
+          "accepted"
+        ],
+        [
+          1024,
+          "accepted"
+        ]
+      ]
+    },
+    {
+      "mode": "whole-graph",
+      "scenario": "cold",
+      "preflightMatches": true,
+      "sourceAtUse": "bounded",
+      "priorModuleReused": null,
+      "controls": [
+        [
+          63,
+          "accepted"
+        ],
+        [
+          64,
+          "accepted"
+        ],
+        [
+          65,
+          "rejected"
+        ],
+        [
+          1024,
+          "rejected"
+        ]
+      ]
+    },
+    {
+      "mode": "whole-graph",
+      "scenario": "warm-upgrade",
+      "preflightMatches": true,
+      "sourceAtUse": "bounded",
+      "priorModuleReused": false,
+      "controls": [
+        [
+          63,
+          "accepted"
+        ],
+        [
+          64,
+          "accepted"
+        ],
+        [
+          65,
+          "rejected"
+        ],
+        [
+          1024,
+          "rejected"
+        ]
+      ]
+    },
+    {
+      "mode": "whole-graph",
+      "scenario": "late-rollback",
+      "preflightMatches": true,
+      "sourceAtUse": "bounded",
+      "priorModuleReused": null,
+      "controls": [
+        [
+          63,
+          "accepted"
+        ],
+        [
+          64,
+          "accepted"
+        ],
+        [
+          65,
+          "rejected"
+        ],
+        [
+          1024,
+          "rejected"
+        ]
+      ]
+    },
+    {
+      "mode": "whole-graph",
+      "scenario": "purged",
+      "preflightMatches": true,
+      "sourceAtUse": "missing",
+      "priorModuleReused": null,
+      "loadError": "ERR_MODULE_NOT_FOUND",
+      "controls": []
+    },
+    {
+      "mode": "whole-graph",
+      "scenario": "overwritten",
+      "preflightMatches": true,
+      "sourceAtUse": "legacy",
+      "priorModuleReused": null,
+      "loadError": "LAB_INTEGRITY",
+      "controls": []
+    },
+    {
+      "mode": "shared-edge",
+      "scenario": "cold",
+      "preflightMatches": true,
+      "sourceAtUse": "bounded",
+      "priorModuleReused": null,
+      "controls": [
+        [
+          63,
+          "accepted"
+        ],
+        [
+          64,
+          "accepted"
+        ],
+        [
+          65,
+          "rejected"
+        ],
+        [
+          1024,
+          "rejected"
+        ]
+      ]
+    },
+    {
+      "mode": "shared-edge",
+      "scenario": "warm-upgrade",
+      "preflightMatches": true,
+      "sourceAtUse": "bounded",
+      "priorModuleReused": true,
+      "controls": [
+        [
+          63,
+          "accepted"
+        ],
+        [
+          64,
+          "accepted"
+        ],
+        [
+          65,
+          "accepted"
+        ],
+        [
+          1024,
+          "accepted"
+        ]
+      ]
+    },
+    {
+      "mode": "shared-edge",
+      "scenario": "late-rollback",
+      "preflightMatches": true,
+      "sourceAtUse": "legacy",
+      "priorModuleReused": null,
+      "controls": [
+        [
+          63,
+          "accepted"
+        ],
+        [
+          64,
+          "accepted"
+        ],
+        [
+          65,
+          "accepted"
+        ],
+        [
+          1024,
+          "accepted"
+        ]
+      ]
+    }
+  ],
+  "fetches": [
+    [
+      "matrix.mjs",
+      "8ddff50809cb07d77cef403b493e9179689bdb975dc429b550f601c99285f8b0"
+    ],
+    [
+      "entry-only/cold/entry.mjs?r=bounded",
+      "16ac912db35ebdcb010c9c18036f8ad785e72d5f1d5b62dad1ef2676e1488472"
+    ],
+    [
+      "entry-only/cold/api.mjs",
+      "2756ecb61698acf98f94e5570ba2d9b2738da4c3d327f03f8b45b109dbcd05b2"
+    ],
+    [
+      "entry-only/warm-upgrade/entry.mjs?r=legacy",
+      "ea547f531cc8ca7b84322ca5457ec7990cf316840978bfede03191fdf97553d1"
+    ],
+    [
+      "entry-only/warm-upgrade/api.mjs",
+      "15f5fa96bb0117a3270323d84d2267d8c9e9f77058c5f3a03be538e824b9ada4"
+    ],
+    [
+      "entry-only/warm-upgrade/entry.mjs?r=bounded",
+      "16ac912db35ebdcb010c9c18036f8ad785e72d5f1d5b62dad1ef2676e1488472"
+    ],
+    [
+      "entry-only/late-rollback/entry.mjs?r=bounded",
+      "16ac912db35ebdcb010c9c18036f8ad785e72d5f1d5b62dad1ef2676e1488472"
+    ],
+    [
+      "entry-only/late-rollback/api.mjs",
+      "15f5fa96bb0117a3270323d84d2267d8c9e9f77058c5f3a03be538e824b9ada4"
+    ],
+    [
+      "whole-graph/cold/11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e/entry.mjs",
+      "16ac912db35ebdcb010c9c18036f8ad785e72d5f1d5b62dad1ef2676e1488472"
+    ],
+    [
+      "whole-graph/cold/11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e/api.mjs",
+      "2756ecb61698acf98f94e5570ba2d9b2738da4c3d327f03f8b45b109dbcd05b2"
+    ],
+    [
+      "whole-graph/warm-upgrade/1eae0027f34414a3410251318fa7c5d931f9d069829b2f1bf5c3b153f92580c3/entry.mjs",
+      "ea547f531cc8ca7b84322ca5457ec7990cf316840978bfede03191fdf97553d1"
+    ],
+    [
+      "whole-graph/warm-upgrade/1eae0027f34414a3410251318fa7c5d931f9d069829b2f1bf5c3b153f92580c3/api.mjs",
+      "15f5fa96bb0117a3270323d84d2267d8c9e9f77058c5f3a03be538e824b9ada4"
+    ],
+    [
+      "whole-graph/warm-upgrade/11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e/entry.mjs",
+      "16ac912db35ebdcb010c9c18036f8ad785e72d5f1d5b62dad1ef2676e1488472"
+    ],
+    [
+      "whole-graph/warm-upgrade/11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e/api.mjs",
+      "2756ecb61698acf98f94e5570ba2d9b2738da4c3d327f03f8b45b109dbcd05b2"
+    ],
+    [
+      "whole-graph/late-rollback/11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e/entry.mjs",
+      "16ac912db35ebdcb010c9c18036f8ad785e72d5f1d5b62dad1ef2676e1488472"
+    ],
+    [
+      "whole-graph/late-rollback/11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e/api.mjs",
+      "2756ecb61698acf98f94e5570ba2d9b2738da4c3d327f03f8b45b109dbcd05b2"
+    ],
+    [
+      "whole-graph/purged/11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e/entry.mjs",
+      "16ac912db35ebdcb010c9c18036f8ad785e72d5f1d5b62dad1ef2676e1488472"
+    ],
+    [
+      "whole-graph/purged/11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e/api.mjs",
+      null
+    ],
+    [
+      "whole-graph/overwritten/11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e/entry.mjs",
+      "16ac912db35ebdcb010c9c18036f8ad785e72d5f1d5b62dad1ef2676e1488472"
+    ],
+    [
+      "whole-graph/overwritten/11e85b6b2ae5bf77cd6056ed48a5e87e26c66e50768032866ee652f5741dd45e/api.mjs",
+      "15f5fa96bb0117a3270323d84d2267d8c9e9f77058c5f3a03be538e824b9ada4"
+    ],
+    [
+      "shared-edge/cold/765eaee7485960a6c7023fb026ca9b2f48c6e4ea9dcf1ade6a09472b9e5581c8/entry.mjs",
+      "b063c6e424dbe581700a6a8f567d97bfdd728d1f5941c923c7a91e07ce44deb8"
+    ],
+    [
+      "shared-edge/cold/shared/api.mjs",
+      "2756ecb61698acf98f94e5570ba2d9b2738da4c3d327f03f8b45b109dbcd05b2"
+    ],
+    [
+      "shared-edge/warm-upgrade/0f655677fe6bdb9823c307e87f2adb93344e7c8da68d3e42159faae4faf4c01f/entry.mjs",
+      "e72e03dcb197490563c6e1bdb3a63cd40fb028498f7c8c9888dbd3f2344d8648"
+    ],
+    [
+      "shared-edge/warm-upgrade/shared/api.mjs",
+      "15f5fa96bb0117a3270323d84d2267d8c9e9f77058c5f3a03be538e824b9ada4"
+    ],
+    [
+      "shared-edge/warm-upgrade/765eaee7485960a6c7023fb026ca9b2f48c6e4ea9dcf1ade6a09472b9e5581c8/entry.mjs",
+      "b063c6e424dbe581700a6a8f567d97bfdd728d1f5941c923c7a91e07ce44deb8"
+    ],
+    [
+      "shared-edge/late-rollback/765eaee7485960a6c7023fb026ca9b2f48c6e4ea9dcf1ade6a09472b9e5581c8/entry.mjs",
+      "b063c6e424dbe581700a6a8f567d97bfdd728d1f5941c923c7a91e07ce44deb8"
+    ],
+    [
+      "shared-edge/late-rollback/shared/api.mjs",
+      "15f5fa96bb0117a3270323d84d2267d8c9e9f77058c5f3a03be538e824b9ada4"
+    ]
+  ]
+}

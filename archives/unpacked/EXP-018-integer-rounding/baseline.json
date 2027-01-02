@@ -1,0 +1,134 @@
+[
+  {
+    "id": "arithmetic",
+    "profile": "common",
+    "expected": "QUAL:arithmetic:-2,-1,6",
+    "description": "Integer division truncates toward zero; remainder sign follows dividend."
+  },
+  {
+    "id": "int64",
+    "profile": "common",
+    "expected": "QUAL:int64:-9223372036854775808,9007199254740993",
+    "description": "Signed overflow and integers above JavaScript safe-number range."
+  },
+  {
+    "id": "uint64",
+    "profile": "common",
+    "expected": "QUAL:uint64:0,18446744073709551615",
+    "description": "Unsigned 64-bit overflow."
+  },
+  {
+    "id": "struct_copy",
+    "profile": "common",
+    "expected": "QUAL:struct_copy:1,9",
+    "description": "Struct value copying must not alias."
+  },
+  {
+    "id": "pointer",
+    "profile": "common",
+    "expected": "QUAL:pointer:9,9",
+    "description": "Pointer identity and writes."
+  },
+  {
+    "id": "slice_alias",
+    "profile": "common",
+    "expected": "QUAL:slice_alias:8,8,7",
+    "description": "Slice backing storage and append."
+  },
+  {
+    "id": "array_copy",
+    "profile": "common",
+    "expected": "QUAL:array_copy:1,7",
+    "description": "Array copies do not share mutations."
+  },
+  {
+    "id": "map_nil",
+    "profile": "common",
+    "expected": "QUAL:map_nil:true,false,0,false,5,true",
+    "description": "Missing keys and nil versus allocated maps."
+  },
+  {
+    "id": "typed_nil",
+    "profile": "common",
+    "expected": "QUAL:typed_nil:false,true",
+    "description": "Typed nil in non-nil interface and type assertion."
+  },
+  {
+    "id": "interface_dispatch",
+    "profile": "common",
+    "expected": "QUAL:interface_dispatch:12,ok",
+    "description": "Interface method dispatch and type assertion."
+  },
+  {
+    "id": "closure",
+    "profile": "common",
+    "expected": "QUAL:closure:3,6",
+    "description": "Closures retain mutable captured state."
+  },
+  {
+    "id": "generics",
+    "profile": "common",
+    "expected": "QUAL:generics:9,hello",
+    "description": "Generic types and instantiation."
+  },
+  {
+    "id": "defer_recover",
+    "profile": "common",
+    "expected": "QUAL:defer_recover:caught,after",
+    "description": "Deferred recovery resumes outer call."
+  },
+  {
+    "id": "defer_lifo",
+    "profile": "common",
+    "expected": "QUAL:defer_lifo:321",
+    "description": "Defer execution order."
+  },
+  {
+    "id": "channel",
+    "profile": "common",
+    "expected": "QUAL:channel:42,false",
+    "description": "Unbuffered channel, goroutine and closed-channel semantics."
+  },
+  {
+    "id": "select",
+    "profile": "common",
+    "expected": "QUAL:select:7",
+    "description": "Select with one ready channel."
+  },
+  {
+    "id": "utf8",
+    "profile": "common",
+    "expected": "QUAL:utf8:6,3,195",
+    "description": "UTF-8 bytes vs Unicode rune length."
+  },
+  {
+    "id": "reflect",
+    "profile": "common",
+    "expected": "QUAL:reflect:N,int,9",
+    "description": "Reflection on struct field and value."
+  },
+  {
+    "id": "json",
+    "profile": "common",
+    "expected": "QUAL:json:{\"n\":7}",
+    "description": "Standard library JSON struct tags."
+  },
+  {
+    "id": "timer",
+    "profile": "common",
+    "expected": "QUAL:timer:fired",
+    "description": "Async timer wakes correctly, no speed assertion."
+  },
+  {
+    "id": "modern_loop_binding",
+    "profile": "modern",
+    "expected": "QUAL:modern_loop_binding:012",
+    "description": "Go 1.22 per-iteration variable semantics."
+  },
+  {
+    "id": "modern_range_int",
+    "profile": "modern",
+    "expected": "QUAL:modern_range_int:012",
+    "description": "Go 1.22 range-over-integer syntax."
+  }
+]

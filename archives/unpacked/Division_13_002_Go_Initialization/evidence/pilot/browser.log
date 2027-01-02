@@ -1,0 +1,60 @@
+{'browser': '143.0.7499.0', 'playwright': '1.62.0', 'python': '3.12.16', 'os': 'Linux-6.18.64-x86_64-with-glibc2.41'}
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+Traceback (most recent call last):
+  File "/workspace/scratch/efa85694ebc4/d13-002/trace.py", line 97, in <module>
+    asyncio.run(main())
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/efa85694ebc4/d13-002/trace.py", line 93, in main
+    rows=await asyncio.gather(*(trial(b,c,m,r) for c in ['pure','init','global','indirect','shared'] for m in ['auto','bundle','unsafe'] for r in ['','/repo']))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/efa85694ebc4/d13-002/trace.py", line 60, in trial
+    values.append(await page.locator('output').text_content())
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/async_api/_generated.py", line 20259, in text_content
+    await self._impl_obj.text_content(timeout=to_milliseconds(timeout))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_locator.py", line 684, in text_content
+    return await self._frame.text_content(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_frame.py", line 736, in text_content
+    return await self._channel.send(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.text_content: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("output")
+

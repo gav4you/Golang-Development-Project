@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "sweep",
+  "want": "QUAL:sweep:22340,456,0,0,0",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/wide030/goesm/sweep/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../wide030/goesm/sweep/dist/sweep.js.map\n../../../wide030/goesm/sweep/dist/sweep.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 4670600,
+  "sha256": "b6875b895c14c153e7bc46dc2f810e050f5b26e020802421d54e44463ff6424c",
+  "observed": "QUAL:sweep:22340,456,456,0,0",
+  "messages": [
+    [
+      "log",
+      "QUAL:sweep:22340,456,456,0,0"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "different"
+}

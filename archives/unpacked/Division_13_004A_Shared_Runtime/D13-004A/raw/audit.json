@@ -1,0 +1,14 @@
+{
+  "1": 7,
+  "1course": "page does not pin selected course and revision",
+  "1revision": "page does not pin selected course and revision",
+  "1omitRetained": "supported asset missing or modified",
+  "1corrupt": "supported asset missing or modified",
+  "1extra": "unexpected files",
+  "2": 7,
+  "2course": "page does not pin selected course and revision",
+  "2revision": "page does not pin selected course and revision",
+  "2omitRetained": "supported asset missing or modified",
+  "2corrupt": "supported asset missing or modified",
+  "2extra": "unexpected files"
+}

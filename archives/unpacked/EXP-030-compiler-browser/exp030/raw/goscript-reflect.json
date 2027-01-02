@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "reflect",
+  "want": "QUAL:reflect:N,int,9",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/reflect/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:07+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/reflect/ts/@goscript/example.com/qualification/reflect/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/reflect/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/reflect/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/reflect/out.js  456.4kb\n\n\u26a1 Done in 101ms\n"
+    }
+  ],
+  "bytes": 467342,
+  "sha256": "23c1367ed4c514913d9a8926eb44806c4e438c1928b5f4663f036dc281a5b56c",
+  "observed": "QUAL:reflect:N,int,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:reflect:"
+    ],
+    [
+      "log",
+      "N,int,9"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

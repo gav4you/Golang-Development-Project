@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>ForX caption timing lab</title>
+<h1>Caption timing probes</h1>
+<p>Native HLS only. Keep the test tones muted. Select a layout, then start a fresh video. Check the player and its subtitle menu. A missing event or unsupported codec is inconclusive.</p>
+<label>Layout <select id="layout"><option>default</option><option>zero</option><option>wrap</option><option>two</option></select></label>
+<label>Track <select id="variant"><option>repaired</option><option>raw</option></select></label>
+<label>Start in seconds <select id="time"><option>0</option><option>1.05</option><option>2.05</option></select></label>
+<button id="start">Start muted</button>
+<div id="screen"></div><p id="status" role="status">Awaiting test</p><pre id="log"></pre>
+<script type="module">
+const el=id=>document.getElementById(id);
+let current;
+el('start').onclick=async()=>{
+ if(current){current.pause();current.removeAttribute('src');current.load()}
+ const v=current=document.createElement('video');
+ v.controls=true;v.muted=true;v.playsInline=true;v.style.width='min(100%,960px)';
+ el('screen').replaceChildren(v);
+ const path='evidence/'+el('layout').value+'/'+el('variant').value+'-master.m3u8#t='+el('time').value;
+ const trace={path,ua:navigator.userAgent,events:[]};
+ const note=event=>{
+  if(v!==current)return;
+  trace.events.push({event,t:v.currentTime,w:v.videoWidth,tracks:Array.from(v.textTracks,t=>({mode:t.mode,active:Array.from(t.activeCues||[],c=>[c.id,c.startTime,c.endTime,c.text])}))});
+  el('log').textContent=JSON.stringify(trace,null,2);
+ };
+ if(!v.canPlayType('application/vnd.apple.mpegurl')){el('status').textContent='No native HLS reported';el('log').textContent='';return}
+ v.textTracks.onaddtrack=e=>{e.track.oncuechange=()=>note('cuechange');note('track')};
+ for(const e of ['loadedmetadata','playing','seeked','ended','error'])v.addEventListener(e,()=>{if(v===current)el('status').textContent=e;note(e)});
+ v.src=path;
+ try{await v.play()}catch(e){note(String(e))}
+};
+</script></html>

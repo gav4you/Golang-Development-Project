@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "utf8",
+  "want": "QUAL:utf8:6,3,195",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:utf8:6,3,195\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:utf8:6,3,195",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

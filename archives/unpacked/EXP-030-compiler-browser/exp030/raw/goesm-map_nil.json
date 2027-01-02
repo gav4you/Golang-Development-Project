@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "map_nil",
+  "want": "QUAL:map_nil:true,false,0,false,5,true",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/map_nil/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/map_nil/dist/map_nil.js.map\n../../../../../gen030/goesm/map_nil/dist/map_nil.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 249028,
+  "sha256": "55ac55bb420070a875d1c0cd609bd83f9920a5e3d6421060f5c97c2440ff7d0c",
+  "observed": "QUAL:map_nil:true,false,0,false,5,true",
+  "messages": [
+    [
+      "log",
+      "QUAL:map_nil:true,false,0,false,5,true"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

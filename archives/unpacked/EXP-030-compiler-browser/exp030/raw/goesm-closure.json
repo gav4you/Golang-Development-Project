@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "closure",
+  "want": "QUAL:closure:3,6",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/closure/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/closure/dist/closure.js.map\n../../../../../gen030/goesm/closure/dist/closure.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 245455,
+  "sha256": "ee5fd6c0287f8eaa33699d2f14d8960be9266d29b14fa33f8787ebcf667e96d8",
+  "observed": "QUAL:closure:3,6",
+  "messages": [
+    [
+      "log",
+      "QUAL:closure:3,6"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

@@ -1,0 +1,333 @@
+{
+  "runtime": "v24.24.0",
+  "zlib": "1.4-02826db",
+  "platform": "linux",
+  "arch": "x64",
+  "sourceHashes": {
+    "catalog.mjs": "f67f42fc83e824d14f4c09fa24f745f59c49b0dc8675efc627bffe67360c0246",
+    "growth.mjs": "6a30f74680fb2319f6219ae34a1cf2e4dca1e9e0e2fa15cf238ae55f881b6196"
+  },
+  "unit": "gzip HTTP body bytes",
+  "results": [
+    {
+      "mode": "global",
+      "total": 1,
+      "changed": false,
+      "initialJS": 3093,
+      "open": 3196,
+      "idle": 0,
+      "beforePlay": 3196,
+      "play": 54,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 238,
+          "raw": 285,
+          "sha256": "48ae1ff5c7de742b2ed8d77cfa58e661afa1562867eef60421d1213983aab2ae"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "route",
+      "total": 1,
+      "changed": false,
+      "initialJS": 3079,
+      "open": 3182,
+      "idle": 0,
+      "beforePlay": 3182,
+      "play": 54,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 224,
+          "raw": 262,
+          "sha256": "f66f4534bfacc30404d706eb9fe0e3513ae091849b22f1f3ac25cf82641d65fb"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "global",
+      "total": 100,
+      "changed": false,
+      "initialJS": 6668,
+      "open": 6771,
+      "idle": 0,
+      "beforePlay": 6771,
+      "play": 54,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 3813,
+          "raw": 8106,
+          "sha256": "c606d4c8226198089b4d50d2478eae25ef2eb107b72baee2249ba25182936e0e"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "route",
+      "total": 100,
+      "changed": false,
+      "initialJS": 3079,
+      "open": 3182,
+      "idle": 0,
+      "beforePlay": 3182,
+      "play": 54,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 224,
+          "raw": 262,
+          "sha256": "f66f4534bfacc30404d706eb9fe0e3513ae091849b22f1f3ac25cf82641d65fb"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "global",
+      "total": 10000,
+      "changed": false,
+      "initialJS": 369756,
+      "open": 369859,
+      "idle": 0,
+      "beforePlay": 369859,
+      "play": 54,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 366901,
+          "raw": 790206,
+          "sha256": "91b867e4734bb14c7fb2d102bc4a79c85190b4c353d4fd8579b1a655760fd025"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "route",
+      "total": 10000,
+      "changed": false,
+      "initialJS": 3079,
+      "open": 3182,
+      "idle": 0,
+      "beforePlay": 3182,
+      "play": 54,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 224,
+          "raw": 262,
+          "sha256": "f66f4534bfacc30404d706eb9fe0e3513ae091849b22f1f3ac25cf82641d65fb"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "global",
+      "total": 10000,
+      "changed": true,
+      "initialJS": 369757,
+      "open": 369860,
+      "idle": 0,
+      "beforePlay": 369860,
+      "play": 54,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 366902,
+          "raw": 790206,
+          "sha256": "c455a1c854d62c01def50c0dc849c68b7c0c7f078fb2fb365592762f81d2591c"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    },
+    {
+      "mode": "route",
+      "total": 10000,
+      "changed": true,
+      "initialJS": 3079,
+      "open": 3182,
+      "idle": 0,
+      "beforePlay": 3182,
+      "play": 54,
+      "trace": [
+        {
+          "phase": "open",
+          "path": "/repo/index.html",
+          "gzip": 103,
+          "raw": 106,
+          "sha256": "262c75b97cc617f8075b12c65db8a5cf9ce0f863520e827469314b5cb812fb21"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/main.js",
+          "gzip": 224,
+          "raw": 262,
+          "sha256": "f66f4534bfacc30404d706eb9fe0e3513ae091849b22f1f3ac25cf82641d65fb"
+        },
+        {
+          "phase": "open",
+          "path": "/repo/course-4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15.js",
+          "gzip": 2855,
+          "raw": 11197,
+          "sha256": "4f4c301aa12648beddcdf557d96fc9347798e910d9645dd9aeaec78fa4fcfd15"
+        },
+        {
+          "phase": "play",
+          "path": "/repo/player.js",
+          "gzip": 54,
+          "raw": 38,
+          "sha256": "70638c00b41aef61babbebbb09b60c2736f52deadb1a3d98569a0fa0f2e6b420"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "count": 1,
+    "pagesChecked": 1,
+    "rejected": 8,
+    "selected": [
+      "91d2b5f0ba5c88a791a8600d294fdc894e2f80f7f5f8236ff512fee43134f269",
+      "3e90d12b2f0348d413cf814e3879e46821b93fcbfeff5bdeb99faa23ecd33852",
+      "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+    ]
+  },
+  {
+    "count": 100,
+    "pagesChecked": 100,
+    "rejected": 8,
+    "selected": [
+      "91d2b5f0ba5c88a791a8600d294fdc894e2f80f7f5f8236ff512fee43134f269",
+      "3e90d12b2f0348d413cf814e3879e46821b93fcbfeff5bdeb99faa23ecd33852",
+      "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+    ]
+  },
+  {
+    "count": 10000,
+    "pagesChecked": 10000,
+    "rejected": 8,
+    "selected": [
+      "91d2b5f0ba5c88a791a8600d294fdc894e2f80f7f5f8236ff512fee43134f269",
+      "3e90d12b2f0348d413cf814e3879e46821b93fcbfeff5bdeb99faa23ecd33852",
+      "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+    ]
+  }
+]

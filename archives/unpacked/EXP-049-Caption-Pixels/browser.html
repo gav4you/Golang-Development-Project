@@ -1,0 +1,45 @@
+<!doctype html>
+<meta charset="utf-8"><title>EXP-049 • Speaker zones</title>
+<style>body{font:1rem system-ui;margin:0;background:#eee}video{width:min(100%,1280px);aspect-ratio:16/9;display:block;background:black}main{padding:1em}pre{white-space:pre-wrap}</style>
+<video muted playsinline preload="metadata" src="seed/aligned.mp4"></video>
+<main>
+<label>Case <select id="which"><option>twin</option><option>twin-swap</option><option>distinct</option><option>distinct-swap</option></select></label>
+<label>Show <select id="part"><option>blank</option><option>both</option><option>left</option><option>right</option></select></label>
+<button type="button">Load and pause</button>
+<p role="status">Take four equal video-only screenshots at the same scale. Check the active IDs before capture.</p>
+<pre></pre>
+</main>
+<script type="module">
+const el=q=>document.querySelector(q),v=el('video'),button=el('button'),report=el('pre')
+function wait(obj,ev){
+ return new Promise((ok,no)=>{
+  const a=new AbortController(),timer=setTimeout(()=>end(false),12000)
+  function end(pass){clearTimeout(timer);a.abort();pass?ok():no(Error(ev+' unavailable'))}
+  obj.addEventListener(ev,()=>end(true),{signal:a.signal})
+  obj.addEventListener('error',()=>end(false),{signal:a.signal})
+ })
+}
+button.onclick=async()=>{
+ const key=el('#which').value,part=el('#part').value
+ button.disabled=true;report.textContent='';el('p').textContent='Loading'
+ try{
+  for(const t of v.querySelectorAll('track')){t.track.mode='disabled';t.remove()}
+  if(v.error)throw Error('decoder')
+  if(v.readyState<1)await wait(v,'loadedmetadata')
+  v.pause()
+  let t
+  if(part!=='blank'){
+   t=document.createElement('track');t.kind='captions';t.srclang='he';t.label='Hebrew'
+   const loaded=wait(t,'load')
+   t.src='evidence/'+key+'-'+part+'.vtt';v.append(t);t.track.mode='showing';await loaded
+  }
+  const seek=wait(v,'seeked');v.currentTime=1;await seek
+  for(let i=0;i<3;i++)await new Promise(requestAnimationFrame)
+  const cues=Array.from(t?.track.activeCues??[],c=>[c.id,c.line,c.position,c.text])
+  const expected=part==='both'?['left','right']:part==='blank'?[]:[part]
+  report.textContent=JSON.stringify({key,part,seconds:v.currentTime,cues,width:v.clientWidth,height:v.clientHeight},null,2)
+  if(cues.length!==expected.length||expected.some(id=>!cues.some(c=>c[0]===id)))throw Error('unexpected cue list')
+  el('p').textContent='Check the visible video and capture its rectangle. Cue IDs alone do not verify placement.'
+ }catch(e){el('p').textContent='Unverified. '+e.message}finally{button.disabled=false}
+}
+</script>

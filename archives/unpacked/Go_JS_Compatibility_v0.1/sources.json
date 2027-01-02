@@ -1,0 +1,32 @@
+[
+  {
+    "dest": "refgo/extended_pictographic.go",
+    "url": "https://raw.githubusercontent.com/getopenpost/openpost/f1a01d947b7af60927326120c8a4505d05bc7f0c/apps/server/internal/providerlimits/extended_pictographic.go",
+    "sha256": "dab5a71956b12b7937c9ef88f14e290bfa2e704d5cbff0a60e70ef6c92a733a9"
+  },
+  {
+    "dest": "refgo/text.go",
+    "url": "https://raw.githubusercontent.com/getopenpost/openpost/f1a01d947b7af60927326120c8a4505d05bc7f0c/apps/server/internal/providerlimits/text.go",
+    "sha256": "74de5888ad0c5486343d4297422f6c5fd37ff3168d5a5b9dcdff9ba23e07d2b7"
+  },
+  {
+    "dest": "refts/fixtures.json",
+    "url": "https://raw.githubusercontent.com/getopenpost/openpost/f1a01d947b7af60927326120c8a4505d05bc7f0c/packages/platform-text/conformance/fixtures.json",
+    "sha256": "2696a15c35cc415ff781857cdd29ea677d7b686c1ab0209addfc325c1f92b914"
+  },
+  {
+    "dest": "refts/graphemes.ts",
+    "url": "https://raw.githubusercontent.com/getopenpost/openpost/f1a01d947b7af60927326120c8a4505d05bc7f0c/packages/platform-text/src/graphemes.ts",
+    "sha256": "5e5fb7ad7de7b3b14dcdd3e088bb5930c123086720842bef9f4a0dd5ecc32eb4"
+  },
+  {
+    "dest": "refts/index.ts",
+    "url": "https://raw.githubusercontent.com/getopenpost/openpost/f1a01d947b7af60927326120c8a4505d05bc7f0c/packages/platform-text/src/index.ts",
+    "sha256": "0641ae489015ad52c5be9fec708a5a2592c0b84d7e9b9b66c86d5bf963f5209c"
+  },
+  {
+    "dest": "refts/count.length.ts",
+    "url": "https://raw.githubusercontent.com/gitroomhq/postiz-app/59acae5a27fe6d489ba3a9cc390d445a4a00204b/libraries/helpers/src/utils/count.length.ts",
+    "sha256": "ee83480d891320e96cedfc35a628b08a3d5a59531e49868793c406d0f70bcb86"
+  }
+]

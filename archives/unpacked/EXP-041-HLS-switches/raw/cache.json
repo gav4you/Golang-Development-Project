@@ -1,0 +1,1058 @@
+[
+ {
+  "pair": [
+   "low2",
+   "avoid"
+  ],
+  "hashed": false,
+  "step": 0,
+  "name": "low2",
+  "expectedInit": "d132194b387853c7fea25f765a32feb8fd15a51a9d3d5c1a4daae915db684b23",
+  "firstTicks": 1980,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    false,
+    819,
+    "d132194b387853c7fea25f765a32feb8fd15a51a9d3d5c1a4daae915db684b23"
+   ],
+   [
+    "/v0.m4s",
+    false,
+    10575,
+    "63fc9ecf2abeb977721c1876f5a3a13ee275723ab3aedc5d384cc4de1d05442c"
+   ],
+   [
+    "/v1.m4s",
+    false,
+    10093,
+    "27060b25d2e9d39670f48c6f9785be218ce5b4982998359d961802399bbdfb78"
+   ],
+   [
+    "/v2.m4s",
+    false,
+    10077,
+    "dedd38284c07cb3691616f4b6481363bcea316a388b81c8f68ccd38f7c7612ac"
+   ]
+  ],
+  "packetHash": "dd06a395d8045b69404776653d2a327c9e65fb68659e90a5e0a6813367603160"
+ },
+ {
+  "pair": [
+   "low2",
+   "avoid"
+  ],
+  "hashed": false,
+  "step": 1,
+  "name": "avoid",
+  "expectedInit": "1c75375f468af3c9d67275d5e838e785b270a86a9d97a154f0c0d346bcf72bb9",
+  "firstTicks": 1980,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    true,
+    819,
+    "d132194b387853c7fea25f765a32feb8fd15a51a9d3d5c1a4daae915db684b23"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10575,
+    "63fc9ecf2abeb977721c1876f5a3a13ee275723ab3aedc5d384cc4de1d05442c"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    10093,
+    "27060b25d2e9d39670f48c6f9785be218ce5b4982998359d961802399bbdfb78"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    10077,
+    "dedd38284c07cb3691616f4b6481363bcea316a388b81c8f68ccd38f7c7612ac"
+   ]
+  ],
+  "packetHash": "dd06a395d8045b69404776653d2a327c9e65fb68659e90a5e0a6813367603160"
+ },
+ {
+  "pair": [
+   "low2",
+   "avoid"
+  ],
+  "hashed": false,
+  "step": 2,
+  "name": "low2",
+  "expectedInit": "d132194b387853c7fea25f765a32feb8fd15a51a9d3d5c1a4daae915db684b23",
+  "firstTicks": 1980,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    true,
+    819,
+    "d132194b387853c7fea25f765a32feb8fd15a51a9d3d5c1a4daae915db684b23"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10575,
+    "63fc9ecf2abeb977721c1876f5a3a13ee275723ab3aedc5d384cc4de1d05442c"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    10093,
+    "27060b25d2e9d39670f48c6f9785be218ce5b4982998359d961802399bbdfb78"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    10077,
+    "dedd38284c07cb3691616f4b6481363bcea316a388b81c8f68ccd38f7c7612ac"
+   ]
+  ],
+  "packetHash": "dd06a395d8045b69404776653d2a327c9e65fb68659e90a5e0a6813367603160"
+ },
+ {
+  "pair": [
+   "low2",
+   "avoid"
+  ],
+  "hashed": true,
+  "step": 0,
+  "name": "low2",
+  "expectedInit": "d132194b387853c7fea25f765a32feb8fd15a51a9d3d5c1a4daae915db684b23",
+  "firstTicks": 1980,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "802270115b24b5a2571be318d80fa5f043f2eb0d97229451f3ffb3d2707c82c2"
+   ],
+   [
+    "/init-d132194b387853c7fea25f765a32feb8fd15a51a9d3d5c1a4daae915db684b23.mp4",
+    false,
+    819,
+    "d132194b387853c7fea25f765a32feb8fd15a51a9d3d5c1a4daae915db684b23"
+   ],
+   [
+    "/v0.m4s",
+    false,
+    10575,
+    "63fc9ecf2abeb977721c1876f5a3a13ee275723ab3aedc5d384cc4de1d05442c"
+   ],
+   [
+    "/v1.m4s",
+    false,
+    10093,
+    "27060b25d2e9d39670f48c6f9785be218ce5b4982998359d961802399bbdfb78"
+   ],
+   [
+    "/v2.m4s",
+    false,
+    10077,
+    "dedd38284c07cb3691616f4b6481363bcea316a388b81c8f68ccd38f7c7612ac"
+   ]
+  ],
+  "packetHash": "dd06a395d8045b69404776653d2a327c9e65fb68659e90a5e0a6813367603160"
+ },
+ {
+  "pair": [
+   "low2",
+   "avoid"
+  ],
+  "hashed": true,
+  "step": 1,
+  "name": "avoid",
+  "expectedInit": "1c75375f468af3c9d67275d5e838e785b270a86a9d97a154f0c0d346bcf72bb9",
+  "firstTicks": 0,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "4e5fb1db29fffdf013a63f7bb03126c700c9e2fc03e2923f7350bf8f0d962417"
+   ],
+   [
+    "/init-1c75375f468af3c9d67275d5e838e785b270a86a9d97a154f0c0d346bcf72bb9.mp4",
+    false,
+    807,
+    "1c75375f468af3c9d67275d5e838e785b270a86a9d97a154f0c0d346bcf72bb9"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10575,
+    "63fc9ecf2abeb977721c1876f5a3a13ee275723ab3aedc5d384cc4de1d05442c"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    10093,
+    "27060b25d2e9d39670f48c6f9785be218ce5b4982998359d961802399bbdfb78"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    10077,
+    "dedd38284c07cb3691616f4b6481363bcea316a388b81c8f68ccd38f7c7612ac"
+   ]
+  ],
+  "packetHash": "9593b1a84bc202ec348290b96b3dc27c5815fbb6fd33edeb207a1a1ceef708c9"
+ },
+ {
+  "pair": [
+   "low2",
+   "avoid"
+  ],
+  "hashed": true,
+  "step": 2,
+  "name": "low2",
+  "expectedInit": "d132194b387853c7fea25f765a32feb8fd15a51a9d3d5c1a4daae915db684b23",
+  "firstTicks": 1980,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "802270115b24b5a2571be318d80fa5f043f2eb0d97229451f3ffb3d2707c82c2"
+   ],
+   [
+    "/init-d132194b387853c7fea25f765a32feb8fd15a51a9d3d5c1a4daae915db684b23.mp4",
+    true,
+    819,
+    "d132194b387853c7fea25f765a32feb8fd15a51a9d3d5c1a4daae915db684b23"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10575,
+    "63fc9ecf2abeb977721c1876f5a3a13ee275723ab3aedc5d384cc4de1d05442c"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    10093,
+    "27060b25d2e9d39670f48c6f9785be218ce5b4982998359d961802399bbdfb78"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    10077,
+    "dedd38284c07cb3691616f4b6481363bcea316a388b81c8f68ccd38f7c7612ac"
+   ]
+  ],
+  "packetHash": "dd06a395d8045b69404776653d2a327c9e65fb68659e90a5e0a6813367603160"
+ },
+ {
+  "pair": [
+   "high2",
+   "fixed8"
+  ],
+  "hashed": false,
+  "step": 0,
+  "name": "high2",
+  "expectedInit": "47bf5087515f140fae05378b10a6b65658173448d1096e7748be5d95dc92dbba",
+  "firstTicks": 1980,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    false,
+    820,
+    "47bf5087515f140fae05378b10a6b65658173448d1096e7748be5d95dc92dbba"
+   ],
+   [
+    "/v0.m4s",
+    false,
+    101818,
+    "8eecb55221943f52f3254095908c19b379135bc782724633db6cd58c347f6439"
+   ],
+   [
+    "/v1.m4s",
+    false,
+    101343,
+    "00075603633e29244db745fc6b6b583eddef37bbf4a4949623df67bb3df494d4"
+   ],
+   [
+    "/v2.m4s",
+    false,
+    101325,
+    "5ddaac867f22a073ba333893e6147d9826891ca84ed666ae7e713ebc2324514d"
+   ]
+  ],
+  "packetHash": "dd06a395d8045b69404776653d2a327c9e65fb68659e90a5e0a6813367603160"
+ },
+ {
+  "pair": [
+   "high2",
+   "fixed8"
+  ],
+  "hashed": false,
+  "step": 1,
+  "name": "fixed8",
+  "expectedInit": "ff751fb6923dc1b2c5151808e1aa6ddb6952331746d716bc50e508445e3f0b42",
+  "firstTicks": 1980,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    true,
+    820,
+    "47bf5087515f140fae05378b10a6b65658173448d1096e7748be5d95dc92dbba"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    101818,
+    "8eecb55221943f52f3254095908c19b379135bc782724633db6cd58c347f6439"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    101343,
+    "00075603633e29244db745fc6b6b583eddef37bbf4a4949623df67bb3df494d4"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    101325,
+    "5ddaac867f22a073ba333893e6147d9826891ca84ed666ae7e713ebc2324514d"
+   ]
+  ],
+  "packetHash": "dd06a395d8045b69404776653d2a327c9e65fb68659e90a5e0a6813367603160"
+ },
+ {
+  "pair": [
+   "high2",
+   "fixed8"
+  ],
+  "hashed": false,
+  "step": 2,
+  "name": "high2",
+  "expectedInit": "47bf5087515f140fae05378b10a6b65658173448d1096e7748be5d95dc92dbba",
+  "firstTicks": 1980,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    true,
+    820,
+    "47bf5087515f140fae05378b10a6b65658173448d1096e7748be5d95dc92dbba"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    101818,
+    "8eecb55221943f52f3254095908c19b379135bc782724633db6cd58c347f6439"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    101343,
+    "00075603633e29244db745fc6b6b583eddef37bbf4a4949623df67bb3df494d4"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    101325,
+    "5ddaac867f22a073ba333893e6147d9826891ca84ed666ae7e713ebc2324514d"
+   ]
+  ],
+  "packetHash": "dd06a395d8045b69404776653d2a327c9e65fb68659e90a5e0a6813367603160"
+ },
+ {
+  "pair": [
+   "high2",
+   "fixed8"
+  ],
+  "hashed": true,
+  "step": 0,
+  "name": "high2",
+  "expectedInit": "47bf5087515f140fae05378b10a6b65658173448d1096e7748be5d95dc92dbba",
+  "firstTicks": 1980,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "600dd2cf036653356b04b28e715e0d20fbb23c0e9a9381a0e5aa2a80fb5a0b77"
+   ],
+   [
+    "/init-47bf5087515f140fae05378b10a6b65658173448d1096e7748be5d95dc92dbba.mp4",
+    false,
+    820,
+    "47bf5087515f140fae05378b10a6b65658173448d1096e7748be5d95dc92dbba"
+   ],
+   [
+    "/v0.m4s",
+    false,
+    101818,
+    "8eecb55221943f52f3254095908c19b379135bc782724633db6cd58c347f6439"
+   ],
+   [
+    "/v1.m4s",
+    false,
+    101343,
+    "00075603633e29244db745fc6b6b583eddef37bbf4a4949623df67bb3df494d4"
+   ],
+   [
+    "/v2.m4s",
+    false,
+    101325,
+    "5ddaac867f22a073ba333893e6147d9826891ca84ed666ae7e713ebc2324514d"
+   ]
+  ],
+  "packetHash": "dd06a395d8045b69404776653d2a327c9e65fb68659e90a5e0a6813367603160"
+ },
+ {
+  "pair": [
+   "high2",
+   "fixed8"
+  ],
+  "hashed": true,
+  "step": 1,
+  "name": "fixed8",
+  "expectedInit": "ff751fb6923dc1b2c5151808e1aa6ddb6952331746d716bc50e508445e3f0b42",
+  "firstTicks": 0,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "4a352db4f3f1eb2814d62ffa1e12bba1973e440a0854ddc9c78f71ffa76e9466"
+   ],
+   [
+    "/init-ff751fb6923dc1b2c5151808e1aa6ddb6952331746d716bc50e508445e3f0b42.mp4",
+    false,
+    808,
+    "ff751fb6923dc1b2c5151808e1aa6ddb6952331746d716bc50e508445e3f0b42"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    101818,
+    "8eecb55221943f52f3254095908c19b379135bc782724633db6cd58c347f6439"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    101343,
+    "00075603633e29244db745fc6b6b583eddef37bbf4a4949623df67bb3df494d4"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    101325,
+    "5ddaac867f22a073ba333893e6147d9826891ca84ed666ae7e713ebc2324514d"
+   ]
+  ],
+  "packetHash": "9593b1a84bc202ec348290b96b3dc27c5815fbb6fd33edeb207a1a1ceef708c9"
+ },
+ {
+  "pair": [
+   "high2",
+   "fixed8"
+  ],
+  "hashed": true,
+  "step": 2,
+  "name": "high2",
+  "expectedInit": "47bf5087515f140fae05378b10a6b65658173448d1096e7748be5d95dc92dbba",
+  "firstTicks": 1980,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "600dd2cf036653356b04b28e715e0d20fbb23c0e9a9381a0e5aa2a80fb5a0b77"
+   ],
+   [
+    "/init-47bf5087515f140fae05378b10a6b65658173448d1096e7748be5d95dc92dbba.mp4",
+    true,
+    820,
+    "47bf5087515f140fae05378b10a6b65658173448d1096e7748be5d95dc92dbba"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    101818,
+    "8eecb55221943f52f3254095908c19b379135bc782724633db6cd58c347f6439"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    101343,
+    "00075603633e29244db745fc6b6b583eddef37bbf4a4949623df67bb3df494d4"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    101325,
+    "5ddaac867f22a073ba333893e6147d9826891ca84ed666ae7e713ebc2324514d"
+   ]
+  ],
+  "packetHash": "dd06a395d8045b69404776653d2a327c9e65fb68659e90a5e0a6813367603160"
+ },
+ {
+  "pair": [
+   "low1",
+   "fixed1"
+  ],
+  "hashed": false,
+  "step": 0,
+  "name": "low1",
+  "expectedInit": "0032bf28aa5ad70f6b2fb5199679d9a751975a24600b55e4da293988294861ed",
+  "firstTicks": 990,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    false,
+    818,
+    "0032bf28aa5ad70f6b2fb5199679d9a751975a24600b55e4da293988294861ed"
+   ],
+   [
+    "/v0.m4s",
+    false,
+    10298,
+    "f037215ff096ee2a4c6807092350954a7a0bd432fe2fa10467320ea94c2a1764"
+   ],
+   [
+    "/v1.m4s",
+    false,
+    9746,
+    "4236174380a05789473babfe5981901be840b5ffc55324a95c3c8f2f30dc3b9e"
+   ],
+   [
+    "/v2.m4s",
+    false,
+    9786,
+    "ac00d588f6f96c207d8e72ec916b5a3a91a364c1b876155b579fa528ccba6a69"
+   ]
+  ],
+  "packetHash": "66887d319883355feffe52e7bdf1d1590447c21dd8ce459df75d3643d05d9f13"
+ },
+ {
+  "pair": [
+   "low1",
+   "fixed1"
+  ],
+  "hashed": false,
+  "step": 1,
+  "name": "fixed1",
+  "expectedInit": "96d810e250ea75ee435f07e89c42879369c6f5e7eb92f6b6d4717bf8acf94ebc",
+  "firstTicks": 990,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    true,
+    818,
+    "0032bf28aa5ad70f6b2fb5199679d9a751975a24600b55e4da293988294861ed"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10298,
+    "f037215ff096ee2a4c6807092350954a7a0bd432fe2fa10467320ea94c2a1764"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    9746,
+    "4236174380a05789473babfe5981901be840b5ffc55324a95c3c8f2f30dc3b9e"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    9786,
+    "ac00d588f6f96c207d8e72ec916b5a3a91a364c1b876155b579fa528ccba6a69"
+   ]
+  ],
+  "packetHash": "66887d319883355feffe52e7bdf1d1590447c21dd8ce459df75d3643d05d9f13"
+ },
+ {
+  "pair": [
+   "low1",
+   "fixed1"
+  ],
+  "hashed": false,
+  "step": 2,
+  "name": "low1",
+  "expectedInit": "0032bf28aa5ad70f6b2fb5199679d9a751975a24600b55e4da293988294861ed",
+  "firstTicks": 990,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    true,
+    818,
+    "0032bf28aa5ad70f6b2fb5199679d9a751975a24600b55e4da293988294861ed"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10298,
+    "f037215ff096ee2a4c6807092350954a7a0bd432fe2fa10467320ea94c2a1764"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    9746,
+    "4236174380a05789473babfe5981901be840b5ffc55324a95c3c8f2f30dc3b9e"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    9786,
+    "ac00d588f6f96c207d8e72ec916b5a3a91a364c1b876155b579fa528ccba6a69"
+   ]
+  ],
+  "packetHash": "66887d319883355feffe52e7bdf1d1590447c21dd8ce459df75d3643d05d9f13"
+ },
+ {
+  "pair": [
+   "low1",
+   "fixed1"
+  ],
+  "hashed": true,
+  "step": 0,
+  "name": "low1",
+  "expectedInit": "0032bf28aa5ad70f6b2fb5199679d9a751975a24600b55e4da293988294861ed",
+  "firstTicks": 990,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "64c970d7484e482efdd780717ca7e24f2ee8c3e2d359af0c1ecd14efea507597"
+   ],
+   [
+    "/init-0032bf28aa5ad70f6b2fb5199679d9a751975a24600b55e4da293988294861ed.mp4",
+    false,
+    818,
+    "0032bf28aa5ad70f6b2fb5199679d9a751975a24600b55e4da293988294861ed"
+   ],
+   [
+    "/v0.m4s",
+    false,
+    10298,
+    "f037215ff096ee2a4c6807092350954a7a0bd432fe2fa10467320ea94c2a1764"
+   ],
+   [
+    "/v1.m4s",
+    false,
+    9746,
+    "4236174380a05789473babfe5981901be840b5ffc55324a95c3c8f2f30dc3b9e"
+   ],
+   [
+    "/v2.m4s",
+    false,
+    9786,
+    "ac00d588f6f96c207d8e72ec916b5a3a91a364c1b876155b579fa528ccba6a69"
+   ]
+  ],
+  "packetHash": "66887d319883355feffe52e7bdf1d1590447c21dd8ce459df75d3643d05d9f13"
+ },
+ {
+  "pair": [
+   "low1",
+   "fixed1"
+  ],
+  "hashed": true,
+  "step": 1,
+  "name": "fixed1",
+  "expectedInit": "96d810e250ea75ee435f07e89c42879369c6f5e7eb92f6b6d4717bf8acf94ebc",
+  "firstTicks": 0,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "8ab85451715cb54872a52f17a8be51d9ee7b0e662ea2ceb475e24a83bc26e036"
+   ],
+   [
+    "/init-96d810e250ea75ee435f07e89c42879369c6f5e7eb92f6b6d4717bf8acf94ebc.mp4",
+    false,
+    806,
+    "96d810e250ea75ee435f07e89c42879369c6f5e7eb92f6b6d4717bf8acf94ebc"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10298,
+    "f037215ff096ee2a4c6807092350954a7a0bd432fe2fa10467320ea94c2a1764"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    9746,
+    "4236174380a05789473babfe5981901be840b5ffc55324a95c3c8f2f30dc3b9e"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    9786,
+    "ac00d588f6f96c207d8e72ec916b5a3a91a364c1b876155b579fa528ccba6a69"
+   ]
+  ],
+  "packetHash": "84e33b55c3db840bd923d9db1f63519367c997c69ef9357d9b0ab8d4d96bdfa2"
+ },
+ {
+  "pair": [
+   "low1",
+   "fixed1"
+  ],
+  "hashed": true,
+  "step": 2,
+  "name": "low1",
+  "expectedInit": "0032bf28aa5ad70f6b2fb5199679d9a751975a24600b55e4da293988294861ed",
+  "firstTicks": 990,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "64c970d7484e482efdd780717ca7e24f2ee8c3e2d359af0c1ecd14efea507597"
+   ],
+   [
+    "/init-0032bf28aa5ad70f6b2fb5199679d9a751975a24600b55e4da293988294861ed.mp4",
+    true,
+    818,
+    "0032bf28aa5ad70f6b2fb5199679d9a751975a24600b55e4da293988294861ed"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10298,
+    "f037215ff096ee2a4c6807092350954a7a0bd432fe2fa10467320ea94c2a1764"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    9746,
+    "4236174380a05789473babfe5981901be840b5ffc55324a95c3c8f2f30dc3b9e"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    9786,
+    "ac00d588f6f96c207d8e72ec916b5a3a91a364c1b876155b579fa528ccba6a69"
+   ]
+  ],
+  "packetHash": "66887d319883355feffe52e7bdf1d1590447c21dd8ce459df75d3643d05d9f13"
+ },
+ {
+  "pair": [
+   "clock",
+   "fixed90"
+  ],
+  "hashed": false,
+  "step": 0,
+  "name": "clock",
+  "expectedInit": "3983fdc89c23fe5c9bd4e71d51b4a4c54a21b1a27bab37bd3c02537a28a79ce0",
+  "firstTicks": 5940,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    false,
+    819,
+    "3983fdc89c23fe5c9bd4e71d51b4a4c54a21b1a27bab37bd3c02537a28a79ce0"
+   ],
+   [
+    "/v0.m4s",
+    false,
+    10575,
+    "789292228024dfa9edffc426ad15ea1aef9cd372200ec58c1ce24efd9d2f8c37"
+   ],
+   [
+    "/v1.m4s",
+    false,
+    10093,
+    "9d8448aeb01e8104cf581f59a6cb0d5101d0dc1f94620fe1470c7da6b389768d"
+   ],
+   [
+    "/v2.m4s",
+    false,
+    10077,
+    "4bc6bcbf48b0baf3416e54841302a7bb7accc285d48a85eb7dc4bf2144721585"
+   ]
+  ],
+  "packetHash": "cae992b511dc52c488f0f17b7bde9399e1403c7afa9fb0465f96d0136850b236"
+ },
+ {
+  "pair": [
+   "clock",
+   "fixed90"
+  ],
+  "hashed": false,
+  "step": 1,
+  "name": "fixed90",
+  "expectedInit": "decfbbd9d47d34be4c68c1ef85e9df68765dfd1400de59d020a8135bf812cea1",
+  "firstTicks": 5940,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    true,
+    819,
+    "3983fdc89c23fe5c9bd4e71d51b4a4c54a21b1a27bab37bd3c02537a28a79ce0"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10575,
+    "789292228024dfa9edffc426ad15ea1aef9cd372200ec58c1ce24efd9d2f8c37"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    10093,
+    "9d8448aeb01e8104cf581f59a6cb0d5101d0dc1f94620fe1470c7da6b389768d"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    10077,
+    "4bc6bcbf48b0baf3416e54841302a7bb7accc285d48a85eb7dc4bf2144721585"
+   ]
+  ],
+  "packetHash": "cae992b511dc52c488f0f17b7bde9399e1403c7afa9fb0465f96d0136850b236"
+ },
+ {
+  "pair": [
+   "clock",
+   "fixed90"
+  ],
+  "hashed": false,
+  "step": 2,
+  "name": "clock",
+  "expectedInit": "3983fdc89c23fe5c9bd4e71d51b4a4c54a21b1a27bab37bd3c02537a28a79ce0",
+  "firstTicks": 5940,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    242,
+    "be535140732a7a4a683698e5ef515451763794a492f9cb6101b4bab5a37db6f8"
+   ],
+   [
+    "/init.mp4",
+    true,
+    819,
+    "3983fdc89c23fe5c9bd4e71d51b4a4c54a21b1a27bab37bd3c02537a28a79ce0"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10575,
+    "789292228024dfa9edffc426ad15ea1aef9cd372200ec58c1ce24efd9d2f8c37"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    10093,
+    "9d8448aeb01e8104cf581f59a6cb0d5101d0dc1f94620fe1470c7da6b389768d"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    10077,
+    "4bc6bcbf48b0baf3416e54841302a7bb7accc285d48a85eb7dc4bf2144721585"
+   ]
+  ],
+  "packetHash": "cae992b511dc52c488f0f17b7bde9399e1403c7afa9fb0465f96d0136850b236"
+ },
+ {
+  "pair": [
+   "clock",
+   "fixed90"
+  ],
+  "hashed": true,
+  "step": 0,
+  "name": "clock",
+  "expectedInit": "3983fdc89c23fe5c9bd4e71d51b4a4c54a21b1a27bab37bd3c02537a28a79ce0",
+  "firstTicks": 5940,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "248df289b40677bd928d23b969fcdcdf3192fc888060103096a2026bdbb65958"
+   ],
+   [
+    "/init-3983fdc89c23fe5c9bd4e71d51b4a4c54a21b1a27bab37bd3c02537a28a79ce0.mp4",
+    false,
+    819,
+    "3983fdc89c23fe5c9bd4e71d51b4a4c54a21b1a27bab37bd3c02537a28a79ce0"
+   ],
+   [
+    "/v0.m4s",
+    false,
+    10575,
+    "789292228024dfa9edffc426ad15ea1aef9cd372200ec58c1ce24efd9d2f8c37"
+   ],
+   [
+    "/v1.m4s",
+    false,
+    10093,
+    "9d8448aeb01e8104cf581f59a6cb0d5101d0dc1f94620fe1470c7da6b389768d"
+   ],
+   [
+    "/v2.m4s",
+    false,
+    10077,
+    "4bc6bcbf48b0baf3416e54841302a7bb7accc285d48a85eb7dc4bf2144721585"
+   ]
+  ],
+  "packetHash": "cae992b511dc52c488f0f17b7bde9399e1403c7afa9fb0465f96d0136850b236"
+ },
+ {
+  "pair": [
+   "clock",
+   "fixed90"
+  ],
+  "hashed": true,
+  "step": 1,
+  "name": "fixed90",
+  "expectedInit": "decfbbd9d47d34be4c68c1ef85e9df68765dfd1400de59d020a8135bf812cea1",
+  "firstTicks": 0,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "2051a43a4e1a87ceadd393792357edcf9e787c3ef27d6af7830adae0b5240955"
+   ],
+   [
+    "/init-decfbbd9d47d34be4c68c1ef85e9df68765dfd1400de59d020a8135bf812cea1.mp4",
+    false,
+    807,
+    "decfbbd9d47d34be4c68c1ef85e9df68765dfd1400de59d020a8135bf812cea1"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10575,
+    "789292228024dfa9edffc426ad15ea1aef9cd372200ec58c1ce24efd9d2f8c37"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    10093,
+    "9d8448aeb01e8104cf581f59a6cb0d5101d0dc1f94620fe1470c7da6b389768d"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    10077,
+    "4bc6bcbf48b0baf3416e54841302a7bb7accc285d48a85eb7dc4bf2144721585"
+   ]
+  ],
+  "packetHash": "00398d680ccba8b235af68b9a47a29a842034c77afd658cade43af786e1bc304"
+ },
+ {
+  "pair": [
+   "clock",
+   "fixed90"
+  ],
+  "hashed": true,
+  "step": 2,
+  "name": "clock",
+  "expectedInit": "3983fdc89c23fe5c9bd4e71d51b4a4c54a21b1a27bab37bd3c02537a28a79ce0",
+  "firstTicks": 5940,
+  "trace": [
+   [
+    "/index.m3u8",
+    false,
+    307,
+    "248df289b40677bd928d23b969fcdcdf3192fc888060103096a2026bdbb65958"
+   ],
+   [
+    "/init-3983fdc89c23fe5c9bd4e71d51b4a4c54a21b1a27bab37bd3c02537a28a79ce0.mp4",
+    true,
+    819,
+    "3983fdc89c23fe5c9bd4e71d51b4a4c54a21b1a27bab37bd3c02537a28a79ce0"
+   ],
+   [
+    "/v0.m4s",
+    true,
+    10575,
+    "789292228024dfa9edffc426ad15ea1aef9cd372200ec58c1ce24efd9d2f8c37"
+   ],
+   [
+    "/v1.m4s",
+    true,
+    10093,
+    "9d8448aeb01e8104cf581f59a6cb0d5101d0dc1f94620fe1470c7da6b389768d"
+   ],
+   [
+    "/v2.m4s",
+    true,
+    10077,
+    "4bc6bcbf48b0baf3416e54841302a7bb7accc285d48a85eb7dc4bf2144721585"
+   ]
+  ],
+  "packetHash": "cae992b511dc52c488f0f17b7bde9399e1403c7afa9fb0465f96d0136850b236"
+ }
+]

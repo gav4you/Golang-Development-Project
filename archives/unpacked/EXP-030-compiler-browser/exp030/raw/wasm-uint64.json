@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "uint64",
+  "want": "QUAL:uint64:0,18446744073709551615",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/uint64/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2525433,
+  "sha256": "52af3564faaa19003534ef675e5265a2985e2cebcd974c39ce84fb4955c422ff",
+  "observed": "QUAL:uint64:0,18446744073709551615",
+  "messages": [
+    [
+      "log",
+      "QUAL:uint64:0,18446744073709551615"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

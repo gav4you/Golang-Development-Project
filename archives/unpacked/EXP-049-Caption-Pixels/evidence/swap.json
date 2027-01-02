@@ -1,0 +1,74 @@
+[
+ {
+  "width": 320,
+  "mode": "vtt",
+  "group": "twin",
+  "sameAfterSwap": true
+ },
+ {
+  "width": 320,
+  "mode": "vtt",
+  "group": "distinct",
+  "sameAfterSwap": true
+ },
+ {
+  "width": 320,
+  "mode": "ass",
+  "group": "twin",
+  "sameAfterSwap": true
+ },
+ {
+  "width": 320,
+  "mode": "ass",
+  "group": "distinct",
+  "sameAfterSwap": false
+ },
+ {
+  "width": 1280,
+  "mode": "vtt",
+  "group": "twin",
+  "sameAfterSwap": true
+ },
+ {
+  "width": 1280,
+  "mode": "vtt",
+  "group": "distinct",
+  "sameAfterSwap": true
+ },
+ {
+  "width": 1280,
+  "mode": "ass",
+  "group": "twin",
+  "sameAfterSwap": true
+ },
+ {
+  "width": 1280,
+  "mode": "ass",
+  "group": "distinct",
+  "sameAfterSwap": false
+ },
+ {
+  "width": 7680,
+  "mode": "vtt",
+  "group": "twin",
+  "sameAfterSwap": true
+ },
+ {
+  "width": 7680,
+  "mode": "vtt",
+  "group": "distinct",
+  "sameAfterSwap": true
+ },
+ {
+  "width": 7680,
+  "mode": "ass",
+  "group": "twin",
+  "sameAfterSwap": true
+ },
+ {
+  "width": 7680,
+  "mode": "ass",
+  "group": "distinct",
+  "sameAfterSwap": false
+ }
+]

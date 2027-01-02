@@ -1,0 +1,2 @@
+3621:qtdemux_parse_trun:<qtdemux0> Using cslg_shift 1001
+5559:gst_qtdemux_stream_update_segment:<qtdemux0:video_0> New segment: time segment start=0:00:00.968366666, offset=0:00:00.000000000, stop=99:99:99.999999999, rate=1.000000, applied_rate=1.000000, flags=0x00, time=0:00:01.001000000, base=0:00:00.000000000, position 0:00:00.968366666, duration 99:99:99.999999999

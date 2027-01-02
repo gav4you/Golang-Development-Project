@@ -1,0 +1,34 @@
+# EXP-049 · Checking which caption reached which speaker
+ForX Go Web Platform · U1 and V1 · 21 December 2026, 06:26 Israel
+
+**Decision.** Keep EXP-036's ordered WebVTT inventory and the original selectable sidecar. For nonoverlapping authored placements, capture the same video rectangle four ways. Compare a blank frame, both cues, only the first and only the second. Require the location of each cue on its own to agree with the area that changes when that cue is omitted. Use independent expected regions tied to the source IDs. Reject ambiguous observations for review. A screenshot of both captions can hide a swapped assignment.
+
+## Replay
+
+Run `sh replay.sh ../new049` from exp049 on Linux x86-64. Requires an unused output directory, FFmpeg/FFprobe 7.1.6-0+deb13u1, libass 0.17.3, FriBidi 1.0.16, HarfBuzz 10.2.0, Liberation Sans, Python 3.12.16, NumPy 2.3.5, Pillow 13.0.0, sha256sum, cmp and diff. See versions.txt and evidence/decoder.json for exact local builds and font choice. Checks hashes, renders again and compares all files. Pixel hashes are deliberately environment-specific. Investigate differences on other builds. No package downloads, Node, npm or Wasm needed.
+
+The test uses the unchanged Hebrew pair and 8K30 clip from [EXP-036]([private Drive link removed]), archive SHA-256 ac7d3f6c97de020d3aee6ab5a710f803fd63d95eb24c0a78a27850f5c1a8a2c2. This follows the [original kit]([private Drive link removed]) offline decode approach. Inputs and outputs are listed in SHA256SUMS. The test is restricted to these trusted literals and never converts arbitrary subtitle markup.
+
+## Falsification
+
+1. Does preserving both events establish placement? Change the right cue from שלום to תודה to avoid adjacent duplicate removal. Keep both IDs, 0.100–2.500 s, left position 25% at line 10%, right position 75% at line 80%, centered within 40% widths. FFmpeg's ASS conversion retains two dialogue events but contains no authored positioning commands. Rendering the source VTT through its subtitles filter stacked both at bottom center. Even the isolated original left and right produced byte-identical decoded ASS files. This isolates placement loss from the duplicate loss in EXP-036.
+2. Can a correct-looking composite prove cue identity? A controlled ASS reference uses explicit top-center anchors (320,72) and (960,576) at 1280×720. Reverse only the two authored settings while retaining IDs and payloads. For identical words, even this correctly positionable renderer produces byte-identical composite luma planes after the swap at all three sizes. With distinct words the composite changes at all three. No user-visible text difference is claimed for the identical-word swap. It is the source-to-position mapping that differs.
+3. Use a four-frame check. FFprobe verifies all 90 timestamps on the original video. Each run renders one frame at 1.000 s per variant, at 320×180, 1280×720 and 7680×4320. Scale first, render next, extract luma last. The initial scale probe could not negotiate extractplanes. Explicit yuv420p fixed it. Actual tests use the same near-black frame, with no controls or other text. No playback or speed claim.
+
+At each size, two payload pairs × two assignments × two rendering paths × three cue subsets plus one shared blank gave 25 luma frames, 75 total. On original placements the explicit reference matched 6/6 and direct VTT matched 0/6. The four-frame method rejected all six reversed reference assignments. Direct VTT was insensitive to all six swaps. Each of the six reference swaps was tested against original IDs, independently of whether the composite changed.
+
+At 1280×720, direct VTT with distinct words had 1,395 bright pixels within x=[603,678), y=[620,688). Explicit placement also had 1,395, split between x=[283,358), y=[75,105) and x=[924,996), y=[587,609). Counts alone cannot establish location. For identical words, removing either from the direct VTT pair changed no pixels. This does not establish that neither cue was visible. One rendered word could stand in for either. The singletons expose the ambiguity.
+
+## Evidence and constraints
+
+See evidence/render.json for hashes, bounding boxes and changed pixel counts, swap.json for paired comparisons, decoder.json for logs and crops.json for PNG rechecks. Files with .decoded.ass are diagnostic decoder outputs. The other .ass files are hand-constrained geometry references, not a proposed delivery format. Evidence includes four 720p grayscale PNGs per configuration counting the shared blank. Thresholds are 48 for bright luma on the dark background and 32 for absolute differences. Each expected region spans the authored width and a test allowance of 15% height below the specified line, with one pixel of rounding tolerance. The allowance is a fixture choice. It is not a WebVTT conformance criterion.
+
+This test cannot verify the word by shape, readability, overlapping regions, auto layout, accessibility tools or browser composition. Removing one cue can cause another to reflow. Treat such a case as unresolved. Preserve the full track, review overlap and compare source records, including settings. No changes to shipped playback.
+
+## Browser handoff
+
+Run `python3 -m http.server 8049 --bind 127.0.0.1` here and open http://127.0.0.1:8049/browser.html. For each case choose blank, both, left and right, clicking Load and pause each time. Record browser version, caption settings, viewport, device scale, active IDs and exact video crop. Save four externally captured, equally registered PNGs. Run `python3 compare.py blank.png both.png left.png right.png` in that order. It checks only the location of changed pixels. Verify readability and timing separately. Repeat with seeks, a fresh join, language changes, zoom and assistive technology. Reject wrong regions, absent or doubled words, stale IDs or interference with meaningful video content. Missing decoder, an omitted overlay in captures or a changed background is inconclusive. Browser JavaScript syntax was checked only. Real browser rendering, HLS, physical 8K playback and accessibility qualification remain open.
+
+## Primary sources and prior art checked 21 December 2026
+
+[FFmpeg 7.1 WebVTT decoder](https://ffmpeg.org/doxygen/7.1/libavcodec_2webvttdec_8c_source.html#l00087) converts packet payload to ASS. [WebVTT placement](https://www.w3.org/TR/webvtt1/#webvtt-cue-settings) defines the authored settings. [ASS positioning](https://aegisub.org/docs/latest/ass_tags/#position) documents anchor coordinates. [WPT reference testing](https://web-platform-tests.org/writing-tests/reftests.html) and [libass tests](https://github.com/libass/libass-tests) provide comparison precedents. [WCAG captions guidance](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html) motivates checking occlusion. No originality claim.

@@ -1,0 +1,89 @@
+{
+  "sizes": [
+    {
+      "total": 154534,
+      "activeHTML": 3314,
+      "immutable": 4,
+      "bytesByExtension": {
+        "js": 144820,
+        "bin": 6400
+      },
+      "n": 1,
+      "mode": "baked",
+      "onlyA": 78924,
+      "currentImmutable": 2,
+      "retainedDelta": 75610
+    },
+    {
+      "total": 82690,
+      "activeHTML": 3431,
+      "immutable": 3,
+      "bytesByExtension": {
+        "js": 72843,
+        "bin": 6416
+      },
+      "n": 1,
+      "mode": "shared",
+      "onlyA": 79482,
+      "currentImmutable": 2,
+      "retainedDelta": 3208
+    },
+    {
+      "total": 15462968,
+      "activeHTML": 340784,
+      "immutable": 400,
+      "bytesByExtension": {
+        "js": 14482184,
+        "bin": 640000
+      },
+      "n": 100,
+      "mode": "baked",
+      "onlyA": 7901876,
+      "currentImmutable": 200,
+      "retainedDelta": 7561092
+    },
+    {
+      "total": 1067019,
+      "activeHTML": 352576,
+      "immutable": 201,
+      "bytesByExtension": {
+        "js": 72843,
+        "bin": 641600
+      },
+      "n": 100,
+      "mode": "shared",
+      "onlyA": 746219,
+      "currentImmutable": 101,
+      "retainedDelta": 320800
+    },
+    {
+      "total": 1548344976,
+      "activeHTML": 36087188,
+      "immutable": 40000,
+      "bytesByExtension": {
+        "js": 1448257788,
+        "bin": 64000000
+      },
+      "n": 10000,
+      "mode": "baked",
+      "onlyA": 792216082,
+      "currentImmutable": 20000,
+      "retainedDelta": 756128894
+    },
+    {
+      "total": 101518925,
+      "activeHTML": 37286082,
+      "immutable": 20001,
+      "bytesByExtension": {
+        "js": 72843,
+        "bin": 64160000
+      },
+      "n": 10000,
+      "mode": "shared",
+      "onlyA": 69438925,
+      "currentImmutable": 10001,
+      "retainedDelta": 32080000
+    }
+  ],
+  "reportSHA": "842f07d756cbd8d542de9bfcba30d641a2c10cff5c923d367dae427e462fceb4"
+}

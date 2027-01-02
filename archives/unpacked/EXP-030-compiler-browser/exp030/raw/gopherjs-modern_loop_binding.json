@@ -1,0 +1,20 @@
+{
+  "tool": "gopherjs",
+  "name": "modern_loop_binding",
+  "want": "QUAL:modern_loop_binding:012",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/modern_loop_binding/out.js",
+        "."
+      ],
+      "code": 1,
+      "out": "",
+      "err": "failed to expand patterns [.]: failed to list packages in the primary context: failed to list packages on FS: go tool error: /home/agent/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.21.13.linux-amd64/bin/go list -e -compiler=gc -tags=netgo,purego,math_big_pure_go,gopherjs -installsuffix= -f={{.ImportPath}} -- .: exit status 1\ngo: go.mod requires go >= 1.22 (running go 1.21.13; GOTOOLCHAIN=local)\n\n"
+    }
+  ],
+  "status": "build failed"
+}

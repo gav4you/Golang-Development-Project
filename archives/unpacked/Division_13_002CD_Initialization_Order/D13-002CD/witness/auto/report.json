@@ -1,0 +1,47 @@
+{
+  "assets": {
+    "action.js": {
+      "decoded": 7258,
+      "gzip": 3929,
+      "sha256": "8a93987784948e4219fcdb3de5a5bf6f569efe5604b49c59d25c6f7650817a65",
+      "why": "Play → example.org/div13/player"
+    },
+    "course.js": {
+      "decoded": 858,
+      "gzip": 411,
+      "sha256": "74c24604c942d015628647e49eba4c2da3856d7bef2037657e2db86f0e6c30c7",
+      "why": "course.Open + eager initialization + Play binding"
+    },
+    "course/1/index.html": {
+      "decoded": 203,
+      "gzip": 171,
+      "sha256": "cb6c9ecaf93b45b1bc9e8c0e23308c903924e19fae903e3f1be1bac25e5e5809",
+      "why": "direct course navigation"
+    }
+  },
+  "blockers": null,
+  "candidate": [
+    "example.org/div13/player"
+  ],
+  "effects": [
+    "example.org/div13/registry",
+    "example.org/div13/zeta",
+    "example.org/div13/middle"
+  ],
+  "gzipComparison": {
+    "actionJS": 3929,
+    "bundleJS": 4266,
+    "splitJS": 411
+  },
+  "mode": "auto",
+  "order": [
+    "example.org/div13/registry",
+    "example.org/div13/player",
+    "example.org/div13/zeta",
+    "example.org/div13/alpha",
+    "example.org/div13/zz",
+    "example.org/div13/middle",
+    "example.org/div13/course"
+  ],
+  "split": true
+}

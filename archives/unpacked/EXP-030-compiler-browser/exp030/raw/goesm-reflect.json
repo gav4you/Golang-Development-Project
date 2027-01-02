@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "reflect",
+  "want": "QUAL:reflect:N,int,9",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/reflect/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/reflect/dist/reflect.js.map\n../../../../../gen030/goesm/reflect/dist/reflect.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 245766,
+  "sha256": "65b7ad881ca5dca4174812dc86971d9a57a893ba8b304ea72f674ac52dbe0e61",
+  "observed": "QUAL:reflect:N,int,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:reflect:N,int,9"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

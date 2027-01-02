@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "array_copy",
+  "want": "QUAL:array_copy:1,7",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/array_copy/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:17:58+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/array_copy/ts/@goscript/example.com/qualification/array_copy/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/array_copy/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/array_copy/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/array_copy/out.js  443.7kb\n\n\u26a1 Done in 73ms\n"
+    }
+  ],
+  "bytes": 454387,
+  "sha256": "f8b16b3cc820aa7fe08ed4ad6ff463806ef692b71d6dc7561b03ff8d4a470c35",
+  "observed": "QUAL:array_copy:1,7",
+  "messages": [
+    [
+      "log",
+      "QUAL:array_copy:"
+    ],
+    [
+      "log",
+      "1,7"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

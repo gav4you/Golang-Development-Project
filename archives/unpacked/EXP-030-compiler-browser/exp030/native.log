@@ -1,0 +1,23 @@
+go version go1.26.12 linux/amd64
+arithmetic PASS QUAL:arithmetic:-2,-1,6 
+int64 PASS QUAL:int64:-9223372036854775808,9007199254740993 
+uint64 PASS QUAL:uint64:0,18446744073709551615 
+struct_copy PASS QUAL:struct_copy:1,9 
+pointer PASS QUAL:pointer:9,9 
+slice_alias PASS QUAL:slice_alias:8,8,7 
+array_copy PASS QUAL:array_copy:1,7 
+map_nil PASS QUAL:map_nil:true,false,0,false,5,true 
+typed_nil PASS QUAL:typed_nil:false,true 
+interface_dispatch PASS QUAL:interface_dispatch:12,ok 
+closure PASS QUAL:closure:3,6 
+generics PASS QUAL:generics:9,hello 
+defer_recover PASS QUAL:defer_recover:caught,after 
+defer_lifo PASS QUAL:defer_lifo:321 
+channel PASS QUAL:channel:42,false 
+select PASS QUAL:select:7 
+utf8 PASS QUAL:utf8:6,3,195 
+reflect PASS QUAL:reflect:N,int,9 
+json PASS QUAL:json:{"n":7} 
+timer PASS QUAL:timer:fired 
+modern_loop_binding PASS QUAL:modern_loop_binding:012 
+modern_range_int PASS QUAL:modern_range_int:012 

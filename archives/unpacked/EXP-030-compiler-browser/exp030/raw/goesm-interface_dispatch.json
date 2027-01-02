@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "interface_dispatch",
+  "want": "QUAL:interface_dispatch:12,ok",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/interface_dispatch/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/interface_dispatch/dist/interface_dispatch.js.map\n../../../../../gen030/goesm/interface_dispatch/dist/interface_dispatch.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 264263,
+  "sha256": "d23bca85403f55f098c5f0169edce51578a9d5ee88ca36951e5dfbcb4042bd39",
+  "observed": "QUAL:interface_dispatch:12,ok",
+  "messages": [
+    [
+      "log",
+      "QUAL:interface_dispatch:12,ok"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

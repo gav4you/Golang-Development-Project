@@ -1,0 +1,8 @@
+{"copies": {"bytes": 85590753, "files": 12}, "pool": {"bytes": 28536499, "files": 10}}
+copies current 28530777
+copies pair 57060765
+copies retained 85590753
+pool current 28530579
+pool pair 28533539
+pool retained 28536499
+altered module refused before export

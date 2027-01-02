@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "defer_recover",
+  "want": "QUAL:defer_recover:caught,after",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/defer_recover/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1267105,
+  "sha256": "0e18cf496e99f6b94c0603c6f9b4ca052e7f74054f3f529e7ce07050615e8971",
+  "observed": "QUAL:defer_recover:caught,after",
+  "messages": [
+    [
+      "log",
+      "QUAL:defer_recover:caught,after"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

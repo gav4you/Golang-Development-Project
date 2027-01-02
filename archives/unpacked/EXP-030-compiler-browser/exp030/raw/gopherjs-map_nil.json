@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "map_nil",
+  "want": "QUAL:map_nil:true,false,0,false,5,true",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/map_nil/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1285546,
+  "sha256": "0e07b87d5d66fcf89572f12f5e63be7ebebd7160412694b9b5eed63cf93a4eb8",
+  "observed": "QUAL:map_nil:true,false,0,false,5,true",
+  "messages": [
+    [
+      "log",
+      "QUAL:map_nil:true,false,0,false,5,true"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

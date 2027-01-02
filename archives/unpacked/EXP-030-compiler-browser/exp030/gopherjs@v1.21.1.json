@@ -1,0 +1,16 @@
+{
+	"Path": "github.com/gopherjs/gopherjs",
+	"Version": "v1.21.1",
+	"Info": "/home/agent/go/pkg/mod/cache/download/github.com/gopherjs/gopherjs/@v/v1.21.1.info",
+	"GoMod": "/home/agent/go/pkg/mod/cache/download/github.com/gopherjs/gopherjs/@v/v1.21.1.mod",
+	"Zip": "/home/agent/go/pkg/mod/cache/download/github.com/gopherjs/gopherjs/@v/v1.21.1.zip",
+	"Dir": "/home/agent/go/pkg/mod/github.com/gopherjs/gopherjs@v1.21.1",
+	"Sum": "h1:kSZxVRZj2laFxPIEG2ZXVDZHwgoccAWxpBGMPEYKV3g=",
+	"GoModSum": "h1:R2HIOen3IzYSzvmvkeD8WOfiLN9wueR/T5Y+6z326Ck=",
+	"Origin": {
+		"VCS": "git",
+		"URL": "https://github.com/gopherjs/gopherjs",
+		"Hash": "c60e599cb24a9b47c5a11ada704aa1e573a869f2",
+		"Ref": "refs/tags/v1.21.1"
+	}
+}

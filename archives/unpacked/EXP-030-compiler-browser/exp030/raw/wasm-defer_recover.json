@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "defer_recover",
+  "want": "QUAL:defer_recover:caught,after",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/defer_recover/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2503625,
+  "sha256": "d9c993b66176a4318951e73535921d5f372204c638142d4d2ec06ab851b1cd29",
+  "observed": "QUAL:defer_recover:caught,after",
+  "messages": [
+    [
+      "log",
+      "QUAL:defer_recover:caught,after"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

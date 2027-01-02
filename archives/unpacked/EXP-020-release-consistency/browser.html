@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>ForX EXP-020</title>
+<pre id="out">Running one matrix in this page…</pre>
+<!--map-->
+<script type="module">
+import {matrix} from './matrix.mjs';
+const out=document.querySelector('#out');
+try{
+  const cfg={
+    browserPolicy:new URL(location.href).searchParams.has("integrity"),base:location.href,endpoint:new URL('payload',location.href).href,
+    manifests:await (await fetch('graphs')).json(),
+    async stage(key,v){
+      const res=await fetch('stage?'+new URLSearchParams({key,v}),{method:'POST'});
+      if(!res.ok)throw Error('stage '+res.status);
+    },
+    async inspect(url){
+      const res=await fetch(url,{cache:'no-store'});
+      if(res.status===404)return null;
+      if(!res.ok)throw Error('inspect '+res.status);
+      const hash=await crypto.subtle.digest('SHA-256',await res.arrayBuffer());
+      return Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,'0')).join('');
+    }
+  };
+  out.textContent=JSON.stringify({runtime:navigator.userAgent,integrityRequested:cfg.browserPolicy,manifests:cfg.manifests,rows:await matrix(cfg)},null,2);
+}catch(e){out.textContent=String(e)+'\n'+e.stack}
+</script>

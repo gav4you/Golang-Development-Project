@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "struct_copy",
+  "want": "QUAL:struct_copy:1,9",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/struct_copy/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:17:55+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/struct_copy/ts/@goscript/example.com/qualification/struct_copy/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/struct_copy/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/struct_copy/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/struct_copy/out.js  444.0kb\n\n\u26a1 Done in 62ms\n"
+    }
+  ],
+  "bytes": 454627,
+  "sha256": "ef288c1094210eb643000003e7e3db7c5c2397055b2aa3c79eca9108701eed3a",
+  "observed": "QUAL:struct_copy:1,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:struct_copy:"
+    ],
+    [
+      "log",
+      "1,9"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

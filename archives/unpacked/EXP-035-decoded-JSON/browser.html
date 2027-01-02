@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>EXP-035 local comparison</title>
+<h1>EXP-035 decoded responses</h1>
+<p>Test data only. Save the report and network log. Check every returned value.</p>
+<pre id="result">Running</pre>
+<script type="module">
+import {call as baseline} from './api.mjs'
+import {call as checked} from './candidate/api.mjs'
+const out=document.querySelector('#result')
+try {
+ const n=Number((await fetch('/valid',{method:'HEAD'})).headers.get('Content-Length'))
+ if(!Number.isSafeInteger(n)||n<10||n>256)throw Error('Unexpected gzip size')
+ const rows=[]
+ for(const path of ['/valid','/ordered','/lost','/swapped',...Array.from({length:n-1},(_,i)=>'/cut?n='+(i+1))]){
+  const row={path}
+  for(const [arm,call] of Object.entries({baseline,checked})){
+   try{row[arm]=await call(path,{maxBytes:7})}
+   catch(e){row[arm]={error:e.name,message:e.message}}
+  }
+  rows.push(row)
+ }
+ out.textContent=JSON.stringify({agent:navigator.userAgent,rows},null,2)
+}catch(e){out.textContent=String(e)}
+</script>

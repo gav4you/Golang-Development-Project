@@ -1,0 +1,89 @@
+--- ../kit1/D13-002CD/build.go	2026-12-18 12:13:00.000000000 +0200
++++ build.go	2026-12-18 19:07:47.712165819 +0200
+@@ -268,7 +268,7 @@
+ }
+ func main() {
+ 	mode, out := os.Args[1], os.Args[2]
+-	check(mode == "dfs" || mode == "packages" || mode == "bundle" || mode == "auto" || mode == "unsafe" || mode == "eligible", "mode")
++	check(mode == "dfs" || mode == "packages" || mode == "bundle" || mode == "auto" || mode == "unsafe" || mode == "eligible" || mode == "leaf", "mode")
+ 	load()
+ 	for _, n := range order {
+ 		pkgs[n].emit()
+@@ -324,6 +324,35 @@
+ 			blockers = append(blockers, pkgs[n].reasons...)
+ 		}
+ 	}
++	// A reusable leaf may only take immutable declarations from the owner.
++	// Never turn an ES live variable into a by-value argument.
++	var args []string
++	if mode == "leaf" && len(blockers) == 0 {
++		seen := map[string]bool{}
++		for _, path := range lazy {
++			for _, obj := range pkgs[path].info.Uses {
++				if obj.Pkg() == nil || !eager[obj.Pkg().Path()] {
++					continue
++				}
++				switch obj.(type) {
++				case *types.Func:
++					seen[id(obj)] = true
++				case *types.PkgName:
++					continue
++				default:
++					blockers = append(blockers, "live binding "+obj.Pkg().Path()+"."+obj.Name())
++				}
++			}
++		}
++		for k := range seen {
++			args = append(args, k)
++		}
++		sort.Strings(args)
++		sort.Strings(blockers)
++	}
++	digestName := func(prefix, body string) string {
++		return fmt.Sprintf("%s-%x.js", prefix, sha256.Sum256([]byte(body)))
++	}
+ 	split := mode != "packages" && mode != "dfs" && mode != "bundle" && (len(blockers) == 0 || mode == "unsafe")
+ 	check(!split || len(lazy) > 0, "empty split")
+ 	binding := func(call string) string {
+@@ -357,7 +386,11 @@
+ 			}
+ 		}
+ 		call := play + "()"
+-		if split {
++		if split && mode == "leaf" {
++			params := strings.Join(args, ",")
++			action = "export function run(" + params + "){\n" + action + wrap + "return " + play + "();}\n"
++			call = "(await import('./" + digestName("action", action) + "')).run(" + params + ")"
++		} else if split {
+ 			list := strings.Join(exports, ",")
+ 			core += "export {" + list + "};\n"
+ 			action = "import {" + list + "} from './course.js';\n" + action + "export " + wrap
+@@ -380,7 +413,7 @@
+ 	if split {
+ 		cost["splitJS"] = size(core)
+ 		cost["actionJS"] = size(action)
+-		if mode == "auto" && size(core) >= size(bundle) {
++		if (mode == "auto" || mode == "leaf") && size(core) >= size(bundle) {
+ 			blockers = append(blockers, "no opening gzip savings")
+ 			split = false
+ 			core = bundle
+@@ -435,11 +468,16 @@
+ 		}
+ 		cost = map[string]int{"bundleJS": size(bundle), "entryOnlyJS": size(core)}
+ 	}
++	coreFile, actionFile := "course.js", "action.js"
++	if mode == "leaf" {
++		coreFile = digestName("course", core)
++		actionFile = digestName("action", action)
++	}
+ 	if split {
+-		write("action.js", action, "Play → "+target)
++		write(actionFile, action, "Play → "+target)
+ 	}
+-	write("course.js", core, "course.Open + eager initialization + Play binding")
+-	write("course/1/index.html", `<!doctype html><meta charset=utf-8><link rel=icon href="data:,"><title>Course 1</title><h1>Course 1</h1><output></output> <button disabled>Play</button><script type=module src="../../course.js"></script>`, "direct course navigation")
++	write(coreFile, core, "course.Open + eager initialization + Play binding")
++	write("course/1/index.html", `<!doctype html><meta charset=utf-8><link rel=icon href="data:,"><title>Course 1</title><h1>Course 1</h1><output></output> <button disabled>Play</button><script type=module src="../../`+coreFile+`"></script>`, "direct course navigation")
+ 	var effects []string
+ 	for _, n := range order {
+ 		if len(pkgs[n].reasons) > 0 {

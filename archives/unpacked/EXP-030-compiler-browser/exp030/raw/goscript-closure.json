@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "closure",
+  "want": "QUAL:closure:3,6",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/closure/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:01+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/closure/ts/@goscript/example.com/qualification/closure/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/closure/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/closure/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/closure/out.js  443.8kb\n\n\u26a1 Done in 62ms\n"
+    }
+  ],
+  "bytes": 454484,
+  "sha256": "b4f5c4336775ad870c5f151a1fb615cd37cd0a14ce8232f61466d93c3d46d9b1",
+  "observed": "QUAL:closure:3,6",
+  "messages": [
+    [
+      "log",
+      "QUAL:closure:"
+    ],
+    [
+      "log",
+      "3,6"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

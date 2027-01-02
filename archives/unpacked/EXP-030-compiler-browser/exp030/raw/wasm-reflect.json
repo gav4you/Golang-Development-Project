@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "reflect",
+  "want": "QUAL:reflect:N,int,9",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/reflect/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2527230,
+  "sha256": "511c8957843b6529aae6e3906d488410063275f5385abf4351fddc2eae0d8da5",
+  "observed": "QUAL:reflect:N,int,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:reflect:N,int,9"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

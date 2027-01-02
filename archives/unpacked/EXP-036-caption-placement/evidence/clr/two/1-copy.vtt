@@ -1,0 +1,25 @@
+WEBVTT
+
+center
+00:00.100 --> 00:02.500 line:45% position:50% size:40% align:center
+center
+
+left
+00:00.100 --> 00:02.500 line:10% position:25% size:40% align:center
+שלום
+
+long
+00:00.250 --> 00:02.750
+[Three test tones] שלושה צלילים
+
+tone2
+00:01.500 --> 00:02.125
+[Tone 2]
+
+final
+00:02.000 --> 00:02.400
+Third
+
+tone3
+00:02.500 --> 00:03.000
+[Tone 3]

@@ -1,0 +1,49 @@
+{
+  "tool": "goscript",
+  "name": "sweep",
+  "want": "QUAL:sweep:22340,456,0,0,0",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/wide030/goscript/sweep/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:57+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/wide030/goscript/sweep/ts/@goscript/example.com/qualification/sweep/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/wide030/goscript/sweep/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/wide030/goscript/sweep/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../wide030/goscript/sweep/out.js  3.3mb \u26a0\ufe0f\n\n\u26a1 Done in 146ms\n"
+    }
+  ],
+  "bytes": 3415935,
+  "sha256": "9730e1bdb42efed2086c9489a976921d5e47d0bbed6725cebafe294870ec2072",
+  "observed": "QUAL:sweep:22340,456,456,0,0",
+  "messages": [
+    [
+      "log",
+      "QUAL:sweep:22340,456,456,0,0"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "different"
+}

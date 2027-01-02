@@ -1,0 +1,871 @@
+{
+  "host": {
+    "name": "npm",
+    "version": "11.21.3"
+  },
+  "packageDirectories": 143,
+  "vectors": [
+    {
+      "name": "@gar/promise-retry",
+      "version": "1.0.3",
+      "fingerprint": "eb1b40048ddbbd28e4bb0f663b10054ce27733ff0d65cfa4e6698ad2633d2ade",
+      "e": {
+        ".": [
+          {
+            "default": "./lib/index.js",
+            "types": "./lib/index.d.ts"
+          },
+          "./lib/index.js"
+        ]
+      },
+      "observedMissing": []
+    },
+    {
+      "name": "@isaacs/fs-minipass",
+      "version": "4.0.1",
+      "fingerprint": "ab8c1c2bce664e4c76b1937fa1a28f00ca5231a70cf0c1f78dd473101a9d2a88",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "@npmcli/redact",
+      "version": "4.0.0",
+      "fingerprint": "4a303270d5810fdd1c02902d98c7d56f89a710e084cc402c79b48ea15936bd6d",
+      "e": {
+        ".": "./lib/index.js",
+        "./server": "./lib/server.js",
+        "./package.json": "./package.json"
+      },
+      "observedMissing": []
+    },
+    {
+      "name": "@sigstore/protobuf-specs",
+      "version": "0.5.1",
+      "fingerprint": "a4650a93b61175e9a063745f9449c6f3d1a28a3bdec0528937e16ec7d3f68353",
+      "e": {
+        ".": "./dist/index.js",
+        "./rekor/v2": "./dist/rekor/v2/index.js"
+      },
+      "observedMissing": []
+    },
+    {
+      "name": "balanced-match",
+      "version": "4.0.4",
+      "fingerprint": "c984e6ae5c41fac085a07a732b665b22e0a26f28b61c692ba18ff458a8ecc95a",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "binary-extensions",
+      "version": "3.1.0",
+      "fingerprint": "c95ce9b04471a79747ec6168c4da875fd00bd10b6175aa186ec31addd6cbcacc",
+      "e": {
+        "types": "./index.d.ts",
+        "default": "./index.js"
+      },
+      "observedMissing": [
+        "./index.d.ts"
+      ]
+    },
+    {
+      "name": "brace-expansion",
+      "version": "5.0.12",
+      "fingerprint": "8af7dc0916002266f3b01459ef691d9f834d8ecdb0e021263280a50b913d85fa",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "chalk",
+      "version": "5.6.2",
+      "fingerprint": "ef029c254479723c952a24c0d8d758378bd8ddf031f5bd6f027f65e1a3d030f3",
+      "e": "./source/index.js",
+      "observedMissing": []
+    },
+    {
+      "name": "chownr",
+      "version": "3.0.0",
+      "fingerprint": "4300e90fdd91ec7035047473c60f880251a9801bd786302729d4277751d3b948",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "cidr-regex",
+      "version": "5.0.5",
+      "fingerprint": "050f2a6f58a67b1a527df0aee7279fa5a3b69ffb47e249d970a97abfea49dc1a",
+      "e": "./dist/index.js",
+      "observedMissing": []
+    },
+    {
+      "name": "common-ancestor-path",
+      "version": "2.0.0",
+      "fingerprint": "dab80c41d237fbbf76fda3cf19245c36325d8e6ec565d8088b8c79432aa7ebd8",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "diff",
+      "version": "8.0.4",
+      "fingerprint": "372a1ad33bcaded0234d5d327d1164c18968ee3f2e9f362ddd22e4489e91e369",
+      "e": {
+        ".": {
+          "import": {
+            "types": "./libesm/index.d.ts",
+            "default": "./libesm/index.js"
+          },
+          "require": {
+            "types": "./libcjs/index.d.ts",
+            "default": "./libcjs/index.js"
+          }
+        },
+        "./package.json": "./package.json",
+        "./lib/*.js": {
+          "import": {
+            "types": "./libesm/*.d.ts",
+            "default": "./libesm/*.js"
+          },
+          "require": {
+            "types": "./libcjs/*.d.ts",
+            "default": "./libcjs/*.js"
+          }
+        },
+        "./lib/": {
+          "import": {
+            "types": "./libesm/",
+            "default": "./libesm/"
+          },
+          "require": {
+            "types": "./libcjs/",
+            "default": "./libcjs/"
+          }
+        }
+      },
+      "observedMissing": [
+        "./libesm/index.d.ts"
+      ]
+    },
+    {
+      "name": "glob",
+      "version": "13.0.6",
+      "fingerprint": "5a28ef9a1f5252feb47ffe288a6350fe99b18311462e6a9cdacbdd0bb4be6be9",
+      "e": {
+        "./package.json": "./package.json",
+        "./raw": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        },
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.min.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.min.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "is-cidr",
+      "version": "6.0.4",
+      "fingerprint": "67fcb9b408d508bcdceb63e30afcbfdb994f2d513ec509ad23e608d669003d7d",
+      "e": "./dist/index.js",
+      "observedMissing": []
+    },
+    {
+      "name": "isexe",
+      "version": "4.0.0",
+      "fingerprint": "1889746f84d1e2a524353a2e31464995b808f24457f0dd55d6fd9da638f978ed",
+      "e": {
+        "./raw": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        },
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.min.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.min.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "just-diff",
+      "version": "6.0.2",
+      "fingerprint": "1df75d52a92778b327ec79137008038e49fcbb35f1b6518f6ffbeba86d797a3b",
+      "e": {
+        ".": {
+          "types": "./index.d.ts",
+          "require": "./index.cjs",
+          "import": "./index.mjs"
+        },
+        "./package.json": "./package.json"
+      },
+      "observedMissing": [
+        "./index.d.ts"
+      ]
+    },
+    {
+      "name": "just-diff-apply",
+      "version": "5.5.0",
+      "fingerprint": "1b721a43b3cff361a573c58e9769ccdc4350351d07d91ce69b72a2363406e61a",
+      "e": {
+        ".": {
+          "types": "./index.d.ts",
+          "require": "./index.cjs",
+          "import": "./index.mjs"
+        },
+        "./package.json": "./package.json"
+      },
+      "observedMissing": [
+        "./index.d.ts"
+      ]
+    },
+    {
+      "name": "lru-cache",
+      "version": "11.5.1",
+      "fingerprint": "c9c966e6aefc50793d2164a5ac6788b03598cd358c46c36d178a2a6bdda7e8c9",
+      "e": {
+        "./raw": {
+          "import": {
+            "browser": {
+              "types": "./dist/esm/browser/index.d.ts",
+              "default": "./dist/esm/browser/index.js"
+            },
+            "node": {
+              "types": "./dist/esm/node/index.d.ts",
+              "default": "./dist/esm/node/index.js"
+            },
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "browser": {
+              "types": "./dist/commonjs/browser/index.d.ts",
+              "default": "./dist/commonjs/browser/index.js"
+            },
+            "node": {
+              "types": "./dist/commonjs/node/index.d.ts",
+              "default": "./dist/commonjs/node/index.js"
+            },
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        },
+        ".": {
+          "import": {
+            "browser": {
+              "types": "./dist/esm/browser/index.d.ts",
+              "default": "./dist/esm/browser/index.min.js"
+            },
+            "node": {
+              "types": "./dist/esm/node/index.d.ts",
+              "default": "./dist/esm/node/index.min.js"
+            },
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.min.js"
+          },
+          "require": {
+            "browser": {
+              "types": "./dist/commonjs/browser/index.d.ts",
+              "default": "./dist/commonjs/browser/index.min.js"
+            },
+            "node": {
+              "types": "./dist/commonjs/node/index.d.ts",
+              "default": "./dist/commonjs/node/index.min.js"
+            },
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.min.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/browser/index.d.ts"
+      ]
+    },
+    {
+      "name": "minimatch",
+      "version": "10.2.5",
+      "fingerprint": "4b3a08a7ad20dead8bbe4b4fe97a2746bded7c51d218ef3034eb4e330ad31f08",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "minipass",
+      "version": "7.1.3",
+      "fingerprint": "b8ab116187d5e9375d494f17437eb862cbee4b329c21f15412c6a5170ec2f55c",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "minipass-sized",
+      "version": "2.0.0",
+      "fingerprint": "7d80091eb5694c3e3509c46b3297bb5e9567cc2e6bed79c18d5e4881015ea360",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "minizlib",
+      "version": "3.1.0",
+      "fingerprint": "3e3b206f94f3bd444f18fed847d8caeacb84925c628ae3d87805bc1dd6c4c470",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "p-map",
+      "version": "7.0.4",
+      "fingerprint": "3869a3eed147c70e77d2faece50ee97e7e55b851e8f46428fe71e218a349237f",
+      "e": {
+        "types": "./index.d.ts",
+        "default": "./index.js"
+      },
+      "observedMissing": [
+        "./index.d.ts"
+      ]
+    },
+    {
+      "name": "path-scurry",
+      "version": "2.0.2",
+      "fingerprint": "fb54fe908dbe5f288bd1c5d7429f033c4f527f435c3d3a583ee0ce9e78992087",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "promise-call-limit",
+      "version": "3.0.2",
+      "fingerprint": "ff202bc02a6d7369f69c8abaf4b12b9af44f2f0c03bc07802cd629f7cb369be2",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "read",
+      "version": "5.0.1",
+      "fingerprint": "033ae993914b36ef5f9dda603e7bc2c4a93364238415f0d9375ed0ce2f0ca415",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/read.d.ts",
+            "default": "./dist/esm/read.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/read.d.ts",
+            "default": "./dist/commonjs/read.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/read.d.ts"
+      ]
+    },
+    {
+      "name": "signal-exit",
+      "version": "4.1.0",
+      "fingerprint": "cd1c6cfa95782e432dd2affaa88c3a6dda7f46c8088d91f3acc0fba79dce5075",
+      "e": {
+        ".": {
+          "import": {
+            "types": "./dist/mjs/index.d.ts",
+            "default": "./dist/mjs/index.js"
+          },
+          "require": {
+            "types": "./dist/cjs/index.d.ts",
+            "default": "./dist/cjs/index.js"
+          }
+        },
+        "./signals": {
+          "import": {
+            "types": "./dist/mjs/signals.d.ts",
+            "default": "./dist/mjs/signals.js"
+          },
+          "require": {
+            "types": "./dist/cjs/signals.d.ts",
+            "default": "./dist/cjs/signals.js"
+          }
+        },
+        "./browser": {
+          "import": {
+            "types": "./dist/mjs/browser.d.ts",
+            "default": "./dist/mjs/browser.js"
+          },
+          "require": {
+            "types": "./dist/cjs/browser.d.ts",
+            "default": "./dist/cjs/browser.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/mjs/index.d.ts"
+      ]
+    },
+    {
+      "name": "supports-color",
+      "version": "10.2.2",
+      "fingerprint": "f208d0897ad657613dbd6199357f1b2c082d975fffa316933cad58851eff00ed",
+      "e": {
+        "types": "./index.d.ts",
+        "node": "./index.js",
+        "default": "./browser.js"
+      },
+      "observedMissing": [
+        "./index.d.ts"
+      ]
+    },
+    {
+      "name": "tar",
+      "version": "7.5.22",
+      "fingerprint": "31b18f4fb83ba7183f54fa9e2cdca610897108c37ba80570c2c6fa7ccf112d97",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.min.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.min.js"
+          }
+        },
+        "./raw": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        },
+        "./c": {
+          "import": {
+            "types": "./dist/esm/create.d.ts",
+            "default": "./dist/esm/create.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/create.d.ts",
+            "default": "./dist/commonjs/create.js"
+          }
+        },
+        "./create": {
+          "import": {
+            "types": "./dist/esm/create.d.ts",
+            "default": "./dist/esm/create.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/create.d.ts",
+            "default": "./dist/commonjs/create.js"
+          }
+        },
+        "./replace": {
+          "import": {
+            "types": "./dist/esm/create.d.ts",
+            "default": "./dist/esm/create.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/create.d.ts",
+            "default": "./dist/commonjs/create.js"
+          }
+        },
+        "./r": {
+          "import": {
+            "types": "./dist/esm/create.d.ts",
+            "default": "./dist/esm/create.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/create.d.ts",
+            "default": "./dist/commonjs/create.js"
+          }
+        },
+        "./list": {
+          "import": {
+            "types": "./dist/esm/list.d.ts",
+            "default": "./dist/esm/list.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/list.d.ts",
+            "default": "./dist/commonjs/list.js"
+          }
+        },
+        "./t": {
+          "import": {
+            "types": "./dist/esm/list.d.ts",
+            "default": "./dist/esm/list.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/list.d.ts",
+            "default": "./dist/commonjs/list.js"
+          }
+        },
+        "./update": {
+          "import": {
+            "types": "./dist/esm/update.d.ts",
+            "default": "./dist/esm/update.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/update.d.ts",
+            "default": "./dist/commonjs/update.js"
+          }
+        },
+        "./u": {
+          "import": {
+            "types": "./dist/esm/update.d.ts",
+            "default": "./dist/esm/update.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/update.d.ts",
+            "default": "./dist/commonjs/update.js"
+          }
+        },
+        "./extract": {
+          "import": {
+            "types": "./dist/esm/extract.d.ts",
+            "default": "./dist/esm/extract.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/extract.d.ts",
+            "default": "./dist/commonjs/extract.js"
+          }
+        },
+        "./x": {
+          "import": {
+            "types": "./dist/esm/extract.d.ts",
+            "default": "./dist/esm/extract.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/extract.d.ts",
+            "default": "./dist/commonjs/extract.js"
+          }
+        },
+        "./pack": {
+          "import": {
+            "types": "./dist/esm/pack.d.ts",
+            "default": "./dist/esm/pack.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/pack.d.ts",
+            "default": "./dist/commonjs/pack.js"
+          }
+        },
+        "./unpack": {
+          "import": {
+            "types": "./dist/esm/unpack.d.ts",
+            "default": "./dist/esm/unpack.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/unpack.d.ts",
+            "default": "./dist/commonjs/unpack.js"
+          }
+        },
+        "./parse": {
+          "import": {
+            "types": "./dist/esm/parse.d.ts",
+            "default": "./dist/esm/parse.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/parse.d.ts",
+            "default": "./dist/commonjs/parse.js"
+          }
+        },
+        "./read-entry": {
+          "import": {
+            "types": "./dist/esm/read-entry.d.ts",
+            "default": "./dist/esm/read-entry.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/read-entry.d.ts",
+            "default": "./dist/commonjs/read-entry.js"
+          }
+        },
+        "./write-entry": {
+          "import": {
+            "types": "./dist/esm/write-entry.d.ts",
+            "default": "./dist/esm/write-entry.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/write-entry.d.ts",
+            "default": "./dist/commonjs/write-entry.js"
+          }
+        },
+        "./header": {
+          "import": {
+            "types": "./dist/esm/header.d.ts",
+            "default": "./dist/esm/header.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/header.d.ts",
+            "default": "./dist/commonjs/header.js"
+          }
+        },
+        "./pax": {
+          "import": {
+            "types": "./dist/esm/pax.d.ts",
+            "default": "./dist/esm/pax.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/pax.d.ts",
+            "default": "./dist/commonjs/pax.js"
+          }
+        },
+        "./types": {
+          "import": {
+            "types": "./dist/esm/types.d.ts",
+            "default": "./dist/esm/types.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/types.d.ts",
+            "default": "./dist/commonjs/types.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "fingerprint": "bd2b2af3c9ba0580f1acfb22c55d0b6d29abf683af5cac8a2efe82fa7c943f23",
+      "e": {
+        ".": {
+          "import": "./dist/index.mjs",
+          "require": "./dist/index.cjs"
+        },
+        "./package.json": "./package.json"
+      },
+      "observedMissing": []
+    },
+    {
+      "name": "fdir",
+      "version": "6.5.0",
+      "fingerprint": "aca49395d61ef383a09f74555c66ed45817ca2b5724e710a4dc9e0471b83d8f5",
+      "e": {
+        ".": {
+          "import": "./dist/index.mjs",
+          "require": "./dist/index.cjs"
+        },
+        "./package.json": "./package.json"
+      },
+      "observedMissing": []
+    },
+    {
+      "name": "walk-up-path",
+      "version": "4.0.0",
+      "fingerprint": "6a64187fa9c6078376375304a297f003a694164087f0b4bdf534c547fca41837",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    },
+    {
+      "name": "yallist",
+      "version": "5.0.0",
+      "fingerprint": "1b9d47057ce39814531ff93f668823b4fa03e7d23945449c274a1ff6d4cc297f",
+      "e": {
+        "./package.json": "./package.json",
+        ".": {
+          "import": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/index.js"
+          },
+          "require": {
+            "types": "./dist/commonjs/index.d.ts",
+            "default": "./dist/commonjs/index.js"
+          }
+        }
+      },
+      "observedMissing": [
+        "./dist/esm/index.d.ts"
+      ]
+    }
+  ]
+}

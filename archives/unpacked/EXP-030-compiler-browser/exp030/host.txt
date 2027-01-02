@@ -1,0 +1,5 @@
+Python 3.12.16
+Version 1.62.0
+Chromium 143.0.7499.0
+52bfc7e573cc3d0f1647ef4c10e646c47ae7bf5f9a7e8c0f7832abd961fb5c0c  /tmp/chromium
+Linux 6.18.64 x86_64

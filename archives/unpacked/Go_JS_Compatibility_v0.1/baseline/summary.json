@@ -1,0 +1,79 @@
+{
+  "chromium": "143.0.7499.0",
+  "go": "go version go1.26.12 linux/amd64",
+  "node": "v24.24.0",
+  "corpus_sha256": "83b91fa382eca2981a5326162a188deacb0b719be40bff613f1d567a6cae5745",
+  "groups": {
+    "openpost/upstream": {
+      "n": 66,
+      "Bytes_mismatch": 42,
+      "Runes_mismatch": 47,
+      "Baseline_mismatch": 0,
+      "Candidate_mismatch": 0,
+      "Fallback_mismatch": 0,
+      "before_flip": 0,
+      "after_flip": 0
+    },
+    "openpost/common": {
+      "n": 224,
+      "Bytes_mismatch": 136,
+      "Runes_mismatch": 71,
+      "Baseline_mismatch": 9,
+      "Candidate_mismatch": 5,
+      "Fallback_mismatch": 1,
+      "before_flip": 0,
+      "after_flip": 0
+    },
+    "postiz/x-reuse": {
+      "n": 32,
+      "Bytes_mismatch": 24,
+      "Runes_mismatch": 13,
+      "Baseline_mismatch": 5,
+      "Candidate_mismatch": 5,
+      "Fallback_mismatch": 0,
+      "before_flip": 0,
+      "after_flip": 0
+    },
+    "postiz/non-x": {
+      "n": 192,
+      "Bytes_mismatch": 126,
+      "Runes_mismatch": 20,
+      "Baseline_mismatch": 0,
+      "Candidate_mismatch": 0,
+      "Fallback_mismatch": 0,
+      "before_flip": 0,
+      "after_flip": 0
+    },
+    "openpost/trim": {
+      "n": 96,
+      "Bytes_mismatch": 84,
+      "Runes_mismatch": 84,
+      "Baseline_mismatch": 24,
+      "Candidate_mismatch": 0,
+      "Fallback_mismatch": 0,
+      "before_flip": 12,
+      "after_flip": 0
+    },
+    "openpost/edge": {
+      "n": 18,
+      "Bytes_mismatch": 12,
+      "Runes_mismatch": 15,
+      "Baseline_mismatch": 0,
+      "Candidate_mismatch": 0,
+      "Fallback_mismatch": 0,
+      "before_flip": 0,
+      "after_flip": 0
+    },
+    "openpost/challenge": {
+      "n": 5,
+      "Bytes_mismatch": 3,
+      "Runes_mismatch": 3,
+      "Baseline_mismatch": 5,
+      "Candidate_mismatch": 5,
+      "Fallback_mismatch": 1,
+      "before_flip": 5,
+      "after_flip": 5
+    }
+  },
+  "upstream_expectation_failures": 0
+}

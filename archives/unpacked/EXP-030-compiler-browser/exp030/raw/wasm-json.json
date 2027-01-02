@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "json",
+  "want": "QUAL:json:{\"n\":7}",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/json/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 4476093,
+  "sha256": "55bd47e7ca9ef4e72c5fb9a9127adcf34cc6a5b2af6456fcf46589e6fe5963be",
+  "observed": "QUAL:json:{\"n\":7}",
+  "messages": [
+    [
+      "log",
+      "QUAL:json:{\"n\":7}"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

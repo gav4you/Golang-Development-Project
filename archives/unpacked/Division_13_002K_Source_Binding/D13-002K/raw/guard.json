@@ -1,0 +1,146 @@
+[
+ {
+  "case": 0,
+  "listedFilesMatched": true,
+  "accepted": true,
+  "checkedCopyOriginal": true,
+  "liveDiffers": false,
+  "diagnostic": ""
+ },
+ {
+  "case": 2,
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": 3,
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": 4,
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": 7,
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": 16,
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": 32,
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": 33,
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": "js",
+  "listedFilesMatched": true,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": "rename",
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": "delete",
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": "comment",
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": "embed",
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": "tool",
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": "bundle",
+  "listedFilesMatched": false,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": "symlink",
+  "listedFilesMatched": true,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": false,
+  "diagnostic": "links or special files"
+ },
+ {
+  "case": "extra",
+  "listedFilesMatched": true,
+  "accepted": false,
+  "checkedCopyOriginal": false,
+  "liveDiffers": true,
+  "diagnostic": "review required"
+ },
+ {
+  "case": "after",
+  "listedFilesMatched": true,
+  "accepted": true,
+  "checkedCopyOriginal": true,
+  "liveDiffers": true,
+  "diagnostic": ""
+ }
+]

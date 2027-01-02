@@ -1,0 +1,16 @@
+{
+	"Path": "github.com/s4wave/goscript",
+	"Version": "v0.6.9",
+	"Error": "github.com/s4wave/goscript@v0.6.9 requires go \u003e= 1.27.0 (running go 1.26.12; GOTOOLCHAIN=local)",
+	"Info": "/home/agent/go/pkg/mod/cache/download/github.com/s4wave/goscript/@v/v0.6.9.info",
+	"GoMod": "/home/agent/go/pkg/mod/cache/download/github.com/s4wave/goscript/@v/v0.6.9.mod",
+	"Zip": "/home/agent/go/pkg/mod/cache/download/github.com/s4wave/goscript/@v/v0.6.9.zip",
+	"Sum": "h1:/SaRvkPh1isfgtwz9aMVr6vdYI2YnYBeh0CY0JkIETI=",
+	"GoModSum": "h1:g2psiTXAhkiM7vtr8YEgkq/xUlYHLSghruODJL8VpAU=",
+	"Origin": {
+		"VCS": "git",
+		"URL": "https://github.com/s4wave/goscript",
+		"Hash": "0b9b0787847be1168b113087d3f1bd252352fdd6",
+		"Ref": "refs/tags/v0.6.9"
+	}
+}

@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "typed_nil",
+  "want": "QUAL:typed_nil:false,true",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:typed_nil:false,true\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:typed_nil:false,true",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

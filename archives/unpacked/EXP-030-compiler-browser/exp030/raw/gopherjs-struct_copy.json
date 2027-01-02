@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "struct_copy",
+  "want": "QUAL:struct_copy:1,9",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/struct_copy/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1285398,
+  "sha256": "20fff91e41e77fd2d18f821aa2be1f17209d3eb63b07e58025ff6787fc405a95",
+  "observed": "QUAL:struct_copy:1,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:struct_copy:1,9"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

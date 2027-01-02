@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "legacy",
+  "want": "QUAL:modern_loop_binding:333",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:modern_loop_binding:333\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:modern_loop_binding:333",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

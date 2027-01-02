@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><title>ForX worker recovery lab</title>
+<h1>Worker recovery lab</h1><p>Use an isolated test tab on localhost. Allow several hundred MB for the verification arrays and runtime. This is a synthetic worker test without a renderer.</p>
+<button disabled>Run once</button><p role="status">Loading local modules</p><pre></pre>
+<script type="module">
+import {run} from './recover.mjs';
+const button=document.querySelector('button'), status=document.querySelector('[role=status]');
+button.disabled=false;status.textContent='Ready';
+button.onclick=async()=>{
+ button.disabled=true;status.textContent='Running';
+ try{
+  const data=await run();
+  document.querySelector('pre').textContent=JSON.stringify(data,null,2);
+  status.textContent='Complete. Save the JSON for independent verification.';
+ }catch(e){status.textContent='Incomplete. '+e.message}
+};
+</script></html>

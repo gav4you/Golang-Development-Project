@@ -1,0 +1,49 @@
+{
+  "runtime": "v24.24.0",
+  "syntheticArenaBytes": 12607500,
+  "rows": [
+    {
+      "mode": "clone",
+      "length": 4096,
+      "offset": 6144,
+      "backing": 12607500,
+      "hash": 150691269,
+      "before": 171,
+      "after": 215,
+      "siblingBytes": 16
+    },
+    {
+      "mode": "transfer",
+      "length": 4096,
+      "offset": 6144,
+      "backing": 12607500,
+      "hash": 150691269,
+      "before": 171,
+      "after": 215,
+      "siblingBytes": 0
+    },
+    {
+      "mode": "exact",
+      "length": 4096,
+      "offset": 0,
+      "backing": 4096,
+      "hash": 150691269,
+      "before": null,
+      "after": null,
+      "siblingBytes": 16
+    },
+    {
+      "mode": "owned",
+      "length": 4096,
+      "offset": 0,
+      "backing": 4096,
+      "hash": 150691269,
+      "before": null,
+      "after": null,
+      "siblingBytes": 16
+    }
+  ],
+  "fullExtentAliasBytesAfter": 0,
+  "borrowedCases": 120,
+  "unsupported": []
+}

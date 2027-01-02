@@ -1,0 +1,1048 @@
+{
+  "engine": "v24.24.0",
+  "size": 12607500,
+  "count": 49,
+  "trials": [
+    {
+      "mode": "edges/one",
+      "maskBytesPerScene": 0,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 783,
+      "sent": 197,
+      "packs": [],
+      "commits": [],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "23acef2aae01d6a5b2df0be0cbf08575e474aa3eb36c6a2d399518a09d873eb5",
+          "revision": 12545,
+          "turns": 98,
+          "remaining": 2,
+          "fallback": "rewrite limit"
+        },
+        {
+          "name": "B",
+          "source": "eb35b4492e99c21045807149b004dc964eb711c976b600a901442e448353976e",
+          "revision": 12544,
+          "turns": 98,
+          "remaining": 2,
+          "fallback": "rewrite limit"
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 262656,
+          "records": 64,
+          "masked": 0,
+          "untrackedMasks": 64
+        },
+        {
+          "scene": "A",
+          "bytes": 262656,
+          "records": 64,
+          "masked": 0,
+          "untrackedMasks": 64
+        }
+      ],
+      "totalMs": 319
+    },
+    {
+      "mode": "edges/two",
+      "maskBytesPerScene": 8192,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 407,
+      "sent": 103,
+      "packs": [
+        [
+          "B",
+          128,
+          1536
+        ],
+        [
+          "A",
+          128,
+          1536
+        ],
+        [
+          "B",
+          1,
+          12
+        ],
+        [
+          "A",
+          1,
+          12
+        ]
+      ],
+      "commits": [
+        {
+          "scene": "B",
+          "revision": 6272,
+          "reference": "c03481469038253178c10187e9f1b25ba10f132f62efe9165e5770491bbb9099",
+          "actual": "c03481469038253178c10187e9f1b25ba10f132f62efe9165e5770491bbb9099",
+          "exact": true,
+          "ms": 318.59
+        },
+        {
+          "scene": "A",
+          "revision": 6273,
+          "reference": "fcf3091b4c32a8f202d12db4ee5f17047c3bcc7997794b964ad91d7bb91a21e9",
+          "actual": "fcf3091b4c32a8f202d12db4ee5f17047c3bcc7997794b964ad91d7bb91a21e9",
+          "exact": true,
+          "ms": 351.58
+        },
+        {
+          "scene": "B",
+          "revision": 6273,
+          "reference": "fe989f4dfcc080db4967facbd7960dd411cfb25d26d9cdeffb0dd0d3a6c5a0ff",
+          "actual": "fe989f4dfcc080db4967facbd7960dd411cfb25d26d9cdeffb0dd0d3a6c5a0ff",
+          "exact": true,
+          "ms": 366.36
+        },
+        {
+          "scene": "A",
+          "revision": 6274,
+          "reference": "1f4187a523a500371d04e585935de84fcbd41f8ee6dbeaf8479126e1398cf154",
+          "actual": "1f4187a523a500371d04e585935de84fcbd41f8ee6dbeaf8479126e1398cf154",
+          "exact": true,
+          "ms": 383.17
+        }
+      ],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "1f4187a523a500371d04e585935de84fcbd41f8ee6dbeaf8479126e1398cf154",
+          "revision": 6274,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 383.17
+        },
+        {
+          "name": "B",
+          "source": "fe989f4dfcc080db4967facbd7960dd411cfb25d26d9cdeffb0dd0d3a6c5a0ff",
+          "revision": 6273,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 366.37
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 1536,
+          "records": 128,
+          "masked": 0,
+          "untrackedMasks": 0
+        },
+        {
+          "scene": "A",
+          "bytes": 1536,
+          "records": 128,
+          "masked": 0,
+          "untrackedMasks": 0
+        }
+      ],
+      "totalMs": 465.28
+    },
+    {
+      "mode": "x/one",
+      "maskBytesPerScene": 0,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 407,
+      "sent": 103,
+      "packs": [
+        [
+          "B",
+          64,
+          262140
+        ],
+        [
+          "A",
+          64,
+          262140
+        ],
+        [
+          "B",
+          1,
+          12
+        ],
+        [
+          "A",
+          1,
+          12
+        ]
+      ],
+      "commits": [
+        {
+          "scene": "B",
+          "revision": 1070405,
+          "reference": "a8bf621c64b3110d6b9f746bec37c1bb700e02041f6d8df40ba77f329e1e3095",
+          "actual": "a8bf621c64b3110d6b9f746bec37c1bb700e02041f6d8df40ba77f329e1e3095",
+          "exact": true,
+          "ms": 391.98
+        },
+        {
+          "scene": "A",
+          "revision": 1070406,
+          "reference": "7ea6eadc8dbb4b3db9c57ccbca1642ba97940f7fb92dab6091d43ca7aa8ba8c2",
+          "actual": "7ea6eadc8dbb4b3db9c57ccbca1642ba97940f7fb92dab6091d43ca7aa8ba8c2",
+          "exact": true,
+          "ms": 415.85
+        },
+        {
+          "scene": "B",
+          "revision": 1070406,
+          "reference": "a4748ab7cc641c772bffb9c816f050e448fb8fe3f8070e93a96cc89178f17470",
+          "actual": "a4748ab7cc641c772bffb9c816f050e448fb8fe3f8070e93a96cc89178f17470",
+          "exact": true,
+          "ms": 438.59
+        },
+        {
+          "scene": "A",
+          "revision": 1070407,
+          "reference": "aa929612e44e834036baf4fbac772a18bc03960b20ade7ffc3fe31f0eebf5d71",
+          "actual": "aa929612e44e834036baf4fbac772a18bc03960b20ade7ffc3fe31f0eebf5d71",
+          "exact": true,
+          "ms": 456.54
+        }
+      ],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "aa929612e44e834036baf4fbac772a18bc03960b20ade7ffc3fe31f0eebf5d71",
+          "revision": 1070407,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 456.54
+        },
+        {
+          "name": "B",
+          "source": "a4748ab7cc641c772bffb9c816f050e448fb8fe3f8070e93a96cc89178f17470",
+          "revision": 1070406,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 438.6
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 262140,
+          "records": 64,
+          "masked": 0,
+          "untrackedMasks": 64
+        },
+        {
+          "scene": "A",
+          "bytes": 262140,
+          "records": 64,
+          "masked": 0,
+          "untrackedMasks": 64
+        }
+      ],
+      "totalMs": 523.2
+    },
+    {
+      "mode": "x/two",
+      "maskBytesPerScene": 8192,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 407,
+      "sent": 103,
+      "packs": [
+        [
+          "B",
+          64,
+          262140
+        ],
+        [
+          "A",
+          64,
+          262140
+        ],
+        [
+          "B",
+          1,
+          12
+        ],
+        [
+          "A",
+          1,
+          12
+        ]
+      ],
+      "commits": [
+        {
+          "scene": "B",
+          "revision": 1070405,
+          "reference": "a8bf621c64b3110d6b9f746bec37c1bb700e02041f6d8df40ba77f329e1e3095",
+          "actual": "a8bf621c64b3110d6b9f746bec37c1bb700e02041f6d8df40ba77f329e1e3095",
+          "exact": true,
+          "ms": 214.67
+        },
+        {
+          "scene": "A",
+          "revision": 1070406,
+          "reference": "7ea6eadc8dbb4b3db9c57ccbca1642ba97940f7fb92dab6091d43ca7aa8ba8c2",
+          "actual": "7ea6eadc8dbb4b3db9c57ccbca1642ba97940f7fb92dab6091d43ca7aa8ba8c2",
+          "exact": true,
+          "ms": 231.38
+        },
+        {
+          "scene": "B",
+          "revision": 1070406,
+          "reference": "a4748ab7cc641c772bffb9c816f050e448fb8fe3f8070e93a96cc89178f17470",
+          "actual": "a4748ab7cc641c772bffb9c816f050e448fb8fe3f8070e93a96cc89178f17470",
+          "exact": true,
+          "ms": 247.35
+        },
+        {
+          "scene": "A",
+          "revision": 1070407,
+          "reference": "aa929612e44e834036baf4fbac772a18bc03960b20ade7ffc3fe31f0eebf5d71",
+          "actual": "aa929612e44e834036baf4fbac772a18bc03960b20ade7ffc3fe31f0eebf5d71",
+          "exact": true,
+          "ms": 260.61
+        }
+      ],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "aa929612e44e834036baf4fbac772a18bc03960b20ade7ffc3fe31f0eebf5d71",
+          "revision": 1070407,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 260.61
+        },
+        {
+          "name": "B",
+          "source": "a4748ab7cc641c772bffb9c816f050e448fb8fe3f8070e93a96cc89178f17470",
+          "revision": 1070406,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 247.35
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 262140,
+          "records": 64,
+          "masked": 0,
+          "untrackedMasks": 0
+        },
+        {
+          "scene": "A",
+          "bytes": 262140,
+          "records": 64,
+          "masked": 0,
+          "untrackedMasks": 0
+        }
+      ],
+      "totalMs": 329.41
+    },
+    {
+      "mode": "x/adaptive",
+      "maskBytesPerScene": 8192,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 407,
+      "sent": 103,
+      "packs": [
+        [
+          "B",
+          64,
+          96084
+        ],
+        [
+          "A",
+          64,
+          96084
+        ],
+        [
+          "B",
+          1,
+          12
+        ],
+        [
+          "A",
+          1,
+          12
+        ]
+      ],
+      "commits": [
+        {
+          "scene": "B",
+          "revision": 1070405,
+          "reference": "a8bf621c64b3110d6b9f746bec37c1bb700e02041f6d8df40ba77f329e1e3095",
+          "actual": "a8bf621c64b3110d6b9f746bec37c1bb700e02041f6d8df40ba77f329e1e3095",
+          "exact": true,
+          "ms": 302.78
+        },
+        {
+          "scene": "A",
+          "revision": 1070406,
+          "reference": "7ea6eadc8dbb4b3db9c57ccbca1642ba97940f7fb92dab6091d43ca7aa8ba8c2",
+          "actual": "7ea6eadc8dbb4b3db9c57ccbca1642ba97940f7fb92dab6091d43ca7aa8ba8c2",
+          "exact": true,
+          "ms": 338.61
+        },
+        {
+          "scene": "B",
+          "revision": 1070406,
+          "reference": "a4748ab7cc641c772bffb9c816f050e448fb8fe3f8070e93a96cc89178f17470",
+          "actual": "a4748ab7cc641c772bffb9c816f050e448fb8fe3f8070e93a96cc89178f17470",
+          "exact": true,
+          "ms": 358.99
+        },
+        {
+          "scene": "A",
+          "revision": 1070407,
+          "reference": "aa929612e44e834036baf4fbac772a18bc03960b20ade7ffc3fe31f0eebf5d71",
+          "actual": "aa929612e44e834036baf4fbac772a18bc03960b20ade7ffc3fe31f0eebf5d71",
+          "exact": true,
+          "ms": 375.72
+        }
+      ],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "aa929612e44e834036baf4fbac772a18bc03960b20ade7ffc3fe31f0eebf5d71",
+          "revision": 1070407,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 375.72
+        },
+        {
+          "name": "B",
+          "source": "a4748ab7cc641c772bffb9c816f050e448fb8fe3f8070e93a96cc89178f17470",
+          "revision": 1070406,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 358.99
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 96084,
+          "records": 64,
+          "masked": 64,
+          "untrackedMasks": 0
+        },
+        {
+          "scene": "A",
+          "bytes": 96084,
+          "records": 64,
+          "masked": 64,
+          "untrackedMasks": 0
+        }
+      ],
+      "totalMs": 435.23
+    },
+    {
+      "mode": "allX/one",
+      "maskBytesPerScene": 0,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 783,
+      "sent": 197,
+      "packs": [],
+      "commits": [],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "f15a6b98cfdf3cbb811dc437bd8575b2c6a6ec58d003b2fedbe59d9da5ea06d8",
+          "revision": 8696913,
+          "turns": 98,
+          "remaining": 2,
+          "fallback": "rewrite limit"
+        },
+        {
+          "name": "B",
+          "source": "a81eac02f0b145eac33d48cd21580419d20f35d177689172ed8cfe28ce133888",
+          "revision": 8696912,
+          "turns": 98,
+          "remaining": 2,
+          "fallback": "rewrite limit"
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 266232,
+          "records": 65,
+          "masked": 0,
+          "untrackedMasks": 65
+        },
+        {
+          "scene": "A",
+          "bytes": 266232,
+          "records": 65,
+          "masked": 0,
+          "untrackedMasks": 65
+        }
+      ],
+      "totalMs": 707.7
+    },
+    {
+      "mode": "allX/two",
+      "maskBytesPerScene": 8192,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 783,
+      "sent": 197,
+      "packs": [],
+      "commits": [],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "f15a6b98cfdf3cbb811dc437bd8575b2c6a6ec58d003b2fedbe59d9da5ea06d8",
+          "revision": 8696913,
+          "turns": 98,
+          "remaining": 2,
+          "fallback": "rewrite limit"
+        },
+        {
+          "name": "B",
+          "source": "a81eac02f0b145eac33d48cd21580419d20f35d177689172ed8cfe28ce133888",
+          "revision": 8696912,
+          "turns": 98,
+          "remaining": 2,
+          "fallback": "rewrite limit"
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 266232,
+          "records": 65,
+          "masked": 0,
+          "untrackedMasks": 1
+        },
+        {
+          "scene": "A",
+          "bytes": 266232,
+          "records": 65,
+          "masked": 0,
+          "untrackedMasks": 1
+        }
+      ],
+      "totalMs": 639.72
+    },
+    {
+      "mode": "allX/adaptive",
+      "maskBytesPerScene": 8192,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 407,
+      "sent": 103,
+      "packs": [
+        [
+          "B",
+          65,
+          100176
+        ],
+        [
+          "A",
+          65,
+          100176
+        ],
+        [
+          "B",
+          1,
+          12
+        ],
+        [
+          "A",
+          1,
+          12
+        ]
+      ],
+      "commits": [
+        {
+          "scene": "B",
+          "revision": 4348456,
+          "reference": "2050ff0509a50d60a77c9e562e2e8b0573469a9d532b509900862e4604a87aa7",
+          "actual": "2050ff0509a50d60a77c9e562e2e8b0573469a9d532b509900862e4604a87aa7",
+          "exact": true,
+          "ms": 513.76
+        },
+        {
+          "scene": "A",
+          "revision": 4348457,
+          "reference": "d75d5a345cc06d6fe339f39535e70bbfbdde0953c06477f551648d106bd442dd",
+          "actual": "d75d5a345cc06d6fe339f39535e70bbfbdde0953c06477f551648d106bd442dd",
+          "exact": true,
+          "ms": 615.98
+        },
+        {
+          "scene": "B",
+          "revision": 4348457,
+          "reference": "8c7d98868a84d3bff318ac2a84918b1d62decb494677c0a12404f4e3dad3cb47",
+          "actual": "8c7d98868a84d3bff318ac2a84918b1d62decb494677c0a12404f4e3dad3cb47",
+          "exact": true,
+          "ms": 631.58
+        },
+        {
+          "scene": "A",
+          "revision": 4348458,
+          "reference": "3df684ca9d304086d21a8e775da83d3e58cb8bd948f0f072d0647e96de0639a6",
+          "actual": "3df684ca9d304086d21a8e775da83d3e58cb8bd948f0f072d0647e96de0639a6",
+          "exact": true,
+          "ms": 648.89
+        }
+      ],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "3df684ca9d304086d21a8e775da83d3e58cb8bd948f0f072d0647e96de0639a6",
+          "revision": 4348458,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 648.89
+        },
+        {
+          "name": "B",
+          "source": "8c7d98868a84d3bff318ac2a84918b1d62decb494677c0a12404f4e3dad3cb47",
+          "revision": 4348457,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 631.58
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 100176,
+          "records": 65,
+          "masked": 64,
+          "untrackedMasks": 1
+        },
+        {
+          "scene": "A",
+          "bytes": 100176,
+          "records": 65,
+          "masked": 64,
+          "untrackedMasks": 1
+        }
+      ],
+      "totalMs": 720.88
+    },
+    {
+      "mode": "990/adaptive",
+      "maskBytesPerScene": 8192,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 407,
+      "sent": 103,
+      "packs": [
+        [
+          "B",
+          64,
+          262144
+        ],
+        [
+          "A",
+          64,
+          262144
+        ],
+        [
+          "B",
+          1,
+          12
+        ],
+        [
+          "A",
+          1,
+          12
+        ]
+      ],
+      "commits": [
+        {
+          "scene": "B",
+          "revision": 3104640,
+          "reference": "20dcf3f662d81852dcbfc523036371e85ed27a924867271bf2f712e3e0bac552",
+          "actual": "20dcf3f662d81852dcbfc523036371e85ed27a924867271bf2f712e3e0bac552",
+          "exact": true,
+          "ms": 429.85
+        },
+        {
+          "scene": "A",
+          "revision": 3104641,
+          "reference": "69aa5ca302a2a02226da7c126ca4398e26879711f93d27351f53767c3c9a5c6d",
+          "actual": "69aa5ca302a2a02226da7c126ca4398e26879711f93d27351f53767c3c9a5c6d",
+          "exact": true,
+          "ms": 471.25
+        },
+        {
+          "scene": "B",
+          "revision": 3104641,
+          "reference": "310387c0d8087057f7a2e2fcb4cd3d568a7c7d102e175f66f40752f80fead03b",
+          "actual": "310387c0d8087057f7a2e2fcb4cd3d568a7c7d102e175f66f40752f80fead03b",
+          "exact": true,
+          "ms": 488.98
+        },
+        {
+          "scene": "A",
+          "revision": 3104642,
+          "reference": "82b8cc196194b24dbee5c31e816d7b52c27517a63743a4a6faf8de3afc3765be",
+          "actual": "82b8cc196194b24dbee5c31e816d7b52c27517a63743a4a6faf8de3afc3765be",
+          "exact": true,
+          "ms": 504.41
+        }
+      ],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "82b8cc196194b24dbee5c31e816d7b52c27517a63743a4a6faf8de3afc3765be",
+          "revision": 3104642,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 504.44
+        },
+        {
+          "name": "B",
+          "source": "310387c0d8087057f7a2e2fcb4cd3d568a7c7d102e175f66f40752f80fead03b",
+          "revision": 3104641,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 488.98
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 262144,
+          "records": 64,
+          "masked": 64,
+          "untrackedMasks": 0
+        },
+        {
+          "scene": "A",
+          "bytes": 262144,
+          "records": 64,
+          "masked": 64,
+          "untrackedMasks": 0
+        }
+      ],
+      "totalMs": 569.67
+    },
+    {
+      "mode": "991/adaptive",
+      "maskBytesPerScene": 8192,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 783,
+      "sent": 197,
+      "packs": [],
+      "commits": [],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "29f8607215f6cab0e1b87b5e5548aea7d7b68378f71bc406539d124a2de4e0ed",
+          "revision": 6215553,
+          "turns": 98,
+          "remaining": 2,
+          "fallback": "rewrite limit"
+        },
+        {
+          "name": "B",
+          "source": "0bc040f3ac6f445d4452d073bed7e4ce44e215a5bf04a98881621e5c42a70b67",
+          "revision": 6215552,
+          "turns": 98,
+          "remaining": 2,
+          "fallback": "rewrite limit"
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 262400,
+          "records": 64,
+          "masked": 64,
+          "untrackedMasks": 0
+        },
+        {
+          "scene": "A",
+          "bytes": 262400,
+          "records": 64,
+          "masked": 64,
+          "untrackedMasks": 0
+        }
+      ],
+      "totalMs": 636.43
+    },
+    {
+      "mode": "overflow/adaptive",
+      "maskBytesPerScene": 8192,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 783,
+      "sent": 197,
+      "packs": [],
+      "commits": [],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "4d0552444daaf104c0188449583cae4864c7da3452a6675bea46ef187066b056",
+          "revision": 25481,
+          "turns": 98,
+          "remaining": 4,
+          "fallback": "rewrite limit"
+        },
+        {
+          "name": "B",
+          "source": "aaca245fea2f82ce3460f9568f63fbc1f13fdd7a6aa9bcb5d33900530caa2625",
+          "revision": 25480,
+          "turns": 98,
+          "remaining": 4,
+          "fallback": "rewrite limit"
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 272400,
+          "records": 194,
+          "masked": 0,
+          "untrackedMasks": 66
+        },
+        {
+          "scene": "A",
+          "bytes": 272400,
+          "records": 194,
+          "masked": 0,
+          "untrackedMasks": 66
+        }
+      ],
+      "totalMs": 246.15
+    },
+    {
+      "mode": "overflow/wide",
+      "maskBytesPerScene": 16384,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 262144,
+      "refused": 407,
+      "sent": 103,
+      "packs": [
+        [
+          "B",
+          258,
+          11280
+        ],
+        [
+          "A",
+          258,
+          11280
+        ],
+        [
+          "B",
+          1,
+          12
+        ],
+        [
+          "A",
+          1,
+          12
+        ]
+      ],
+      "commits": [
+        {
+          "scene": "B",
+          "revision": 12740,
+          "reference": "509c88cf5accc115f30ba6edee7e6190134a73809fdbb55680e8d71d06ba3a3a",
+          "actual": "509c88cf5accc115f30ba6edee7e6190134a73809fdbb55680e8d71d06ba3a3a",
+          "exact": true,
+          "ms": 211.22
+        },
+        {
+          "scene": "A",
+          "revision": 12741,
+          "reference": "d4646900e1e6685426dc0951063bd2a1819acc753390c5d4c4fa463d8f9a7e0c",
+          "actual": "d4646900e1e6685426dc0951063bd2a1819acc753390c5d4c4fa463d8f9a7e0c",
+          "exact": true,
+          "ms": 235.78
+        },
+        {
+          "scene": "B",
+          "revision": 12741,
+          "reference": "f6d7515d60930e7f6decffd255ad02b9e533d75cb7b34d0429d956a001895aca",
+          "actual": "f6d7515d60930e7f6decffd255ad02b9e533d75cb7b34d0429d956a001895aca",
+          "exact": true,
+          "ms": 250.3
+        },
+        {
+          "scene": "A",
+          "revision": 12742,
+          "reference": "d3653d0fef9d8cc1cd377004b5166c969cf45faec4bf1bde53cd484e8a5f1754",
+          "actual": "d3653d0fef9d8cc1cd377004b5166c969cf45faec4bf1bde53cd484e8a5f1754",
+          "exact": true,
+          "ms": 267.76
+        }
+      ],
+      "pauses": [
+        [
+          "A",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "d3653d0fef9d8cc1cd377004b5166c969cf45faec4bf1bde53cd484e8a5f1754",
+          "revision": 12742,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 267.76
+        },
+        {
+          "name": "B",
+          "source": "f6d7515d60930e7f6decffd255ad02b9e533d75cb7b34d0429d956a001895aca",
+          "revision": 12741,
+          "turns": 51,
+          "remaining": 0,
+          "ms": 250.3
+        }
+      ],
+      "plans": [
+        {
+          "scene": "B",
+          "bytes": 11280,
+          "records": 258,
+          "masked": 0,
+          "untrackedMasks": 2
+        },
+        {
+          "scene": "A",
+          "bytes": 11280,
+          "records": 258,
+          "masked": 0,
+          "untrackedMasks": 2
+        }
+      ],
+      "totalMs": 343.83
+    },
+    {
+      "mode": "exhaust",
+      "maskBytesPerScene": 8192,
+      "capacity": 524288,
+      "peakInFlight": 524288,
+      "lost": 524288,
+      "refused": 2,
+      "sent": 2,
+      "packs": [],
+      "commits": [],
+      "pauses": [
+        [
+          "A",
+          131072
+        ],
+        [
+          "B",
+          131072
+        ]
+      ],
+      "scenes": [
+        {
+          "name": "A",
+          "source": "db736c2468d96828a129536f18537189d8606e988833177fe7de06bd755fcc9e",
+          "revision": 0,
+          "turns": 0,
+          "remaining": 48
+        },
+        {
+          "name": "B",
+          "source": "140799bfb4234d61c635367218e94c04326afbb4934a47711df21aec07c024df",
+          "revision": 0,
+          "turns": 0,
+          "remaining": 48
+        }
+      ],
+      "fallback": "pool exhausted",
+      "totalMs": 205.24
+    }
+  ]
+}

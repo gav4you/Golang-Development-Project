@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "closure",
+  "want": "QUAL:closure:3,6",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:closure:3,6\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:closure:3,6",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

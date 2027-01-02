@@ -2,6 +2,7 @@
 
 Published 22 December 2026 from originals recovered that day. All 66 kits are in [kits/](kits/).
 
+- [unpacked/](unpacked/): the same kits as folders, one per ZIP, for browsing and search. A ZIP's single top folder is dropped. The ZIPs stay the reference copies. Three files whose names Windows can't store were renamed; see [RENAMED.csv](unpacked/RENAMED.csv).
 - [MANIFEST.csv](MANIFEST.csv): original and published size and SHA-256 for all 66 recovered archives, with the reason for every change.
 - [EDITS.csv](EDITS.csv): every edited file inside a kit, with before and after SHA-256.
 - [baseline-run-2026-12-22.log](baseline-run-2026-12-22.log): native baseline run of the prototype kit.

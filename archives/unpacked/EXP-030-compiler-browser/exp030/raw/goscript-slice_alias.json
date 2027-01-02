@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "slice_alias",
+  "want": "QUAL:slice_alias:8,8,7",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/slice_alias/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:17:57+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/slice_alias/ts/@goscript/example.com/qualification/slice_alias/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/slice_alias/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/slice_alias/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/slice_alias/out.js  452.6kb\n\n\u26a1 Done in 109ms\n"
+    }
+  ],
+  "bytes": 463433,
+  "sha256": "e86bc92e446ad0a718122020a48106fd72463d539f4f1edd70244b3f05706763",
+  "observed": "QUAL:slice_alias:8,8,7",
+  "messages": [
+    [
+      "log",
+      "QUAL:slice_alias:"
+    ],
+    [
+      "log",
+      "8,8,7"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

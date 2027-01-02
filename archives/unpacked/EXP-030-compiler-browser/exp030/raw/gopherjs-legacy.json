@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "legacy",
+  "want": "QUAL:modern_loop_binding:333",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/legacy/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1266725,
+  "sha256": "437c049f746d3d2fd6fe51a853b95c3e5f0e25f82346fbb2003f79fd12c84906",
+  "observed": "QUAL:modern_loop_binding:333",
+  "messages": [
+    [
+      "log",
+      "QUAL:modern_loop_binding:333"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

@@ -1,0 +1,9 @@
+		signed = function signed$1(x) {
+			var x;
+			return [math.Float32bits(($flatten64(x))), math.Float32bits(($fround(($flatten64(x)))))];
+		};
+		unsigned = function unsigned$1(x) {
+			var x;
+			return [math.Float32bits(($flatten64(x))), math.Float32bits(($fround(($flatten64(x)))))];
+		};
+		main = function main$1() {

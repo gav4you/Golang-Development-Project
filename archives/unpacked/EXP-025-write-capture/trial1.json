@@ -1,0 +1,253 @@
+{
+  "node": "v24.24.0",
+  "undici": "7.30.4",
+  "edits": [
+    {
+      "which": "legacy",
+      "blocked": false,
+      "expected": 7,
+      "before": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      },
+      "retry": {
+        "status": 200,
+        "total": 7
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "which": "queued",
+      "blocked": false,
+      "expected": 7,
+      "before": {
+        "total": 99,
+        "effects": 1,
+        "receipts": 1
+      },
+      "retry": {
+        "status": 409
+      },
+      "after": {
+        "total": 99,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "which": "queued",
+      "blocked": true,
+      "expected": 7,
+      "before": {
+        "total": 99,
+        "effects": 1,
+        "receipts": 1
+      },
+      "retry": {
+        "status": 409
+      },
+      "after": {
+        "total": 99,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "which": "snapshot",
+      "blocked": false,
+      "expected": 7,
+      "before": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      },
+      "retry": {
+        "status": 200,
+        "total": 7
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "which": "snapshot",
+      "blocked": true,
+      "expected": 7,
+      "before": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      },
+      "retry": {
+        "status": 200,
+        "total": 7
+      },
+      "after": {
+        "total": 7,
+        "effects": 1,
+        "receipts": 1
+      }
+    }
+  ],
+  "echo": [
+    {
+      "strategy": "queued",
+      "kind": "nested",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"add\":99},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": false
+    },
+    {
+      "strategy": "queued",
+      "kind": "url",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "path": "/later",
+      "exact": false
+    },
+    {
+      "strategy": "queued",
+      "kind": "class",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":7,\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":99,\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": false
+    },
+    {
+      "strategy": "queued",
+      "kind": "bytes",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"type\":\"Buffer\",\"data\":[7,8,9]},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"type\":\"Buffer\",\"data\":[99,8,9]},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": false
+    },
+    {
+      "strategy": "shallow",
+      "kind": "nested",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"add\":99},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": false
+    },
+    {
+      "strategy": "shallow",
+      "kind": "url",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": true
+    },
+    {
+      "strategy": "shallow",
+      "kind": "class",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":7,\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":99,\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": false
+    },
+    {
+      "strategy": "shallow",
+      "kind": "bytes",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"type\":\"Buffer\",\"data\":[7,8,9]},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"type\":\"Buffer\",\"data\":[99,8,9]},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": false
+    },
+    {
+      "strategy": "clone",
+      "kind": "nested",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": true
+    },
+    {
+      "strategy": "clone",
+      "kind": "url",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": true
+    },
+    {
+      "strategy": "clone",
+      "kind": "class",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":7,\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"raw\":7},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": false
+    },
+    {
+      "strategy": "clone",
+      "kind": "bytes",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"type\":\"Buffer\",\"data\":[7,8,9]},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"0\":7,\"1\":8,\"2\":9},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": false
+    },
+    {
+      "strategy": "snapshot",
+      "kind": "nested",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": true
+    },
+    {
+      "strategy": "snapshot",
+      "kind": "url",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"add\":7},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": true
+    },
+    {
+      "strategy": "snapshot",
+      "kind": "class",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":7,\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":7,\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": true
+    },
+    {
+      "strategy": "snapshot",
+      "kind": "bytes",
+      "wire": "{\"id\":\"9007199254740993\",\"change\":{\"type\":\"Buffer\",\"data\":[7,8,9]},\"label\":\"שלום\"}",
+      "payload": "{\"id\":\"9007199254740993\",\"change\":{\"type\":\"Buffer\",\"data\":[7,8,9]},\"label\":\"שלום\"}",
+      "path": "/edit",
+      "exact": true
+    }
+  ],
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "bounded": {
+    "utf8Bytes": 23,
+    "units": 17,
+    "received": [
+      "/one",
+      "/two"
+    ],
+    "stats": {
+      "capacity": 1048576,
+      "active": 0,
+      "queued": 0,
+      "used": 0,
+      "peak": 1048576,
+      "served": 3,
+      "moved": 0,
+      "relocations": 0,
+      "written": 0,
+      "clean": true,
+      "pending": 0,
+      "high": 46
+    }
+  }
+}

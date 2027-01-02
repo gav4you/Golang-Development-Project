@@ -1,0 +1,34 @@
+{
+  "tool": "goesm",
+  "name": "f32_narrow",
+  "want": "QUAL:f32_narrow:5a000001/5a000000,da000001/da000000,5a000001/5a000002,df000000/df000000,5a000000/5a000000,5a000001/5a000000,5f7fffff/5f800000,5f800000/5f800000",
+  "commands": [
+    {
+      "args": [
+        "goesm",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/goesm/f32_narrow/dist",
+        "."
+      ],
+      "code": 0,
+      "out": "../../../../../gen030/goesm/f32_narrow/dist/f32_narrow.js.map\n../../../../../gen030/goesm/f32_narrow/dist/f32_narrow.js\n",
+      "err": ""
+    }
+  ],
+  "bytes": 246998,
+  "sha256": "bf28a16882c66fd7588446f9451ed61cb6186fecfea21870491affcbbd418f96",
+  "observed": "QUAL:f32_narrow:5a000000/5a000000,da000000/da000000,5a000002/5a000002,df000000/df000000,5a000000/5a000000,5a000000/5a000000,5f800000/5f800000,5f800000/5f800000",
+  "messages": [
+    [
+      "log",
+      "QUAL:f32_narrow:5a000000/5a000000,da000000/da000000,5a000002/5a000002,df000000/df000000,5a000000/5a000000,5a000000/5a000000,5f800000/5f800000,5f800000/5f800000"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "different"
+}

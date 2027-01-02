@@ -1,0 +1,58 @@
+{'browser': '143.0.7499.0', 'playwright': '1.62.0', 'python': '3.12.16', 'os': 'Linux-6.18.64-x86_64-with-glibc2.41'}
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+pipe closed by peer or os.write(pipe, data) raised exception.
+Traceback (most recent call last):
+  File "/workspace/scratch/efa85694ebc4/d13-002/trace.py", line 99, in <module>
+    asyncio.run(main())
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/efa85694ebc4/d13-002/trace.py", line 95, in main
+    rows=await asyncio.gather(*(trial(b,c,m,r) for c in ['pure','init','global','indirect','shared','cues','cuesinit'] for m in (['auto','bundle','unsafe','eligible'] if c=='pure' else ['auto','bundle','unsafe']) for r in ['','/repo']))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/efa85694ebc4/d13-002/trace.py", line 61, in trial
+    assert await page.evaluate("typeof WebAssembly==='undefined'")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

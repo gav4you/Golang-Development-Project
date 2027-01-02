@@ -1,0 +1,198 @@
+[
+  {
+    "tree": "mount/preview",
+    "path": "course-fcedcf6e9bc11980a8206e65c1fb54b33796ee90ccff6678eea1cf09a2241303.js",
+    "bytes": 73289,
+    "sha": "fcedcf6e9bc11980a8206e65c1fb54b33796ee90ccff6678eea1cf09a2241303",
+    "why": "Open \u2022 shared registration and controls"
+  },
+  {
+    "tree": "mount/preview",
+    "path": "cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+    "bytes": 3208,
+    "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae",
+    "why": "Play \u2022 course 1, revision 1"
+  },
+  {
+    "tree": "mount/preview",
+    "path": "course/1/index.html",
+    "bytes": 3431,
+    "sha": "195b2f296811780e759cdbb3f4fe5da0941224c8c0035de67e31a9bf0c0aacea",
+    "why": "Open \u2022 selected course and revision"
+  },
+  {
+    "tree": "mount/preview",
+    "path": "cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+    "bytes": 3208,
+    "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904",
+    "why": "Play \u2022 course 1, revision 2"
+  },
+  {
+    "tree": "mount/preview",
+    "path": "cues-cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab.bin",
+    "bytes": 3208,
+    "sha": "cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab",
+    "why": "Play \u2022 course 2, revision 1"
+  },
+  {
+    "tree": "mount/preview",
+    "path": "course/2/index.html",
+    "bytes": 3431,
+    "sha": "ddeef11eef47ead08b4d247e41a7c9f77ca160c455f579672a6bdd13741a3d34",
+    "why": "Open \u2022 selected course and revision"
+  },
+  {
+    "tree": "mount/preview",
+    "path": "cues-c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af.bin",
+    "bytes": 3208,
+    "sha": "c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af",
+    "why": "Play \u2022 course 2, revision 2"
+  },
+  {
+    "tree": "mount/upgrade",
+    "path": "course-fcedcf6e9bc11980a8206e65c1fb54b33796ee90ccff6678eea1cf09a2241303.js",
+    "bytes": 73289,
+    "sha": "fcedcf6e9bc11980a8206e65c1fb54b33796ee90ccff6678eea1cf09a2241303",
+    "why": "Open \u2022 shared registration and controls"
+  },
+  {
+    "tree": "mount/upgrade",
+    "path": "cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+    "bytes": 3208,
+    "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae",
+    "why": "Play \u2022 course 1, revision 1"
+  },
+  {
+    "tree": "mount/upgrade",
+    "path": "cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+    "bytes": 3208,
+    "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904",
+    "why": "Play \u2022 course 1, revision 2"
+  },
+  {
+    "tree": "mount/upgrade",
+    "path": "course/1/index.html",
+    "bytes": 3431,
+    "sha": "27645d661546af952250189eb5d3b557c099fd6ed3cc7189173c4390d015b53e",
+    "why": "Open \u2022 selected course and revision"
+  },
+  {
+    "tree": "mount/upgrade",
+    "path": "cues-cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab.bin",
+    "bytes": 3208,
+    "sha": "cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab",
+    "why": "Play \u2022 course 2, revision 1"
+  },
+  {
+    "tree": "mount/upgrade",
+    "path": "cues-c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af.bin",
+    "bytes": 3208,
+    "sha": "c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af",
+    "why": "Play \u2022 course 2, revision 2"
+  },
+  {
+    "tree": "mount/upgrade",
+    "path": "course/2/index.html",
+    "bytes": 3431,
+    "sha": "3f0d338c52a8fa0a8b7f47fed2b141d8d86f692b0139e02330da7b1f9ec0ebfb",
+    "why": "Open \u2022 selected course and revision"
+  },
+  {
+    "tree": "rebind/preview",
+    "path": "course-2e91821e28856c5945ef8de0692aba8d1d93af47b91864873c592fba61574ebf.js",
+    "bytes": 73268,
+    "sha": "2e91821e28856c5945ef8de0692aba8d1d93af47b91864873c592fba61574ebf",
+    "why": "Open \u2022 shared registration and controls"
+  },
+  {
+    "tree": "rebind/preview",
+    "path": "cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+    "bytes": 3208,
+    "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae",
+    "why": "Play \u2022 course 1, revision 1"
+  },
+  {
+    "tree": "rebind/preview",
+    "path": "course/1/index.html",
+    "bytes": 3431,
+    "sha": "307f6afcde62cc44dc4596dd5b81fe014948921636faa2603c6f9f84b1df4284",
+    "why": "Open \u2022 selected course and revision"
+  },
+  {
+    "tree": "rebind/preview",
+    "path": "cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+    "bytes": 3208,
+    "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904",
+    "why": "Play \u2022 course 1, revision 2"
+  },
+  {
+    "tree": "rebind/preview",
+    "path": "cues-cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab.bin",
+    "bytes": 3208,
+    "sha": "cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab",
+    "why": "Play \u2022 course 2, revision 1"
+  },
+  {
+    "tree": "rebind/preview",
+    "path": "course/2/index.html",
+    "bytes": 3431,
+    "sha": "770cf18c80b6aaff1666a872b875f7e260d967460ab1c15520e1833349b17f91",
+    "why": "Open \u2022 selected course and revision"
+  },
+  {
+    "tree": "rebind/preview",
+    "path": "cues-c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af.bin",
+    "bytes": 3208,
+    "sha": "c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af",
+    "why": "Play \u2022 course 2, revision 2"
+  },
+  {
+    "tree": "rebind/upgrade",
+    "path": "course-2e91821e28856c5945ef8de0692aba8d1d93af47b91864873c592fba61574ebf.js",
+    "bytes": 73268,
+    "sha": "2e91821e28856c5945ef8de0692aba8d1d93af47b91864873c592fba61574ebf",
+    "why": "Open \u2022 shared registration and controls"
+  },
+  {
+    "tree": "rebind/upgrade",
+    "path": "cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+    "bytes": 3208,
+    "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae",
+    "why": "Play \u2022 course 1, revision 1"
+  },
+  {
+    "tree": "rebind/upgrade",
+    "path": "cues-d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904.bin",
+    "bytes": 3208,
+    "sha": "d89e72db7ef8e2a461b09039104a6b8ea955a5dac11811d9aa130b0ae4130904",
+    "why": "Play \u2022 course 1, revision 2"
+  },
+  {
+    "tree": "rebind/upgrade",
+    "path": "course/1/index.html",
+    "bytes": 3431,
+    "sha": "560fcde77f13fc2d49cef3a7881e0653c88eb0d0f8f71ef66c55983ac4320972",
+    "why": "Open \u2022 selected course and revision"
+  },
+  {
+    "tree": "rebind/upgrade",
+    "path": "cues-cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab.bin",
+    "bytes": 3208,
+    "sha": "cb31b03457094a06fa918c3053330e6d0d9bae59b093cb0803c88f8bb50d63ab",
+    "why": "Play \u2022 course 2, revision 1"
+  },
+  {
+    "tree": "rebind/upgrade",
+    "path": "cues-c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af.bin",
+    "bytes": 3208,
+    "sha": "c3e79cc357f71384dcb946ed51c1b8ea3fc73f8a20790db235a01d5ebc6a50af",
+    "why": "Play \u2022 course 2, revision 2"
+  },
+  {
+    "tree": "rebind/upgrade",
+    "path": "course/2/index.html",
+    "bytes": 3431,
+    "sha": "b48feb29ddea3d975383e3f1445063dae6082cdedc1d6ebb8a7bb0dba7b46d90",
+    "why": "Open \u2022 selected course and revision"
+  }
+]

@@ -1,0 +1,401 @@
+[
+ {
+  "kind": "ordinary",
+  "mode": "clone",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": 215,
+  "len": 4096,
+  "offset": 6144,
+  "extent": 12607500,
+  "before": 171,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "ordinary",
+  "mode": "move",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": 215,
+  "len": 4096,
+  "offset": 6144,
+  "extent": 12607500,
+  "before": 171,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "ordinary",
+  "mode": "snapshot",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": null,
+  "len": 4096,
+  "offset": 0,
+  "extent": 4096,
+  "before": null,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "limited",
+  "mode": "clone",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": 215,
+  "len": 4096,
+  "offset": 6144,
+  "extent": 12607500,
+  "before": 171,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "limited",
+  "mode": "move",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": 215,
+  "len": 4096,
+  "offset": 6144,
+  "extent": 12607500,
+  "before": 171,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "limited",
+  "mode": "snapshot",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": null,
+  "len": 4096,
+  "offset": 0,
+  "extent": 4096,
+  "before": null,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "copied",
+  "mode": "clone",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": null,
+  "len": 4096,
+  "offset": 0,
+  "extent": 4096,
+  "before": null,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "copied",
+  "mode": "move",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": null,
+  "len": 4096,
+  "offset": 0,
+  "extent": 4096,
+  "before": null,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "copied",
+  "mode": "snapshot",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": null,
+  "len": 4096,
+  "offset": 0,
+  "extent": 4096,
+  "before": null,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "spare",
+  "mode": "clone",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": 0,
+  "len": 4096,
+  "offset": 0,
+  "extent": 4104,
+  "before": null,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "spare",
+  "mode": "move",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": 0,
+  "len": 4096,
+  "offset": 0,
+  "extent": 4104,
+  "before": null,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "spare",
+  "mode": "snapshot",
+  "prior": [
+   12607500,
+   4096
+  ],
+  "after": null,
+  "len": 4096,
+  "offset": 0,
+  "extent": 4096,
+  "before": null,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "whole",
+  "mode": "clone",
+  "prior": [
+   3208,
+   3208
+  ],
+  "after": null,
+  "len": 3208,
+  "offset": 0,
+  "extent": 3208,
+  "before": null,
+  "matches": true,
+  "cap": 3208,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 3208,
+  "sha256": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+ },
+ {
+  "kind": "whole",
+  "mode": "move",
+  "prior": [
+   3208,
+   3208
+  ],
+  "after": null,
+  "len": 3208,
+  "offset": 0,
+  "extent": 3208,
+  "before": null,
+  "matches": true,
+  "cap": 3208,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 3208,
+  "sha256": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+ },
+ {
+  "kind": "whole",
+  "mode": "snapshot",
+  "prior": [
+   3208,
+   3208
+  ],
+  "after": null,
+  "len": 3208,
+  "offset": 0,
+  "extent": 3208,
+  "before": null,
+  "matches": true,
+  "cap": 3208,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 3208,
+  "sha256": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+ },
+ {
+  "kind": "stream",
+  "mode": "clone",
+  "prior": [
+   3208,
+   3208
+  ],
+  "after": 0,
+  "len": 3208,
+  "offset": 0,
+  "extent": 16384,
+  "before": null,
+  "matches": true,
+  "cap": 3208,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 3208,
+  "sha256": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+ },
+ {
+  "kind": "stream",
+  "mode": "move",
+  "prior": [
+   3208,
+   3208
+  ],
+  "after": 0,
+  "len": 3208,
+  "offset": 0,
+  "extent": 16384,
+  "before": null,
+  "matches": true,
+  "cap": 3208,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 3208,
+  "sha256": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+ },
+ {
+  "kind": "stream",
+  "mode": "snapshot",
+  "prior": [
+   3208,
+   3208
+  ],
+  "after": null,
+  "len": 3208,
+  "offset": 0,
+  "extent": 3208,
+  "before": null,
+  "matches": true,
+  "cap": 3208,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 3208,
+  "sha256": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae"
+ },
+ {
+  "kind": "fullSibling",
+  "mode": "clone",
+  "prior": [
+   16,
+   4096
+  ],
+  "after": null,
+  "len": 4096,
+  "offset": 0,
+  "extent": 4096,
+  "before": null,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "fullSibling",
+  "mode": "move",
+  "prior": [
+   16,
+   4096
+  ],
+  "after": null,
+  "len": 4096,
+  "offset": 0,
+  "extent": 4096,
+  "before": null,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ },
+ {
+  "kind": "fullSibling",
+  "mode": "snapshot",
+  "prior": [
+   16,
+   4096
+  ],
+  "after": null,
+  "len": 4096,
+  "offset": 0,
+  "extent": 4096,
+  "before": null,
+  "matches": true,
+  "cap": 4096,
+  "alias": true,
+  "typedAlias": false,
+  "typedBacking": 4096,
+  "sha256": "5527daf03047b75c672ddaf2f1f3e7595ae04ca0e34b66110731ba9fb98de0ce"
+ }
+]

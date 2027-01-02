@@ -1,0 +1,34 @@
+{
+  "tool": "gopherjs",
+  "name": "pointer",
+  "want": "QUAL:pointer:9,9",
+  "commands": [
+    {
+      "args": [
+        "gopherjs",
+        "build",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/gopherjs/pointer/out.js",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 1285388,
+  "sha256": "8fd17e052120114fee30a1e8e2e69e9773d2d008f3a37aac47ed6d4ff25222cd",
+  "observed": "QUAL:pointer:9,9",
+  "messages": [
+    [
+      "log",
+      "QUAL:pointer:9,9"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

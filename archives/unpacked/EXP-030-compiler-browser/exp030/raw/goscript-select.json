@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "select",
+  "want": "QUAL:select:7",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/select/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:18:05+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/select/ts/@goscript/example.com/qualification/select/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/select/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/select/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/select/out.js  445.6kb\n\n\u26a1 Done in 109ms\n"
+    }
+  ],
+  "bytes": 456306,
+  "sha256": "1fb5c111b0ba9f31d569117c5cfa233240c2a4886f8b0b38eefc165f564353e5",
+  "observed": "QUAL:select:7",
+  "messages": [
+    [
+      "log",
+      "QUAL:select:"
+    ],
+    [
+      "log",
+      "7"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

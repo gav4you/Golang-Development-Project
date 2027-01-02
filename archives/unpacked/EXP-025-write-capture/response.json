@@ -1,0 +1,696 @@
+{
+  "node": "v24.24.0",
+  "undici": "7.30.4",
+  "cap": 1048576,
+  "bursts": [
+    {
+      "kind": "legacy",
+      "peak": 2359295,
+      "receipts": [
+        {
+          "opened": 8,
+          "waitingForEOF": 8,
+          "held": 2097152,
+          "queued": 0
+        }
+      ],
+      "trace": [
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          8192
+        ],
+        [
+          4096,
+          12288
+        ],
+        [
+          4096,
+          16384
+        ],
+        [
+          4096,
+          20480
+        ],
+        [
+          4096,
+          24576
+        ],
+        [
+          4096,
+          28672
+        ],
+        [
+          4096,
+          32768
+        ],
+        [
+          262143,
+          294911
+        ],
+        [
+          -4096,
+          290815
+        ],
+        [
+          262143,
+          552958
+        ],
+        [
+          -4096,
+          548862
+        ],
+        [
+          262143,
+          811005
+        ],
+        [
+          -4096,
+          806909
+        ],
+        [
+          262143,
+          1069052
+        ],
+        [
+          -4096,
+          1064956
+        ],
+        [
+          262143,
+          1327099
+        ],
+        [
+          -4096,
+          1323003
+        ],
+        [
+          262143,
+          1585146
+        ],
+        [
+          -4096,
+          1581050
+        ],
+        [
+          262143,
+          1843193
+        ],
+        [
+          -4096,
+          1839097
+        ],
+        [
+          262143,
+          2101240
+        ],
+        [
+          -4096,
+          2097144
+        ],
+        [
+          262144,
+          2359288
+        ],
+        [
+          -262143,
+          2097145
+        ],
+        [
+          262144,
+          2359289
+        ],
+        [
+          -262143,
+          2097146
+        ],
+        [
+          262144,
+          2359290
+        ],
+        [
+          -262143,
+          2097147
+        ],
+        [
+          262144,
+          2359291
+        ],
+        [
+          -262143,
+          2097148
+        ],
+        [
+          262144,
+          2359292
+        ],
+        [
+          -262143,
+          2097149
+        ],
+        [
+          262144,
+          2359293
+        ],
+        [
+          -262143,
+          2097150
+        ],
+        [
+          262144,
+          2359294
+        ],
+        [
+          -262143,
+          2097151
+        ],
+        [
+          262144,
+          2359295
+        ],
+        [
+          -262143,
+          2097152
+        ],
+        [
+          -262144,
+          1835008
+        ],
+        [
+          -262144,
+          1572864
+        ],
+        [
+          -262144,
+          1310720
+        ],
+        [
+          -262144,
+          1048576
+        ],
+        [
+          -262144,
+          786432
+        ],
+        [
+          -262144,
+          524288
+        ],
+        [
+          -262144,
+          262144
+        ],
+        [
+          -262144,
+          0
+        ]
+      ],
+      "values": [
+        "be918f9666ed7cc16b288736ef15e099bcb0cf4f6a485c7d177e93d01452cb9f",
+        "5011376fffa1223225a4e36c2ec66ad1beeb416bcecaf47ab367958b0c69d7e8",
+        "1c54aa8471e508cacbea5d3787a2666f9fc9aab7bbc0d7a00c62eaf6e87d96df",
+        "391cbe3d0aae9a9f1a0c7d7963674e9a2c00fdf139b6ca4331aa86949ae6ff38",
+        "a4ef3d9c1dc2ad1411e371f43a928d80338eed1a6ab6449df300f6dfcc005cac",
+        "8d51791485e9d5ef04582eeb262c6f2857870241fddee2b3a6da042d09683f12",
+        "412f2c9c1950aed7c15159847ed8bd257c77534ef4585de2361f3722bcf13c06",
+        "2968234c6c6fe472d9547a0644b10f3af3d8a34d68634d1d1a4f9735613f584f"
+      ]
+    },
+    {
+      "kind": "reserved",
+      "peak": 1310719,
+      "receipts": [
+        {
+          "opened": 4,
+          "waitingForEOF": 4,
+          "held": 1048576,
+          "queued": 0
+        },
+        {
+          "opened": 8,
+          "waitingForEOF": 4,
+          "held": 1048576,
+          "queued": 0
+        }
+      ],
+      "trace": [
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          8192
+        ],
+        [
+          4096,
+          12288
+        ],
+        [
+          4096,
+          16384
+        ],
+        [
+          262143,
+          278527
+        ],
+        [
+          -4096,
+          274431
+        ],
+        [
+          262143,
+          536574
+        ],
+        [
+          -4096,
+          532478
+        ],
+        [
+          262143,
+          794621
+        ],
+        [
+          -4096,
+          790525
+        ],
+        [
+          262143,
+          1052668
+        ],
+        [
+          -4096,
+          1048572
+        ],
+        [
+          262144,
+          1310716
+        ],
+        [
+          -262143,
+          1048573
+        ],
+        [
+          262144,
+          1310717
+        ],
+        [
+          -262143,
+          1048574
+        ],
+        [
+          262144,
+          1310718
+        ],
+        [
+          -262143,
+          1048575
+        ],
+        [
+          262144,
+          1310719
+        ],
+        [
+          -262143,
+          1048576
+        ],
+        [
+          -262144,
+          786432
+        ],
+        [
+          -262144,
+          524288
+        ],
+        [
+          -262144,
+          262144
+        ],
+        [
+          -262144,
+          0
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          8192
+        ],
+        [
+          4096,
+          12288
+        ],
+        [
+          4096,
+          16384
+        ],
+        [
+          262143,
+          278527
+        ],
+        [
+          -4096,
+          274431
+        ],
+        [
+          262143,
+          536574
+        ],
+        [
+          -4096,
+          532478
+        ],
+        [
+          262143,
+          794621
+        ],
+        [
+          -4096,
+          790525
+        ],
+        [
+          262143,
+          1052668
+        ],
+        [
+          -4096,
+          1048572
+        ],
+        [
+          262144,
+          1310716
+        ],
+        [
+          -262143,
+          1048573
+        ],
+        [
+          262144,
+          1310717
+        ],
+        [
+          -262143,
+          1048574
+        ],
+        [
+          262144,
+          1310718
+        ],
+        [
+          -262143,
+          1048575
+        ],
+        [
+          262144,
+          1310719
+        ],
+        [
+          -262143,
+          1048576
+        ],
+        [
+          -262144,
+          786432
+        ],
+        [
+          -262144,
+          524288
+        ],
+        [
+          -262144,
+          262144
+        ],
+        [
+          -262144,
+          0
+        ]
+      ],
+      "values": [
+        "be918f9666ed7cc16b288736ef15e099bcb0cf4f6a485c7d177e93d01452cb9f",
+        "5011376fffa1223225a4e36c2ec66ad1beeb416bcecaf47ab367958b0c69d7e8",
+        "1c54aa8471e508cacbea5d3787a2666f9fc9aab7bbc0d7a00c62eaf6e87d96df",
+        "391cbe3d0aae9a9f1a0c7d7963674e9a2c00fdf139b6ca4331aa86949ae6ff38",
+        "a4ef3d9c1dc2ad1411e371f43a928d80338eed1a6ab6449df300f6dfcc005cac",
+        "8d51791485e9d5ef04582eeb262c6f2857870241fddee2b3a6da042d09683f12",
+        "412f2c9c1950aed7c15159847ed8bd257c77534ef4585de2361f3722bcf13c06",
+        "2968234c6c6fe472d9547a0644b10f3af3d8a34d68634d1d1a4f9735613f584f"
+      ]
+    },
+    {
+      "kind": "pool",
+      "peak": 1048576,
+      "receipts": [
+        {
+          "opened": 4,
+          "waitingForEOF": 4,
+          "held": 1048576,
+          "queued": 4
+        },
+        {
+          "opened": 8,
+          "waitingForEOF": 4,
+          "held": 1048576,
+          "queued": 0
+        }
+      ],
+      "trace": [],
+      "values": [
+        "be918f9666ed7cc16b288736ef15e099bcb0cf4f6a485c7d177e93d01452cb9f",
+        "5011376fffa1223225a4e36c2ec66ad1beeb416bcecaf47ab367958b0c69d7e8",
+        "1c54aa8471e508cacbea5d3787a2666f9fc9aab7bbc0d7a00c62eaf6e87d96df",
+        "391cbe3d0aae9a9f1a0c7d7963674e9a2c00fdf139b6ca4331aa86949ae6ff38",
+        "a4ef3d9c1dc2ad1411e371f43a928d80338eed1a6ab6449df300f6dfcc005cac",
+        "8d51791485e9d5ef04582eeb262c6f2857870241fddee2b3a6da042d09683f12",
+        "412f2c9c1950aed7c15159847ed8bd257c77534ef4585de2361f3722bcf13c06",
+        "2968234c6c6fe472d9547a0644b10f3af3d8a34d68634d1d1a4f9735613f584f"
+      ]
+    }
+  ],
+  "holes": [
+    {
+      "compact": false,
+      "halfway": {
+        "capacity": 1048576,
+        "active": 2,
+        "queued": 1,
+        "used": 524288,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 131072,
+        "clean": false,
+        "pending": 0,
+        "high": 0
+      },
+      "end": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true,
+        "pending": 0,
+        "high": 0
+      },
+      "verified": [
+        "a0",
+        "b0",
+        "c0",
+        "d0",
+        "e0"
+      ]
+    },
+    {
+      "compact": true,
+      "halfway": {
+        "capacity": 1048576,
+        "active": 3,
+        "queued": 0,
+        "used": 1048576,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 131072,
+        "relocations": 2,
+        "written": 196608,
+        "clean": false,
+        "pending": 0,
+        "high": 0
+      },
+      "end": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 131072,
+        "relocations": 2,
+        "written": 0,
+        "clean": true,
+        "pending": 0,
+        "high": 0
+      },
+      "verified": [
+        "a1",
+        "b1",
+        "c1",
+        "d1",
+        "e1"
+      ]
+    }
+  ],
+  "cleanup": {
+    "capacity": 1048576,
+    "active": 0,
+    "queued": 0,
+    "used": 0,
+    "peak": 1048576,
+    "served": 5,
+    "moved": 0,
+    "relocations": 0,
+    "written": 0,
+    "clean": true,
+    "pending": 0,
+    "high": 0
+  },
+  "priority": [
+    {
+      "split": false,
+      "outcome": "TimeoutError",
+      "before": {
+        "capacity": 1048576,
+        "active": 1,
+        "queued": 1,
+        "used": 786432,
+        "peak": 786432,
+        "served": 1,
+        "moved": 0,
+        "relocations": 0,
+        "written": 65536,
+        "clean": false,
+        "pending": 0,
+        "high": 0
+      },
+      "bulk": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 3,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true,
+        "pending": 0,
+        "high": 0
+      },
+      "interactive": null
+    },
+    {
+      "split": true,
+      "outcome": "ok",
+      "before": {
+        "capacity": 786432,
+        "active": 1,
+        "queued": 1,
+        "used": 786432,
+        "peak": 786432,
+        "served": 1,
+        "moved": 0,
+        "relocations": 0,
+        "written": 65536,
+        "clean": false,
+        "pending": 0,
+        "high": 0
+      },
+      "bulk": {
+        "capacity": 786432,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 786432,
+        "served": 2,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true,
+        "pending": 0,
+        "high": 0
+      },
+      "interactive": {
+        "capacity": 262144,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 128,
+        "served": 1,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true,
+        "pending": 0,
+        "high": 0
+      }
+    }
+  ],
+  "bypass": {
+    "passed": [
+      "quick"
+    ],
+    "second": "expired before fetch",
+    "fullSizeAccepted": true,
+    "end": {
+      "capacity": 1048576,
+      "active": 0,
+      "queued": 0,
+      "used": 0,
+      "peak": 1048576,
+      "served": 4,
+      "moved": 0,
+      "relocations": 0,
+      "written": 0,
+      "clean": true,
+      "pending": 0,
+      "high": 0
+    }
+  },
+  "hits": [
+    "a0",
+    "b0",
+    "c0",
+    "d0",
+    "e0",
+    "a1",
+    "b1",
+    "c1",
+    "d1",
+    "e1",
+    "hold",
+    "quick",
+    "gzip",
+    "bad",
+    "quick",
+    "large0",
+    "waiting0",
+    "quick",
+    "large1",
+    "quick",
+    "waiting1",
+    "first",
+    "quick",
+    "second",
+    "quick"
+  ],
+  "gzipBytes": 100
+}

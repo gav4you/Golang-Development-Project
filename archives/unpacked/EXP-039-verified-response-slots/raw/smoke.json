@@ -1,0 +1,1013 @@
+{
+  "agent": "Node.js/24",
+  "rows": [
+    {
+      "mode": "sri",
+      "extra": true,
+      "gzip": false,
+      "cue": {
+        "outcome": "TimeoutError",
+        "detail": "The operation was aborted due to timeout",
+        "ms": 502.115325
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 4,
+        "queued": 0,
+        "used": 1048576,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": false
+      },
+      "others": [
+        {
+          "outcome": "TypeError",
+          "detail": "fetch failed",
+          "ms": 1029.879482
+        },
+        {
+          "outcome": "TypeError",
+          "detail": "fetch failed",
+          "ms": 1021.9547819999999
+        },
+        {
+          "outcome": "TypeError",
+          "detail": "fetch failed",
+          "ms": 1027.443039
+        },
+        {
+          "outcome": "TypeError",
+          "detail": "fetch failed",
+          "ms": 1032.920919
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "prefix",
+      "extra": true,
+      "gzip": false,
+      "cue": {
+        "outcome": "ok",
+        "length": 7100,
+        "ms": 70.90244600000005
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "others": [
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 39.6538700000001
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 53.75215900000012
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 56.944361999999956
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 69.71491400000014
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "bounded",
+      "extra": true,
+      "gzip": false,
+      "cue": {
+        "outcome": "ok",
+        "length": 7100,
+        "ms": 67.05040000000008
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "others": [
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 15.266431999999895
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 26.374176000000034
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 20.430039999999963
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 24.173533000000134
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "isolated",
+      "extra": true,
+      "gzip": false,
+      "cue": {
+        "outcome": "ok",
+        "length": 7100,
+        "ms": 18.80701299999987
+      },
+      "before": {
+        "json": {
+          "capacity": 1045368,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 786432,
+          "served": 4,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        },
+        "cue": {
+          "capacity": 3208,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 3208,
+          "served": 1,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        }
+      },
+      "others": [
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 5.783386000000064
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 9.325950999999804
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 18.467848000000004
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 18.092578000000003
+        }
+      ],
+      "after": {
+        "json": {
+          "capacity": 1045368,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 786432,
+          "served": 4,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        },
+        "cue": {
+          "capacity": 3208,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 3208,
+          "served": 1,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        }
+      }
+    },
+    {
+      "mode": "sri",
+      "extra": false,
+      "gzip": false,
+      "cue": {
+        "outcome": "TimeoutError",
+        "detail": "The operation was aborted due to timeout",
+        "ms": 501.31757100000004
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 4,
+        "queued": 0,
+        "used": 1048576,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": false
+      },
+      "others": [
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1032.7465549999997
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1041.891792
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1042.741029
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1014.053852
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "prefix",
+      "extra": false,
+      "gzip": false,
+      "cue": {
+        "outcome": "ok",
+        "length": 7100,
+        "ms": 60.044704999999794
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "others": [
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 9.786117000000104
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 16.19911400000001
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 11.735165000000052
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 23.91950399999996
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "bounded",
+      "extra": false,
+      "gzip": false,
+      "cue": {
+        "outcome": "TimeoutError",
+        "detail": "The operation was aborted due to timeout",
+        "ms": 500.7070239999998
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 4,
+        "queued": 0,
+        "used": 1048576,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 1048576,
+        "clean": false
+      },
+      "others": [
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1008.0210580000003
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1009.285625
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1008.480994
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1008.214477
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "isolated",
+      "extra": false,
+      "gzip": false,
+      "cue": {
+        "outcome": "ok",
+        "length": 7100,
+        "ms": 8.288131999999678
+      },
+      "before": {
+        "json": {
+          "capacity": 1045368,
+          "active": 3,
+          "queued": 1,
+          "used": 786432,
+          "peak": 786432,
+          "served": 3,
+          "moved": 0,
+          "relocations": 0,
+          "written": 786432,
+          "clean": false
+        },
+        "cue": {
+          "capacity": 3208,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 3208,
+          "served": 1,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        }
+      },
+      "others": [
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1005.4327479999997
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1006.3957439999999
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1008.8808209999997
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 2012.4822450000001
+        }
+      ],
+      "after": {
+        "json": {
+          "capacity": 1045368,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 786432,
+          "served": 4,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        },
+        "cue": {
+          "capacity": 3208,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 3208,
+          "served": 1,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        }
+      }
+    },
+    {
+      "mode": "sri",
+      "extra": true,
+      "gzip": true,
+      "cue": {
+        "outcome": "TimeoutError",
+        "detail": "The operation was aborted due to timeout",
+        "ms": 500.69435000000067
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 4,
+        "queued": 0,
+        "used": 1048576,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": false
+      },
+      "others": [
+        {
+          "outcome": "TypeError",
+          "detail": "fetch failed",
+          "ms": 1010.9146620000001
+        },
+        {
+          "outcome": "TypeError",
+          "detail": "fetch failed",
+          "ms": 1011.3394260000005
+        },
+        {
+          "outcome": "TypeError",
+          "detail": "fetch failed",
+          "ms": 1011.9996099999998
+        },
+        {
+          "outcome": "TypeError",
+          "detail": "fetch failed",
+          "ms": 1010.107207
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "prefix",
+      "extra": true,
+      "gzip": true,
+      "cue": {
+        "outcome": "ok",
+        "length": 7100,
+        "ms": 71.43340400000034
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "others": [
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 23.9133810000003
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 26.929355000000214
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 28.305647000000135
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 35.4328830000004
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "bounded",
+      "extra": true,
+      "gzip": true,
+      "cue": {
+        "outcome": "ok",
+        "length": 7100,
+        "ms": 64.07820699999957
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "others": [
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 17.264541999999892
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 20.756510000000162
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 22.79187699999966
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 21.60358400000041
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "isolated",
+      "extra": true,
+      "gzip": true,
+      "cue": {
+        "outcome": "ok",
+        "length": 7100,
+        "ms": 9.616453999999976
+      },
+      "before": {
+        "json": {
+          "capacity": 1045368,
+          "active": 3,
+          "queued": 1,
+          "used": 786432,
+          "peak": 786432,
+          "served": 3,
+          "moved": 0,
+          "relocations": 0,
+          "written": 49152,
+          "clean": false
+        },
+        "cue": {
+          "capacity": 3208,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 3208,
+          "served": 1,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        }
+      },
+      "others": [
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 12.855045000000246
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 18.282350999999835
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 15.500390999999581
+        },
+        {
+          "outcome": "RangeError",
+          "detail": "oversize",
+          "ms": 62.643943000000036
+        }
+      ],
+      "after": {
+        "json": {
+          "capacity": 1045368,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 786432,
+          "served": 4,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        },
+        "cue": {
+          "capacity": 3208,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 3208,
+          "served": 1,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        }
+      }
+    },
+    {
+      "mode": "sri",
+      "extra": false,
+      "gzip": true,
+      "cue": {
+        "outcome": "TimeoutError",
+        "detail": "The operation was aborted due to timeout",
+        "ms": 501.0571630000004
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 4,
+        "queued": 0,
+        "used": 1048576,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": false
+      },
+      "others": [
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1013.5929900000001
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1016.6209369999997
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1023.9127289999997
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1009.562919
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "prefix",
+      "extra": false,
+      "gzip": true,
+      "cue": {
+        "outcome": "ok",
+        "length": 7100,
+        "ms": 66.58896099999947
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "others": [
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 22.232326999999714
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 23.47742500000095
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 27.799251999998887
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 31.066044000001057
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 5,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "bounded",
+      "extra": false,
+      "gzip": true,
+      "cue": {
+        "outcome": "TimeoutError",
+        "detail": "The operation was aborted due to timeout",
+        "ms": 501.6913560000012
+      },
+      "before": {
+        "capacity": 1048576,
+        "active": 4,
+        "queued": 0,
+        "used": 1048576,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 1048576,
+        "clean": false
+      },
+      "others": [
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1014.8869439999999
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1012.7477429999999
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1039.8619879999987
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1044.7816970000003
+        }
+      ],
+      "after": {
+        "capacity": 1048576,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 1048576,
+        "served": 4,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    },
+    {
+      "mode": "isolated",
+      "extra": false,
+      "gzip": true,
+      "cue": {
+        "outcome": "ok",
+        "length": 7100,
+        "ms": 15.619458000001032
+      },
+      "before": {
+        "json": {
+          "capacity": 1045368,
+          "active": 3,
+          "queued": 1,
+          "used": 786432,
+          "peak": 786432,
+          "served": 3,
+          "moved": 0,
+          "relocations": 0,
+          "written": 32768,
+          "clean": false
+        },
+        "cue": {
+          "capacity": 3208,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 3208,
+          "served": 1,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        }
+      },
+      "others": [
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1021.9154230000004
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1025.3566570000003
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 1025.770093000001
+        },
+        {
+          "outcome": "ok",
+          "length": 262141,
+          "ms": 2028.5690470000009
+        }
+      ],
+      "after": {
+        "json": {
+          "capacity": 1045368,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 786432,
+          "served": 4,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        },
+        "cue": {
+          "capacity": 3208,
+          "active": 0,
+          "queued": 0,
+          "used": 0,
+          "peak": 3208,
+          "served": 1,
+          "moved": 0,
+          "relocations": 0,
+          "written": 0,
+          "clean": true
+        }
+      }
+    }
+  ]
+}

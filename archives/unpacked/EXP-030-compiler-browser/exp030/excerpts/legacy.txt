@@ -1,0 +1,24 @@
+// Generated file based on main.go
+// Updated when compliance tests are re-run, DO NOT EDIT!
+
+import * as $ from "@goscript/builtin/index.js"
+import * as fmt from "@goscript/fmt/index.js"
+
+export async function main(): globalThis.Promise<void> {
+	fmt.Print("QUAL:modern_loop_binding:")
+	let fs: $.Slice<(() => number | globalThis.Promise<number>) | null> = null! as $.Slice<(() => number | globalThis.Promise<number>) | null>
+	for (let i = 0; i < 3; i++) {
+		fs = $.appendOne(fs, $.functionValue((): number => {
+			return i
+		}, ({ kind: $.TypeKind.Function, params: [], results: [/* @__PURE__ */ $.basicType("int")] } as $.FunctionTypeInfo)), $.appendZeros.nil)
+	}
+	for (let __goscriptRangeTarget0 = fs, __goscriptRangeWindow0 = $.sliceRange(__goscriptRangeTarget0), __rangeIndex = 0; __rangeIndex < __goscriptRangeWindow0.length; __rangeIndex++) {
+		let f = (__goscriptRangeWindow0.backing[__goscriptRangeWindow0.offset + __rangeIndex] as (() => number | globalThis.Promise<number>) | null)
+		fmt.Print($.basicInterfaceValue((f!() as number), "int"))
+	}
+	fmt.Println()
+}
+
+if ($.isMainScript(import.meta)) {
+	await main()
+}

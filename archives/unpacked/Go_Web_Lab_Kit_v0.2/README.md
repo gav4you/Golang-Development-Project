@@ -1,0 +1,7 @@
+# Go Web Lab 0.2
+Run from the extracted folder. These scripts are test tools only. No package install is required for the Node or Python scripts.
+- Run `node api.test.mjs` with Node 24 to test a JSON transport against a temporary loopback server. Check api-results.json for the original run.
+- Run `python3 scene.py` and compare with scene.json. This hashes a generated grid in memory. Float math can vary across platforms.
+- Run `python3 compiler_qualification_v0.1/generate.py` to recreate the fixture tree. The included manifest has proposed expected lines. Run `python3 native.py` with Go 1.22 or newer to compare native results. The native runner has not been exercised with a Go SDK here.
+- Run `ffprobe -v error -select_streams v:0 -count_frames -show_entries stream=codec_name,profile,width,height,avg_frame_rate,nb_read_frames,pix_fmt,duration -of json synthetic-8k30.mp4` to inspect the included clip. Run `ffmpeg -v error -threads 3 -i synthetic-8k30.mp4 -f framemd5 check.md5` to decode. Compare the 30 data rows to frames.md5. For regeneration use `ffmpeg -v error -f lavfi -i testsrc2=s=7680x4320:r=30 -frames:v 30 -c:v libx264 -threads 4 -preset ultrafast -crf 24 -pix_fmt yuv420p -movflags +faststart new.mp4`. Encoded bytes can vary by build.
+- The video is a short, high-bitrate synthetic input for offline checks. Use a longer synchronized audio/video reference for real playback qualification. No browser benchmark is included.

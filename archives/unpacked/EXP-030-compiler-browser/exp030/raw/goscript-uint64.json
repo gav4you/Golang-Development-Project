@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "uint64",
+  "want": "QUAL:uint64:0,18446744073709551615",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/uint64/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:17:55+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/uint64/ts/@goscript/example.com/qualification/uint64/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/uint64/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/uint64/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/uint64/out.js  443.5kb\n\n\u26a1 Done in 99ms\n"
+    }
+  ],
+  "bytes": 454195,
+  "sha256": "3e75464e7b462ea486811e1ca92442980d0428da29fafed4660cce71ce6d8a64",
+  "observed": "QUAL:uint64:0,18446744073709551615",
+  "messages": [
+    [
+      "log",
+      "QUAL:uint64:"
+    ],
+    [
+      "log",
+      "0,18446744073709551615"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

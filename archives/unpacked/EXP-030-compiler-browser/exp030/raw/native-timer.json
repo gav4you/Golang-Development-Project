@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "timer",
+  "want": "QUAL:timer:fired",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:timer:fired\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:timer:fired",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

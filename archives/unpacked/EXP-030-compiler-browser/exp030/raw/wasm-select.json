@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "select",
+  "want": "QUAL:select:7",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/select/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2503479,
+  "sha256": "8877a9de3523dee00bf57af9c1030ad3a3f1b8e2f1519b76a3ca349157b917b6",
+  "observed": "QUAL:select:7",
+  "messages": [
+    [
+      "log",
+      "QUAL:select:7"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "defer_lifo",
+  "want": "QUAL:defer_lifo:321",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/defer_lifo/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2505116,
+  "sha256": "730c0a2d63549e7c3caf399eac0b1b6c06724eed7488f4f8e1351ed8070526c3",
+  "observed": "QUAL:defer_lifo:321",
+  "messages": [
+    [
+      "log",
+      "QUAL:defer_lifo:321"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

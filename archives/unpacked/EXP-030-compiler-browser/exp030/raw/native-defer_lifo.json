@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "defer_lifo",
+  "want": "QUAL:defer_lifo:321",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:defer_lifo:321\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:defer_lifo:321",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

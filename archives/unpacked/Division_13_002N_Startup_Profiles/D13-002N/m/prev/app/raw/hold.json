@@ -1,0 +1,808 @@
+[
+  {
+    "base": "/",
+    "requests": [
+      {
+        "phase": "open",
+        "path": "/course/1/",
+        "fromEdit": false,
+        "reason": "course titles",
+        "bytes": 3431,
+        "gzip": 563,
+        "sha": "76e6d99b6fc92e0fc55555f251a80ef62840ef56c9e08bfd6309ed5c72f3dff3",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "open",
+        "path": "/course-b233d1cb2a9e86f655f4ac5e5736ae70a25320706708695d4fbeb3a73094fd7f.js",
+        "fromEdit": false,
+        "reason": "registry and controls",
+        "bytes": 76987,
+        "gzip": 19909,
+        "sha": "b233d1cb2a9e86f655f4ac5e5736ae70a25320706708695d4fbeb3a73094fd7f",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "first",
+        "path": "/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+        "fromEdit": false,
+        "reason": "selected cues",
+        "bytes": 3208,
+        "gzip": 3231,
+        "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "last",
+        "path": "/heads/10000.txt",
+        "fromEdit": false,
+        "reason": "selected record",
+        "bytes": 83,
+        "gzip": 81,
+        "sha": "b95d941cd12117959ab3b489ffb9ae678e497f84e841896e1f944b75fa030072",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "last",
+        "path": "/course/10000/",
+        "fromEdit": false,
+        "reason": "course titles",
+        "bytes": 3843,
+        "gzip": 572,
+        "sha": "230ad9eee4d4d5d4a205db8d67d2b9d3f9c9e0fc22170ad51d4750b17bf1eef5",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "lastTap",
+        "path": "/cues-a8d9b69f01783b7fd786daaa5c303aee536b4c5b70ffe031c8357adc9483ad2a.bin",
+        "fromEdit": false,
+        "reason": "selected cues",
+        "bytes": 3208,
+        "gzip": 3231,
+        "sha": "a8d9b69f01783b7fd786daaa5c303aee536b4c5b70ffe031c8357adc9483ad2a",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "mid",
+        "path": "/heads/5000.txt",
+        "fromEdit": false,
+        "reason": "selected record",
+        "bytes": 82,
+        "gzip": 81,
+        "sha": "e56c1c4fd61f1e59aa1a4e54a6647c30b03119e06e17a040a2a4f6c25563a41a",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "mid",
+        "path": "/course/5000/",
+        "fromEdit": false,
+        "reason": "course titles",
+        "bytes": 3740,
+        "gzip": 569,
+        "sha": "52def819a8c52bae37c1f6180ee62cc8d6f9652ca99782be41ce6a5aab8a17d3",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "midTap",
+        "path": "/cues-639c2010b655183abf22a926700ae3dee13bb94ca4f5a422fd32bbb0ea2dc9c3.bin",
+        "fromEdit": false,
+        "reason": "selected cues",
+        "bytes": 3208,
+        "gzip": 3231,
+        "sha": "639c2010b655183abf22a926700ae3dee13bb94ca4f5a422fd32bbb0ea2dc9c3",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "last2",
+        "path": "/heads/10000.txt",
+        "fromEdit": true,
+        "reason": "selected record",
+        "bytes": 83,
+        "gzip": 81,
+        "sha": "20d55d19873ad3856ceb6785c9c25c6c8d4273362650bced404cd8148114cd00",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "last2",
+        "path": "/course/10000/",
+        "fromEdit": true,
+        "reason": "course titles",
+        "bytes": 3843,
+        "gzip": 572,
+        "sha": "39f21237f73dd6fddc47d204bc7ef3d24c5e114c12334372841f55ae6f53aeb9",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "last2Tap",
+        "path": "/cues-e302b5057ce36bb960976ad6f044a7d9689cdeb0bd29eee70b068cb3c6396f4d.bin",
+        "fromEdit": false,
+        "reason": "selected cues",
+        "bytes": 3208,
+        "gzip": 3231,
+        "sha": "e302b5057ce36bb960976ad6f044a7d9689cdeb0bd29eee70b068cb3c6396f4d",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "back",
+        "path": "/heads/1.txt",
+        "fromEdit": false,
+        "reason": "selected record",
+        "bytes": 79,
+        "gzip": 79,
+        "sha": "4fc3005024a7096b909bc9f7de45dbe8180576c641b52108ef7ca8b2374fe08d",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "back",
+        "path": "/course/1/",
+        "fromEdit": false,
+        "reason": "course titles",
+        "bytes": 3431,
+        "gzip": 563,
+        "sha": "76e6d99b6fc92e0fc55555f251a80ef62840ef56c9e08bfd6309ed5c72f3dff3",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "backTap",
+        "path": "/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+        "fromEdit": false,
+        "reason": "selected cues",
+        "bytes": 3208,
+        "gzip": 3231,
+        "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae",
+        "status": 200,
+        "selected": true
+      }
+    ],
+    "idleMs": 30031.741065000002,
+    "events": [
+      {
+        "phase": "open",
+        "course": "1",
+        "revision": "1",
+        "head": "Course 1 base|shared|setM|setP|setZ",
+        "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9"
+      },
+      {
+        "phase": "first",
+        "course": "1",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z",
+        "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c"
+      },
+      {
+        "phase": "last",
+        "course": "10000",
+        "revision": "1",
+        "head": "Course 10000 base|shared|setM|setP|setZ",
+        "hash": "d923c05374c8508d93025376b001c8b1a3b0227534b4b870b069d75ba9bb088b"
+      },
+      {
+        "phase": "lastTap",
+        "course": "10000",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z",
+        "hash": "61b78f2e2805fe303e5c09e48458e15d0148889c8c690715c8d62aa037294b38"
+      },
+      {
+        "phase": "lastRepeat",
+        "course": "10000",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+        "hash": "99e6dd7da5a99383b40bccc4f873b09cda8e80d57baa95c5a2aace196ff1136d"
+      },
+      {
+        "phase": "mid",
+        "course": "5000",
+        "revision": "1",
+        "head": "Course 5000 base|shared|setM|setP|setZ",
+        "hash": "01cdf02c2e0c93748ce90d588fa953b14a93528bed92fc781a7f3bb1b15f6a46"
+      },
+      {
+        "phase": "midTap",
+        "course": "5000",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z",
+        "hash": "23004516eaa785ce6a4801e11fcd0e4e7be8efa8e063add4108df05f88a0ad74"
+      },
+      {
+        "phase": "midRepeat",
+        "course": "5000",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+        "hash": "ff05241ed4df7251aed1ada69ea62f4c7ab779c5cb2a540af70de23683faffdb"
+      },
+      {
+        "phase": "last2",
+        "course": "10000",
+        "revision": "2",
+        "head": "Course 10000 base|shared|setM|setP|setZ",
+        "hash": "d923c05374c8508d93025376b001c8b1a3b0227534b4b870b069d75ba9bb088b"
+      },
+      {
+        "phase": "last2Tap",
+        "course": "10000",
+        "revision": "2",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z",
+        "hash": "dc8cf8410220f2c06d0e1046e6d06753ca179a413d2f3c3af9c7e579650a0834"
+      },
+      {
+        "phase": "last2Repeat",
+        "course": "10000",
+        "revision": "2",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+        "hash": "892b0f1d1a058c73816943b5a9e141058cba4de3efb2842cd8f35552ecd33413"
+      },
+      {
+        "phase": "back",
+        "course": "1",
+        "revision": "1",
+        "head": "Course 1 base|shared|setM|setP|setZ",
+        "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9"
+      },
+      {
+        "phase": "backTap",
+        "course": "1",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z",
+        "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c"
+      },
+      {
+        "phase": "backRepeat",
+        "course": "1",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+        "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+      }
+    ],
+    "taps": [
+      {
+        "p": "first",
+        "a": 1,
+        "b": 1,
+        "i": 1,
+        "ms": 13.117754000002606,
+        "ok": true,
+        "count": 1,
+        "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c"
+      },
+      {
+        "p": "lastTap",
+        "a": 10000,
+        "b": 1,
+        "i": 1,
+        "ms": 6.985998999996809,
+        "ok": true,
+        "count": 2,
+        "hash": "61b78f2e2805fe303e5c09e48458e15d0148889c8c690715c8d62aa037294b38"
+      },
+      {
+        "p": "lastRepeat",
+        "a": 10000,
+        "b": 1,
+        "i": 2,
+        "ms": 0.06714999999894644,
+        "ok": true,
+        "count": 3,
+        "hash": "99e6dd7da5a99383b40bccc4f873b09cda8e80d57baa95c5a2aace196ff1136d"
+      },
+      {
+        "p": "midTap",
+        "a": 5000,
+        "b": 1,
+        "i": 1,
+        "ms": 10.27668999999878,
+        "ok": true,
+        "count": 4,
+        "hash": "23004516eaa785ce6a4801e11fcd0e4e7be8efa8e063add4108df05f88a0ad74"
+      },
+      {
+        "p": "midRepeat",
+        "a": 5000,
+        "b": 1,
+        "i": 2,
+        "ms": 0.10183200000028592,
+        "ok": true,
+        "count": 5,
+        "hash": "ff05241ed4df7251aed1ada69ea62f4c7ab779c5cb2a540af70de23683faffdb"
+      },
+      {
+        "p": "last2Tap",
+        "a": 10000,
+        "b": 2,
+        "i": 1,
+        "ms": 5.014075999999477,
+        "ok": true,
+        "count": 6,
+        "hash": "dc8cf8410220f2c06d0e1046e6d06753ca179a413d2f3c3af9c7e579650a0834"
+      },
+      {
+        "p": "last2Repeat",
+        "a": 10000,
+        "b": 2,
+        "i": 2,
+        "ms": 0.11125600000013947,
+        "ok": true,
+        "count": 7,
+        "hash": "892b0f1d1a058c73816943b5a9e141058cba4de3efb2842cd8f35552ecd33413"
+      },
+      {
+        "p": "backTap",
+        "a": 1,
+        "b": 1,
+        "i": 1,
+        "ms": 12.158307000001514,
+        "ok": true,
+        "count": 8,
+        "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c"
+      },
+      {
+        "p": "backRepeat",
+        "a": 1,
+        "b": 1,
+        "i": 2,
+        "ms": 0.5611270000008517,
+        "ok": true,
+        "count": 9,
+        "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+      }
+    ],
+    "visits": [
+      {
+        "phase": "last",
+        "path": "/course/10000/"
+      },
+      {
+        "phase": "mid",
+        "path": "/course/5000/"
+      },
+      {
+        "phase": "last2",
+        "path": "/course/10000/"
+      },
+      {
+        "phase": "back",
+        "path": "/course/1/"
+      }
+    ],
+    "outcomes": [
+      {
+        "p": "last",
+        "ms": 25.72252699999808,
+        "verdict": "committed"
+      },
+      {
+        "p": "mid",
+        "ms": 10.158378000000084,
+        "verdict": "committed"
+      },
+      {
+        "p": "last2",
+        "ms": 9.527380999999878,
+        "verdict": "committed"
+      },
+      {
+        "p": "back",
+        "ms": 12.15983899999992,
+        "verdict": "committed"
+      }
+    ]
+  },
+  {
+    "base": "/repo/",
+    "requests": [
+      {
+        "phase": "open",
+        "path": "/repo/course/1/",
+        "fromEdit": false,
+        "reason": "course titles",
+        "bytes": 3431,
+        "gzip": 563,
+        "sha": "76e6d99b6fc92e0fc55555f251a80ef62840ef56c9e08bfd6309ed5c72f3dff3",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "open",
+        "path": "/repo/course-b233d1cb2a9e86f655f4ac5e5736ae70a25320706708695d4fbeb3a73094fd7f.js",
+        "fromEdit": false,
+        "reason": "registry and controls",
+        "bytes": 76987,
+        "gzip": 19909,
+        "sha": "b233d1cb2a9e86f655f4ac5e5736ae70a25320706708695d4fbeb3a73094fd7f",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "first",
+        "path": "/repo/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+        "fromEdit": false,
+        "reason": "selected cues",
+        "bytes": 3208,
+        "gzip": 3231,
+        "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "last",
+        "path": "/repo/heads/10000.txt",
+        "fromEdit": false,
+        "reason": "selected record",
+        "bytes": 83,
+        "gzip": 81,
+        "sha": "b95d941cd12117959ab3b489ffb9ae678e497f84e841896e1f944b75fa030072",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "last",
+        "path": "/repo/course/10000/",
+        "fromEdit": false,
+        "reason": "course titles",
+        "bytes": 3843,
+        "gzip": 572,
+        "sha": "230ad9eee4d4d5d4a205db8d67d2b9d3f9c9e0fc22170ad51d4750b17bf1eef5",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "lastTap",
+        "path": "/repo/cues-a8d9b69f01783b7fd786daaa5c303aee536b4c5b70ffe031c8357adc9483ad2a.bin",
+        "fromEdit": false,
+        "reason": "selected cues",
+        "bytes": 3208,
+        "gzip": 3231,
+        "sha": "a8d9b69f01783b7fd786daaa5c303aee536b4c5b70ffe031c8357adc9483ad2a",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "mid",
+        "path": "/repo/heads/5000.txt",
+        "fromEdit": false,
+        "reason": "selected record",
+        "bytes": 82,
+        "gzip": 81,
+        "sha": "e56c1c4fd61f1e59aa1a4e54a6647c30b03119e06e17a040a2a4f6c25563a41a",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "mid",
+        "path": "/repo/course/5000/",
+        "fromEdit": false,
+        "reason": "course titles",
+        "bytes": 3740,
+        "gzip": 569,
+        "sha": "52def819a8c52bae37c1f6180ee62cc8d6f9652ca99782be41ce6a5aab8a17d3",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "midTap",
+        "path": "/repo/cues-639c2010b655183abf22a926700ae3dee13bb94ca4f5a422fd32bbb0ea2dc9c3.bin",
+        "fromEdit": false,
+        "reason": "selected cues",
+        "bytes": 3208,
+        "gzip": 3231,
+        "sha": "639c2010b655183abf22a926700ae3dee13bb94ca4f5a422fd32bbb0ea2dc9c3",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "last2",
+        "path": "/repo/heads/10000.txt",
+        "fromEdit": true,
+        "reason": "selected record",
+        "bytes": 83,
+        "gzip": 81,
+        "sha": "20d55d19873ad3856ceb6785c9c25c6c8d4273362650bced404cd8148114cd00",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "last2",
+        "path": "/repo/course/10000/",
+        "fromEdit": true,
+        "reason": "course titles",
+        "bytes": 3843,
+        "gzip": 572,
+        "sha": "39f21237f73dd6fddc47d204bc7ef3d24c5e114c12334372841f55ae6f53aeb9",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "last2Tap",
+        "path": "/repo/cues-e302b5057ce36bb960976ad6f044a7d9689cdeb0bd29eee70b068cb3c6396f4d.bin",
+        "fromEdit": false,
+        "reason": "selected cues",
+        "bytes": 3208,
+        "gzip": 3231,
+        "sha": "e302b5057ce36bb960976ad6f044a7d9689cdeb0bd29eee70b068cb3c6396f4d",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "back",
+        "path": "/repo/heads/1.txt",
+        "fromEdit": false,
+        "reason": "selected record",
+        "bytes": 79,
+        "gzip": 79,
+        "sha": "4fc3005024a7096b909bc9f7de45dbe8180576c641b52108ef7ca8b2374fe08d",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "back",
+        "path": "/repo/course/1/",
+        "fromEdit": false,
+        "reason": "course titles",
+        "bytes": 3431,
+        "gzip": 563,
+        "sha": "76e6d99b6fc92e0fc55555f251a80ef62840ef56c9e08bfd6309ed5c72f3dff3",
+        "status": 200,
+        "selected": true
+      },
+      {
+        "phase": "backTap",
+        "path": "/repo/cues-cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae.bin",
+        "fromEdit": false,
+        "reason": "selected cues",
+        "bytes": 3208,
+        "gzip": 3231,
+        "sha": "cd34883bdea6dba12d51549edf742882fbe478dbd679883e8db6897c75f47eae",
+        "status": 200,
+        "selected": true
+      }
+    ],
+    "idleMs": 30027.002916,
+    "events": [
+      {
+        "phase": "open",
+        "course": "1",
+        "revision": "1",
+        "head": "Course 1 base|shared|setM|setP|setZ",
+        "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9"
+      },
+      {
+        "phase": "first",
+        "course": "1",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z",
+        "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c"
+      },
+      {
+        "phase": "last",
+        "course": "10000",
+        "revision": "1",
+        "head": "Course 10000 base|shared|setM|setP|setZ",
+        "hash": "d923c05374c8508d93025376b001c8b1a3b0227534b4b870b069d75ba9bb088b"
+      },
+      {
+        "phase": "lastTap",
+        "course": "10000",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z",
+        "hash": "61b78f2e2805fe303e5c09e48458e15d0148889c8c690715c8d62aa037294b38"
+      },
+      {
+        "phase": "lastRepeat",
+        "course": "10000",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+        "hash": "99e6dd7da5a99383b40bccc4f873b09cda8e80d57baa95c5a2aace196ff1136d"
+      },
+      {
+        "phase": "mid",
+        "course": "5000",
+        "revision": "1",
+        "head": "Course 5000 base|shared|setM|setP|setZ",
+        "hash": "01cdf02c2e0c93748ce90d588fa953b14a93528bed92fc781a7f3bb1b15f6a46"
+      },
+      {
+        "phase": "midTap",
+        "course": "5000",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z",
+        "hash": "23004516eaa785ce6a4801e11fcd0e4e7be8efa8e063add4108df05f88a0ad74"
+      },
+      {
+        "phase": "midRepeat",
+        "course": "5000",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+        "hash": "ff05241ed4df7251aed1ada69ea62f4c7ab779c5cb2a540af70de23683faffdb"
+      },
+      {
+        "phase": "last2",
+        "course": "10000",
+        "revision": "2",
+        "head": "Course 10000 base|shared|setM|setP|setZ",
+        "hash": "d923c05374c8508d93025376b001c8b1a3b0227534b4b870b069d75ba9bb088b"
+      },
+      {
+        "phase": "last2Tap",
+        "course": "10000",
+        "revision": "2",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z",
+        "hash": "dc8cf8410220f2c06d0e1046e6d06753ca179a413d2f3c3af9c7e579650a0834"
+      },
+      {
+        "phase": "last2Repeat",
+        "course": "10000",
+        "revision": "2",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+        "hash": "892b0f1d1a058c73816943b5a9e141058cba4de3efb2842cd8f35552ecd33413"
+      },
+      {
+        "phase": "back",
+        "course": "1",
+        "revision": "1",
+        "head": "Course 1 base|shared|setM|setP|setZ",
+        "hash": "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9"
+      },
+      {
+        "phase": "backTap",
+        "course": "1",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z",
+        "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c"
+      },
+      {
+        "phase": "backRepeat",
+        "course": "1",
+        "revision": "1",
+        "head": "Ready base|shared|setM|setP|setZ|play|Z|play|Z",
+        "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+      }
+    ],
+    "taps": [
+      {
+        "p": "first",
+        "a": 1,
+        "b": 1,
+        "i": 1,
+        "ms": 31.330458000000363,
+        "ok": true,
+        "count": 1,
+        "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c"
+      },
+      {
+        "p": "lastTap",
+        "a": 10000,
+        "b": 1,
+        "i": 1,
+        "ms": 5.786133999998128,
+        "ok": true,
+        "count": 2,
+        "hash": "61b78f2e2805fe303e5c09e48458e15d0148889c8c690715c8d62aa037294b38"
+      },
+      {
+        "p": "lastRepeat",
+        "a": 10000,
+        "b": 1,
+        "i": 2,
+        "ms": 0.05858799999987241,
+        "ok": true,
+        "count": 3,
+        "hash": "99e6dd7da5a99383b40bccc4f873b09cda8e80d57baa95c5a2aace196ff1136d"
+      },
+      {
+        "p": "midTap",
+        "a": 5000,
+        "b": 1,
+        "i": 1,
+        "ms": 9.796728000001167,
+        "ok": true,
+        "count": 4,
+        "hash": "23004516eaa785ce6a4801e11fcd0e4e7be8efa8e063add4108df05f88a0ad74"
+      },
+      {
+        "p": "midRepeat",
+        "a": 5000,
+        "b": 1,
+        "i": 2,
+        "ms": 0.4082490000000689,
+        "ok": true,
+        "count": 5,
+        "hash": "ff05241ed4df7251aed1ada69ea62f4c7ab779c5cb2a540af70de23683faffdb"
+      },
+      {
+        "p": "last2Tap",
+        "a": 10000,
+        "b": 2,
+        "i": 1,
+        "ms": 3.8662590000021737,
+        "ok": true,
+        "count": 6,
+        "hash": "dc8cf8410220f2c06d0e1046e6d06753ca179a413d2f3c3af9c7e579650a0834"
+      },
+      {
+        "p": "last2Repeat",
+        "a": 10000,
+        "b": 2,
+        "i": 2,
+        "ms": 0.061230999999679625,
+        "ok": true,
+        "count": 7,
+        "hash": "892b0f1d1a058c73816943b5a9e141058cba4de3efb2842cd8f35552ecd33413"
+      },
+      {
+        "p": "backTap",
+        "a": 1,
+        "b": 1,
+        "i": 1,
+        "ms": 3.4480450000010023,
+        "ok": true,
+        "count": 8,
+        "hash": "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c"
+      },
+      {
+        "p": "backRepeat",
+        "a": 1,
+        "b": 1,
+        "i": 2,
+        "ms": 0.058467999999265885,
+        "ok": true,
+        "count": 9,
+        "hash": "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+      }
+    ],
+    "visits": [
+      {
+        "phase": "last",
+        "path": "/repo/course/10000/"
+      },
+      {
+        "phase": "mid",
+        "path": "/repo/course/5000/"
+      },
+      {
+        "phase": "last2",
+        "path": "/repo/course/10000/"
+      },
+      {
+        "phase": "back",
+        "path": "/repo/course/1/"
+      }
+    ],
+    "outcomes": [
+      {
+        "p": "last",
+        "ms": 30.397687000000587,
+        "verdict": "committed"
+      },
+      {
+        "p": "mid",
+        "ms": 7.453972000002977,
+        "verdict": "committed"
+      },
+      {
+        "p": "last2",
+        "ms": 12.17772100000002,
+        "verdict": "committed"
+      },
+      {
+        "p": "back",
+        "ms": 7.11419499999829,
+        "verdict": "committed"
+      }
+    ]
+  }
+]

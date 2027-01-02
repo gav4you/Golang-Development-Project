@@ -1,0 +1,57 @@
+{
+  "tool": "goscript",
+  "name": "map_nil",
+  "want": "QUAL:map_nil:true,false,0,false,5,true",
+  "commands": [
+    {
+      "args": [
+        "goscript",
+        "compile",
+        "--package",
+        ".",
+        "--output",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/map_nil/ts"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "time=\"2026-12-18T09:17:59+02:00\" level=debug msg=\"goscript v2 compile request: [.]\"\n"
+    },
+    {
+      "args": [
+        "esbuild",
+        "/workspace/scratch/efa85694ebc4/gen030/goscript/map_nil/ts/@goscript/example.com/qualification/map_nil/main.gs.ts",
+        "--bundle",
+        "--platform=browser",
+        "--format=esm",
+        "--alias:@goscript=/workspace/scratch/efa85694ebc4/gen030/goscript/map_nil/ts/@goscript",
+        "--outfile=/workspace/scratch/efa85694ebc4/gen030/goscript/map_nil/out.js"
+      ],
+      "code": 0,
+      "out": "",
+      "err": "\n  ../../../../../gen030/goscript/map_nil/out.js  464.9kb\n\n\u26a1 Done in 85ms\n"
+    }
+  ],
+  "bytes": 476051,
+  "sha256": "093792c04ae3607b66ef2aacc7e790052ee0e438801fbf3a5c6c7d1a4c78dcb7",
+  "observed": "QUAL:map_nil:true,false,0,false,5,true",
+  "messages": [
+    [
+      "log",
+      "QUAL:map_nil:"
+    ],
+    [
+      "log",
+      "true,false,0,false,5,true"
+    ],
+    [
+      "log",
+      ""
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/out.js"
+  ],
+  "status": "match"
+}

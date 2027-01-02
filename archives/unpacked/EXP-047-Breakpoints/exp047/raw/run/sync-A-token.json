@@ -1,0 +1,5838 @@
+{
+ "name": "sync-A",
+ "policy": "token",
+ "length": 12017,
+ "sha": "28f0ecae1b13205a5555497e01aa4e76b2dd650184c1a82856a7400ea13976da",
+ "records": [
+  {
+   "id": "arithmetic.go/inline/before",
+   "go": [
+    "arithmetic.go",
+    9,
+    1
+   ],
+   "lo": [
+    7,
+    36
+   ],
+   "hi": [
+    7,
+    47
+   ],
+   "rhs": [
+    7,
+    40
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     7,
+     36,
+     "call"
+    ]
+   ],
+   "requested": [
+    7,
+    40
+   ],
+   "actual": [
+    8,
+    0
+   ]
+  },
+  {
+   "id": "arithmetic.go/inline/after",
+   "go": [
+    "arithmetic.go",
+    10,
+    13
+   ],
+   "lo": [
+    9,
+    35
+   ],
+   "hi": [
+    9,
+    46
+   ],
+   "rhs": [
+    9,
+    39
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     9,
+     35,
+     "call"
+    ]
+   ],
+   "requested": [
+    9,
+    39
+   ],
+   "actual": [
+    10,
+    12
+   ]
+  },
+  {
+   "id": "arithmetic.go/newline/before",
+   "go": [
+    "arithmetic.go",
+    9,
+    1
+   ],
+   "lo": [
+    11,
+    37
+   ],
+   "hi": [
+    11,
+    48
+   ],
+   "rhs": [
+    11,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     11,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    11,
+    41
+   ],
+   "actual": [
+    12,
+    0
+   ]
+  },
+  {
+   "id": "arithmetic.go/newline/after",
+   "go": [
+    "arithmetic.go",
+    10,
+    13
+   ],
+   "lo": [
+    13,
+    36
+   ],
+   "hi": [
+    13,
+    47
+   ],
+   "rhs": [
+    13,
+    40
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     13,
+     36,
+     "call"
+    ]
+   ],
+   "requested": [
+    13,
+    40
+   ],
+   "actual": [
+    14,
+    12
+   ]
+  },
+  {
+   "id": "array_copy.go/inline/before",
+   "go": [
+    "array_copy.go",
+    9,
+    1
+   ],
+   "lo": [
+    15,
+    36
+   ],
+   "hi": [
+    15,
+    47
+   ],
+   "rhs": [
+    15,
+    40
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     15,
+     36,
+     "call"
+    ]
+   ],
+   "requested": [
+    15,
+    40
+   ],
+   "actual": [
+    16,
+    0
+   ]
+  },
+  {
+   "id": "array_copy.go/inline/after",
+   "go": [
+    "array_copy.go",
+    10,
+    31
+   ],
+   "lo": [
+    17,
+    35
+   ],
+   "hi": [
+    17,
+    46
+   ],
+   "rhs": [
+    17,
+    39
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     17,
+     35,
+     "call"
+    ]
+   ],
+   "requested": [
+    17,
+    39
+   ],
+   "actual": [
+    18,
+    12
+   ]
+  },
+  {
+   "id": "array_copy.go/newline/before",
+   "go": [
+    "array_copy.go",
+    9,
+    1
+   ],
+   "lo": [
+    19,
+    37
+   ],
+   "hi": [
+    19,
+    48
+   ],
+   "rhs": [
+    19,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     19,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    19,
+    41
+   ],
+   "actual": [
+    20,
+    0
+   ]
+  },
+  {
+   "id": "array_copy.go/newline/after",
+   "go": [
+    "array_copy.go",
+    10,
+    31
+   ],
+   "lo": [
+    21,
+    36
+   ],
+   "hi": [
+    21,
+    47
+   ],
+   "rhs": [
+    21,
+    40
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     21,
+     36,
+     "call"
+    ]
+   ],
+   "requested": [
+    21,
+    40
+   ],
+   "actual": [
+    22,
+    12
+   ]
+  },
+  {
+   "id": "channel.go/inline/before",
+   "go": [
+    "channel.go",
+    9,
+    1
+   ],
+   "lo": [
+    23,
+    33
+   ],
+   "hi": [
+    23,
+    44
+   ],
+   "rhs": [
+    23,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     23,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    23,
+    37
+   ],
+   "actual": [
+    24,
+    0
+   ]
+  },
+  {
+   "id": "channel.go/inline/after",
+   "go": [
+    "channel.go",
+    10,
+    68
+   ],
+   "lo": [
+    25,
+    32
+   ],
+   "hi": [
+    25,
+    43
+   ],
+   "rhs": [
+    25,
+    36
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     25,
+     32,
+     "call"
+    ]
+   ],
+   "requested": [
+    25,
+    36
+   ],
+   "actual": [
+    26,
+    12
+   ]
+  },
+  {
+   "id": "channel.go/newline/before",
+   "go": [
+    "channel.go",
+    9,
+    1
+   ],
+   "lo": [
+    27,
+    34
+   ],
+   "hi": [
+    27,
+    45
+   ],
+   "rhs": [
+    27,
+    38
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     27,
+     34,
+     "call"
+    ]
+   ],
+   "requested": [
+    27,
+    38
+   ],
+   "actual": [
+    28,
+    0
+   ]
+  },
+  {
+   "id": "channel.go/newline/after",
+   "go": [
+    "channel.go",
+    10,
+    68
+   ],
+   "lo": [
+    29,
+    33
+   ],
+   "hi": [
+    29,
+    44
+   ],
+   "rhs": [
+    29,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     29,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    29,
+    37
+   ],
+   "actual": [
+    30,
+    12
+   ]
+  },
+  {
+   "id": "closure.go/inline/before",
+   "go": [
+    "closure.go",
+    9,
+    1
+   ],
+   "lo": [
+    31,
+    33
+   ],
+   "hi": [
+    31,
+    44
+   ],
+   "rhs": [
+    31,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     31,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    31,
+    37
+   ],
+   "actual": [
+    32,
+    0
+   ]
+  },
+  {
+   "id": "closure.go/inline/after",
+   "go": [
+    "closure.go",
+    10,
+    11
+   ],
+   "lo": [
+    33,
+    32
+   ],
+   "hi": [
+    33,
+    43
+   ],
+   "rhs": [
+    33,
+    36
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     33,
+     32,
+     "call"
+    ]
+   ],
+   "requested": [
+    33,
+    36
+   ],
+   "actual": [
+    34,
+    12
+   ]
+  },
+  {
+   "id": "closure.go/newline/before",
+   "go": [
+    "closure.go",
+    9,
+    1
+   ],
+   "lo": [
+    35,
+    34
+   ],
+   "hi": [
+    35,
+    45
+   ],
+   "rhs": [
+    35,
+    38
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     35,
+     34,
+     "call"
+    ]
+   ],
+   "requested": [
+    35,
+    38
+   ],
+   "actual": [
+    36,
+    0
+   ]
+  },
+  {
+   "id": "closure.go/newline/after",
+   "go": [
+    "closure.go",
+    10,
+    11
+   ],
+   "lo": [
+    37,
+    33
+   ],
+   "hi": [
+    37,
+    44
+   ],
+   "rhs": [
+    37,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     37,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    37,
+    37
+   ],
+   "actual": [
+    38,
+    12
+   ]
+  },
+  {
+   "id": "defer_lifo.go/inline/before",
+   "go": [
+    "defer_lifo.go",
+    9,
+    1
+   ],
+   "lo": [
+    39,
+    36
+   ],
+   "hi": [
+    39,
+    47
+   ],
+   "rhs": [
+    39,
+    40
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     39,
+     36,
+     "call"
+    ]
+   ],
+   "requested": [
+    39,
+    40
+   ],
+   "actual": [
+    40,
+    0
+   ]
+  },
+  {
+   "id": "defer_lifo.go/inline/after",
+   "go": [
+    "defer_lifo.go",
+    10,
+    14
+   ],
+   "lo": [
+    41,
+    35
+   ],
+   "hi": [
+    41,
+    46
+   ],
+   "rhs": [
+    41,
+    39
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     41,
+     35,
+     "call"
+    ]
+   ],
+   "requested": [
+    41,
+    39
+   ],
+   "actual": [
+    42,
+    12
+   ]
+  },
+  {
+   "id": "defer_lifo.go/newline/before",
+   "go": [
+    "defer_lifo.go",
+    9,
+    1
+   ],
+   "lo": [
+    43,
+    37
+   ],
+   "hi": [
+    43,
+    48
+   ],
+   "rhs": [
+    43,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     43,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    43,
+    41
+   ],
+   "actual": [
+    44,
+    0
+   ]
+  },
+  {
+   "id": "defer_lifo.go/newline/after",
+   "go": [
+    "defer_lifo.go",
+    10,
+    14
+   ],
+   "lo": [
+    45,
+    36
+   ],
+   "hi": [
+    45,
+    47
+   ],
+   "rhs": [
+    45,
+    40
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     45,
+     36,
+     "call"
+    ]
+   ],
+   "requested": [
+    45,
+    40
+   ],
+   "actual": [
+    46,
+    12
+   ]
+  },
+  {
+   "id": "defer_recover.go/inline/before",
+   "go": [
+    "defer_recover.go",
+    9,
+    1
+   ],
+   "lo": [
+    47,
+    39
+   ],
+   "hi": [
+    47,
+    50
+   ],
+   "rhs": [
+    47,
+    43
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     47,
+     39,
+     "call"
+    ]
+   ],
+   "requested": [
+    47,
+    43
+   ],
+   "actual": [
+    48,
+    0
+   ]
+  },
+  {
+   "id": "defer_recover.go/inline/after",
+   "go": [
+    "defer_recover.go",
+    10,
+    39
+   ],
+   "lo": [
+    49,
+    38
+   ],
+   "hi": [
+    49,
+    49
+   ],
+   "rhs": [
+    49,
+    42
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     49,
+     38,
+     "call"
+    ]
+   ],
+   "requested": [
+    49,
+    42
+   ],
+   "actual": [
+    50,
+    12
+   ]
+  },
+  {
+   "id": "defer_recover.go/newline/before",
+   "go": [
+    "defer_recover.go",
+    9,
+    1
+   ],
+   "lo": [
+    51,
+    40
+   ],
+   "hi": [
+    51,
+    51
+   ],
+   "rhs": [
+    51,
+    44
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     51,
+     40,
+     "call"
+    ]
+   ],
+   "requested": [
+    51,
+    44
+   ],
+   "actual": [
+    52,
+    0
+   ]
+  },
+  {
+   "id": "defer_recover.go/newline/after",
+   "go": [
+    "defer_recover.go",
+    10,
+    39
+   ],
+   "lo": [
+    53,
+    39
+   ],
+   "hi": [
+    53,
+    50
+   ],
+   "rhs": [
+    53,
+    43
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     53,
+     39,
+     "call"
+    ]
+   ],
+   "requested": [
+    53,
+    43
+   ],
+   "actual": [
+    54,
+    12
+   ]
+  },
+  {
+   "id": "generics.go/inline/before",
+   "go": [
+    "generics.go",
+    9,
+    1
+   ],
+   "lo": [
+    55,
+    34
+   ],
+   "hi": [
+    55,
+    45
+   ],
+   "rhs": [
+    55,
+    38
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     55,
+     34,
+     "call"
+    ]
+   ],
+   "requested": [
+    55,
+    38
+   ],
+   "actual": [
+    56,
+    0
+   ]
+  },
+  {
+   "id": "generics.go/inline/after",
+   "go": [
+    "generics.go",
+    10,
+    1
+   ],
+   "lo": [
+    57,
+    33
+   ],
+   "hi": [
+    57,
+    44
+   ],
+   "rhs": [
+    57,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     57,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    57,
+    37
+   ],
+   "actual": [
+    58,
+    12
+   ]
+  },
+  {
+   "id": "generics.go/newline/before",
+   "go": [
+    "generics.go",
+    9,
+    1
+   ],
+   "lo": [
+    59,
+    35
+   ],
+   "hi": [
+    59,
+    46
+   ],
+   "rhs": [
+    59,
+    39
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     59,
+     35,
+     "call"
+    ]
+   ],
+   "requested": [
+    59,
+    39
+   ],
+   "actual": [
+    60,
+    0
+   ]
+  },
+  {
+   "id": "generics.go/newline/after",
+   "go": [
+    "generics.go",
+    10,
+    1
+   ],
+   "lo": [
+    61,
+    34
+   ],
+   "hi": [
+    61,
+    45
+   ],
+   "rhs": [
+    61,
+    38
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     61,
+     34,
+     "call"
+    ]
+   ],
+   "requested": [
+    61,
+    38
+   ],
+   "actual": [
+    62,
+    12
+   ]
+  },
+  {
+   "id": "int64.go/inline/before",
+   "go": [
+    "int64.go",
+    9,
+    1
+   ],
+   "lo": [
+    63,
+    31
+   ],
+   "hi": [
+    63,
+    42
+   ],
+   "rhs": [
+    63,
+    35
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     63,
+     31,
+     "call"
+    ]
+   ],
+   "requested": [
+    63,
+    35
+   ],
+   "actual": [
+    64,
+    0
+   ]
+  },
+  {
+   "id": "int64.go/inline/after",
+   "go": [
+    "int64.go",
+    10,
+    69
+   ],
+   "lo": [
+    65,
+    30
+   ],
+   "hi": [
+    65,
+    41
+   ],
+   "rhs": [
+    65,
+    34
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     65,
+     30,
+     "call"
+    ]
+   ],
+   "requested": [
+    65,
+    34
+   ],
+   "actual": [
+    66,
+    12
+   ]
+  },
+  {
+   "id": "int64.go/newline/before",
+   "go": [
+    "int64.go",
+    9,
+    1
+   ],
+   "lo": [
+    67,
+    32
+   ],
+   "hi": [
+    67,
+    43
+   ],
+   "rhs": [
+    67,
+    36
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     67,
+     32,
+     "call"
+    ]
+   ],
+   "requested": [
+    67,
+    36
+   ],
+   "actual": [
+    68,
+    0
+   ]
+  },
+  {
+   "id": "int64.go/newline/after",
+   "go": [
+    "int64.go",
+    10,
+    69
+   ],
+   "lo": [
+    69,
+    31
+   ],
+   "hi": [
+    69,
+    42
+   ],
+   "rhs": [
+    69,
+    35
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     69,
+     31,
+     "call"
+    ]
+   ],
+   "requested": [
+    69,
+    35
+   ],
+   "actual": [
+    70,
+    12
+   ]
+  },
+  {
+   "id": "interface_dispatch.go/inline/before",
+   "go": [
+    "interface_dispatch.go",
+    9,
+    1
+   ],
+   "lo": [
+    71,
+    44
+   ],
+   "hi": [
+    71,
+    55
+   ],
+   "rhs": [
+    71,
+    48
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     71,
+     44,
+     "call"
+    ]
+   ],
+   "requested": [
+    71,
+    48
+   ],
+   "actual": [
+    72,
+    0
+   ]
+  },
+  {
+   "id": "interface_dispatch.go/inline/after",
+   "go": [
+    "interface_dispatch.go",
+    10,
+    62
+   ],
+   "lo": [
+    73,
+    43
+   ],
+   "hi": [
+    73,
+    54
+   ],
+   "rhs": [
+    73,
+    47
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     73,
+     43,
+     "call"
+    ]
+   ],
+   "requested": [
+    73,
+    47
+   ],
+   "actual": [
+    74,
+    12
+   ]
+  },
+  {
+   "id": "interface_dispatch.go/newline/before",
+   "go": [
+    "interface_dispatch.go",
+    9,
+    1
+   ],
+   "lo": [
+    75,
+    45
+   ],
+   "hi": [
+    75,
+    56
+   ],
+   "rhs": [
+    75,
+    49
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     75,
+     45,
+     "call"
+    ]
+   ],
+   "requested": [
+    75,
+    49
+   ],
+   "actual": [
+    76,
+    0
+   ]
+  },
+  {
+   "id": "interface_dispatch.go/newline/after",
+   "go": [
+    "interface_dispatch.go",
+    10,
+    62
+   ],
+   "lo": [
+    77,
+    44
+   ],
+   "hi": [
+    77,
+    55
+   ],
+   "rhs": [
+    77,
+    48
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     77,
+     44,
+     "call"
+    ]
+   ],
+   "requested": [
+    77,
+    48
+   ],
+   "actual": [
+    78,
+    12
+   ]
+  },
+  {
+   "id": "json.go/inline/before",
+   "go": [
+    "json.go",
+    10,
+    1
+   ],
+   "lo": [
+    79,
+    30
+   ],
+   "hi": [
+    79,
+    41
+   ],
+   "rhs": [
+    79,
+    34
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     79,
+     30,
+     "call"
+    ]
+   ],
+   "requested": [
+    79,
+    34
+   ],
+   "actual": [
+    80,
+    0
+   ]
+  },
+  {
+   "id": "json.go/inline/after",
+   "go": [
+    "json.go",
+    11,
+    68
+   ],
+   "lo": [
+    81,
+    29
+   ],
+   "hi": [
+    81,
+    40
+   ],
+   "rhs": [
+    81,
+    33
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     81,
+     29,
+     "call"
+    ]
+   ],
+   "requested": [
+    81,
+    33
+   ],
+   "actual": [
+    82,
+    12
+   ]
+  },
+  {
+   "id": "json.go/newline/before",
+   "go": [
+    "json.go",
+    10,
+    1
+   ],
+   "lo": [
+    83,
+    31
+   ],
+   "hi": [
+    83,
+    42
+   ],
+   "rhs": [
+    83,
+    35
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     83,
+     31,
+     "call"
+    ]
+   ],
+   "requested": [
+    83,
+    35
+   ],
+   "actual": [
+    84,
+    0
+   ]
+  },
+  {
+   "id": "json.go/newline/after",
+   "go": [
+    "json.go",
+    11,
+    68
+   ],
+   "lo": [
+    85,
+    30
+   ],
+   "hi": [
+    85,
+    41
+   ],
+   "rhs": [
+    85,
+    34
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     85,
+     30,
+     "call"
+    ]
+   ],
+   "requested": [
+    85,
+    34
+   ],
+   "actual": [
+    86,
+    12
+   ]
+  },
+  {
+   "id": "map_nil.go/inline/before",
+   "go": [
+    "map_nil.go",
+    9,
+    1
+   ],
+   "lo": [
+    87,
+    33
+   ],
+   "hi": [
+    87,
+    44
+   ],
+   "rhs": [
+    87,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     87,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    87,
+    37
+   ],
+   "actual": [
+    88,
+    0
+   ]
+  },
+  {
+   "id": "map_nil.go/inline/after",
+   "go": [
+    "map_nil.go",
+    10,
+    78
+   ],
+   "lo": [
+    89,
+    32
+   ],
+   "hi": [
+    89,
+    43
+   ],
+   "rhs": [
+    89,
+    36
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     89,
+     32,
+     "call"
+    ]
+   ],
+   "requested": [
+    89,
+    36
+   ],
+   "actual": [
+    90,
+    12
+   ]
+  },
+  {
+   "id": "map_nil.go/newline/before",
+   "go": [
+    "map_nil.go",
+    9,
+    1
+   ],
+   "lo": [
+    91,
+    34
+   ],
+   "hi": [
+    91,
+    45
+   ],
+   "rhs": [
+    91,
+    38
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     91,
+     34,
+     "call"
+    ]
+   ],
+   "requested": [
+    91,
+    38
+   ],
+   "actual": [
+    92,
+    0
+   ]
+  },
+  {
+   "id": "map_nil.go/newline/after",
+   "go": [
+    "map_nil.go",
+    10,
+    78
+   ],
+   "lo": [
+    93,
+    33
+   ],
+   "hi": [
+    93,
+    44
+   ],
+   "rhs": [
+    93,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     93,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    93,
+    37
+   ],
+   "actual": [
+    94,
+    12
+   ]
+  },
+  {
+   "id": "modern_loop_binding.go/inline/before",
+   "go": [
+    "modern_loop_binding.go",
+    9,
+    1
+   ],
+   "lo": [
+    95,
+    45
+   ],
+   "hi": [
+    95,
+    56
+   ],
+   "rhs": [
+    95,
+    49
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     95,
+     45,
+     "call"
+    ]
+   ],
+   "requested": [
+    95,
+    49
+   ],
+   "actual": [
+    96,
+    0
+   ]
+  },
+  {
+   "id": "modern_loop_binding.go/inline/after",
+   "go": [
+    "modern_loop_binding.go",
+    10,
+    91
+   ],
+   "lo": [
+    97,
+    44
+   ],
+   "hi": [
+    97,
+    55
+   ],
+   "rhs": [
+    97,
+    48
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     97,
+     44,
+     "call"
+    ]
+   ],
+   "requested": [
+    97,
+    48
+   ],
+   "actual": [
+    98,
+    12
+   ]
+  },
+  {
+   "id": "modern_loop_binding.go/newline/before",
+   "go": [
+    "modern_loop_binding.go",
+    9,
+    1
+   ],
+   "lo": [
+    99,
+    46
+   ],
+   "hi": [
+    99,
+    57
+   ],
+   "rhs": [
+    99,
+    50
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     99,
+     46,
+     "call"
+    ]
+   ],
+   "requested": [
+    99,
+    50
+   ],
+   "actual": [
+    100,
+    0
+   ]
+  },
+  {
+   "id": "modern_loop_binding.go/newline/after",
+   "go": [
+    "modern_loop_binding.go",
+    10,
+    91
+   ],
+   "lo": [
+    101,
+    45
+   ],
+   "hi": [
+    101,
+    56
+   ],
+   "rhs": [
+    101,
+    49
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     101,
+     45,
+     "call"
+    ]
+   ],
+   "requested": [
+    101,
+    49
+   ],
+   "actual": [
+    102,
+    12
+   ]
+  },
+  {
+   "id": "modern_range_int.go/inline/before",
+   "go": [
+    "modern_range_int.go",
+    9,
+    1
+   ],
+   "lo": [
+    103,
+    42
+   ],
+   "hi": [
+    103,
+    53
+   ],
+   "rhs": [
+    103,
+    46
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     103,
+     42,
+     "call"
+    ]
+   ],
+   "requested": [
+    103,
+    46
+   ],
+   "actual": [
+    104,
+    0
+   ]
+  },
+  {
+   "id": "modern_range_int.go/inline/after",
+   "go": [
+    "modern_range_int.go",
+    10,
+    16
+   ],
+   "lo": [
+    105,
+    41
+   ],
+   "hi": [
+    105,
+    52
+   ],
+   "rhs": [
+    105,
+    45
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     105,
+     41,
+     "call"
+    ]
+   ],
+   "requested": [
+    105,
+    45
+   ],
+   "actual": [
+    106,
+    12
+   ]
+  },
+  {
+   "id": "modern_range_int.go/newline/before",
+   "go": [
+    "modern_range_int.go",
+    9,
+    1
+   ],
+   "lo": [
+    107,
+    43
+   ],
+   "hi": [
+    107,
+    54
+   ],
+   "rhs": [
+    107,
+    47
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     107,
+     43,
+     "call"
+    ]
+   ],
+   "requested": [
+    107,
+    47
+   ],
+   "actual": [
+    108,
+    0
+   ]
+  },
+  {
+   "id": "modern_range_int.go/newline/after",
+   "go": [
+    "modern_range_int.go",
+    10,
+    16
+   ],
+   "lo": [
+    109,
+    42
+   ],
+   "hi": [
+    109,
+    53
+   ],
+   "rhs": [
+    109,
+    46
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     109,
+     42,
+     "call"
+    ]
+   ],
+   "requested": [
+    109,
+    46
+   ],
+   "actual": [
+    110,
+    12
+   ]
+  },
+  {
+   "id": "pointer.go/inline/before",
+   "go": [
+    "pointer.go",
+    9,
+    1
+   ],
+   "lo": [
+    111,
+    33
+   ],
+   "hi": [
+    111,
+    44
+   ],
+   "rhs": [
+    111,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     111,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    111,
+    37
+   ],
+   "actual": [
+    112,
+    0
+   ]
+  },
+  {
+   "id": "pointer.go/inline/after",
+   "go": [
+    "pointer.go",
+    10,
+    28
+   ],
+   "lo": [
+    113,
+    32
+   ],
+   "hi": [
+    113,
+    43
+   ],
+   "rhs": [
+    113,
+    36
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     113,
+     32,
+     "call"
+    ]
+   ],
+   "requested": [
+    113,
+    36
+   ],
+   "actual": [
+    114,
+    12
+   ]
+  },
+  {
+   "id": "pointer.go/newline/before",
+   "go": [
+    "pointer.go",
+    9,
+    1
+   ],
+   "lo": [
+    115,
+    34
+   ],
+   "hi": [
+    115,
+    45
+   ],
+   "rhs": [
+    115,
+    38
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     115,
+     34,
+     "call"
+    ]
+   ],
+   "requested": [
+    115,
+    38
+   ],
+   "actual": [
+    116,
+    0
+   ]
+  },
+  {
+   "id": "pointer.go/newline/after",
+   "go": [
+    "pointer.go",
+    10,
+    28
+   ],
+   "lo": [
+    117,
+    33
+   ],
+   "hi": [
+    117,
+    44
+   ],
+   "rhs": [
+    117,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     117,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    117,
+    37
+   ],
+   "actual": [
+    118,
+    12
+   ]
+  },
+  {
+   "id": "reflect.go/inline/before",
+   "go": [
+    "reflect.go",
+    10,
+    1
+   ],
+   "lo": [
+    119,
+    33
+   ],
+   "hi": [
+    119,
+    44
+   ],
+   "rhs": [
+    119,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     119,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    119,
+    37
+   ],
+   "actual": [
+    120,
+    0
+   ]
+  },
+  {
+   "id": "reflect.go/inline/after",
+   "go": [
+    "reflect.go",
+    11,
+    57
+   ],
+   "lo": [
+    121,
+    32
+   ],
+   "hi": [
+    121,
+    43
+   ],
+   "rhs": [
+    121,
+    36
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     121,
+     32,
+     "call"
+    ]
+   ],
+   "requested": [
+    121,
+    36
+   ],
+   "actual": [
+    122,
+    12
+   ]
+  },
+  {
+   "id": "reflect.go/newline/before",
+   "go": [
+    "reflect.go",
+    10,
+    1
+   ],
+   "lo": [
+    123,
+    34
+   ],
+   "hi": [
+    123,
+    45
+   ],
+   "rhs": [
+    123,
+    38
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     123,
+     34,
+     "call"
+    ]
+   ],
+   "requested": [
+    123,
+    38
+   ],
+   "actual": [
+    124,
+    0
+   ]
+  },
+  {
+   "id": "reflect.go/newline/after",
+   "go": [
+    "reflect.go",
+    11,
+    57
+   ],
+   "lo": [
+    125,
+    33
+   ],
+   "hi": [
+    125,
+    44
+   ],
+   "rhs": [
+    125,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     125,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    125,
+    37
+   ],
+   "actual": [
+    126,
+    12
+   ]
+  },
+  {
+   "id": "select.go/inline/before",
+   "go": [
+    "select.go",
+    9,
+    1
+   ],
+   "lo": [
+    127,
+    32
+   ],
+   "hi": [
+    127,
+    43
+   ],
+   "rhs": [
+    127,
+    36
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     127,
+     32,
+     "call"
+    ]
+   ],
+   "requested": [
+    127,
+    36
+   ],
+   "actual": [
+    128,
+    0
+   ]
+  },
+  {
+   "id": "select.go/inline/after",
+   "go": [
+    "select.go",
+    10,
+    45
+   ],
+   "lo": [
+    129,
+    31
+   ],
+   "hi": [
+    129,
+    42
+   ],
+   "rhs": [
+    129,
+    35
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     129,
+     31,
+     "call"
+    ]
+   ],
+   "requested": [
+    129,
+    35
+   ],
+   "actual": [
+    130,
+    12
+   ]
+  },
+  {
+   "id": "select.go/newline/before",
+   "go": [
+    "select.go",
+    9,
+    1
+   ],
+   "lo": [
+    131,
+    33
+   ],
+   "hi": [
+    131,
+    44
+   ],
+   "rhs": [
+    131,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     131,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    131,
+    37
+   ],
+   "actual": [
+    132,
+    0
+   ]
+  },
+  {
+   "id": "select.go/newline/after",
+   "go": [
+    "select.go",
+    10,
+    45
+   ],
+   "lo": [
+    133,
+    32
+   ],
+   "hi": [
+    133,
+    43
+   ],
+   "rhs": [
+    133,
+    36
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     133,
+     32,
+     "call"
+    ]
+   ],
+   "requested": [
+    133,
+    36
+   ],
+   "actual": [
+    134,
+    12
+   ]
+  },
+  {
+   "id": "slice_alias.go/inline/before",
+   "go": [
+    "slice_alias.go",
+    9,
+    1
+   ],
+   "lo": [
+    135,
+    37
+   ],
+   "hi": [
+    135,
+    48
+   ],
+   "rhs": [
+    135,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     135,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    135,
+    41
+   ],
+   "actual": [
+    136,
+    0
+   ]
+  },
+  {
+   "id": "slice_alias.go/inline/after",
+   "go": [
+    "slice_alias.go",
+    10,
+    52
+   ],
+   "lo": [
+    137,
+    36
+   ],
+   "hi": [
+    137,
+    47
+   ],
+   "rhs": [
+    137,
+    40
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     137,
+     36,
+     "call"
+    ]
+   ],
+   "requested": [
+    137,
+    40
+   ],
+   "actual": [
+    138,
+    12
+   ]
+  },
+  {
+   "id": "slice_alias.go/newline/before",
+   "go": [
+    "slice_alias.go",
+    9,
+    1
+   ],
+   "lo": [
+    139,
+    38
+   ],
+   "hi": [
+    139,
+    49
+   ],
+   "rhs": [
+    139,
+    42
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     139,
+     38,
+     "call"
+    ]
+   ],
+   "requested": [
+    139,
+    42
+   ],
+   "actual": [
+    140,
+    0
+   ]
+  },
+  {
+   "id": "slice_alias.go/newline/after",
+   "go": [
+    "slice_alias.go",
+    10,
+    52
+   ],
+   "lo": [
+    141,
+    37
+   ],
+   "hi": [
+    141,
+    48
+   ],
+   "rhs": [
+    141,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     141,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    141,
+    41
+   ],
+   "actual": [
+    142,
+    12
+   ]
+  },
+  {
+   "id": "struct_copy.go/inline/before",
+   "go": [
+    "struct_copy.go",
+    9,
+    1
+   ],
+   "lo": [
+    143,
+    37
+   ],
+   "hi": [
+    143,
+    48
+   ],
+   "rhs": [
+    143,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     143,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    143,
+    41
+   ],
+   "actual": [
+    144,
+    0
+   ]
+  },
+  {
+   "id": "struct_copy.go/inline/after",
+   "go": [
+    "struct_copy.go",
+    10,
+    27
+   ],
+   "lo": [
+    145,
+    36
+   ],
+   "hi": [
+    145,
+    47
+   ],
+   "rhs": [
+    145,
+    40
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     145,
+     36,
+     "call"
+    ]
+   ],
+   "requested": [
+    145,
+    40
+   ],
+   "actual": [
+    146,
+    12
+   ]
+  },
+  {
+   "id": "struct_copy.go/newline/before",
+   "go": [
+    "struct_copy.go",
+    9,
+    1
+   ],
+   "lo": [
+    147,
+    38
+   ],
+   "hi": [
+    147,
+    49
+   ],
+   "rhs": [
+    147,
+    42
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     147,
+     38,
+     "call"
+    ]
+   ],
+   "requested": [
+    147,
+    42
+   ],
+   "actual": [
+    148,
+    0
+   ]
+  },
+  {
+   "id": "struct_copy.go/newline/after",
+   "go": [
+    "struct_copy.go",
+    10,
+    27
+   ],
+   "lo": [
+    149,
+    37
+   ],
+   "hi": [
+    149,
+    48
+   ],
+   "rhs": [
+    149,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     149,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    149,
+    41
+   ],
+   "actual": [
+    150,
+    12
+   ]
+  },
+  {
+   "id": "timer.go/inline/before",
+   "go": [
+    "timer.go",
+    10,
+    1
+   ],
+   "lo": [
+    151,
+    31
+   ],
+   "hi": [
+    151,
+    42
+   ],
+   "rhs": [
+    151,
+    35
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     151,
+     31,
+     "call"
+    ]
+   ],
+   "requested": [
+    151,
+    35
+   ],
+   "actual": [
+    152,
+    0
+   ]
+  },
+  {
+   "id": "timer.go/inline/after",
+   "go": [
+    "timer.go",
+    11,
+    32
+   ],
+   "lo": [
+    153,
+    30
+   ],
+   "hi": [
+    153,
+    41
+   ],
+   "rhs": [
+    153,
+    34
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     153,
+     30,
+     "call"
+    ]
+   ],
+   "requested": [
+    153,
+    34
+   ],
+   "actual": [
+    154,
+    12
+   ]
+  },
+  {
+   "id": "timer.go/newline/before",
+   "go": [
+    "timer.go",
+    10,
+    1
+   ],
+   "lo": [
+    155,
+    32
+   ],
+   "hi": [
+    155,
+    43
+   ],
+   "rhs": [
+    155,
+    36
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     155,
+     32,
+     "call"
+    ]
+   ],
+   "requested": [
+    155,
+    36
+   ],
+   "actual": [
+    156,
+    0
+   ]
+  },
+  {
+   "id": "timer.go/newline/after",
+   "go": [
+    "timer.go",
+    11,
+    32
+   ],
+   "lo": [
+    157,
+    31
+   ],
+   "hi": [
+    157,
+    42
+   ],
+   "rhs": [
+    157,
+    35
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     157,
+     31,
+     "call"
+    ]
+   ],
+   "requested": [
+    157,
+    35
+   ],
+   "actual": [
+    158,
+    12
+   ]
+  },
+  {
+   "id": "typed_nil.go/inline/before",
+   "go": [
+    "typed_nil.go",
+    9,
+    1
+   ],
+   "lo": [
+    159,
+    35
+   ],
+   "hi": [
+    159,
+    46
+   ],
+   "rhs": [
+    159,
+    39
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     159,
+     35,
+     "call"
+    ]
+   ],
+   "requested": [
+    159,
+    39
+   ],
+   "actual": [
+    160,
+    0
+   ]
+  },
+  {
+   "id": "typed_nil.go/inline/after",
+   "go": [
+    "typed_nil.go",
+    10,
+    46
+   ],
+   "lo": [
+    161,
+    34
+   ],
+   "hi": [
+    161,
+    45
+   ],
+   "rhs": [
+    161,
+    38
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     161,
+     34,
+     "call"
+    ]
+   ],
+   "requested": [
+    161,
+    38
+   ],
+   "actual": [
+    162,
+    12
+   ]
+  },
+  {
+   "id": "typed_nil.go/newline/before",
+   "go": [
+    "typed_nil.go",
+    9,
+    1
+   ],
+   "lo": [
+    163,
+    36
+   ],
+   "hi": [
+    163,
+    47
+   ],
+   "rhs": [
+    163,
+    40
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     163,
+     36,
+     "call"
+    ]
+   ],
+   "requested": [
+    163,
+    40
+   ],
+   "actual": [
+    164,
+    0
+   ]
+  },
+  {
+   "id": "typed_nil.go/newline/after",
+   "go": [
+    "typed_nil.go",
+    10,
+    46
+   ],
+   "lo": [
+    165,
+    35
+   ],
+   "hi": [
+    165,
+    46
+   ],
+   "rhs": [
+    165,
+    39
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     165,
+     35,
+     "call"
+    ]
+   ],
+   "requested": [
+    165,
+    39
+   ],
+   "actual": [
+    166,
+    12
+   ]
+  },
+  {
+   "id": "uint64.go/inline/before",
+   "go": [
+    "uint64.go",
+    9,
+    1
+   ],
+   "lo": [
+    167,
+    32
+   ],
+   "hi": [
+    167,
+    43
+   ],
+   "rhs": [
+    167,
+    36
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     167,
+     32,
+     "call"
+    ]
+   ],
+   "requested": [
+    167,
+    36
+   ],
+   "actual": [
+    168,
+    0
+   ]
+  },
+  {
+   "id": "uint64.go/inline/after",
+   "go": [
+    "uint64.go",
+    10,
+    36
+   ],
+   "lo": [
+    169,
+    31
+   ],
+   "hi": [
+    169,
+    42
+   ],
+   "rhs": [
+    169,
+    35
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     169,
+     31,
+     "call"
+    ]
+   ],
+   "requested": [
+    169,
+    35
+   ],
+   "actual": [
+    170,
+    12
+   ]
+  },
+  {
+   "id": "uint64.go/newline/before",
+   "go": [
+    "uint64.go",
+    9,
+    1
+   ],
+   "lo": [
+    171,
+    33
+   ],
+   "hi": [
+    171,
+    44
+   ],
+   "rhs": [
+    171,
+    37
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     171,
+     33,
+     "call"
+    ]
+   ],
+   "requested": [
+    171,
+    37
+   ],
+   "actual": [
+    172,
+    0
+   ]
+  },
+  {
+   "id": "uint64.go/newline/after",
+   "go": [
+    "uint64.go",
+    10,
+    36
+   ],
+   "lo": [
+    173,
+    32
+   ],
+   "hi": [
+    173,
+    43
+   ],
+   "rhs": [
+    173,
+    36
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     173,
+     32,
+     "call"
+    ]
+   ],
+   "requested": [
+    173,
+    36
+   ],
+   "actual": [
+    174,
+    12
+   ]
+  },
+  {
+   "id": "utf8.go/inline/before",
+   "go": [
+    "utf8.go",
+    9,
+    1
+   ],
+   "lo": [
+    175,
+    30
+   ],
+   "hi": [
+    175,
+    41
+   ],
+   "rhs": [
+    175,
+    34
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     175,
+     30,
+     "call"
+    ]
+   ],
+   "requested": [
+    175,
+    34
+   ],
+   "actual": [
+    176,
+    0
+   ]
+  },
+  {
+   "id": "utf8.go/inline/after",
+   "go": [
+    "utf8.go",
+    10,
+    11
+   ],
+   "lo": [
+    177,
+    29
+   ],
+   "hi": [
+    177,
+    40
+   ],
+   "rhs": [
+    177,
+    33
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     177,
+     29,
+     "call"
+    ]
+   ],
+   "requested": [
+    177,
+    33
+   ],
+   "actual": [
+    178,
+    12
+   ]
+  },
+  {
+   "id": "utf8.go/newline/before",
+   "go": [
+    "utf8.go",
+    9,
+    1
+   ],
+   "lo": [
+    179,
+    31
+   ],
+   "hi": [
+    179,
+    42
+   ],
+   "rhs": [
+    179,
+    35
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     179,
+     31,
+     "call"
+    ]
+   ],
+   "requested": [
+    179,
+    35
+   ],
+   "actual": [
+    180,
+    0
+   ]
+  },
+  {
+   "id": "utf8.go/newline/after",
+   "go": [
+    "utf8.go",
+    10,
+    11
+   ],
+   "lo": [
+    181,
+    30
+   ],
+   "hi": [
+    181,
+    41
+   ],
+   "rhs": [
+    181,
+    34
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     181,
+     30,
+     "call"
+    ]
+   ],
+   "requested": [
+    181,
+    34
+   ],
+   "actual": [
+    182,
+    12
+   ]
+  },
+  {
+   "id": "extra-ascii.go/inline/before",
+   "go": [
+    "extra-ascii.go",
+    9,
+    1
+   ],
+   "lo": [
+    183,
+    37
+   ],
+   "hi": [
+    183,
+    48
+   ],
+   "rhs": [
+    183,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     183,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    183,
+    41
+   ],
+   "actual": [
+    184,
+    0
+   ]
+  },
+  {
+   "id": "extra-ascii.go/inline/after",
+   "go": [
+    "extra-ascii.go",
+    10,
+    11
+   ],
+   "lo": [
+    185,
+    36
+   ],
+   "hi": [
+    185,
+    47
+   ],
+   "rhs": [
+    185,
+    40
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     185,
+     36,
+     "call"
+    ]
+   ],
+   "requested": [
+    185,
+    40
+   ],
+   "actual": [
+    186,
+    12
+   ]
+  },
+  {
+   "id": "extra-ascii.go/newline/before",
+   "go": [
+    "extra-ascii.go",
+    9,
+    1
+   ],
+   "lo": [
+    187,
+    38
+   ],
+   "hi": [
+    187,
+    49
+   ],
+   "rhs": [
+    187,
+    42
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     187,
+     38,
+     "call"
+    ]
+   ],
+   "requested": [
+    187,
+    42
+   ],
+   "actual": [
+    188,
+    0
+   ]
+  },
+  {
+   "id": "extra-ascii.go/newline/after",
+   "go": [
+    "extra-ascii.go",
+    10,
+    11
+   ],
+   "lo": [
+    189,
+    37
+   ],
+   "hi": [
+    189,
+    48
+   ],
+   "rhs": [
+    189,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     189,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    189,
+    41
+   ],
+   "actual": [
+    190,
+    12
+   ]
+  },
+  {
+   "id": "extra-hebrew.go/inline/before",
+   "go": [
+    "extra-hebrew.go",
+    9,
+    1
+   ],
+   "lo": [
+    191,
+    38
+   ],
+   "hi": [
+    191,
+    49
+   ],
+   "rhs": [
+    191,
+    42
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     191,
+     38,
+     "call"
+    ]
+   ],
+   "requested": [
+    191,
+    42
+   ],
+   "actual": [
+    192,
+    0
+   ]
+  },
+  {
+   "id": "extra-hebrew.go/inline/after",
+   "go": [
+    "extra-hebrew.go",
+    10,
+    12
+   ],
+   "lo": [
+    193,
+    37
+   ],
+   "hi": [
+    193,
+    48
+   ],
+   "rhs": [
+    193,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     193,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    193,
+    41
+   ],
+   "actual": [
+    194,
+    12
+   ]
+  },
+  {
+   "id": "extra-hebrew.go/newline/before",
+   "go": [
+    "extra-hebrew.go",
+    9,
+    1
+   ],
+   "lo": [
+    195,
+    39
+   ],
+   "hi": [
+    195,
+    50
+   ],
+   "rhs": [
+    195,
+    43
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     195,
+     39,
+     "call"
+    ]
+   ],
+   "requested": [
+    195,
+    43
+   ],
+   "actual": [
+    196,
+    0
+   ]
+  },
+  {
+   "id": "extra-hebrew.go/newline/after",
+   "go": [
+    "extra-hebrew.go",
+    10,
+    12
+   ],
+   "lo": [
+    197,
+    38
+   ],
+   "hi": [
+    197,
+    49
+   ],
+   "rhs": [
+    197,
+    42
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     197,
+     38,
+     "call"
+    ]
+   ],
+   "requested": [
+    197,
+    42
+   ],
+   "actual": [
+    198,
+    12
+   ]
+  },
+  {
+   "id": "extra-combining.go/inline/before",
+   "go": [
+    "extra-combining.go",
+    9,
+    1
+   ],
+   "lo": [
+    199,
+    41
+   ],
+   "hi": [
+    199,
+    52
+   ],
+   "rhs": [
+    199,
+    45
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     199,
+     41,
+     "call"
+    ]
+   ],
+   "requested": [
+    199,
+    45
+   ],
+   "actual": [
+    200,
+    0
+   ]
+  },
+  {
+   "id": "extra-combining.go/inline/after",
+   "go": [
+    "extra-combining.go",
+    10,
+    10
+   ],
+   "lo": [
+    201,
+    40
+   ],
+   "hi": [
+    201,
+    51
+   ],
+   "rhs": [
+    201,
+    44
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     201,
+     40,
+     "call"
+    ]
+   ],
+   "requested": [
+    201,
+    44
+   ],
+   "actual": [
+    202,
+    12
+   ]
+  },
+  {
+   "id": "extra-combining.go/newline/before",
+   "go": [
+    "extra-combining.go",
+    9,
+    1
+   ],
+   "lo": [
+    203,
+    42
+   ],
+   "hi": [
+    203,
+    53
+   ],
+   "rhs": [
+    203,
+    46
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     203,
+     42,
+     "call"
+    ]
+   ],
+   "requested": [
+    203,
+    46
+   ],
+   "actual": [
+    204,
+    0
+   ]
+  },
+  {
+   "id": "extra-combining.go/newline/after",
+   "go": [
+    "extra-combining.go",
+    10,
+    10
+   ],
+   "lo": [
+    205,
+    41
+   ],
+   "hi": [
+    205,
+    52
+   ],
+   "rhs": [
+    205,
+    45
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     205,
+     41,
+     "call"
+    ]
+   ],
+   "requested": [
+    205,
+    45
+   ],
+   "actual": [
+    206,
+    12
+   ]
+  },
+  {
+   "id": "extra-astral.go/inline/before",
+   "go": [
+    "extra-astral.go",
+    9,
+    1
+   ],
+   "lo": [
+    207,
+    38
+   ],
+   "hi": [
+    207,
+    49
+   ],
+   "rhs": [
+    207,
+    42
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     207,
+     38,
+     "call"
+    ]
+   ],
+   "requested": [
+    207,
+    42
+   ],
+   "actual": [
+    208,
+    0
+   ]
+  },
+  {
+   "id": "extra-astral.go/inline/after",
+   "go": [
+    "extra-astral.go",
+    10,
+    10
+   ],
+   "lo": [
+    209,
+    37
+   ],
+   "hi": [
+    209,
+    48
+   ],
+   "rhs": [
+    209,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     209,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    209,
+    41
+   ],
+   "actual": [
+    210,
+    12
+   ]
+  },
+  {
+   "id": "extra-astral.go/newline/before",
+   "go": [
+    "extra-astral.go",
+    9,
+    1
+   ],
+   "lo": [
+    211,
+    39
+   ],
+   "hi": [
+    211,
+    50
+   ],
+   "rhs": [
+    211,
+    43
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     211,
+     39,
+     "call"
+    ]
+   ],
+   "requested": [
+    211,
+    43
+   ],
+   "actual": [
+    212,
+    0
+   ]
+  },
+  {
+   "id": "extra-astral.go/newline/after",
+   "go": [
+    "extra-astral.go",
+    10,
+    10
+   ],
+   "lo": [
+    213,
+    38
+   ],
+   "hi": [
+    213,
+    49
+   ],
+   "rhs": [
+    213,
+    42
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     213,
+     38,
+     "call"
+    ]
+   ],
+   "requested": [
+    213,
+    42
+   ],
+   "actual": [
+    214,
+    12
+   ]
+  },
+  {
+   "id": "extra-family.go/inline/before",
+   "go": [
+    "extra-family.go",
+    9,
+    1
+   ],
+   "lo": [
+    215,
+    38
+   ],
+   "hi": [
+    215,
+    49
+   ],
+   "rhs": [
+    215,
+    42
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     215,
+     38,
+     "call"
+    ]
+   ],
+   "requested": [
+    215,
+    42
+   ],
+   "actual": [
+    216,
+    0
+   ]
+  },
+  {
+   "id": "extra-family.go/inline/after",
+   "go": [
+    "extra-family.go",
+    10,
+    13
+   ],
+   "lo": [
+    217,
+    37
+   ],
+   "hi": [
+    217,
+    48
+   ],
+   "rhs": [
+    217,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     217,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    217,
+    41
+   ],
+   "actual": [
+    218,
+    12
+   ]
+  },
+  {
+   "id": "extra-family.go/newline/before",
+   "go": [
+    "extra-family.go",
+    9,
+    1
+   ],
+   "lo": [
+    219,
+    39
+   ],
+   "hi": [
+    219,
+    50
+   ],
+   "rhs": [
+    219,
+    43
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     219,
+     39,
+     "call"
+    ]
+   ],
+   "requested": [
+    219,
+    43
+   ],
+   "actual": [
+    220,
+    0
+   ]
+  },
+  {
+   "id": "extra-family.go/newline/after",
+   "go": [
+    "extra-family.go",
+    10,
+    13
+   ],
+   "lo": [
+    221,
+    38
+   ],
+   "hi": [
+    221,
+    49
+   ],
+   "rhs": [
+    221,
+    42
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     221,
+     38,
+     "call"
+    ]
+   ],
+   "requested": [
+    221,
+    42
+   ],
+   "actual": [
+    222,
+    12
+   ]
+  },
+  {
+   "id": "extra-mixed.go/inline/before",
+   "go": [
+    "extra-mixed.go",
+    9,
+    1
+   ],
+   "lo": [
+    223,
+    37
+   ],
+   "hi": [
+    223,
+    48
+   ],
+   "rhs": [
+    223,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     223,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    223,
+    41
+   ],
+   "actual": [
+    224,
+    0
+   ]
+  },
+  {
+   "id": "extra-mixed.go/inline/after",
+   "go": [
+    "extra-mixed.go",
+    10,
+    12
+   ],
+   "lo": [
+    225,
+    36
+   ],
+   "hi": [
+    225,
+    47
+   ],
+   "rhs": [
+    225,
+    40
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     225,
+     36,
+     "call"
+    ]
+   ],
+   "requested": [
+    225,
+    40
+   ],
+   "actual": [
+    226,
+    12
+   ]
+  },
+  {
+   "id": "extra-mixed.go/newline/before",
+   "go": [
+    "extra-mixed.go",
+    9,
+    1
+   ],
+   "lo": [
+    227,
+    38
+   ],
+   "hi": [
+    227,
+    49
+   ],
+   "rhs": [
+    227,
+    42
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     227,
+     38,
+     "call"
+    ]
+   ],
+   "requested": [
+    227,
+    42
+   ],
+   "actual": [
+    228,
+    0
+   ]
+  },
+  {
+   "id": "extra-mixed.go/newline/after",
+   "go": [
+    "extra-mixed.go",
+    10,
+    12
+   ],
+   "lo": [
+    229,
+    37
+   ],
+   "hi": [
+    229,
+    48
+   ],
+   "rhs": [
+    229,
+    41
+   ],
+   "broad": 1,
+   "all": 453,
+   "last": [
+    229,
+    37
+   ],
+   "points": [
+    [
+     229,
+     37,
+     "call"
+    ]
+   ],
+   "requested": [
+    229,
+    41
+   ],
+   "actual": [
+    233,
+    0
+   ]
+  }
+ ],
+ "pauses": [
+  {
+   "at": [
+    8,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "arithmetic.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    10,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "arithmetic.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    12,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "arithmetic.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    14,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "arithmetic.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    16,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "array_copy.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    18,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "array_copy.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    20,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "array_copy.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    22,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "array_copy.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    24,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "channel.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    26,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "channel.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    28,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "channel.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    30,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "channel.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    32,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "closure.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    34,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "closure.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    36,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "closure.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    38,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "closure.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    40,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "defer_lifo.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    42,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "defer_lifo.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    44,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "defer_lifo.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    46,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "defer_lifo.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    48,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "defer_recover.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    50,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "defer_recover.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    52,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "defer_recover.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    54,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "defer_recover.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    56,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "generics.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    58,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "generics.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    60,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "generics.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    62,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "generics.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    64,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "int64.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    66,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "int64.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    68,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "int64.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    70,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "int64.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    72,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "interface_dispatch.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    74,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "interface_dispatch.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    76,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "interface_dispatch.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    78,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "interface_dispatch.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    80,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "json.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    82,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "json.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    84,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "json.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    86,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "json.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    88,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "map_nil.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    90,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "map_nil.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    92,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "map_nil.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    94,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "map_nil.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    96,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "modern_loop_binding.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    98,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "modern_loop_binding.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    100,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "modern_loop_binding.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    102,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "modern_loop_binding.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    104,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "modern_range_int.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    106,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "modern_range_int.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    108,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "modern_range_int.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    110,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "modern_range_int.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    112,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "pointer.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    114,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "pointer.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    116,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "pointer.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    118,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "pointer.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    120,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "reflect.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    122,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "reflect.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    124,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "reflect.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    126,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "reflect.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    128,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "select.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    130,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "select.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    132,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "select.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    134,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "select.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    136,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "slice_alias.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    138,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "slice_alias.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    140,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "slice_alias.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    142,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "slice_alias.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    144,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "struct_copy.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    146,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "struct_copy.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    148,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "struct_copy.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    150,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "struct_copy.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    152,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "timer.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    154,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "timer.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    156,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "timer.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    158,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "timer.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    160,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "typed_nil.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    162,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "typed_nil.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    164,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "typed_nil.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    166,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "typed_nil.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    168,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "uint64.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    170,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "uint64.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    172,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "uint64.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    174,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "uint64.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    176,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "utf8.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    178,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "utf8.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    180,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "utf8.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    182,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "utf8.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    184,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-ascii.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    186,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "extra-ascii.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    188,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-ascii.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    190,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "extra-ascii.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    192,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-hebrew.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    194,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "extra-hebrew.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    196,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-hebrew.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    198,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "extra-hebrew.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    200,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-combining.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    202,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "extra-combining.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    204,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-combining.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    206,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "extra-combining.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    208,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-astral.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    210,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "extra-astral.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    212,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-astral.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    214,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "extra-astral.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    216,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-family.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    218,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "extra-family.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    220,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-family.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    222,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "extra-family.go/newline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    224,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-mixed.go/inline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    226,
+    12
+   ],
+   "fn": "",
+   "ids": [
+    "extra-mixed.go/inline/after"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    228,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-mixed.go/newline/before"
+   ],
+   "mapped": null
+  },
+  {
+   "at": [
+    233,
+    0
+   ],
+   "fn": "",
+   "ids": [
+    "extra-mixed.go/newline/after"
+   ],
+   "mapped": [
+    "extra-mixed.go",
+    10,
+    12
+   ]
+  }
+ ]
+}

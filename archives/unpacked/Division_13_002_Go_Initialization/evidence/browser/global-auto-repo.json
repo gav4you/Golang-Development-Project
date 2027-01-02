@@ -1,0 +1,181 @@
+{
+  "label": "global-auto-repo",
+  "parity": true,
+  "checks": {
+    "parityAsExpected": true,
+    "partition": true,
+    "idle": true,
+    "requests": true,
+    "integrity": true,
+    "browserRequests": true,
+    "opening": true
+  },
+  "errors": [],
+  "tapMs": [
+    0.6000000000931323,
+    0.10000000009313226
+  ],
+  "body": {
+    "open": 486,
+    "idle": 0,
+    "tap1": 0,
+    "tap2": 0
+  },
+  "native": [
+    "Course 1 base|shared|registered",
+    "ok! Ready base|shared|registered|play",
+    "ok! Ready base|shared|registered|play|play"
+  ],
+  "values": [
+    "Course 1 base|shared|registered",
+    "ok! Ready base|shared|registered|play",
+    "ok! Ready base|shared|registered|play|play"
+  ],
+  "idleSeconds": 30.133499999999998,
+  "network": [
+    {
+      "t": 0.6127,
+      "phase": "open",
+      "path": "/repo/course/1/",
+      "file": "course/1/index.html",
+      "gzip": 171,
+      "decoded": 203,
+      "sha256": "cb6c9ecaf93b45b1bc9e8c0e23308c903924e19fae903e3f1be1bac25e5e5809"
+    },
+    {
+      "t": 0.6612,
+      "phase": "open",
+      "path": "/repo/course.js",
+      "file": "course.js",
+      "gzip": 315,
+      "decoded": 550,
+      "sha256": "475925680d2537a83f085ccf150dc68d97b43e969666f030cb2bcb9e3dcdb511"
+    }
+  ],
+  "cdp": [
+    {
+      "t": 0.584,
+      "phase": "open",
+      "event": "requestWillBeSent",
+      "id": "C27C4BC14FACC2CD08CF56CDCD51F1DC",
+      "url": "http://127.0.0.1:39559/repo/course/1/",
+      "initiator": {
+        "type": "other"
+      },
+      "timestamp": 2450.104685
+    },
+    {
+      "t": 0.8587,
+      "phase": "open",
+      "event": "requestWillBeSent",
+      "id": "234.2",
+      "url": "http://127.0.0.1:39559/repo/course.js",
+      "initiator": {
+        "type": "parser",
+        "url": "http://127.0.0.1:39559/repo/course/1/",
+        "lineNumber": 0,
+        "columnNumber": 194
+      },
+      "timestamp": 2450.205887
+    },
+    {
+      "t": 0.8589,
+      "phase": "open",
+      "event": "loadingFinished",
+      "id": "C27C4BC14FACC2CD08CF56CDCD51F1DC",
+      "encodedDataLength": 359,
+      "timestamp": 2450.191974
+    },
+    {
+      "t": 1.0104,
+      "phase": "open",
+      "event": "loadingFinished",
+      "id": "234.2",
+      "encodedDataLength": 509,
+      "timestamp": 2450.214523
+    }
+  ],
+  "timing": [
+    {
+      "name": "http://127.0.0.1:39559/repo/course/1/",
+      "entryType": "navigation",
+      "startTime": 0,
+      "duration": 326.5,
+      "initiatorType": "navigation",
+      "deliveryType": "",
+      "nextHopProtocol": "http/1.0",
+      "renderBlockingStatus": "non-blocking",
+      "contentEncoding": "gzip",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 0.10000000009313226,
+      "domainLookupStart": 23.799999999813735,
+      "domainLookupEnd": 23.799999999813735,
+      "connectStart": 23.799999999813735,
+      "secureConnectionStart": 0,
+      "connectEnd": 25.399999999906868,
+      "requestStart": 55.299999999813735,
+      "responseStart": 64.89999999990687,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 64.89999999990687,
+      "responseEnd": 87.29999999981374,
+      "transferSize": 471,
+      "encodedBodySize": 171,
+      "decodedBodySize": 203,
+      "responseStatus": 200,
+      "serverTiming": [],
+      "unloadEventStart": 0,
+      "unloadEventEnd": 0,
+      "domInteractive": 102.6999999997206,
+      "domContentLoadedEventStart": 324.89999999990687,
+      "domContentLoadedEventEnd": 324.89999999990687,
+      "domComplete": 326.5,
+      "loadEventStart": 326.5,
+      "loadEventEnd": 326.5,
+      "type": "navigate",
+      "redirectCount": 0,
+      "activationStart": 0,
+      "criticalCHRestart": 0,
+      "notRestoredReasons": null
+    },
+    {
+      "name": "http://127.0.0.1:39559/repo/course.js",
+      "entryType": "resource",
+      "startTime": 101.29999999981374,
+      "duration": 8.600000000093132,
+      "initiatorType": "script",
+      "deliveryType": "",
+      "nextHopProtocol": "http/1.0",
+      "renderBlockingStatus": "non-blocking",
+      "contentEncoding": "gzip",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 101.29999999981374,
+      "domainLookupStart": 102.39999999990687,
+      "domainLookupEnd": 102.39999999990687,
+      "connectStart": 102.39999999990687,
+      "secureConnectionStart": 0,
+      "connectEnd": 103.10000000009313,
+      "requestStart": 106,
+      "responseStart": 108.79999999981374,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 108.79999999981374,
+      "responseEnd": 109.89999999990687,
+      "transferSize": 615,
+      "encodedBodySize": 315,
+      "decodedBodySize": 550,
+      "responseStatus": 200,
+      "serverTiming": []
+    }
+  ]
+}

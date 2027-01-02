@@ -1,0 +1,51 @@
+{
+  "chainSteps": 14,
+  "chainHits": 4,
+  "chainBlocked": 6,
+  "node": "v24.24.0",
+  "jsc": "2.54.3",
+  "python": "3.12.16",
+  "layouts": 16,
+  "clean": 32,
+  "pairs": 992,
+  "changed": 878,
+  "behaviorChanged": 818,
+  "distinctBundles": 7,
+  "results": {
+    "selected": {
+      "hits": 396,
+      "wrongLock": 310,
+      "wrongBehavior": 308,
+      "wrongBundle": 310,
+      "unneededRebuilds": 28
+    },
+    "selectedPolicy": {
+      "hits": 182,
+      "wrongLock": 96,
+      "wrongBehavior": 96,
+      "wrongBundle": 96,
+      "unneededRebuilds": 28
+    },
+    "allProbes": {
+      "hits": 88,
+      "wrongLock": 14,
+      "wrongBehavior": 14,
+      "wrongBundle": 14,
+      "unneededRebuilds": 40
+    },
+    "complete": {
+      "hits": 62,
+      "wrongLock": 0,
+      "wrongBehavior": 0,
+      "wrongBundle": 0,
+      "unneededRebuilds": 52
+    },
+    "semantic": {
+      "hits": 114,
+      "wrongLock": 0,
+      "wrongBehavior": 0,
+      "wrongBundle": 0,
+      "unneededRebuilds": 0
+    }
+  }
+}

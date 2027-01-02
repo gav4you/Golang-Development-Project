@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "arithmetic",
+  "want": "QUAL:arithmetic:-2,-1,6",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:arithmetic:-2,-1,6\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:arithmetic:-2,-1,6",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

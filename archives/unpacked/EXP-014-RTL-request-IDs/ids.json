@@ -1,0 +1,526 @@
+{
+  "node": "v24.24.0",
+  "invalidRejected": 11,
+  "fields": [
+    {
+      "id": "123-abc",
+      "plainText": "⁦123-abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc-123",
+      "plainText": "⁦abc-123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123-456",
+      "plainText": "⁦123-456⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "456-123",
+      "plainText": "⁦456-123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "12345678-90ab-4def-8000-123456789abc",
+      "plainText": "⁦12345678-90ab-4def-8000-123456789abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "plainText": "⁦aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7",
+      "plainText": "⁦7⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz",
+      "plainText": "⁦xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123-987",
+      "plainText": "⁦123-987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987-123",
+      "plainText": "⁦987-123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123_987",
+      "plainText": "⁦123_987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987_123",
+      "plainText": "⁦987_123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123.987",
+      "plainText": "⁦123.987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987.123",
+      "plainText": "⁦987.123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123-xyz",
+      "plainText": "⁦123-xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz-123",
+      "plainText": "⁦xyz-123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123_xyz",
+      "plainText": "⁦123_xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz_123",
+      "plainText": "⁦xyz_123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123.xyz",
+      "plainText": "⁦123.xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz.123",
+      "plainText": "⁦xyz.123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123-7fg",
+      "plainText": "⁦123-7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg-123",
+      "plainText": "⁦7fg-123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123_7fg",
+      "plainText": "⁦123_7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg_123",
+      "plainText": "⁦7fg_123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123.7fg",
+      "plainText": "⁦123.7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg.123",
+      "plainText": "⁦7fg.123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123-g89",
+      "plainText": "⁦123-g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89-123",
+      "plainText": "⁦g89-123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123_g89",
+      "plainText": "⁦123_g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89_123",
+      "plainText": "⁦g89_123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "123.g89",
+      "plainText": "⁦123.g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89.123",
+      "plainText": "⁦g89.123⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc-987",
+      "plainText": "⁦abc-987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987-abc",
+      "plainText": "⁦987-abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc_987",
+      "plainText": "⁦abc_987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987_abc",
+      "plainText": "⁦987_abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc.987",
+      "plainText": "⁦abc.987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987.abc",
+      "plainText": "⁦987.abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc-xyz",
+      "plainText": "⁦abc-xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz-abc",
+      "plainText": "⁦xyz-abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc_xyz",
+      "plainText": "⁦abc_xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz_abc",
+      "plainText": "⁦xyz_abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc.xyz",
+      "plainText": "⁦abc.xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz.abc",
+      "plainText": "⁦xyz.abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc-7fg",
+      "plainText": "⁦abc-7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg-abc",
+      "plainText": "⁦7fg-abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc_7fg",
+      "plainText": "⁦abc_7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg_abc",
+      "plainText": "⁦7fg_abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc.7fg",
+      "plainText": "⁦abc.7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg.abc",
+      "plainText": "⁦7fg.abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc-g89",
+      "plainText": "⁦abc-g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89-abc",
+      "plainText": "⁦g89-abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc_g89",
+      "plainText": "⁦abc_g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89_abc",
+      "plainText": "⁦g89_abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "abc.g89",
+      "plainText": "⁦abc.g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89.abc",
+      "plainText": "⁦g89.abc⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de-987",
+      "plainText": "⁦4de-987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987-4de",
+      "plainText": "⁦987-4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de_987",
+      "plainText": "⁦4de_987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987_4de",
+      "plainText": "⁦987_4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de.987",
+      "plainText": "⁦4de.987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987.4de",
+      "plainText": "⁦987.4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de-xyz",
+      "plainText": "⁦4de-xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz-4de",
+      "plainText": "⁦xyz-4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de_xyz",
+      "plainText": "⁦4de_xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz_4de",
+      "plainText": "⁦xyz_4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de.xyz",
+      "plainText": "⁦4de.xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz.4de",
+      "plainText": "⁦xyz.4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de-7fg",
+      "plainText": "⁦4de-7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg-4de",
+      "plainText": "⁦7fg-4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de_7fg",
+      "plainText": "⁦4de_7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg_4de",
+      "plainText": "⁦7fg_4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de.7fg",
+      "plainText": "⁦4de.7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg.4de",
+      "plainText": "⁦7fg.4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de-g89",
+      "plainText": "⁦4de-g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89-4de",
+      "plainText": "⁦g89-4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de_g89",
+      "plainText": "⁦4de_g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89_4de",
+      "plainText": "⁦g89_4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "4de.g89",
+      "plainText": "⁦4de.g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89.4de",
+      "plainText": "⁦g89.4de⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56-987",
+      "plainText": "⁦a56-987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987-a56",
+      "plainText": "⁦987-a56⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56_987",
+      "plainText": "⁦a56_987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987_a56",
+      "plainText": "⁦987_a56⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56.987",
+      "plainText": "⁦a56.987⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "987.a56",
+      "plainText": "⁦987.a56⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56-xyz",
+      "plainText": "⁦a56-xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz-a56",
+      "plainText": "⁦xyz-a56⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56_xyz",
+      "plainText": "⁦a56_xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz_a56",
+      "plainText": "⁦xyz_a56⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56.xyz",
+      "plainText": "⁦a56.xyz⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "xyz.a56",
+      "plainText": "⁦xyz.a56⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56-7fg",
+      "plainText": "⁦a56-7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg-a56",
+      "plainText": "⁦7fg-a56⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56_7fg",
+      "plainText": "⁦a56_7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg_a56",
+      "plainText": "⁦7fg_a56⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56.7fg",
+      "plainText": "⁦a56.7fg⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "7fg.a56",
+      "plainText": "⁦7fg.a56⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56-g89",
+      "plainText": "⁦a56-g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89-a56",
+      "plainText": "⁦g89-a56⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56_g89",
+      "plainText": "⁦a56_g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89_a56",
+      "plainText": "⁦g89_a56⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "a56.g89",
+      "plainText": "⁦a56.g89⁩",
+      "direction": "ltr"
+    },
+    {
+      "id": "g89.a56",
+      "plainText": "⁦g89.a56⁩",
+      "direction": "ltr"
+    }
+  ]
+}

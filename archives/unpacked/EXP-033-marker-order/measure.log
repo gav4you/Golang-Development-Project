@@ -1,0 +1,14 @@
+boundary.mp4 [1, 2, 3] [1, 2, 3] inconclusive-boundary inconclusive-boundary inconclusive-boundary
+clean.mp4 [1, 2, 3] [1, 2, 3] within within within
+early.mp4 [1, 2, 3] [1, 2, 3] outside outside outside
+late.mp4 [1, 2, 3] [1, 2, 3] outside outside outside
+mixedTone.mp4 [1, 2, 3] [1, 0, 3] within invalid-ID invalid-ID
+replaceFlash.mp4 [1, 1, 3] [1, 2, 3] within invalid-ID invalid-ID
+replaceTone.mp4 [1, 2, 3] [1, 1, 3] within invalid-ID invalid-ID
+reverseTone.mp4 [1, 2, 3] [3, 2, 1] within invalid-ID invalid-ID
+sameCode.mp4 [1, 2, 3] [1, 2, 3] within within within
+sharedReplay.mp4 [1, 1, 3] [1, 1, 3] within within invalid-ID
+sharedReverse.mp4 [3, 2, 1] [3, 2, 1] within within invalid-ID
+unknownTone.mp4 [1, 2, 3] [1, 0, 3] within invalid-ID invalid-ID
+unmarked.mp4 [1, 0, 3] [1, 2, 3] within invalid-ID invalid-ID
+within.mp4 [1, 2, 3] [1, 2, 3] within within within

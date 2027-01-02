@@ -1,0 +1,8 @@
+signed 960 rows direct errors 0 staged errors 0
+unsigned 1056 rows direct errors 0 staged errors 0
+signed 33278 rows direct errors 0 staged errors 0
+unsigned 24850 rows direct errors 0 staged errors 0
+signed 960 rows direct errors 0 staged errors 0
+unsigned 1056 rows direct errors 0 staged errors 0
+signed 33278 rows direct errors 0 staged errors 0
+unsigned 24850 rows direct errors 0 staged errors 0

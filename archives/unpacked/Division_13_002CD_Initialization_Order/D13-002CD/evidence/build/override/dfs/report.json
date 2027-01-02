@@ -1,0 +1,72 @@
+{
+  "assets": {
+    "course.js": {
+      "decoded": 725,
+      "gzip": 440,
+      "sha256": "f2dc1b3ce415333bc32e12d7f9aa7eecb36fdb8a9e2690147698a059230a1b5f",
+      "why": "course.Open + eager initialization + Play binding"
+    },
+    "course/1/index.html": {
+      "decoded": 203,
+      "gzip": 171,
+      "sha256": "cb6c9ecaf93b45b1bc9e8c0e23308c903924e19fae903e3f1be1bac25e5e5809",
+      "why": "direct course navigation"
+    },
+    "pkg-3a2abf7685b6badde99758af0a79bd634e3a96a2b5ae9ff535070ab37642657e.js": {
+      "decoded": 7314,
+      "gzip": 3968,
+      "sha256": "00e2c2224d1c72a557e2744f9fb33085ce316f3996e5c57ae0e654478bfe9962",
+      "why": "eager package example.org/div13/player"
+    },
+    "pkg-4552e80acb3b3a2d5ce6a7ffe63920649e3f5f8c8d89c9e79d25c445b61cf815.js": {
+      "decoded": 103,
+      "gzip": 118,
+      "sha256": "bc84d0ce5fe00b09a99b0676f2b5fb58e0ccec6c1a918d1a03f8fbb80c0b22ce",
+      "why": "eager package example.org/div13/alpha"
+    },
+    "pkg-6688766e1e801152ea7de4dd4ece23b00db38652e4a9c06140473e08e942b6bb.js": {
+      "decoded": 161,
+      "gzip": 159,
+      "sha256": "79517766402c4df94d296a65c13279430b808285f304960a9e02e9ff9c26a11b",
+      "why": "eager package example.org/div13/zeta"
+    },
+    "pkg-9a70c12424215de21f09850b590023d682f2e467303e30ea8d92470576e4443e.js": {
+      "decoded": 511,
+      "gzip": 244,
+      "sha256": "8054f8b087c6b88c3e3346fa00b80820379393cfa3669d537f0e7d615a79d1d2",
+      "why": "eager package example.org/div13/registry"
+    },
+    "pkg-c39b7a5d4eaac4ffbada61c252541565450418cac2c23a35fd114661f01cbf2e.js": {
+      "decoded": 161,
+      "gzip": 159,
+      "sha256": "5a1bc08750087bcb86e2060a9e103a5d8ba0a9e450b8f68096595a47f43d09c9",
+      "why": "eager package example.org/div13/middle"
+    }
+  },
+  "blockers": [
+    "example.org/div13/player/z.go:3 init()"
+  ],
+  "candidate": [
+    "example.org/div13/player"
+  ],
+  "effects": [
+    "example.org/div13/registry",
+    "example.org/div13/middle",
+    "example.org/div13/player",
+    "example.org/div13/zeta"
+  ],
+  "gzipComparison": {
+    "bundleJS": 4268,
+    "entryOnlyJS": 440
+  },
+  "mode": "dfs",
+  "order": [
+    "example.org/div13/registry",
+    "example.org/div13/middle",
+    "example.org/div13/player",
+    "example.org/div13/zeta",
+    "example.org/div13/alpha",
+    "example.org/div13/course"
+  ],
+  "split": false
+}

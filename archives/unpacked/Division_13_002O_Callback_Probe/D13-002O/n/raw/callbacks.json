@@ -1,0 +1,284 @@
+[
+ {
+  "arm": "exact",
+  "steps": "MZ",
+  "declared": "MZ",
+  "match": true,
+  "marks": [
+   "base|shared|setM",
+   "base|shared|setM|setZ"
+  ],
+  "retained": "MZ",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ],
+  "hashes": [
+   "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+   "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+   "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+  ]
+ },
+ {
+  "arm": "shared",
+  "steps": "MZ",
+  "declared": "MZ",
+  "match": true,
+  "marks": [
+   "base|shared|setM",
+   "base|shared|setM|setZ"
+  ],
+  "retained": "MZ",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ],
+  "hashes": [
+   "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+   "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+   "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+  ]
+ },
+ {
+  "arm": "var",
+  "steps": "MZ",
+  "declared": "MZ",
+  "match": true,
+  "marks": [
+   "base|shared|setM",
+   "base|shared|setM|setZ"
+  ],
+  "retained": "ZZ",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ],
+  "hashes": [
+   "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+   "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+   "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+  ]
+ },
+ {
+  "arm": "swapped",
+  "steps": "MZ",
+  "declared": "MPZ",
+  "match": false,
+  "marks": [
+   "base|shared|setM",
+   "base|shared|setM|setP",
+   "base|shared|setM|setP|setZ"
+  ],
+  "retained": "MPZ",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ],
+  "hashes": [
+   "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+   "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+   "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MZ",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MZ",
+  "declared": "",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MZ",
+  "declared": "ZM",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MZ",
+  "declared": "MZZ",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MZ",
+  "declared": "MPZ ",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MZ",
+  "declared": "MMZ",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ },
+ {
+  "arm": "exact",
+  "steps": "MPZ",
+  "declared": "MPZ",
+  "match": true,
+  "marks": [
+   "base|shared|setM",
+   "base|shared|setM|setP",
+   "base|shared|setM|setP|setZ"
+  ],
+  "retained": "MPZ",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ],
+  "hashes": [
+   "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+   "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+   "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+  ]
+ },
+ {
+  "arm": "shared",
+  "steps": "MPZ",
+  "declared": "MPZ",
+  "match": true,
+  "marks": [
+   "base|shared|setM",
+   "base|shared|setM|setP",
+   "base|shared|setM|setP|setZ"
+  ],
+  "retained": "MPZ",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ],
+  "hashes": [
+   "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+   "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+   "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+  ]
+ },
+ {
+  "arm": "var",
+  "steps": "MPZ",
+  "declared": "MPZ",
+  "match": true,
+  "marks": [
+   "base|shared|setM",
+   "base|shared|setM|setP",
+   "base|shared|setM|setP|setZ"
+  ],
+  "retained": "ZZZ",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ],
+  "hashes": [
+   "bfb05c9eb17447c9700ecaea36b0ac540001c0e52a9d911e0461207200a567c9",
+   "61d2d1f12cf81fca820c9201f29ffb88117abce7f50bb393d412eebf247dc57c",
+   "ec430a695abd89140663c4706336eaefbd6d12d04ed82fef47b30a6712867b56"
+  ]
+ },
+ {
+  "arm": "swapped",
+  "steps": "MPZ",
+  "declared": "MZ",
+  "match": false,
+  "marks": [
+   "base|shared|setM",
+   "base|shared|setM|setZ"
+  ],
+  "retained": "MZ",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ],
+  "hashes": [
+   "2d6471e8f26fba8f8d898b5d0d0714b49710229c4d621cc15846f30df70279f7",
+   "a8db7cc1e0a271ec79b325a825e609f6548e34edfb7f344a6646bc62186adc38",
+   "aa3fc9486bb4a3c8d6302b75e7d396c23fe0ebcd4b5282965506c15a525c6876"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MPZ",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MPZ",
+  "declared": "",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MPZ",
+  "declared": "ZM",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MPZ",
+  "declared": "MZZ",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MPZ",
+  "declared": "MPZ ",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ },
+ {
+  "arm": "invalid",
+  "steps": "MPZ",
+  "declared": "MMZ",
+  "error": "unreviewed startup",
+  "hooks": [
+   "uncaughtException",
+   "beforeExit"
+  ]
+ }
+]

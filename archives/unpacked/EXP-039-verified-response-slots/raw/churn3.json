@@ -1,0 +1,438 @@
+[
+  {
+    "count": 1,
+    "policy": "fifo",
+    "hits": [
+      "/old",
+      "/1"
+    ],
+    "paints": [],
+    "previous": "TimeoutError",
+    "outcomes": [
+      "TimeoutError"
+    ],
+    "stats": {
+      "json": {
+        "capacity": 1045368,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 0,
+        "served": 0,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "cue": {
+        "capacity": 3208,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 3208,
+        "served": 2,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    }
+  },
+  {
+    "count": 1,
+    "policy": "latest",
+    "hits": [
+      "/old",
+      "/1"
+    ],
+    "paints": [
+      "a370e6d327fd8f630872d4160a112fb3bb6a1881cf2feb9142f0fa5f37f47ef2"
+    ],
+    "previous": "AbortError",
+    "outcomes": [
+      "shown"
+    ],
+    "stats": {
+      "json": {
+        "capacity": 1045368,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 0,
+        "served": 0,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "cue": {
+        "capacity": 3208,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 3208,
+        "served": 2,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    }
+  },
+  {
+    "count": 1,
+    "policy": "leave",
+    "hits": [
+      "/old"
+    ],
+    "paints": [],
+    "previous": "AbortError",
+    "outcomes": [
+      "replaced"
+    ],
+    "stats": {
+      "json": {
+        "capacity": 1045368,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 0,
+        "served": 0,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "cue": {
+        "capacity": 3208,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 3208,
+        "served": 1,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    }
+  },
+  {
+    "count": 3,
+    "policy": "fifo",
+    "hits": [
+      "/old",
+      "/1"
+    ],
+    "paints": [
+      "a370e6d327fd8f630872d4160a112fb3bb6a1881cf2feb9142f0fa5f37f47ef2"
+    ],
+    "previous": "TimeoutError",
+    "outcomes": [
+      "shown",
+      "QueueFull",
+      "QueueFull"
+    ],
+    "stats": {
+      "json": {
+        "capacity": 1045368,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 0,
+        "served": 0,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "cue": {
+        "capacity": 3208,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 3208,
+        "served": 2,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    }
+  },
+  {
+    "count": 3,
+    "policy": "latest",
+    "hits": [
+      "/old",
+      "/3"
+    ],
+    "paints": [
+      "a370e6d327fd8f630872d4160a112fb3bb6a1881cf2feb9142f0fa5f37f47ef2"
+    ],
+    "previous": "AbortError",
+    "outcomes": [
+      "replaced",
+      "replaced",
+      "shown"
+    ],
+    "stats": {
+      "json": {
+        "capacity": 1045368,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 0,
+        "served": 0,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "cue": {
+        "capacity": 3208,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 3208,
+        "served": 2,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    }
+  },
+  {
+    "count": 3,
+    "policy": "leave",
+    "hits": [
+      "/old"
+    ],
+    "paints": [],
+    "previous": "AbortError",
+    "outcomes": [
+      "replaced",
+      "replaced",
+      "replaced"
+    ],
+    "stats": {
+      "json": {
+        "capacity": 1045368,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 0,
+        "served": 0,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "cue": {
+        "capacity": 3208,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 3208,
+        "served": 1,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    }
+  },
+  {
+    "count": 25,
+    "policy": "fifo",
+    "hits": [
+      "/old",
+      "/1"
+    ],
+    "paints": [
+      "a370e6d327fd8f630872d4160a112fb3bb6a1881cf2feb9142f0fa5f37f47ef2"
+    ],
+    "previous": "TimeoutError",
+    "outcomes": [
+      "shown",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull",
+      "QueueFull"
+    ],
+    "stats": {
+      "json": {
+        "capacity": 1045368,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 0,
+        "served": 0,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "cue": {
+        "capacity": 3208,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 3208,
+        "served": 2,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    }
+  },
+  {
+    "count": 25,
+    "policy": "latest",
+    "hits": [
+      "/old",
+      "/25"
+    ],
+    "paints": [
+      "a370e6d327fd8f630872d4160a112fb3bb6a1881cf2feb9142f0fa5f37f47ef2"
+    ],
+    "previous": "AbortError",
+    "outcomes": [
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "shown"
+    ],
+    "stats": {
+      "json": {
+        "capacity": 1045368,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 0,
+        "served": 0,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "cue": {
+        "capacity": 3208,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 3208,
+        "served": 2,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    }
+  },
+  {
+    "count": 25,
+    "policy": "leave",
+    "hits": [
+      "/old"
+    ],
+    "paints": [],
+    "previous": "AbortError",
+    "outcomes": [
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced",
+      "replaced"
+    ],
+    "stats": {
+      "json": {
+        "capacity": 1045368,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 0,
+        "served": 0,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      },
+      "cue": {
+        "capacity": 3208,
+        "active": 0,
+        "queued": 0,
+        "used": 0,
+        "peak": 3208,
+        "served": 1,
+        "moved": 0,
+        "relocations": 0,
+        "written": 0,
+        "clean": true
+      }
+    }
+  }
+]

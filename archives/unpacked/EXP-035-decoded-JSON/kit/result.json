@@ -1,0 +1,17 @@
+{
+  "runtime": "v24.24.0",
+  "passed": 12,
+  "requests": {
+    "/ok": 1,
+    "/retry": 2,
+    "/down": 2,
+    "/write": 1,
+    "/denied": 1,
+    "/busy": 1,
+    "/empty": 1,
+    "/invalid": 1,
+    "/wrong": 1,
+    "/stall": 2,
+    "/partial": 1
+  }
+}

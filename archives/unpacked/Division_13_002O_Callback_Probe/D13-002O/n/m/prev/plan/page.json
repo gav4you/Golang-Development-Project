@@ -1,0 +1,78 @@
+{
+ "input": "b233d1cb2a9e86f655f4ac5e5736ae70a25320706708695d4fbeb3a73094fd7f",
+ "output": "3e90d12b2f0348d413cf814e3879e46821b93fcbfeff5bdeb99faa23ecd33852",
+ "bytes": 69912,
+ "gzip": 17776,
+ "drops": [
+  {
+   "name": "tuple",
+   "start": 14716,
+   "end": 14853
+  },
+  {
+   "name": "reg",
+   "start": 14854,
+   "end": 15138
+  },
+  {
+   "name": "mapRange",
+   "start": 28315,
+   "end": 28446
+  },
+  {
+   "name": "runMain",
+   "start": 30174,
+   "end": 30704
+  },
+  {
+   "name": "toJS",
+   "start": 31075,
+   "end": 32837
+  },
+  {
+   "name": "base64",
+   "start": 32838,
+   "end": 32956
+  },
+  {
+   "name": "native$fmt$writeStd",
+   "start": 41606,
+   "end": 41791
+  },
+  {
+   "name": "New",
+   "start": 42679,
+   "end": 42748
+  },
+  {
+   "name": "printStd",
+   "start": 70511,
+   "end": 70953
+  },
+  {
+   "name": "writeStd2",
+   "start": 70954,
+   "end": 71022
+  },
+  {
+   "name": "cancelNavigation",
+   "start": 73531,
+   "end": 73608
+  },
+  {
+   "name": "validWindow",
+   "start": 73712,
+   "end": 73810
+  },
+  {
+   "name": "record",
+   "start": 73811,
+   "end": 74700
+  },
+  {
+   "name": "visit",
+   "start": 74701,
+   "end": 76986
+  }
+ ]
+}

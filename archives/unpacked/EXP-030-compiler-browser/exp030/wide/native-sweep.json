@@ -1,0 +1,22 @@
+{
+  "tool": "native",
+  "name": "sweep",
+  "want": "QUAL:sweep:22340,456,0,0,0",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "run",
+        "."
+      ],
+      "code": 0,
+      "out": "QUAL:sweep:22340,456,0,0,0\n",
+      "err": ""
+    }
+  ],
+  "observed": "QUAL:sweep:22340,456,0,0,0",
+  "messages": [],
+  "errors": [],
+  "urls": [],
+  "status": "match"
+}

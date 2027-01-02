@@ -1,0 +1,36 @@
+{
+  "tool": "wasm",
+  "name": "f32_narrow",
+  "want": "QUAL:f32_narrow:5a000001/5a000000,da000001/da000000,5a000001/5a000002,df000000/df000000,5a000000/5a000000,5a000001/5a000000,5f7fffff/5f800000,5f800000/5f800000",
+  "commands": [
+    {
+      "args": [
+        "go",
+        "build",
+        "-trimpath",
+        "-o",
+        "/workspace/scratch/efa85694ebc4/gen030/wasm/f32_narrow/out.wasm",
+        "."
+      ],
+      "code": 0,
+      "out": "",
+      "err": ""
+    }
+  ],
+  "bytes": 2528457,
+  "sha256": "268223cd3bb22ce784332f08cd9e46ecac1138e1ce30f878c5d363021ce9519b",
+  "observed": "QUAL:f32_narrow:5a000001/5a000000,da000001/da000000,5a000001/5a000002,df000000/df000000,5a000000/5a000000,5a000001/5a000000,5f7fffff/5f800000,5f800000/5f800000",
+  "messages": [
+    [
+      "log",
+      "QUAL:f32_narrow:5a000001/5a000000,da000001/da000000,5a000001/5a000002,df000000/df000000,5a000000/5a000000,5a000001/5a000000,5f7fffff/5f800000,5f800000/5f800000"
+    ]
+  ],
+  "errors": [],
+  "urls": [
+    "http://localhost/",
+    "http://localhost/wasm_exec.js",
+    "http://localhost/out.wasm"
+  ],
+  "status": "match"
+}

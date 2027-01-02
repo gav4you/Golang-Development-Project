@@ -1,0 +1,19 @@
+{
+  "runtime": "v24.24.0",
+  "output": [
+    {
+      "guarded": false,
+      "staleAttemptsAcceptedByModel": 6,
+      "blocked": 0,
+      "validCommandsSubmitted": 2,
+      "asyncBatchesDiscarded": 1
+    },
+    {
+      "guarded": true,
+      "staleAttemptsAcceptedByModel": 0,
+      "blocked": 6,
+      "validCommandsSubmitted": 2,
+      "asyncBatchesDiscarded": 1
+    }
+  ]
+}

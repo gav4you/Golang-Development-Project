@@ -1,0 +1,136 @@
+{
+ "name": "override-var",
+ "path": "preview/shared/public/course-ea0831c17c29883e80072b7be018c8b8fcdb17b735ec4962ab83f0b34744e093.js",
+ "source": "a1c50a973d2da677797384d0b966c2dd9601b7117e10f9fddd5a474213ff9097",
+ "plain": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad",
+ "native": "0e8638ce661b77f874b7b426360a8b7154f00d0373da28104d486d3917fbb5ad",
+ "trace": {
+  "event": "ended",
+  "hits": [
+   {
+    "at": [
+     1087,
+     1
+    ],
+    "kind": "set",
+    "state": "base|shared"
+   },
+   {
+    "at": [
+     1087,
+     1
+    ],
+    "kind": "set",
+    "state": "base|shared|setM"
+   },
+   {
+    "at": [
+     1087,
+     1
+    ],
+    "kind": "set",
+    "state": "base|shared|setM|setP"
+   },
+   {
+    "at": [
+     1077,
+     2
+    ],
+    "kind": "play",
+    "state": "base|shared|setM|setP|setZ"
+   },
+   {
+    "at": [
+     1077,
+     2
+    ],
+    "kind": "play",
+    "state": "base|shared|setM|setP|setZ|play|Z"
+   }
+  ],
+  "points": [
+   {
+    "point": [
+     1077,
+     2
+    ],
+    "kind": "play",
+    "lo": [
+     1077,
+     2
+    ],
+    "hi": [
+     1077,
+     26
+    ]
+   },
+   {
+    "point": [
+     1087,
+     1
+    ],
+    "kind": "set",
+    "lo": [
+     1087,
+     1
+    ],
+    "hi": [
+     1087,
+     26
+    ]
+   }
+  ],
+  "count": 3
+ },
+ "oracle": [
+  "base|shared|setM|setP|setZ|play|Z|play|Z|M",
+  "base|shared|setM|setP|setZ|play|Z|play|Z|M|P",
+  "base|shared|setM|setP|setZ|play|Z|play|Z|M|P|Z"
+ ],
+ "local": {
+  "initial": [
+   "base|shared|setM|setP|setZ|play|Z|play|Z",
+   "base|shared|setM|setP|setZ|play|Z|play|Z"
+  ],
+  "observations": [
+   {
+    "returned": "base|shared|setM|setP|setZ|play|Z|play|Z|Z",
+    "intended": "base|shared|setM|setP|setZ|play|Z|play|Z|Z",
+    "peer": "base|shared|setM|setP|setZ|play|Z|play|Z"
+   },
+   {
+    "returned": "base|shared|setM|setP|setZ|play|Z|play|Z|Z|Z",
+    "intended": "base|shared|setM|setP|setZ|play|Z|play|Z|Z|Z",
+    "peer": "base|shared|setM|setP|setZ|play|Z|play|Z"
+   },
+   {
+    "returned": "base|shared|setM|setP|setZ|play|Z|play|Z|Z|Z|Z",
+    "intended": "base|shared|setM|setP|setZ|play|Z|play|Z|Z|Z|Z",
+    "peer": "base|shared|setM|setP|setZ|play|Z|play|Z"
+   }
+  ]
+ },
+ "crossed": {
+  "initial": [
+   "base|shared|setM|setP|setZ|play|Z|play|Z",
+   "base|shared|setM|setP|setZ|play|Z|play|Z"
+  ],
+  "observations": [
+   {
+    "returned": "base|shared|setM|setP|setZ|play|Z|play|Z|Z",
+    "intended": "base|shared|setM|setP|setZ|play|Z|play|Z",
+    "peer": "base|shared|setM|setP|setZ|play|Z|play|Z|Z"
+   },
+   {
+    "returned": "base|shared|setM|setP|setZ|play|Z|play|Z|Z|Z",
+    "intended": "base|shared|setM|setP|setZ|play|Z|play|Z",
+    "peer": "base|shared|setM|setP|setZ|play|Z|play|Z|Z|Z"
+   },
+   {
+    "returned": "base|shared|setM|setP|setZ|play|Z|play|Z|Z|Z|Z",
+    "intended": "base|shared|setM|setP|setZ|play|Z|play|Z",
+    "peer": "base|shared|setM|setP|setZ|play|Z|play|Z|Z|Z|Z"
+   }
+  ]
+ }
+}
